@@ -1,0 +1,9 @@
+# Security contact for the UK-POPS project. Format: RFC 9116.
+# It only counts as a security contact at the top of a domain, so it matters only if a
+# custom domain is added (blueprint decision D6). Renew Expires before it passes; a test
+# fails when fewer than 30 days remain.
+Contact: https://github.com/MCRDavid/UK-POPS/security/advisories/new
+Contact: https://github.com/MCRDavid/UK-POPS/blob/main/SECURITY.md
+Expires: 2027-11-13T00:00:00.000Z
+Preferred-Languages: en
+Policy: https://github.com/MCRDavid/UK-POPS/blob/main/SECURITY.md

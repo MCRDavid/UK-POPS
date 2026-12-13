@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{ csp }}">
+<meta name="referrer" content="strict-origin">
+<title>{% if title %}{{ title }}: {% endif %}{{ site_name }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ site_url }}{{ path }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site_name }}">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="{{ title or site_name }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ site_url }}{{ path }}">
+<link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
+{% block head %}{% endblock %}
+<link rel="stylesheet" href="{{ root }}assets/app.css">
+</head>
+<body>
+<a class="skip-link" href="#{{ skip_target | default('main') }}">{{ skip_text | default('Skip to main content') }}</a>
+<header class="site-header">
+  <p class="site-name"><a href="{{ root }}">{{ site_name }}</a></p>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="{{ root }}"{% if path == '' %} aria-current="page"{% endif %}>Home</a></li>
+      <li><a href="{{ root }}about/"{% if path == 'about/' %} aria-current="page"{% endif %}>About</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <p class="disclaimer">{{ disclaimer }}</p>
+  <p>Background map: <a href="{{ root }}data-licences/">OpenFreeMap, OpenMapTiles and OpenStreetMap contributors</a>. The map service may ask some browsers to report failed connections to Cloudflare (see the privacy notice).</p>
+  <nav aria-label="Site information">
+    <ul>
+      <li><a href="{{ root }}privacy/">Privacy and cookies</a></li>
+      <li><a href="{{ root }}accessibility/">Accessibility</a></li>
+      <li><a href="{{ root }}disclaimer/">Disclaimer</a></li>
+      <li><a href="{{ root }}data-licences/">Data licences</a></li>
+      <li><a href="{{ root }}security/">Security</a></li>
+      <li><a href="{{ repository }}">Source code on GitHub</a></li>
+    </ul>
+  </nav>
+</footer>
+</body>
+</html>

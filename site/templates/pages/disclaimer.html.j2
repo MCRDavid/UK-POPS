@@ -1,0 +1,15 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>Disclaimer</h1>
+<p>{{ disclaimer }}</p>
+<h2>What this project is</h2>
+<ul>
+  <li>A personal, non-commercial, experimental project run by one hobbyist, who is not a professional developer.</li>
+  <li>Much of its code and text is written with an AI assistant (Claude Code) and reviewed by a person who is still learning. Expect mistakes.</li>
+  <li>It is not affiliated with, endorsed by or connected to any council, landowner, estate manager or public body. Names of organisations are used only to say who owns or runs a space, or where information comes from.</li>
+</ul>
+<h2>Not legal advice</h2>
+<p>The site says what published documents say about public access to privately owned spaces. It is general information, not legal advice, and it never says whether anyone is or is not keeping to an agreement. Always follow the signs and rules on site.</p>
+<h2>Corrections</h2>
+<p>If something is wrong, please tell us through the project's <a href="{{ repository }}/issues">GitHub issues</a>. Issues are public, so please do not include personal information. Correction forms will be added soon.</p>
+{% endblock %}
