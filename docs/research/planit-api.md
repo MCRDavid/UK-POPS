@@ -34,6 +34,30 @@ Pages:
 `app_state` (Undecided, Permitted, Conditions, Rejected, Withdrawn, Referred, Unresolved,
 Other), `location_x` (longitude), `location_y` (latitude).
 
+## Filtering by change (API page and data dictionary, stored copies, read 13 December 2026)
+
+- `last_different`: when PlanIt last found the council's page for the application had
+  changed. `last_changed`: when PlanIt's own record last changed (includes derived
+  fields). `last_scraped`: when PlanIt last checked, not when anything changed.
+- `n_documents`: number of documents for the application.
+- Filters: `different`, `different_start` and `different_end` work on `last_different`;
+  `changed`, `changed_start` and `changed_end` on `last_changed`. When `different` (days)
+  is given, `different_start` and `different_end` are ignored.
+- The finder uses `different_start` with the date a search last finished, and compares
+  `last_different` and `n_documents` with what it saw before to mark a lead new, updated
+  or unchanged. Date format for `different_start` assumed to be YYYY-MM-DD like
+  `start_date`: needs checking on the first incremental run.
+
+## Other sources checked
+
+- planning.data.gov.uk "Planning application" dataset (stored copy, 17:17 UTC 13 December
+  2026): marked "incomplete and is not yet ready for use", 0 records, no providers. Not
+  usable yet.
+- Council registers: Manchester and Salford both use an "Arcus BE" public register
+  (addresses in data/councils/). No public API was found for either; needs checking.
+  Manchester's democracy site refused automated clients (HTTP 403, and a bot check in a
+  browser) on 13 December 2026.
+
 ## Terms
 
 No licence is stated for the records (blueprint section 4). The API page points to the

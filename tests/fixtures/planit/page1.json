@@ -17,7 +17,9 @@
       "decided_date": "2020-09-01",
       "app_state": "Permitted",
       "location_x": -2.24,
-      "location_y": 53.48
+      "location_y": 53.48,
+      "last_different": "2026-11-01 10:00:00",
+      "n_documents": 3
     },
     {
       "name": "Example/EX/0002/2021",
@@ -32,7 +34,9 @@
       "decided_date": null,
       "app_state": "Undecided",
       "location_x": -2.25,
-      "location_y": 53.485
+      "location_y": 53.485,
+      "last_different": "2026-11-01 10:00:00",
+      "n_documents": 3
     }
   ]
 }

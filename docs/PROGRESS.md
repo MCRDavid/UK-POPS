@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: lead finder progress log and repeat runs (branch claude/finder-progress)
+
+Asked by the owner during the second "Find leads" run (run 49153207620, left running).
+
+Done:
+- The PlanIt finder logs every request: which search, page, results, how many are new or
+  updated, leads so far, and an estimate of requests and minutes left.
+- Repeat runs ask PlanIt only for applications whose council page changed since a search
+  last finished (`different_start`). A state file (cache/planit-state.json, kept in the
+  Actions cache, never committed) holds only application names, `last_different` and
+  `n_documents`. The review queue lists new and updated applications only. A "fresh"
+  option on the workflow searches everything again. GitHub removes a cache not used for 7
+  days, after which a run searches everything again.
+- The contact address is now read from the Actions secret `UKPOPS_CONTACT_EMAIL` (PR 12;
+  the owner chose a secret so it is not shown to others).
+- planning.data.gov.uk has no usable planning application data yet; no public API was
+  found for the councils' own registers (docs/research/planit-api.md).
+
+Next: review run 49153207620, then task 5.
+
 ## 2026-12-13: S106 reader reads whole agreements (branch claude/s106-records)
 
 Done:
