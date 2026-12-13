@@ -189,6 +189,14 @@ jobs:
           uv run python -m leads.register --out leads/output $REFERENCES $FRESH
           cat leads/output/register-summary.txt >> "$GITHUB_STEP_SUMMARY"
 
+      # Downloads each flagged PDF into memory only, lists one-sentence passages about
+      # public access with their page and condition or clause, and keeps no copy.
+      - name: Read the flagged documents (one at a time, 10 seconds apart)
+        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv') != '' }}
+        run: |
+          uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output
+          cat leads/output/document-summary.txt >> "$GITHUB_STEP_SUMMARY"
+
       - name: Remember what this run read
         if: ${{ !cancelled() && hashFiles('cache/register-state.json') != '' }}
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0

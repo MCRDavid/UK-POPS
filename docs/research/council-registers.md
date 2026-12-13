@@ -63,3 +63,12 @@ leads, but never commits, uploads or republishes it, and links to the council's 
 
 - Each council's general website terms for automated use (needs checking).
 - How many results the quick search returns and how it pages.
+
+## Reading the flagged documents (13 December 2026)
+
+leads/documents.py downloads each file the finder flagged from the council's own register,
+holds it in memory only, reads its text and lists one-sentence passages about public access
+with their page and the nearest condition, clause or schedule number. Passages are leads to
+read the document by eye; the clause recorded in a space file comes from that reading. Not
+yet tried against the real registers when written: whether the download links work for a
+guest without a browser session needs checking on the first run.
