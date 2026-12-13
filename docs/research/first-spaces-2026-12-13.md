@@ -28,8 +28,8 @@ out.
 - The document reader's name filter only caught labels at the start of a line. PDF
   headers put "Applicant", "Agent" and "Case officer" mid-line, so some names, and one
   officer's contact details, reached the run's public log. The filter must work anywhere
-  in the text (fixed in the next change) and the log is to be deleted with the owner's
-  approval.
+  in the text (fixed in PR 23). The owner chose to keep the log, which expires on its
+  own.
 - Many passages were about construction or waste management plans. Those should rank
   below public access wording, or be dropped.
 - The web fetch tool can read the register's download links, which makes checking a

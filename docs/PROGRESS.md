@@ -17,8 +17,9 @@ Done:
 
 Needs the owner:
 - Check condition 3 against the council's copy before this is merged (blueprint 5.3).
-- Approve deleting run 49171110080's logs: the reader's name filter missed names in PDF
-  headers. Filter fix to follow.
+- Run 49171110080's log shows some names from PDF headers that the reader's filter missed.
+  The owner chose on 13 December 2026 to keep the log (it expires on its own). The filter
+  was strengthened in PR 23.
 
 Later: polygons. Spaces are points for now. Because the dataset is ODbL, the same licence as
 OpenStreetMap, OSM outlines of squares and plazas could be reused later with credit, where
