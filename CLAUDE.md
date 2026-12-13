@@ -24,6 +24,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output (add --fresh to ignore earlier runs), or the "Find leads" workflow (run by hand)
 - Council register finder (leads only; headless browser, set CHROME_PATH): uv run python -m leads.register --out leads/output (add --references FILE for a lead CSV, --max-pages N for a short test, --fresh to ignore earlier runs). The "Find leads" workflow runs it after PlanIt
 - Nightly start: a Cloudflare Worker in timer/ (deployed from main by Cloudflare) starts "Find leads" at 21:13 UTC; GitHub's schedule is the backup; leads/nightly_guard.py stops automatic runs outside 18:00 to 06:00 UK time or after tonight's run worked (ADR 0005)
+- Document reader (leads only; reads the register finder's flagged PDFs in memory, never keeps them): uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output (add --max-files N for a short test). The "Find leads" workflow runs it after the register finder
 - Register probe (how a register's pages look, names removed): uv run python -m leads.register_probe, or the "Probe council registers" workflow
 - S106 schedule reader (leads only): uv run python -m leads.s106_schedule --out leads/output (or --pdf FILE)
 - Browser, storage and accessibility tests: uv run pytest -q -m e2e (set CHROME_PATH if Playwright has no browser of its own; CI sets UKPOPS_REQUIRE_SITE_TESTS=1 so missing tools fail)
