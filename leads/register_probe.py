@@ -1,0 +1,122 @@
+"""Look at how a council's online planning register works (a test before building a
+register lead finder). Run by hand from the "Probe council registers" workflow.
+
+    uv run python -m leads.register_probe --out leads/output
+
+Opens each register page named in data/councils/*.yaml (planning_register_url) in a
+headless browser, one page at a time, 5 seconds apart (decision D7), with an honest
+User-Agent that names the project and its contact address. It never pretends to be a
+person and never tries to get round a bot check: a check or a refusal is reported and the
+run moves on. Both registers' robots.txt allowed all crawlers when read on 13 December
+2026 (docs/research/council-registers.md).
+
+It writes leads/output/register-probe.json (gitignored): the page title, the address it
+ended on, the labels of the search fields and buttons, the links, the first part of the
+visible text, and the addresses (not the contents) of the requests the page made. No
+documents, screenshots or personal data are saved.
+"""
+
+import argparse
+import json
+import os
+import sys
+import time
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from leads.planit import user_agent
+from pipeline.validate import load_yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+COUNCILS = ROOT / "data" / "councils"
+GAP_SECONDS = 5
+TEXT_LIMIT = 3000
+SETTLE_MS = 8000
+
+
+def registers(councils: Path = COUNCILS) -> list[tuple[str, str]]:
+    found = []
+    for path in sorted(councils.glob("*.yaml")):
+        data = load_yaml(path) or {}
+        url = data.get("planning_register_url")
+        if url:
+            found.append((data["id"], url))
+    return found
+
+
+def probe_user_agent() -> str:
+    return user_agent().replace("UK-POPS/", "UK-POPS-register-probe/", 1)
+
+
+DESCRIBE = """() => {
+  const label = (el) => (el.getAttribute('aria-label') || el.getAttribute('placeholder')
+    || el.getAttribute('title') || el.getAttribute('name') || el.innerText || '').trim()
+    .slice(0, 80);
+  const visible = (el) => !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+  const all = (sel) => [...document.querySelectorAll(sel)];
+  return {
+    title: document.title,
+    inputs: all('input, select, textarea').filter(visible).map(el =>
+      ({tag: el.tagName.toLowerCase(), type: el.type || '', label: label(el)})),
+    buttons: all('button, [role=button]').filter(visible).map(label).filter(Boolean),
+    links: all('a[href]').map(a => ({text: (a.innerText || '').trim().slice(0, 80),
+      href: a.href})).slice(0, 200),
+    text: (document.body ? document.body.innerText : '').slice(0, TEXT_LIMIT),
+  };
+}""".replace("TEXT_LIMIT", str(TEXT_LIMIT))
+
+
+def probe(url: str, browser) -> dict:
+    context = browser.new_context(user_agent=probe_user_agent(), locale="en-GB")
+    page = context.new_page()
+    requests: list[str] = []
+    page.on("request", lambda r: requests.append(f"{r.method} {r.resource_type} {r.url[:200]}"))
+    result: dict = {"url": url}
+    try:
+        response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        result["status"] = response.status if response else None
+        page.wait_for_timeout(SETTLE_MS)
+        result["final_url"] = page.url
+        result.update(page.evaluate(DESCRIBE))
+    except Exception as exc:  # report and move on; never retry or work round
+        result["error"] = f"{type(exc).__name__}: {str(exc)[:300]}"
+    finally:
+        context.close()
+    host = urlsplit(url).netloc
+    result["requests_same_host"] = [r for r in requests if host in r][:150]
+    result["other_hosts"] = sorted({urlsplit(r.split(" ", 2)[2]).netloc for r in requests} - {host})
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="python -m leads.register_probe", description=__doc__)
+    parser.add_argument("--out", type=Path, default=ROOT / "leads" / "output")
+    parser.add_argument("--url", action="append", help="probe this address instead")
+    args = parser.parse_args(argv)
+    targets = [("given", u) for u in args.url] if args.url else registers()
+    from playwright.sync_api import sync_playwright
+
+    results = []
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(executable_path=os.environ.get("CHROME_PATH"))
+        for number, (council, url) in enumerate(targets):
+            if number:
+                time.sleep(GAP_SECONDS)
+            print(f"Probing {council}: {url}", flush=True)
+            result = {"council": council, **probe(url, browser)}
+            print(
+                f"  status {result.get('status')}, title {result.get('title')!r}, "
+                f"{len(result.get('inputs', []))} field(s), {len(result.get('links', []))} "
+                f"link(s), {len(result['requests_same_host'])} request(s) to the same host"
+                + (f", error {result['error']}" if "error" in result else ""),
+                flush=True,
+            )
+            results.append(result)
+        browser.close()
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "register-probe.json").write_text(json.dumps(results, indent=1), "utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
