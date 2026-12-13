@@ -351,10 +351,14 @@ def test_search_and_select_filters(visit, site):
         "example/example-gardens",
         "example/example-walk",
     ]
+    v.page.get_by_label("Who owns it", exact=True).select_option("unknown")
+    assert _shown(v.page) == ["example/example-walk"]
+    expect(v.page).to_have_url(re.compile(r"owner=unknown"))
+    v.page.get_by_label("Who owns it", exact=True).select_option("")
     v.page.get_by_label("Status").select_option("open")
     v.page.get_by_label("Only places recorded as free to enter").check()
     assert _shown(v.page) == ["example/example-walk"]
-    v.page.get_by_label("What keeps it open").select_option("customers_only")
+    v.page.get_by_label("What keeps it open", exact=True).select_option("customers_only")
     expect(v.page.get_by_text("No spaces match these filters.")).to_be_visible()
     expect(v.page).to_have_url(re.compile(r"basis=customers_only"))
     assert v.errors == []
@@ -373,6 +377,7 @@ def test_selecting_a_symbol_opens_details_that_close_on_escape(visit, site):
     dialog = v.page.get_by_role("dialog", name="Example Square")
     expect(dialog).to_be_visible()
     expect(dialog).to_contain_text("Public access secured by a planning agreement")
+    expect(dialog).to_contain_text("Private owner: Example Estates Ltd")
     link = dialog.get_by_role("link", name="Read the full page about Example Square")
     assert link.get_attribute("href").endswith(BASE + SPACE_PAGE)
     v.page.keyboard.press("Escape")

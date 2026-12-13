@@ -15,7 +15,6 @@
 
 const STEP = 100; // pixels moved by each press of a pan button
 
-const MARKERS = ["secured", "open", "customers", "unknown"];
 const ANSWERS = { yes: "Yes", no: "No", unknown: "Not known" };
 
 const container = document.getElementById("map");
@@ -125,7 +124,7 @@ async function start() {
 
   map.on("load", async () => {
     try {
-      await addSpaces(map, configBase, container.dataset.spaces);
+      await addSpaces(map, configBase, container.dataset.spaces, config.markers ?? []);
     } catch {
       setButtons(true);
       say("The map loaded, but the spaces could not be drawn on it. Use the list instead.");
@@ -148,14 +147,13 @@ async function start() {
 }
 
 async function loadMarker(map, base, name) {
-  const image = new Image(48, 48);
+  const image = new Image(56, 56);
   image.src = new URL(`markers/${name}.svg`, base).href;
   await image.decode();
   map.addImage(name, image, { pixelRatio: 2 });
 }
 
-async function addSpaces(map, base, spacesUrl) {
-  const names = MARKERS.flatMap((name) => [name, `${name}-hollow`]);
+async function addSpaces(map, base, spacesUrl, names) {
   await Promise.all(names.map((name) => loadMarker(map, base, name)));
   map.addSource("spaces", {
     type: "geojson",
@@ -188,6 +186,10 @@ function openDetails(properties, base, map) {
   text("space-details-name", properties.name);
   text("space-details-basis", properties.access_basis_label);
   text("space-details-status", properties.status_label);
+  text(
+    "space-details-owner",
+    properties.owner ? `${properties.owner_label}: ${properties.owner}` : properties.owner_label,
+  );
   text("space-details-free", ANSWERS[properties.free_to_enter] ?? "Not known");
   const link = document.getElementById("space-details-link");
   link.href = new URL(`../${properties.page}`, base).href;
