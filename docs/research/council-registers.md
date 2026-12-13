@@ -1,0 +1,65 @@
+# Manchester and Salford planning registers
+
+Checked 13 December 2026 with the register probe (leads/register_probe.py), run from
+GitHub Actions, and a web fetch tool for robots.txt.
+
+## Access
+
+- Both registers run on Salesforce Experience Cloud ("Arcus BE" public register), at the
+  addresses in data/councils/*.yaml.
+- robots.txt on both hosts allows all crawlers, except the password reset page. Each
+  lists sitemaps; Manchester's sitemap index lists building control applications, not
+  planning applications.
+- A headless browser with an honest User-Agent (project name, link and contact address)
+  got HTTP 200 on both, with no bot check. Pages are built by JavaScript from
+  `/pr/s/sfsites/aura` requests, so a plain HTTP client sees an empty page.
+- Manchester's committee papers site (democracy.manchester.gov.uk) is different: it
+  refused automated clients (HTTP 403) and showed a bot check in a browser. It is not
+  fetched automatically.
+
+## How a search works
+
+- The register page has one quick search box (keyword, reference, postcode or address)
+  and an advanced search. Pressing Enter shows results for planning applications,
+  appeals, enforcement, tree preservation orders and building control.
+- Each result links to a record page: `/pr/s/detail/<record id>` (Manchester) or
+  `/pr/s/planning-application/<record id>/<reference>` (Salford).
+- A record has Details, Comments and Files tabs; the Files tab is the record address
+  with `?tabset-<id>=3`. Files are listed 20 a page with date, description and a
+  download link at `/pr/sfc/servlet.shepherd/version/download/<file id>`.
+- Manchester 127944/FO/2020 (a test reference from the S106 schedule): 39 files; the
+  file dated with the decision notice date had a number for its name, so a decision
+  notice cannot always be found by name.
+- Salford "public realm" quick search found applications to discharge conditions that
+  name public realm conditions on earlier permissions, which is a useful lead type.
+
+## Personal data
+
+Records show names of applicants, agents and officers. The probe removes those values
+before anything is printed or saved; the finder must do the same and never store them
+(CLAUDE.md: organisations only). An early probe run printed one name to a public run log
+on 13 December 2026; the owner approved deleting that log and it was deleted the same
+day.
+
+## Copyright
+
+Manchester says submitted plans and documents are protected by copyright and further
+copies need the owner's permission; Salford says its published applications are subject
+to copyright restrictions (data/councils/*.yaml). The finder may read a document to find
+leads, but never commits, uploads or republishes it, and links to the council's copy.
+
+## First runs of the finder (13 December 2026)
+
+- Keyword "public realm" on Manchester listed 25 planning applications. The first one
+  opened had 120 files over 6 pages; none was flagged by name.
+- Reference 127944/FO/2020: 39 files over 2 pages; the decision notice was flagged by
+  its date (it is named only by a number). No S106 agreement was among its files,
+  although Manchester's S106 schedule lists a public realm sum for it, so agreements may
+  sit under another reference or outside the register (needs checking).
+- Newer Manchester references look like PLA-2026-002506, not the older 000000/XX/0000
+  form.
+
+## Still to check
+
+- Each council's general website terms for automated use (needs checking).
+- How many results the quick search returns and how it pages.

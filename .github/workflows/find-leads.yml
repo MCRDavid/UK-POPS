@@ -1,7 +1,8 @@
 name: Find leads
 
-# Searches PlanIt for candidate spaces and reads the councils' published section 106
-# schedules (blueprint section 5.2). Run by hand only, from the
+# Searches PlanIt for candidate spaces, the councils' own planning registers
+# (docs/research/council-registers.md) and the councils' published section 106 schedules
+# (blueprint section 5.2). Run by hand only, from the
 # Actions tab, at most weekly. The results are leads, not evidence: they are kept as a
 # workflow artifact for 7 days and are never committed or published (PlanIt states no
 # licence for its records). Turn a lead worth checking into an issue that links to the
@@ -97,6 +98,67 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: s106-leads
+          path: leads/output/
+          retention-days: 7
+          if-no-files-found: error
+
+  register:
+    name: Council register finder
+    # Runs after PlanIt so it can look up PlanIt's new and changed applications too.
+    needs: planit
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    # Up to 150 pages, 10 seconds apart, each taking a few seconds to load.
+    timeout-minutes: 90
+    env:
+      UKPOPS_CONTACT_EMAIL: ${{ secrets.UKPOPS_CONTACT_EMAIL }}
+      CHROME_PATH: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock file
+        run: uv sync --locked
+
+      - name: Get the PlanIt review queue from this run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        continue-on-error: true
+        with:
+          name: planit-leads
+          path: planit/
+
+      # Which register records earlier runs read (addresses, statuses and file counts).
+      - name: Restore what earlier runs read
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/register-state.json
+          key: register-state-${{ github.run_id }}
+          restore-keys: register-state-
+
+      - name: Search the councils' registers (one page at a time, 10 seconds apart)
+        env:
+          FRESH: ${{ inputs.fresh && '--fresh' || '' }}
+        run: |
+          REFERENCES=""
+          if [ -f planit/planit-leads.csv ]; then REFERENCES="--references planit/planit-leads.csv"; fi
+          uv run python -m leads.register --out leads/output $REFERENCES $FRESH
+          cat leads/output/register-summary.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remember what this run read
+        if: ${{ !cancelled() && hashFiles('cache/register-state.json') != '' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/register-state.json
+          key: register-state-${{ github.run_id }}
+
+      - name: Keep the review queue for 7 days (not the documents)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: register-leads
           path: leads/output/
           retention-days: 7
           if-no-files-found: error
