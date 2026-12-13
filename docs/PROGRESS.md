@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: where the lead finders run (decision)
+
+- The owner chose on 13 December 2026 to keep running the lead finders as the GitHub
+  Actions workflow "Find leads", accepting that its results (including PlanIt's
+  descriptions and addresses, and lines from council schedules) can be downloaded by
+  signed-in GitHub users for the 7 days the artifact is kept. Nothing from it is committed
+  or published on the site.
+
+Next: the owner runs "Find leads"; then task 5.
+
 ## 2026-12-13: section 106 schedule reader (branch claude/s106-schedule-reader)
 
 Stacked on the PlanIt branch until that pull request is merged.
