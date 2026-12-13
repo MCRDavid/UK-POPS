@@ -16,6 +16,17 @@ project chat on 13 December 2026.
   the licence and share any adapted database under ODbL too. It matches OpenStreetMap's
   licence, so OpenStreetMap footprints can be merged in later. Outside sources keep their
   own licences (DATA_LICENCES.md). The code stays under Apache-2.0.
+
+  The owner's reason, in their words: "ODbL 1.0 because it keeps it public in the spirit
+  of POPS being open for public good. I don't want someone taking the data and putting it
+  behind a paywall."
+
+  What the licence does for that aim, as far as can be told without legal advice: anyone
+  who publicly uses an adapted version of the database must offer that adapted database
+  under ODbL 1.0, and anyone who redistributes it behind technical restrictions must also
+  make an unrestricted version available (Open Data Commons' summary, read 13 December
+  2026). It does not forbid charging, and it covers the database, not every map or report
+  made from it ("produced works" need only credit and the licence notice).
 - **D2 Code licence: Apache-2.0**, as in OEVM (already in `LICENSE`).
 - **D3 Comparison groups: keep both** ("Customers only" and "Public land run by others"),
   clearly labelled. The owner added a requirement: the map and list must have a filter
