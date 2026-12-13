@@ -20,7 +20,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Secret scan and file checks: uv run pre-commit run --all-files
 - Validate data: uv run python -m pipeline.validate (add --data tests/fixtures/data for the fictional fixtures)
 - Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
-- Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
+- Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests, --data tests/fixtures/data for the fictional fixtures)
 - PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output (add --fresh to ignore earlier runs), or the "Find leads" workflow (run by hand)
 - Council register finder (leads only; headless browser, set CHROME_PATH): uv run python -m leads.register --out leads/output (add --references FILE for a lead CSV, --max-pages N for a short test, --fresh to ignore earlier runs). The "Find leads" workflow runs it after PlanIt
 - Nightly start: a Cloudflare Worker in timer/ (deployed from main by Cloudflare) starts "Find leads" at 21:13 UTC; GitHub's schedule is the backup; leads/nightly_guard.py stops automatic runs outside 18:00 to 06:00 UK time or after tonight's run worked (ADR 0005)
