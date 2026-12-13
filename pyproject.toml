@@ -1,0 +1,40 @@
+[project]
+name = "uk-pops"
+version = "0.1.0"
+description = "A free, open map and directory of privately owned public spaces (POPS) in the UK, starting with Manchester and Salford."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1.6",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+]
+
+[tool.uv]
+# This is an application, not a library, so uv does not build or install it.
+# Tests and commands run from the repository root.
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# The browser tests need npm ci and Chromium, so they run only when asked for with -m e2e.
+addopts = "-ra --strict-markers -m 'not e2e'"
+markers = ["e2e: the built site in a real browser (needs npm ci and Chromium)"]
+
+[dependency-groups]
+dev = [
+    "jsonschema>=4.26.0",
+    "playwright>=1.66.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]

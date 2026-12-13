@@ -12,13 +12,15 @@ privacy, CI, pre-commit and deploy (see its docs/adr/0008-map-front-end.md and
 docs/PRIVACY_AND_COOKIES.md), never its charger-specific code or rules.
 
 ## Commands
-Fill these in as blueprint task 1 creates them, and keep them accurate.
+Keep these accurate as tasks add commands. Run them from the repository root.
+- Install: uv sync, then npm ci
 - Lint: uv run ruff check . && uv run ruff format --check .
 - Test: uv run pytest -q
-- Validate data: uv run python -m pipeline.validate
-- Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
-- Browser, storage and accessibility tests: uv run pytest -q -m e2e
+- Audit packages: npm audit, and pip-audit on an export of uv.lock (see .github/workflows/ci.yml)
 - Secret scan and file checks: uv run pre-commit run --all-files
+- Validate data (from task 2): uv run python -m pipeline.validate
+- Build the site (from task 3): npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
+- Browser, storage and accessibility tests (from task 3): uv run pytest -q -m e2e
 
 ## How to work
 - Commit and push after every working step and before anything long, so nothing is lost if
