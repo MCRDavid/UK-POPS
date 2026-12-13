@@ -50,9 +50,11 @@ ACCESSIBILITY_TESTED = "13 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 MAPLIBRE_VERSION = _PACKAGE_JSON["dependencies"]["maplibre-gl"]
+# MapLibre 6.22.0 ships maplibre-gl-shared.mjs as an empty file that nothing imports, so
+# only the main module, its worker and the CSS are copied. A test checks that the main
+# module imports no other file.
 MAPLIBRE_FILES = (
     "maplibre-gl.mjs",
-    "maplibre-gl-shared.mjs",
     "maplibre-gl-worker.mjs",
     "maplibre-gl.css",
 )
@@ -221,9 +223,7 @@ def build(out: Path, *, offline_style: bool = False) -> list[str]:
             ("offline-style-dark.json", OFFLINE_DARK_STYLE),
         ]:
             (out / "assets" / name).write_text(json.dumps(style, indent=2) + "\n", "utf-8")
-        config.update(
-            style="offline-style.json", darkStyle="offline-style-dark.json", origins=[]
-        )
+        config.update(style="offline-style.json", darkStyle="offline-style-dark.json", origins=[])
     (out / "assets" / "config.json").write_text(json.dumps(config, indent=2) + "\n", "utf-8")
 
     env = environment()
