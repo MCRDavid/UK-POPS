@@ -14,8 +14,17 @@ Done:
   successful run a night (ADR 0005). The S106 reader now runs by hand only.
 - Worker tests (npm test) run in CI.
 
-Needs the owner: the token and Cloudflare setup in docs/GITHUB_SETTINGS.md section 10
-(done together in Chrome on 13 December 2026, if completed).
+Set up on 13 December 2026 (owner and Claude together in Chrome):
+- Cloudflare Worker uk-pops-timer built from timer/ on main; build watch path timer/*.
+- Cron trigger 13 21 * * * listed; first fire 21:13 UTC on 13 December 2026.
+- The owner made a fine-grained GitHub token (UK-POPS only, Actions read and write) and
+  saved it as the Worker secret GITHUB_DISPATCH_TOKEN. Its expiry date is the owner's to
+  note; renew it before then.
+- Test: the timer started run 49164633121 at 21:13 UTC. The check job worked and skipped
+  the finders, as designed, because a run had already succeeded that evening.
+
+Next: confirm the first full nightly run on 14 December, then read the flagged decision
+notices and agreements, then task 5.
 
 ## 2026-12-13: council register lead finder (branch claude/register-probe)
 
