@@ -8,9 +8,6 @@ name: Probe council registers
 
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/register-probe]
-    paths: [leads/register_probe.py, leads/register.py, .github/workflows/probe-registers.yml]
 
 permissions:
   contents: read

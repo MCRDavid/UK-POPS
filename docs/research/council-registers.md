@@ -48,6 +48,17 @@ copies need the owner's permission; Salford says its published applications are 
 to copyright restrictions (data/councils/*.yaml). The finder may read a document to find
 leads, but never commits, uploads or republishes it, and links to the council's copy.
 
+## First runs of the finder (13 December 2026)
+
+- Keyword "public realm" on Manchester listed 25 planning applications. The first one
+  opened had 120 files over 6 pages; none was flagged by name.
+- Reference 127944/FO/2020: 39 files over 2 pages; the decision notice was flagged by
+  its date (it is named only by a number). No S106 agreement was among its files,
+  although Manchester's S106 schedule lists a public realm sum for it, so agreements may
+  sit under another reference or outside the register (needs checking).
+- Newer Manchester references look like PLA-2026-002506, not the older 000000/XX/0000
+  form.
+
 ## Still to check
 
 - Each council's general website terms for automated use (needs checking).

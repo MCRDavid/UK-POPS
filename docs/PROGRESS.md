@@ -4,6 +4,29 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: council register lead finder (branch claude/register-probe)
+
+The owner asked for lead finders that use the councils' own sites, because PlanIt does
+not collect documents and downloading hundreds by hand is not practical.
+
+Done:
+- robots.txt on both registers allows all crawlers. A probe (leads/register_probe.py,
+  "Probe council registers" workflow) showed both load in a headless browser with our
+  honest User-Agent, with no bot check (docs/research/council-registers.md).
+- leads/register.py: searches each register's quick search for keywords and for
+  references from PlanIt's review queue, opens each application, lists its files and
+  flags decision notices, legal agreements and management or public realm plans. 10
+  seconds between pages, 150 pages a run, stops on a refusal or bot check. Remembers
+  records read and references still to look up (Actions cache, never committed). Does not
+  download documents.
+- People's names (applicant, agent, officer) are removed before anything is logged or
+  saved. One early probe log showed an applicant's name; the owner approved deleting it
+  and it was deleted.
+- Added to the "Find leads" workflow after PlanIt.
+
+Next: download and read flagged documents (decision notices and agreements) to find
+public access clauses, then task 5.
+
 ## 2026-12-13: lead finder progress log and repeat runs (branch claude/finder-progress)
 
 Asked by the owner during the second "Find leads" run (run 49153207620, left running).
