@@ -57,6 +57,11 @@ questions people ask about POPS:
 
 Whether to keep these comparison groups is decision D3 in section 13.
 
+Decision D9 (13 December 2026, ADR 0007) widens this: open spaces on public land are listed
+too, with their own pin, and every space shows its owner or "Not yet confirmed". The focus
+stays on spaces whose status people may not know, not ordinary streets and long-standing
+parks.
+
 ### Users
 
 Residents, visitors, researchers, students, journalists, councillors and planning officers.
@@ -702,6 +707,8 @@ Decided on 13 December 2026; see docs/adr/0003-owner-decisions.md.
 - **D6 Custom domain:** later, optional (needed only for `security.txt` to count).
 - **D7 Request gap:** at least 5 seconds between requests to council sites (decided).
 - **D8 S106 tracker:** part of UK-POPS, as a later phase (decided; Phase 5, docs/adr/0004).
+- **D9 Public open spaces:** list open spaces on council land too, with a different pin, and
+  show when ownership is unknown (decided 13 December 2026; docs/adr/0007).
 
 ## 14. Glossary (plain English, for the About page)
 
