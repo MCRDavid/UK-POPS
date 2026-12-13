@@ -45,7 +45,8 @@ def ok(body: bytes):
 def test_the_config_file_loads():
     loaded = planit.Settings.load()
     assert loaded.areas and loaded.keywords
-    assert loaded.gap_seconds >= 5
+    assert loaded.gap_seconds >= 60  # PlanIt's FAQ
+    assert loaded.max_requests <= 300  # PlanIt's daily cap
 
 
 def test_pages_until_the_total_is_reached():
@@ -134,9 +135,24 @@ def test_main_runs_end_to_end_without_the_network(tmp_path, capsys):
     assert (tmp_path / "out" / "planit-leads.csv").exists()
 
 
-def test_the_user_agent_says_who_is_asking():
+def test_the_user_agent_says_who_is_asking(monkeypatch):
     assert planit.USER_AGENT.startswith("UK-POPS/")
     assert "https://github.com/MCRDavid/UK-POPS" in planit.USER_AGENT
+    assert planit.user_agent("contact@example.invalid").endswith("; contact@example.invalid)")
+    monkeypatch.setenv(planit.CONTACT_VARIABLE, "someone@example.invalid")
+    assert "someone@example.invalid" in planit.user_agent()
+    monkeypatch.delenv(planit.CONTACT_VARIABLE)
+    assert "@" not in planit.user_agent()
+
+
+def test_stops_at_the_request_cap():
+    fake = FakePlanIt(ok(PAGE1), ok(PAGE2))
+    result = planit.find(
+        settings(keywords=["a", "b"], max_requests=1), fetch=fake, sleep=lambda s: None
+    )
+    assert result.requests == 1
+    assert result.capped
+    assert "limit of requests" in planit.summary_text(result)
 
 
 def test_the_output_folder_is_not_committed():

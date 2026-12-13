@@ -4,6 +4,30 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: first "Find leads" run and fixes (branch claude/finder-fixes)
+
+First run (workflow run 49147765265, 13 December 2026):
+- PlanIt: 541 Manchester applications found before PlanIt answered HTTP 429 after 13
+  requests (5 seconds apart). Salford was not reached. PlanIt's FAQ, read the same day,
+  asks for at least 60 seconds between requests, at most 300 a day, runs between 18:00 and
+  06:00 and a contact email in the User-Agent (docs/research/planit-api.md).
+- S106 reader: Manchester's democracy site answered HTTP 403 for the October 2023
+  schedule. The same file also failed through this session's web fetch tool earlier the
+  same day, so the refusal is not only aimed at GitHub's network; the cause is unknown.
+
+Fixed:
+- PlanIt finder: 60 seconds between requests, pages of 500, at most 60 requests a run,
+  narrower terrace phrases, and a contact email from the repository variable
+  `UKPOPS_CONTACT_EMAIL` (none is written in the code). The summary says when the cap
+  stopped a run.
+- S106 reader: a 401 or 403 is reported once, never retried or worked round, and the run
+  carries on with the next schedule and still writes its review queue and a summary.
+
+Needs the owner:
+- Set the repository variable `UKPOPS_CONTACT_EMAIL` to an address PlanIt may use.
+- Decide how to get Manchester's schedule (see the thread): a copy downloaded by hand and
+  read with `--pdf`, or a relay like OEVM's ADR 0010.
+
 ## 2026-12-13: where the lead finders run (decision)
 
 - The owner chose on 13 December 2026 to keep running the lead finders as the GitHub

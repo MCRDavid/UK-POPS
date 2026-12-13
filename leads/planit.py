@@ -20,6 +20,7 @@ use recorded, fictional responses and never contact PlanIt.
 import argparse
 import csv
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -34,8 +35,22 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "leads" / "config.yaml"
 API = "https://www.planit.org.uk/api/applics/json"
-VERSION = "0.1.0"
-USER_AGENT = f"UK-POPS/{VERSION} (+https://github.com/MCRDavid/UK-POPS)"
+VERSION = "0.2.0"
+# PlanIt asks for a contact email address in the User-Agent. It is read from the
+# UKPOPS_CONTACT_EMAIL environment variable (a repository variable in GitHub Actions),
+# so no address is written in the code.
+CONTACT_VARIABLE = "UKPOPS_CONTACT_EMAIL"
+
+
+def user_agent(contact: str | None = None) -> str:
+    contact = contact if contact is not None else os.environ.get(CONTACT_VARIABLE, "")
+    parts = ["+https://github.com/MCRDavid/UK-POPS"]
+    if contact.strip():
+        parts.append(contact.strip())
+    return f"UK-POPS/{VERSION} ({'; '.join(parts)})"
+
+
+USER_AGENT = user_agent("")
 MIN_WAIT_SECONDS = 600
 # Only the fields the review needs (see docs/research/planit-api.md).
 FIELDS = (
@@ -74,8 +89,9 @@ class Settings:
     areas: list[str]
     keywords: list[str]
     start_date: str
-    page_size: int = 100
-    gap_seconds: float = 5
+    page_size: int = 500
+    gap_seconds: float = 60
+    max_requests: int = 60
 
     @classmethod
     def load(cls, path: Path = CONFIG) -> "Settings":
@@ -89,6 +105,7 @@ class Result:
     totals: dict[tuple[str, str], int] = field(default_factory=dict)
     requests: int = 0
     stopped: Stopped | None = None
+    capped: bool = False
 
 
 Fetch = Callable[[str], tuple[int, dict[str, str], bytes]]
@@ -97,7 +114,7 @@ Fetch = Callable[[str], tuple[int, dict[str, str], bytes]]
 def http_fetch(url: str) -> tuple[int, dict[str, str], bytes]:
     """One GET request with the project's User-Agent. Returns status, headers and body."""
     request = urllib.request.Request(
-        url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
+        url, headers={"User-Agent": user_agent(), "Accept": "application/json"}
     )
     try:
         with urllib.request.urlopen(request, timeout=60) as response:
@@ -140,6 +157,9 @@ def find(
         for keyword in settings.keywords:
             page = 1
             while True:
+                if result.requests >= settings.max_requests:
+                    result.capped = True
+                    return result
                 if result.requests:
                     sleep(settings.gap_seconds)
                 status, headers, body = fetch(query_url(area, keyword, settings, page))
@@ -197,6 +217,10 @@ def summary_text(result: Result) -> str:
     for area in sorted(areas):
         if not any(total for (a, _), total in result.totals.items() if a == area):
             lines.append(f"Warning: no matches at all for '{area}'. Check the area name.")
+    if result.capped:
+        lines.append(
+            "Stopped at the limit of requests for one run. Searches not reached are missing."
+        )
     if result.stopped:
         minutes = result.stopped.wait_seconds // 60
         lines.append(

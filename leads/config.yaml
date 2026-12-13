@@ -12,12 +12,16 @@ planit:
     - '"public square"'
     - '"public access"'
     - walkway
-    - terrace
+    # "terrace" alone matched 555 Manchester applications, mostly terraced houses (first
+    # run, 13 December 2026), so only these narrower phrases are searched.
+    - '"roof terrace" or "public terrace"'
     - '"roof garden"'
     - '"viewing gallery"'
     - '"management plan"'
   # Only applications made on or after this date.
   start_date: "2015-01-01"
-  page_size: 100
-  # Seconds between requests. One request at a time.
-  gap_seconds: 5
+  # PlanIt's FAQ (read 13 December 2026): at least 60 seconds between requests, no more
+  # than 300 requests a day, run between 18:00 and 06:00. Bigger pages mean fewer requests.
+  page_size: 500
+  gap_seconds: 60
+  max_requests: 60

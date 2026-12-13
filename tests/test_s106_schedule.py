@@ -103,3 +103,24 @@ def test_main_fails_on_other_errors(tmp_path):
         sleep=lambda s: None,
     )
     assert code == 1
+
+
+@pytest.mark.parametrize("status", [401, 403])
+def test_a_refusal_is_not_retried_and_the_run_carries_on(tmp_path, status):
+    councils = tmp_path / "councils"
+    councils.mkdir()
+    other = "https://example.invalid/other.pdf"
+    (councils / "example.yaml").write_text(
+        f"id: example\ns106_publications:\n  - {URL}\n  - {other}\n"
+    )
+    fake = Fake((status, {}, b""), (200, {}, PDF))
+    code = s106_schedule.main(
+        ["--out", str(tmp_path / "out"), "--councils", str(councils), "--cache", str(tmp_path)],
+        fetch=fake,
+        sleep=lambda s: None,
+    )
+    assert code == 0
+    assert fake.urls == [URL, other]  # one try each, no retry
+    summary = (tmp_path / "out" / "s106-summary.txt").read_text()
+    assert f"Refused: {URL} refused the request (HTTP {status})" in summary
+    assert "--pdf" in summary
