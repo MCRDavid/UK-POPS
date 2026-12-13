@@ -255,7 +255,8 @@ every other code and address on the day it is added; never fill one in from memo
 ### Starting leads (unverified)
 
 Names that came up in the research so far. Each needs primary sources before it appears on
-the map, and the owner approves the first seed list (decision D4).
+the map. There is no hand-picked seed list: Claude and the discovery workflows find
+candidates (decision D4).
 
 - Manchester: Hardman Square (Spinningfields); First Street and Tony Wilson Place; Great
   Northern; Mayfield Park; Circle Square; NOMA; public realm around Great Jackson Street and
@@ -518,9 +519,8 @@ copied MapLibre files mention those storage interfaces.
 ### 9.2 Licences
 
 - Code: Apache-2.0, as in OEVM (decision D2).
-- Our compiled dataset needs its own licence (decision D1). ODbL 1.0 is the simpler choice
-  if OpenStreetMap footprints will be merged in; CC BY 4.0 is simpler for reuse if
-  OpenStreetMap data stays in a separate layer.
+- Our compiled dataset is under ODbL 1.0 (decision D1, 13 December 2026), which leaves room
+  to merge in OpenStreetMap footprints later.
 - Each outside source keeps its own licence and gets a row in `DATA_LICENCES.md`.
 
 ### 9.3 Fairness and defamation
@@ -646,10 +646,10 @@ pyproject.toml, uv.lock, .python-version, package.json, package-lock.json
 ### Phase 1: first real data
 
 4. Council files for Manchester and Salford, every value checked on the day.
-5. The owner approves a seed list (D4); research and add about 10 spaces with primary
-   sources, honest verification levels and "Not yet confirmed" where needed.
-6. Map, legend, filters, search, pan and zoom buttons, space pages, council pages, downloads
-   (after D1).
+5. Find candidates (no hand-picked seed list, D4); research and add about 10 spaces with
+   primary sources, honest verification levels and "Not yet confirmed" where needed.
+6. Map, legend, filters (including one that hides "Customers only", D3), search, pan and
+   zoom buttons, space pages, council pages, downloads (ODbL 1.0, D1).
 7. Issue forms and labels; corrections page.
 8. About page with method and glossary; context page comparing London Plan D9 with
    Manchester's draft Policy D3, in neutral words.
@@ -672,15 +672,19 @@ a record of changes when spaces close or rules change.
 
 ## 13. Decisions for the owner
 
-- **D1 Data licence:** ODbL 1.0 or CC BY 4.0 (section 9.2). Downloads wait for this.
-- **D2 Code licence:** Apache-2.0 as in OEVM, unless the owner says otherwise.
+Decided on 13 December 2026; see docs/adr/0003-owner-decisions.md.
+
+- **D1 Data licence:** ODbL 1.0 (decided). OpenStreetMap footprints can be merged in later
+  without a licence clash.
+- **D2 Code licence:** Apache-2.0 as in OEVM (decided).
 - **D3 Comparison groups:** keep "Customers only" and "Public land run by others" on the
-  map, clearly labelled? Recommended: yes.
-- **D4 Seed list:** which 10 spaces first (section 4 has candidates).
-- **D5 Name:** the site's title and one-line description.
+  map, clearly labelled (decided). The map and list must have a filter that hides
+  "Customers only" spaces, so visitors can see only spaces that are free to enter (task 6).
+- **D4 Seed list:** no hand-picked list (decided). Claude and the discovery workflows find
+  candidates; each still needs primary sources before it is published (task 5).
+- **D5 Name:** "UK-POPS" for now (decided); Claude to suggest alternatives.
 - **D6 Custom domain:** later, optional (needed only for `security.txt` to count).
-- **D7 Request gap:** at least 5 seconds between requests to council sites, or another
-  value.
+- **D7 Request gap:** at least 5 seconds between requests to council sites (decided).
 
 ## 14. Glossary (plain English, for the About page)
 

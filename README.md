@@ -29,4 +29,6 @@ Security problems, leaked keys and personal data: please report them privately, 
 
 ## Licence
 
-Code: Apache-2.0 (see [LICENSE](LICENSE)). The data licence is still to be decided.
+Code: Apache-2.0 (see [LICENSE](LICENSE)). Data: Open Database License (ODbL) 1.0 (see
+[data/LICENCE.md](data/LICENCE.md)). Outside sources keep their own licences
+([DATA_LICENCES.md](DATA_LICENCES.md)).

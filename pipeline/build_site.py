@@ -46,6 +46,8 @@ DISCLAIMER = (
     "the signs and rules on site."
 )
 PRIVACY_UPDATED = "13 December 2026"
+# Decision D1 (ADR 0003). Address from Open Data Commons' summary page, 13 December 2026.
+DATA_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
 ACCESSIBILITY_TESTED = "13 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
@@ -236,6 +238,7 @@ def build(out: Path, *, offline_style: bool = False) -> list[str]:
         "privacy_updated": PRIVACY_UPDATED,
         "accessibility_tested": ACCESSIBILITY_TESTED,
         "maplibre_version": MAPLIBRE_VERSION,
+        "data_licence_url": DATA_LICENCE_URL,
     }
     written = []
     for template, path, title, description in PAGES:

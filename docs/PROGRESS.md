@@ -4,6 +4,28 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: owner's decisions D1 to D7 (branch claude/owner-decisions)
+
+Done:
+- Recorded the owner's decisions in ADR 0003 and blueprint section 13: D1 ODbL 1.0 for the
+  dataset; D2 Apache-2.0 for the code; D3 keep both comparison groups, with a filter that
+  hides "Customers only" (task 6); D4 no hand-picked seed list, candidates come from
+  Claude and the discovery workflows; D5 keep "UK-POPS" for now; D6 custom domain later;
+  D7 at least 5 seconds between requests to council sites.
+- ODbL wiring: `data/LICENCE.md`, `DATA_LICENCES.md`, README and the data licences page,
+  with a test that they all name ODbL.
+
+Name ideas for D5 (for the owner, nothing changed): "Public Spaces, Private Land",
+"Open to All?", "Who Owns This Square?", "Common Ground Map", "POPS Map UK".
+
+Needs the owner:
+- With no seed list, the Phase 2 lead finders may need to come before task 5. Confirm the
+  order.
+- Needs checking: whether to pair ODbL with the Database Contents License, as
+  OpenStreetMap does.
+
+Next: task 4, council files for Manchester and Salford.
+
 ## 2026-12-13: first deploy
 
 - Task 3 merged (pull request 3). CI passed with all 118 tests, including the browser,
