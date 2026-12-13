@@ -6,3 +6,7 @@ nation: england
 planning_register_url: https://example.invalid/planning/search
 document_terms: Fictional terms for tests only.
 notes: A fictional council used by the tests.
+sources:
+  - about: Name and planning register address
+    url: https://example.invalid/council
+    checked: 2026-12-13

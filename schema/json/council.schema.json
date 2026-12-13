@@ -1,5 +1,35 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "CouncilSource": {
+      "additionalProperties": false,
+      "description": "Where a council file's values were read, and when (CLAUDE.md: look up on the day).",
+      "properties": {
+        "about": {
+          "description": "Which values this source gave",
+          "minLength": 1,
+          "title": "About",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        }
+      },
+      "required": [
+        "about",
+        "url",
+        "checked"
+      ],
+      "title": "CouncilSource",
+      "type": "object"
+    }
+  },
   "additionalProperties": false,
   "properties": {
     "id": {
@@ -106,12 +136,21 @@
       ],
       "default": null,
       "title": "Notes"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/CouncilSource"
+      },
+      "minItems": 1,
+      "title": "Sources",
+      "type": "array"
     }
   },
   "required": [
     "id",
     "name",
-    "nation"
+    "nation",
+    "sources"
   ],
   "title": "Council",
   "type": "object"

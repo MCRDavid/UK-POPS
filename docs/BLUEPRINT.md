@@ -645,9 +645,13 @@ pyproject.toml, uv.lock, .python-version, package.json, package-lock.json
 
 ### Phase 1: first real data
 
+The owner chose on 13 December 2026 to build the Phase 2 lead finders before adding real
+spaces, because there is no hand-picked seed list (decision D4). The order is now 4, the
+Phase 2 finders, then 5 onwards.
+
 4. Council files for Manchester and Salford, every value checked on the day.
-5. Find candidates (no hand-picked seed list, D4); research and add about 10 spaces with
-   primary sources, honest verification levels and "Not yet confirmed" where needed.
+5. Using the leads from Phase 2, research and add about 10 spaces with primary sources,
+   honest verification levels and "Not yet confirmed" where needed.
 6. Map, legend, filters (including one that hides "Customers only", D3), search, pan and
    zoom buttons, space pages, council pages, downloads (ODbL 1.0, D1).
 7. Issue forms and labels; corrections page.
@@ -655,7 +659,7 @@ pyproject.toml, uv.lock, .python-version, package.json, package-lock.json
    Manchester's draft Policy D3, in neutral words.
 9. Manual accessibility testing; publish the accessibility statement.
 
-### Phase 2: discovery helpers
+### Phase 2: discovery helpers (built after task 4, before task 5)
 
 PlanIt lead finder; Manchester S106 schedule reader; regeneration framework index; issues
 for leads.

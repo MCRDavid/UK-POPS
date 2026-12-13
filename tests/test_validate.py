@@ -85,3 +85,11 @@ def test_model_errors_name_the_file_and_field(data):
     path = data / "spaces" / "example" / "example-walk.yaml"
     path.write_text(path.read_text().replace("status: open", "status: shut"))
     assert any(e.startswith("data/spaces/example/example-walk.yaml: status:") for e in errors(data))
+
+
+def test_future_council_source_dates_are_refused(data):
+    path = data / "councils" / "example.yaml"
+    path.write_text(path.read_text().replace("checked: 2026-12-13", "checked: 2027-01-01"))
+    assert any(
+        "councils/example.yaml: sources.0.checked is in the future" in e for e in errors(data)
+    )

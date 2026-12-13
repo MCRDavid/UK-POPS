@@ -343,6 +343,14 @@ class Space(Model):
         return months >= STALE_AFTER_MONTHS
 
 
+class CouncilSource(Model):
+    """Where a council file's values were read, and when (CLAUDE.md: look up on the day)."""
+
+    about: Text = Field(description="Which values this source gave")
+    url: Url
+    checked: date
+
+
 class Council(Model):
     id: str = Field(pattern=SLUG)
     name: Text
@@ -354,3 +362,4 @@ class Council(Model):
     document_terms: Text | None = None
     s106_publications: list[Url] = []
     notes: Text | None = None
+    sources: list[CouncilSource] = Field(min_length=1)

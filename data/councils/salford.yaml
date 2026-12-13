@@ -1,0 +1,22 @@
+# Every value below was read on 13 December 2026 from the source listed under sources.
+id: salford
+name: Salford City Council
+nation: england
+ons_code: E08000006
+local_planning_authority_code: E60000030
+planning_data_organisation: local-authority:SLF
+planning_register_url: https://salfordcitycouncil.my.site.com/pr/s/register-view?c__r=Arcus_BE_Public_Register
+document_terms: >-
+  The council's page says planning applications published on its website are subject to
+  copyright restrictions, without saying what they are. UK-POPS links to documents on the
+  council's own site and never copies them.
+notes: >-
+  New Bailey and MediaCityUK are in Salford (blueprint section 1). No published list of
+  section 106 agreements has been looked for yet; needs checking.
+sources:
+  - about: Name, ONS code, local planning authority code and planning.data.gov.uk organisation
+    url: https://www.planning.data.gov.uk/entity/301
+    checked: 2026-12-13
+  - about: Planning register address and the copyright statement
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/planning-applications/view-or-comment-on-a-planning-application
+    checked: 2026-12-13

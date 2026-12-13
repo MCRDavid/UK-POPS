@@ -12,6 +12,13 @@ Every source keeps its own licence and gets a row here (CLAUDE.md). The site's o
 There is no real space data yet. Each space lists its own sources, which keep their
 publishers' terms.
 
+## Sources used in the data files
+
+| Source | Used for | Licence | Credit |
+|---|---|---|---|
+| planning.data.gov.uk (Ministry of Housing, Communities and Local Government) | Council codes in `data/councils/` (ONS code, local planning authority code, organisation) | Open Government Licence v3.0, as recorded in blueprint section 4 (checked 10 December 2026; not re-read on 13 December 2026) | Named as the source in each council file; to be credited on the data licences page with the council pages (task 6) |
+| Council websites (Manchester, Salford) | Register addresses and what each council says about copyright | Council terms; facts only, in our own words | Linked as the source in each council file |
+
 ## The background map and software served with the site
 
 | What | From | Licence | How it is credited |

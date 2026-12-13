@@ -4,6 +4,30 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: task 4, council files, and the new order (branch claude/task-4-councils)
+
+Done:
+- The owner chose "finders first" on 13 December 2026: the Phase 2 lead finders come after
+  task 4 and before task 5. Blueprint section 12 updated.
+- `data/councils/manchester.yaml` and `salford.yaml`. Every value was read on 13 December
+  2026 and each file lists its sources: planning.data.gov.uk entities 207 (Manchester) and
+  301 (Salford) for the codes, and each council's own planning page for the register
+  address and its copyright wording.
+- Council files now need `sources` (what each source gave, its address and the date read).
+  The validator refuses future dates. JSON Schema re-exported.
+- DATA_LICENCES.md lists planning.data.gov.uk and the council websites.
+
+Found on the way:
+- Both councils' planning registers have moved to a new system (addresses under
+  `arcusbe.manchester.gov.uk` and `salfordcitycouncil.my.site.com`).
+- Manchester's October 2023 S106 schedule (blueprint section 15) could not be opened from
+  this session; whether a newer one exists still needs checking.
+- This session's network cannot reach council sites, PlanIt or planning.data.gov.uk from
+  the shell. Pages were read through a web fetch tool instead. The lead finders will run in
+  GitHub Actions, which can reach them.
+
+Next: the PlanIt lead finder, then the Manchester S106 schedule reader.
+
 ## 2026-12-13: owner's decisions D1 to D7 (branch claude/owner-decisions)
 
 Done:
