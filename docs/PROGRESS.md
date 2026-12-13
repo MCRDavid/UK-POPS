@@ -14,9 +14,9 @@ Done:
   them about public space. Notes in docs/research/manchester-s106-schedule.md.
 - The schedule is dated 3 October 2023, so it may be out of date.
 
-Ideas for the owner:
-- A possible side project: whether S106 agreements generally were collected, spent,
-  carried out or enforced. Recorded in the research note; not in the plan yet.
+Decided by the owner:
+- An S106 money and obligations tracker (all agreements, not only public spaces) is part
+  of UK-POPS as a later phase: blueprint Phase 5 and docs/adr/0004.
 
 Next: the owner re-runs "Find leads" (the contact email is now set), then task 5.
 

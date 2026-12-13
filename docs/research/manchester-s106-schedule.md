@@ -42,10 +42,10 @@ published guidance before the site relies on it.
   (often called clawback, where more affordable housing money is paid if profits rise).
 - Non-Financial: obligations that are not money, such as a management plan.
 
-## A possible future project
+## S106 tracker (blueprint Phase 5)
 
 The owner suggested (13 December 2026) checking whether S106 agreements generally, not
 only for public spaces, were collected, spent, carried out or enforced. Councils in
 England also publish an annual infrastructure funding statement with S106 totals, which
 could be a starting source (needs checking for Manchester and Salford). Not part of the
-current plan; recorded here so it is not lost.
+current work; the owner decided on 13 December 2026 to add it to UK-POPS later (ADR 0004).

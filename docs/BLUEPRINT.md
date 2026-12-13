@@ -674,6 +674,17 @@ More councils; Freedom of Information or Environmental Information Regulations r
 (for example, lists of agreements that secure public access, and estate management plans);
 a record of changes when spaces close or rules change.
 
+### Phase 5: S106 money and obligations (later)
+
+The owner decided on 13 December 2026 that this belongs in UK-POPS (docs/adr/0004).
+Show, for every section 106 agreement a council publishes (not only public spaces), what
+was required, what the council reports as received and spent, and the status the council
+gives. Reuse the S106 schedule reader. Possible sources, all needing checking: council S106
+schedules and the annual infrastructure funding statement. The same fairness rules apply
+(section 9.3): figures and statuses are the council's own, dated and linked, in neutral
+words. The site makes no judgement that anyone has failed to pay, spend or enforce.
+Needs its own plan and owner decisions before any work starts.
+
 ## 13. Decisions for the owner
 
 Decided on 13 December 2026; see docs/adr/0003-owner-decisions.md.
@@ -689,6 +700,7 @@ Decided on 13 December 2026; see docs/adr/0003-owner-decisions.md.
 - **D5 Name:** "UK-POPS" for now (decided); Claude to suggest alternatives.
 - **D6 Custom domain:** later, optional (needed only for `security.txt` to count).
 - **D7 Request gap:** at least 5 seconds between requests to council sites (decided).
+- **D8 S106 tracker:** part of UK-POPS, as a later phase (decided; Phase 5, docs/adr/0004).
 
 ## 14. Glossary (plain English, for the About page)
 
