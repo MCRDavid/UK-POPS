@@ -9,6 +9,11 @@ name: Find leads
 
 on:
   workflow_dispatch:
+    inputs:
+      fresh:
+        description: "Ignore earlier runs and search everything again"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,7 +29,7 @@ jobs:
     # Up to 60 requests, 60 seconds apart.
     timeout-minutes: 90
     env:
-      UKPOPS_CONTACT_EMAIL: ${{ vars.UKPOPS_CONTACT_EMAIL }}
+      UKPOPS_CONTACT_EMAIL: ${{ secrets.UKPOPS_CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -35,10 +40,29 @@ jobs:
       - name: Install dependencies from the lock file
         run: uv sync --locked
 
+      # What earlier runs saw (application identifiers, dates and document counts only),
+      # so this run asks PlanIt only for changes. GitHub removes a cache not used for 7
+      # days; the run then searches everything again.
+      - name: Restore what earlier runs saw
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/planit-state.json
+          key: planit-state-${{ github.run_id }}
+          restore-keys: planit-state-
+
       - name: Search PlanIt (one request at a time, 60 seconds apart)
+        env:
+          FRESH: ${{ inputs.fresh && '--fresh' || '' }}
         run: |
-          uv run python -m leads.planit --out leads/output
+          uv run python -m leads.planit --out leads/output $FRESH
           cat leads/output/planit-summary.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remember what this run saw
+        if: ${{ !cancelled() && hashFiles('cache/planit-state.json') != '' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/planit-state.json
+          key: planit-state-${{ github.run_id }}
 
       - name: Keep the review queue for 7 days
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -53,7 +77,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      UKPOPS_CONTACT_EMAIL: ${{ vars.UKPOPS_CONTACT_EMAIL }}
+      UKPOPS_CONTACT_EMAIL: ${{ secrets.UKPOPS_CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
