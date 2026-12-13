@@ -25,6 +25,22 @@ tests refuse). OpenStreetMap outlines are designed in ADR 0006 but not built.
 
 Next: real spaces from the research thread show on the map as they land; task 8 (About
 page and glossary), task 9 (testing by hand).
+## 2026-12-13: issue forms and corrections page (task 7, branch claude/project-thread-nx1yws)
+
+Done:
+- .github/ISSUE_TEMPLATE: "Correction", "Suggest a space" and "Privacy question" forms,
+  each warning that issues are public and asking for no personal information, plus a
+  "Something else" form (as in OEVM) so accessibility barriers and the SECURITY.md
+  fallback still have a route now that blank issues are off. config.yml turns blank issues
+  off and sends security problems and personal data to private vulnerability reporting.
+- Labels correction, suggestion and privacy created on GitHub.
+- /corrections/ page (in the footer of every page): who can ask, what helps, what happens,
+  owners and managers, best-effort timing (aim 14 days, as the security page).
+- The disclaimer, privacy and accessibility pages now link to the matching form.
+- build_site.correction_link(page_url, name) gives the Correction form with the space
+  filled in, for the space pages (task 6). Sources in docs/research/github-issue-forms.md.
+
+Next: space pages use correction_link; check a filled-in link in a browser once one exists.
 
 ## 2026-12-13: nightly lead finders (branch claude/nightly-timer)
 

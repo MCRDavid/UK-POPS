@@ -68,5 +68,5 @@
 
 <h2>How this was checked</h2>
 <p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed | long_date }}.</p>
-<p>Something wrong or out of date? <a href="{{ repository }}/issues/new/choose">Report a correction on GitHub</a>. Issues on GitHub are public, so please do not include personal details.</p>
+<p>Something wrong or out of date? <a href="{{ correction_link(site_url ~ path, space.name) }}">Report a correction on GitHub</a>. Issues on GitHub are public, so please do not include personal details.</p>
 {% endblock %}

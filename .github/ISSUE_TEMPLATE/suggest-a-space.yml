@@ -1,0 +1,63 @@
+name: Suggest a space
+description: Tell us about a privately owned space that the public may be able to use. Issues are public.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A suggestion is a lead, not evidence: a space is only added with what
+        published documents say about it, checked and dated. This is a hobby project, so
+        it may take a while, and some suggestions cannot be confirmed.
+
+        **Issues are public.** Please do not include personal information: no names of
+        people, email addresses, phone numbers, home addresses, or details of where you go
+        and when. Please do not attach photos that show people or vehicle number plates.
+  - type: input
+    id: name
+    attributes:
+      label: Name of the space
+      description: What it is called on signs or maps, or a short description if it has no name.
+    validations:
+      required: true
+  - type: dropdown
+    id: council
+    attributes:
+      label: Council area
+      options:
+        - Manchester
+        - Salford
+        - Somewhere else in the UK
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: The street or nearest public building, or a link to a public map.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you think it is a privately owned public space?
+      description: For example, it looks like a public square or route but is part of a private development.
+    validations:
+      required: true
+  - type: textarea
+    id: documents
+    attributes:
+      label: Any documents you know of (optional)
+      description: >-
+        A planning application reference, or a link to a decision notice or legal agreement
+        on the council's own site. Please link rather than attach copies.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: I understand this issue is public and I have not included personal information.
+          required: true

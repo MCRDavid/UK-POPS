@@ -27,7 +27,14 @@ PAGE_PATHS = [
     "councils/example/",
     "councils/sample/",
 ]
-FOOTER_LINKS = ["privacy/", "accessibility/", "disclaimer/", "data-licences/", "security/"]
+FOOTER_LINKS = [
+    "privacy/",
+    "accessibility/",
+    "disclaimer/",
+    "data-licences/",
+    "corrections/",
+    "security/",
+]
 # Browser storage and offline interfaces the site must never use (blueprint section 8.5).
 STORAGE = re.compile(
     r"localStorage|sessionStorage|indexedDB|document\.cookie|serviceWorker|caches\.\w+\("
@@ -329,3 +336,11 @@ def test_a_data_problem_stops_the_build(tmp_path):
 def test_long_dates():
     assert build_site.long_date("2026-12") == "December 2026"
     assert build_site.long_date("2026-12-03") == "3 December 2026"
+
+
+def test_space_page_links_to_the_correction_form_for_that_space(built):
+    html = (built / "spaces" / "example" / "example-square" / "index.html").read_text()
+    link = build_site.correction_link(
+        build_site.SITE_URL + "spaces/example/example-square/", "Example Square"
+    )
+    assert f'href="{link.replace("&", "&amp;")}"' in html

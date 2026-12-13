@@ -14,9 +14,9 @@ Please report security problems **privately**, not in a public issue:
 This uses GitHub's private vulnerability reporting, so only you and the maintainer can see
 the report. It needs a GitHub account.
 
-If you cannot see **Report a vulnerability**, open a public issue titled "Private security
-contact needed" with no details of the problem, and the maintainer will set up a private
-route.
+If you cannot see **Report a vulnerability**, open a public issue with the "Something else"
+form, titled "Private security contact needed", with no details of the problem, and the
+maintainer will set up a private route.
 
 Please use the same private route if you find a key, token, password or personal data
 (for example, the name of a private individual) published in this repository or on the

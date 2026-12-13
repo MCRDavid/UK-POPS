@@ -26,7 +26,7 @@ import shutil
 import sys
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlencode, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
@@ -43,6 +43,15 @@ SITE_NAME = "UK-POPS"
 SITE_URL = "https://mcrdavid.github.io/UK-POPS/"
 BASE_PATH = urlsplit(SITE_URL).path
 REPOSITORY_URL = "https://github.com/MCRDavid/UK-POPS"
+# GitHub issue forms in .github/ISSUE_TEMPLATE (blueprint section 6.6). A form opens at
+# issues/new?template=<file name>; other query keys fill the form field with that id
+# (GitHub's "Creating an issue" and "Syntax for GitHub's form schema" pages, read
+# 13 December 2026). tests/test_issue_forms.py checks the files and field ids exist.
+ISSUE_FORM_URL = f"{REPOSITORY_URL}/issues/new?template="
+CORRECTION_FORM = f"{ISSUE_FORM_URL}correction.yml"
+SUGGESTION_FORM = f"{ISSUE_FORM_URL}suggest-a-space.yml"
+PRIVACY_FORM = f"{ISSUE_FORM_URL}privacy.yml"
+OTHER_FORM = f"{ISSUE_FORM_URL}other.yml"
 DESCRIPTION = (
     "A free, open map and directory of privately owned public spaces in the UK, "
     "starting with Manchester and Salford."
@@ -135,6 +144,12 @@ PAGES = [
         "data-licences/",
         "Data licences and credits",
         "Every source used by UK-POPS, its licence and how it is credited.",
+    ),
+    (
+        "pages/corrections.html.j2",
+        "corrections/",
+        "Corrections and suggestions",
+        "How to ask for a correction or suggest a space, and how requests are handled.",
     ),
     (
         "pages/security.html.j2",
@@ -401,6 +416,12 @@ def spaces_csv(spaces: list[Space]) -> str:
     return buffer.getvalue()
 
 
+def correction_link(page_url: str, name: str) -> str:
+    """The Correction form with the space's page and name already filled in."""
+    query = urlencode({"space": page_url, "title": f"Correction: {name}"}, quote_via=quote)
+    return f"{CORRECTION_FORM}&{query}"
+
+
 class BuildError(Exception):
     """The site cannot be built as asked."""
 
@@ -554,6 +575,11 @@ def build(
         "marker_name": marker_name,
         "space_path": space_path,
         "council_path": council_path,
+        "correction_form": CORRECTION_FORM,
+        "suggestion_form": SUGGESTION_FORM,
+        "privacy_form": PRIVACY_FORM,
+        "other_form": OTHER_FORM,
+        "correction_link": correction_link,
     }
     by_council = [
         (council, [space for space in spaces if space.council == council.id])

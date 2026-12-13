@@ -1,0 +1,26 @@
+name: Something else
+description: An accessibility barrier, a bug, a question or an idea that no other form covers. Issues are public.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. This is a personal, experimental project, so replies may be slow.
+
+        **Issues are public.** Please do not include personal information, keys or
+        passwords. Report security problems and personal data published by mistake
+        privately instead, using the "Report a vulnerability" button on the Security and
+        quality tab (called Security on older pages).
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like to tell us?
+      description: For an accessibility barrier, the page, what you were trying to do, and any assistive technology you use (if you are happy to say).
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: I understand this issue is public and I have not included personal information.
+          required: true
