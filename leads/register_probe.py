@@ -19,6 +19,7 @@ documents, screenshots or personal data are saved.
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -75,6 +76,25 @@ DESCRIBE = """() => {
 }""".replace("TEXT_LIMIT", str(TEXT_LIMIT))
 
 
+# Fields on a register record that can hold a person's name. Their values are removed
+# before anything is printed or saved (organisations only; CLAUDE.md).
+PERSON_FIELDS = re.compile(
+    r"^(\s*(?:Applicant|Agent|Officer|Case officer|Contact|Name)\b[^\t\n]*[\t ]+).*$",
+    re.IGNORECASE | re.MULTILINE,
+)
+
+
+def redact(value):
+    """Remove the values of fields that can name a person, in every string."""
+    if isinstance(value, str):
+        return PERSON_FIELDS.sub(lambda m: m.group(1).rstrip() + " [removed]", value)
+    if isinstance(value, list):
+        return [redact(item) for item in value]
+    if isinstance(value, dict):
+        return {key: redact(item) for key, item in value.items()}
+    return value
+
+
 SKIP = ("register-view", "/login", "/subscribe", "#", "nocache=")
 
 
@@ -109,14 +129,12 @@ def search(page, term: str, host: str, steps: dict) -> dict:
     page.goto(records[0], wait_until="domcontentloaded", timeout=60000)
     _settle(page, steps)
     steps["record"] = page.evaluate(DESCRIBE) | {"url": page.url}
-    steps["tabs"] = {}
-    for name in ("Documents", "Related", "Details"):
-        tab = page.get_by_role("tab", name=name)
-        if tab.count():
-            time.sleep(GAP_SECONDS)
-            tab.first.click()
-            _settle(page, steps)
-            steps["tabs"][name] = page.evaluate(DESCRIBE)
+    files = [link["href"] for link in steps["record"]["links"] if link["text"] == "Files"]
+    if files:
+        time.sleep(GAP_SECONDS)
+        page.goto(files[0], wait_until="domcontentloaded", timeout=60000)
+        _settle(page, steps)
+        steps["files"] = page.evaluate(DESCRIBE) | {"url": page.url}
     return steps
 
 
@@ -177,7 +195,7 @@ def main(argv: list[str] | None = None) -> int:
                 + (f", error {result['error']}" if "error" in result else ""),
                 flush=True,
             )
-            results.append(result)
+            results.append(redact(result))
         browser.close()
     args.out.mkdir(parents=True, exist_ok=True)
     text = json.dumps(results, indent=1)

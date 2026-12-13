@@ -15,3 +15,13 @@ def test_the_user_agent_names_the_project(monkeypatch):
     assert agent.startswith("UK-POPS-register-probe/")
     assert "https://github.com/MCRDavid/UK-POPS" in agent
     assert "someone@example.invalid" in agent
+
+
+def test_names_of_people_are_removed_before_anything_is_saved():
+    text = (
+        "Application type\t Full \nApplicant\t A Person \nAgent\t Another Person \nStatus\t Final"
+    )
+    cleaned = register_probe.redact({"text": text, "links": [{"text": "Officer\t Someone"}]})
+    assert "Person" not in str(cleaned) and "Someone" not in str(cleaned)
+    assert "Applicant [removed]" in cleaned["text"]
+    assert "Status\t Final" in cleaned["text"]
