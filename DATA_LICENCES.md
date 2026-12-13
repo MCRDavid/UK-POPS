@@ -5,8 +5,12 @@ Every source keeps its own licence and gets a row here (CLAUDE.md). The site's o
 
 ## The project's own dataset
 
-No licence chosen yet (blueprint decision D1). There is no real space data yet, and the
-downloads wait for D1.
+| What | Licence | How to credit |
+|---|---|---|
+| Council and space files in `data/`, and downloads built from them | Open Data Commons Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/ (decision D1, 13 December 2026, ADR 0003) | "UK-POPS", linking to the repository, and naming ODbL 1.0. Adapted databases shared in public must also be under ODbL 1.0 |
+
+There is no real space data yet. Each space lists its own sources, which keep their
+publishers' terms.
 
 ## The background map and software served with the site
 

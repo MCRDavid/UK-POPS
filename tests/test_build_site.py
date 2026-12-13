@@ -194,3 +194,11 @@ def test_security_txt_has_more_than_30_days_left():
     now = datetime.now(UTC)
     assert expires - now > timedelta(days=30), "renew Expires in security.txt"
     assert expires - now < timedelta(days=366), "Expires must be less than a year away"
+
+
+def test_data_licence_is_odbl_everywhere(built):
+    page = (built / "data-licences" / "index.html").read_text(encoding="utf-8")
+    assert f'href="{build_site.DATA_LICENCE_URL}"' in page
+    assert "ODbL" in page
+    for name in ("README.md", "DATA_LICENCES.md", "data/LICENCE.md"):
+        assert "ODbL" in (ROOT / name).read_text(encoding="utf-8"), name
