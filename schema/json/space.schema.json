@@ -400,7 +400,8 @@
         "podium",
         "elevated",
         "rooftop",
-        "indoor"
+        "indoor",
+        "unknown"
       ],
       "title": "Level",
       "type": "string"

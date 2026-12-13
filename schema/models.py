@@ -266,7 +266,7 @@ class Space(Model):
         "atrium",
         "other",
     ]
-    level: Literal["ground", "podium", "elevated", "rooftop", "indoor"]
+    level: Literal["ground", "podium", "elevated", "rooftop", "indoor", "unknown"]
     location: Location
     ownership: Ownership
     access: Access
