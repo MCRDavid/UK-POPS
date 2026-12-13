@@ -200,6 +200,7 @@ LEVEL_GROUPS = {
         frozenset({"podium", "elevated", "rooftop"}),
     ),
     "indoor": ("Indoors", frozenset({"indoor"})),
+    "unknown": ("Not known", frozenset({"unknown"})),
 }
 STATUS_GROUPS = {
     "open": ("Open or partly open", OPEN_STATUSES),
@@ -236,6 +237,7 @@ LEVEL_LABELS = {
     "elevated": "Elevated walkway or bridge",
     "rooftop": "Rooftop",
     "indoor": "Indoors",
+    "unknown": "Not known: the sources do not say",
 }
 VERIFICATION_LABELS = {
     "unverified": "Not yet checked against a primary document",

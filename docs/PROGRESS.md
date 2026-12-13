@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13 (late): first real space (branch claude/first-spaces)
+
+The owner asked to start publishing rather than wait for the nightly run.
+
+Done:
+- PlanIt fix (PR 17), document reader (PR 18) and OCR for scanned pages (PR 21).
+- A hand run of Find leads read 36 Manchester applications and 40 flagged PDFs.
+- First space: Manchester Business School terrace, basis "planning condition"
+  (condition 3 of PLA-2026-000231). Level added to the schema as "unknown" where the
+  sources do not say. Leads and reasons in docs/research/first-spaces-2026-12-13.md.
+
+Needs the owner:
+- Check condition 3 against the council's copy before this is merged (blueprint 5.3).
+- Approve deleting run 49171110080's logs: the reader's name filter missed names in PDF
+  headers. Filter fix to follow.
+
+Later: polygons. Spaces are points for now. Because the dataset is ODbL, the same licence as
+OpenStreetMap, OSM outlines of squares and plazas could be reused later with credit, where
+an outline matches the space in the documents (needs checking per space).
+
 ## 2026-12-13: task 6, map, filters, space pages and downloads (branch claude/project-thread-6oadqk)
 
 Done (ADR 0006):

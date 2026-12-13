@@ -1,0 +1,50 @@
+# Sources read on 13 December 2026. The decision notice was read from the council's own
+# register; it is linked, never copied.
+id: manchester/manchester-business-school-terrace
+name: Manchester Business School terrace
+council: manchester
+status: open
+space_type: terrace
+level: unknown
+location:
+  point: [-2.236985, 53.467378]
+  how_placed: >-
+    Placed at the centre of postcode M15 6PB, the address on the decision notice
+    (postcodes.io, read 13 December 2026), not at the terrace itself
+ownership:
+  type: unknown
+access:
+  basis: planning_condition
+  free_to_enter: unknown
+  booking: unknown
+  closures: >-
+    May be closed to the public while it is used as an events space for events linked to
+    the business school
+  step_free: unknown
+  sources: [s1]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application PLA-2026-000231 (planning permission)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fJzgIIAS
+    planning_reference: PLA-2026-000231
+    clause: Condition 3 (use of the terrace and public access); see also conditions 6 and 8
+    document_date: 2026-11-30
+    checked: 2026-12-13
+  s2:
+    kind: other
+    title: Postcode M15 6PB, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M15%206PB
+    checked: 2026-12-13
+verification:
+  level: document_checked
+  last_reviewed: 2026-12-13
+summary: >-
+  An external terrace at Manchester Business School on Booth Street West. A planning
+  permission granted on 30 November 2026 lets it be used as an events space, but
+  condition 3 says that when no event is on it stays public realm and any temporary
+  barrier must be removed so the public can use it. Opening hours for the outside space
+  are to be set in a later scheme under condition 6, and are not known yet. Which part of
+  the building the terrace sits on, and who owns it, are not stated in the decision notice.

@@ -135,7 +135,7 @@ other_names: []
 council: example
 status: open                 # open | partly_open | under_construction | approved | proposed | closed | unknown
 space_type: square           # square | park | route | courtyard | terrace | roof_garden | viewing_gallery | atrium | other
-level: ground                # ground | podium | elevated | rooftop | indoor
+level: ground                # ground | podium | elevated | rooftop | indoor | unknown
 location:
   point: [-2.2400, 53.4800]  # longitude, latitude (WGS84)
   how_placed: Placed by hand at the centre of the space shown on the council's site plan

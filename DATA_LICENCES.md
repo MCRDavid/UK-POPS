@@ -9,15 +9,15 @@ Every source keeps its own licence and gets a row here (CLAUDE.md). The site's o
 |---|---|---|
 | Council and space files in `data/`, and downloads built from them | Open Data Commons Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/ (decision D1, 13 December 2026, ADR 0003) | "UK-POPS", linking to the repository, and naming ODbL 1.0. Adapted databases shared in public must also be under ODbL 1.0 |
 
-There is no real space data yet. Each space lists its own sources, which keep their
-publishers' terms.
+Each space lists its own sources, which keep their publishers' terms.
 
 ## Sources used in the data files
 
 | Source | Used for | Licence | Credit |
 |---|---|---|---|
 | planning.data.gov.uk (Ministry of Housing, Communities and Local Government) | Council codes in `data/councils/` (ONS code, local planning authority code, organisation) | Open Government Licence v3.0, as recorded in blueprint section 4 (checked 10 December 2026; not re-read on 13 December 2026) | Named as the source in each council file; to be credited on the data licences page with the council pages (task 6) |
-| Council websites (Manchester, Salford) | Register addresses and what each council says about copyright | Council terms; facts only, in our own words | Linked as the source in each council file |
+| Council websites (Manchester, Salford) | Register addresses and what each council says about copyright; facts about each space read from decision notices and other planning documents on the councils' registers | Council terms; facts only, in our own words, with at most a one-sentence quotation | Linked as the source in each council and space file |
+| postcodes.io (ONS Postcode Directory, OS Open Names) | The centre point of a postcode, where a space's documents give only an address (said in its `how_placed`) | postcodes.io code is MIT; Great Britain postcode data under the OS OpenData licence (postcodes.io about page, read 13 December 2026) | "Contains Ordnance Survey data © Crown copyright and database right 2024. Contains Royal Mail data © Royal Mail copyright and database right 2024. Contains National Statistics data © Crown copyright and database right 2024" (as postcodes.io states). To be added to the data licences page |
 
 ## The background map and software served with the site
 
