@@ -1,6 +1,7 @@
 name: Find leads
 
-# Searches PlanIt for candidate spaces (blueprint section 5.2). Run by hand only, from the
+# Searches PlanIt for candidate spaces and reads the councils' published section 106
+# schedules (blueprint section 5.2). Run by hand only, from the
 # Actions tab, at most weekly. The results are leads, not evidence: they are kept as a
 # workflow artifact for 7 days and are never committed or published (PlanIt states no
 # licence for its records). Turn a lead worth checking into an issue that links to the
@@ -40,6 +41,31 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: planit-leads
+          path: leads/output/
+          retention-days: 7
+          if-no-files-found: error
+
+  s106-schedules:
+    name: Section 106 schedule reader
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock file
+        run: uv sync --locked
+
+      - name: Read the schedules named in the council files (5 seconds between requests)
+        run: uv run python -m leads.s106_schedule --out leads/output
+
+      - name: Keep the review queue for 7 days (not the PDFs)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: s106-leads
           path: leads/output/
           retention-days: 7
           if-no-files-found: error

@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: section 106 schedule reader (branch claude/s106-schedule-reader)
+
+Stacked on the PlanIt branch until that pull request is merged.
+
+Done:
+- `leads/s106_schedule.py`: downloads each schedule listed under `s106_publications` in
+  the council files (one request at a time, at least 5 seconds apart, stops on 429 or 503,
+  never downloads a cached file twice), or reads a PDF given with `--pdf`. Lists every
+  line that mentions public access or public space, with any planning references on the
+  same line, in `leads/output/s106-leads.csv`. PDFs stay in `cache/` (gitignored).
+- pypdf 7.3.1 added. A second job in the "Find leads" workflow runs the reader.
+- 10 tests on an invented PDF built in the tests.
+
+Limits:
+- Manchester's schedule could not be opened from this session, so the reader assumes no
+  column layout and works line by line. Its first real run will show how well that works.
+- Lines from a council document go into the 7-day artifact, as for PlanIt.
+
+Next: run "Find leads" and review the leads; then task 5 (about 10 spaces).
+
 ## 2026-12-13: PlanIt lead finder (branch claude/planit-lead-finder)
 
 Stacked on task 4's branch until that pull request is merged.
