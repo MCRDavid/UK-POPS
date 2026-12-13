@@ -37,8 +37,12 @@ jobs:
       - name: Install dependencies from the lock file
         run: uv sync --locked
 
-      - name: Open each register page (5 seconds apart)
-        run: uv run python -m leads.register_probe --out leads/output
+      - name: Open each register page and try one search (5 seconds apart)
+        # Test searches: an application reference from Manchester's S106 schedule, and
+        # a phrase for Salford.
+        run: >-
+          uv run python -m leads.register_probe --out leads/output
+          --search "manchester=127944/FO/2020" --search "salford=public realm"
 
       - name: Keep the findings for 7 days
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

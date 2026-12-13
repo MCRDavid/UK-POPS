@@ -75,7 +75,52 @@ DESCRIBE = """() => {
 }""".replace("TEXT_LIMIT", str(TEXT_LIMIT))
 
 
-def probe(url: str, browser) -> dict:
+SKIP = ("register-view", "/login", "/subscribe", "#", "nocache=")
+
+
+def _settle(page, result: dict) -> None:
+    try:
+        page.wait_for_load_state("networkidle", timeout=30000)
+    except Exception:
+        result["note"] = "the page was still busy after 30 seconds"
+    page.wait_for_timeout(SETTLE_MS)
+
+
+def search(page, term: str, host: str, steps: dict) -> dict:
+    """Type a term in the quick search, then open the first record in the results and
+    each of its tabs. Returns what each step showed."""
+    steps["term"] = term
+    box = page.locator("input[type=text]").first
+    box.fill(term)
+    box.press("Enter")
+    _settle(page, steps)
+    steps["results"] = page.evaluate(DESCRIBE) | {"url": page.url}
+    records = [
+        link["href"]
+        for link in steps["results"]["links"]
+        if host in link["href"]
+        and "/pr/s/" in link["href"]
+        and not any(x in link["href"] for x in SKIP)
+    ]
+    steps["record_links"] = records[:10]
+    if not records:
+        return steps
+    time.sleep(GAP_SECONDS)
+    page.goto(records[0], wait_until="domcontentloaded", timeout=60000)
+    _settle(page, steps)
+    steps["record"] = page.evaluate(DESCRIBE) | {"url": page.url}
+    steps["tabs"] = {}
+    for name in ("Documents", "Related", "Details"):
+        tab = page.get_by_role("tab", name=name)
+        if tab.count():
+            time.sleep(GAP_SECONDS)
+            tab.first.click()
+            _settle(page, steps)
+            steps["tabs"][name] = page.evaluate(DESCRIBE)
+    return steps
+
+
+def probe(url: str, browser, term: str | None = None) -> dict:
     context = browser.new_context(user_agent=probe_user_agent(), locale="en-GB")
     page = context.new_page()
     requests: list[str] = []
@@ -84,13 +129,13 @@ def probe(url: str, browser) -> dict:
     try:
         response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
         result["status"] = response.status if response else None
-        try:
-            page.wait_for_load_state("networkidle", timeout=30000)
-        except Exception:
-            result["note"] = "the page was still busy after 30 seconds"
-        page.wait_for_timeout(SETTLE_MS)
+        _settle(page, result)
         result["final_url"] = page.url
         result.update(page.evaluate(DESCRIBE))
+        if term:
+            time.sleep(GAP_SECONDS)
+            result["search"] = {}
+            search(page, term, urlsplit(url).netloc, result["search"])
     except Exception as exc:  # report and move on; never retry or work round
         result["error"] = f"{type(exc).__name__}: {str(exc)[:300]}"
     finally:
@@ -105,8 +150,16 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m leads.register_probe", description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "leads" / "output")
     parser.add_argument("--url", action="append", help="probe this address instead")
+    parser.add_argument(
+        "--search",
+        action="append",
+        default=[],
+        metavar="COUNCIL=TERM",
+        help="type TERM in that council's quick search and open the first result",
+    )
     args = parser.parse_args(argv)
     targets = [("given", u) for u in args.url] if args.url else registers()
+    terms = dict(item.split("=", 1) for item in args.search)
     from playwright.sync_api import sync_playwright
 
     results = []
@@ -116,7 +169,7 @@ def main(argv: list[str] | None = None) -> int:
             if number:
                 time.sleep(GAP_SECONDS)
             print(f"Probing {council}: {url}", flush=True)
-            result = {"council": council, **probe(url, browser)}
+            result = {"council": council, **probe(url, browser, terms.get(council))}
             print(
                 f"  status {result.get('status')}, title {result.get('title')!r}, "
                 f"{len(result.get('inputs', []))} field(s), {len(result.get('links', []))} "
