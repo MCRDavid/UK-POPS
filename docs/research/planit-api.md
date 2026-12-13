@@ -41,6 +41,24 @@ acknowledgements page for copyright statements. So, as the blueprint says: disco
 never committed, never published, never cited as evidence. Leads link to the council's own
 page (`url`).
 
+## Acceptable use (FAQ, read 13 December 2026 through a web fetch tool)
+
+https://www.planit.org.uk/faq/ says, for automated use of `/api/applics`:
+- one request a minute is safe; leave at least 60 seconds between requests, with
+  adaptive backoff that honours `Retry-After`;
+- run overnight, 18:00 to 06:00;
+- no more than 300 requests a day;
+- put a fixed identifier with a contact email address in the User-Agent; requests without
+  a valid User-Agent, or too many in a day, may be blocked.
+
+## First run (13 December 2026, workflow run 49147765265)
+
+With 5 seconds between requests, PlanIt answered HTTP 429 after 13 requests. Manchester
+totals: "public realm" 284, "public square" 20, "public access" 1, walkway 55, terrace
+555 (mostly terraced houses, so the keyword is too broad). Salford was not reached. The
+finder now waits 60 seconds, asks for bigger pages, caps each run and uses narrower terrace
+phrases.
+
 ## Not known yet (needs checking on the first run)
 
 - Whether `auth=Manchester` and `auth=Salford` are the right area names. The first run

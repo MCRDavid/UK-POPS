@@ -60,6 +60,17 @@ class Stopped(Exception):
         )
 
 
+class Refused(Exception):
+    """The site refused this client (HTTP 401 or 403). It is never retried or worked round:
+    a person can download the file in a browser and read it with --pdf instead."""
+
+    def __init__(self, url: str, status: int):
+        super().__init__(
+            f"{url} refused the request (HTTP {status}). It is not retried. Download the "
+            "file in a browser and run the reader with --pdf instead."
+        )
+
+
 @dataclass
 class Match:
     council: str
@@ -95,6 +106,8 @@ def download(
     status, _headers, body = fetch(url)
     if status in (429, 503):
         raise Stopped(status)
+    if status in (401, 403):
+        raise Refused(url, status)
     if status != 200:
         raise OSError(f"HTTP {status} for {url}")
     cache.mkdir(parents=True, exist_ok=True)
@@ -138,6 +151,7 @@ def main(argv: list[str] | None = None, fetch: Fetch = http_fetch, sleep=time.sl
     parser.add_argument("--cache", type=Path, default=CACHE)
     args = parser.parse_args(argv)
     matches: list[Match] = []
+    notes: list[str] = []
     if args.pdf:
         matches = read(args.pdf.read_bytes(), "local", args.pdf.name)
     else:
@@ -146,13 +160,20 @@ def main(argv: list[str] | None = None, fetch: Fetch = http_fetch, sleep=time.sl
                 pdf = download(url, fetch, args.cache, sleep, first=number == 0)
             except Stopped as exc:
                 print(f"Stopped: {exc}", file=sys.stderr)
+                notes.append(f"Stopped: {exc}")
                 break
+            except Refused as exc:
+                print(f"Refused: {exc}", file=sys.stderr)
+                notes.append(f"Refused: {exc}")
+                continue
             except OSError as exc:
                 print(f"Error: {exc}", file=sys.stderr)
                 return 1
             matches += read(pdf, council, url)
     path = write(matches, args.out)
-    print(f"Wrote {len(matches)} matching line(s) to {path}")
+    summary = [f"Wrote {len(matches)} matching line(s) to {path.name}", *notes]
+    (args.out / "s106-summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
+    print(summary[0])
     return 0
 
 
