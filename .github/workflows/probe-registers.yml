@@ -44,8 +44,13 @@ jobs:
           uv run python -m leads.register_probe --out leads/output
           --search "manchester=127944/FO/2020" --search "salford=public realm"
 
-      - name: Short test of the register finder (at most 14 pages)
-        run: uv run python -m leads.register --out leads/output --max-pages 14
+      - name: Short test of the register finder on one known application
+        run: |
+          printf 'council,reference\nmanchester,127944/FO/2020\n' > known.csv
+          uv run python -m leads.register --out leads/output --max-pages 10 --fresh \
+            --no-keywords --references known.csv
+          # Flagged files without their descriptions (a description could name someone).
+          cut -d, -f2,3,5- leads/output/register-files.csv | cut -c1-200
 
       - name: Keep the findings for 7 days
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
