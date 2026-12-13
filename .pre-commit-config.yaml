@@ -1,0 +1,44 @@
+# Checks that run before every commit. Install them once with:
+#   uv run pre-commit install
+# CI runs the same checks on every file in the repository. Dependabot updates the hook
+# versions (see .github/dependabot.yml).
+repos:
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        # Known, reviewed findings live in .secrets.baseline. The lock files hold package
+        # hashes, which look like secrets but are not.
+        args: ["--baseline", ".secrets.baseline"]
+        exclude: ^(uv\.lock|package-lock\.json)$
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+
+  - repo: local
+    hooks:
+      - id: no-em-dashes
+        name: no em dashes (project style rule)
+        language: pygrep
+        # "\u2014" is the em dash character, written as an escape so this file passes.
+        entry: "\u2014"
+        types: [text]
+
+      - id: british-spelling
+        name: British spelling in documents and data files (project style rule)
+        language: pygrep
+        # Common American spellings. Code is not checked, because names such as the HTTP
+        # Authorization header and CSS color must keep their spelling.
+        entry: '\b(colors?|behaviors?|favorites?|organiz\w*|analyz\w*|catalogs?|centers?|defense|honor\w*|labor|neighbor\w*|optimiz\w*|recogniz\w*|summariz\w*|prioritiz\w*|minimiz\w*|apologiz\w*|utiliz\w*|customiz\w*|authoriz(?!ation\b)\w*)\b'
+        args: [--ignore-case]
+        files: '\.(md|ya?ml)$'
+        exclude: '^(uv\.lock$|\.pre-commit-config\.yaml$)'

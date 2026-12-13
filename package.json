@@ -1,0 +1,16 @@
+{
+  "name": "uk-pops-site",
+  "private": true,
+  "description": "Front-end dependencies for the UK-POPS site. There is no build tool: pipeline/build_site.py copies MapLibre next to the pages.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "maplibre-gl": "6.22.0"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "lighthouse": "13.8.0"
+  }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[codz]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Front-end dependencies, installed with npm ci
+node_modules/
+
+# Site build output (pipeline.build_site --out build). The committed site/ folder holds
+# the templates, CSS and JavaScript and is never written by the build.
+build/
+
+# Discovery helpers (blueprint section 5.2) and document checks (section 5.3): leads,
+# fetched documents and extracted text are never committed.
+leads/output/
+cache/
+
+# Secrets and private material. None are needed; keep it that way.
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+private/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

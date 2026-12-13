@@ -29,4 +29,4 @@ Security problems, leaked keys and personal data: please report them privately, 
 
 ## Licence
 
-Code: Apache-2.0 (to be added). The data licence is still to be decided.
+Code: Apache-2.0 (see [LICENSE](LICENSE)). The data licence is still to be decided.
