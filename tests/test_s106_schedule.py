@@ -7,27 +7,65 @@ from pdf_helper import make_pdf
 
 from leads import s106_schedule
 
+# Laid out like Manchester's schedule: a contents page, then one ward per page, each
+# agreement starting with its reference and its cells spread over several lines.
 PDF = make_pdf(
     [
         [
-            "Schedule of Agreements (invented for tests)",
-            "EX/0001/2020 Example Square: public realm and public access to be maintained",
-            "EX/0002/2021 Example Road: affordable housing contribution",
+            "Contents",
+            "Example Ward ..................... 2",
+            "Other Ward ....................... 4",
         ],
-        ["EX/0003/2022 Example Walk: riverside walkway and management plan"],
+        [
+            "Version: 01 January 2026 09:00",
+            "Example Ward",
+            "Application Location Obligations Trigger Required Received Balance",
+            "100001/FO/2020 Example Square",
+            "Public Realm (Facilities/Infrastructure) Commencement",
+            "Funds Committed (Spend Commenced)",
+            "100002/FO/2021 Example Road Affordable Housing Trigger Not Met",
+        ],
+        [
+            "Version: 01 January 2026 09:00",
+            "Affordable Housing",
+            "100003/JO/2022/C1 Example Yard Walkway and public access Pending",
+        ],
+        [
+            "Version: 01 January 2026 09:00",
+            "Other Ward",
+            "100004/FO/2022 Example Walk riverside walkway, management plan",
+            "Trigger Not Met",
+        ],
     ]
 )
 URL = "https://example.invalid/schedule.pdf"
 
 
-def test_finds_lines_about_public_space_with_their_references():
-    matches = s106_schedule.read(PDF, "example", URL)
-    assert [(m.page, m.references) for m in matches] == [
-        (1, ["EX/0001/2020"]),
-        (2, ["EX/0003/2022"]),
+def test_splits_the_schedule_into_one_record_per_agreement():
+    found = s106_schedule.records(PDF)
+    assert [(page, ward, ref) for page, ward, ref, _ in found] == [
+        (2, "Example Ward", "100001/FO/2020"),
+        (2, "Example Ward", "100002/FO/2021"),
+        (3, "Example Ward", "100003/JO/2022/C1"),
+        (4, "Other Ward", "100004/FO/2022"),
     ]
-    assert matches[0].keywords == ["public access", "public realm"]
-    assert matches[1].keywords == ["management plan", "walkway"]
+    assert "Commencement" in found[0][3]  # a cell from a following line joins its record
+
+
+def test_a_heading_not_in_the_contents_is_not_taken_as_a_ward():
+    pages = [page for page, ward, _, _ in s106_schedule.records(PDF) if ward == "Example Ward"]
+    assert pages == [2, 2, 3]
+
+
+def test_lists_agreements_about_public_space_with_their_status():
+    matches = s106_schedule.read(PDF, "example", URL)
+    assert [(m.reference, m.ward, m.status) for m in matches] == [
+        ("100001/FO/2020", "Example Ward", "Funds Committed (Spend Commenced)"),
+        ("100003/JO/2022/C1", "Example Ward", "Pending"),
+        ("100004/FO/2022", "Other Ward", "Trigger Not Met"),
+    ]
+    assert matches[0].keywords == ["public realm"]
+    assert matches[2].keywords == ["management plan", "walkway"]
 
 
 def test_lists_schedules_from_council_files(tmp_path):
@@ -83,7 +121,12 @@ def test_main_writes_the_review_queue(tmp_path):
     assert code == 0
     with (tmp_path / "out" / "s106-leads.csv").open(encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
-    assert [row["references"] for row in rows] == ["EX/0001/2020", "EX/0003/2022"]
+    assert [row["reference"] for row in rows] == [
+        "100001/FO/2020",
+        "100003/JO/2022/C1",
+        "100004/FO/2022",
+    ]
+    assert rows[0]["status"] == "Funds Committed (Spend Commenced)"
     assert rows[0]["council"] == "example"
 
 
