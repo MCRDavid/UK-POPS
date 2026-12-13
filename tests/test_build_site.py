@@ -13,7 +13,14 @@ from pipeline import build_site
 
 ROOT = build_site.ROOT
 PAGE_PATHS = [path for _, path, _, _ in build_site.PAGES]
-FOOTER_LINKS = ["privacy/", "accessibility/", "disclaimer/", "data-licences/", "security/"]
+FOOTER_LINKS = [
+    "privacy/",
+    "accessibility/",
+    "disclaimer/",
+    "data-licences/",
+    "corrections/",
+    "security/",
+]
 # Browser storage and offline interfaces the site must never use (blueprint section 8.5).
 STORAGE = re.compile(
     r"localStorage|sessionStorage|indexedDB|document\.cookie|serviceWorker|caches\.\w+\("

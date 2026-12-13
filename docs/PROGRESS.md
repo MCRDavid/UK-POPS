@@ -4,6 +4,23 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: issue forms and corrections page (task 7, branch claude/project-thread-nx1yws)
+
+Done:
+- .github/ISSUE_TEMPLATE: "Correction", "Suggest a space" and "Privacy question" forms,
+  each warning that issues are public and asking for no personal information, plus a
+  "Something else" form (as in OEVM) so accessibility barriers and the SECURITY.md
+  fallback still have a route now that blank issues are off. config.yml turns blank issues
+  off and sends security problems and personal data to private vulnerability reporting.
+- Labels correction, suggestion and privacy created on GitHub.
+- /corrections/ page (in the footer of every page): who can ask, what helps, what happens,
+  owners and managers, best-effort timing (aim 14 days, as the security page).
+- The disclaimer, privacy and accessibility pages now link to the matching form.
+- build_site.correction_link(page_url, name) gives the Correction form with the space
+  filled in, for the space pages (task 6). Sources in docs/research/github-issue-forms.md.
+
+Next: space pages use correction_link; check a filled-in link in a browser once one exists.
+
 ## 2026-12-13: nightly lead finders (branch claude/nightly-timer)
 
 The owner asked for the finders to run on their own, using a Cloudflare timer as in OEVM.
