@@ -1,0 +1,36 @@
+# Fictional: an approved space that is not built yet, for the hollow map symbol.
+id: example/example-gardens
+name: Example Podium Gardens
+other_names: [Example Sky Park]
+council: example
+status: approved
+space_type: park
+level: podium
+location:
+  point: [-2.2420, 53.4815]
+  how_placed: Placed by hand at the centre of the gardens on the fictional approved plan
+ownership:
+  type: private
+  owner: Example Developments Ltd
+  sources: [d1]
+access:
+  basis: planning_condition
+  free_to_enter: "yes"
+  sources: [d1]
+sources:
+  d1:
+    kind: decision_notice
+    title: Decision notice for application EX/0001/2025
+    publisher: Example Council
+    url: https://example.invalid/planning/EX-0001-2025
+    planning_reference: EX/0001/2025
+    clause: Condition 12
+    document_date: 2025-03-01
+    checked: 2026-12-13
+verification:
+  level: document_checked
+  last_reviewed: 2024-01-15
+summary: >-
+  Fictional gardens used by the tests. A fictional planning condition requires public
+  access once they are built. Last reviewed long ago, so the page shows the out of date
+  note.

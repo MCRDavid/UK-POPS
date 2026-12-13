@@ -151,15 +151,49 @@ PAGES = [
 ]
 
 # Map and legend groups for the access basis (blueprint section 6.2). Each group has its
-# own shape as well as its own colour, so colour is never the only cue.
+# own shape as well as its own colour, so colour is never the only cue. Each colour has a
+# contrast of at least 4.5:1 with white and with the light map background, and every
+# symbol has a white ring so it also stands out on the dark map.
 BASIS_GROUPS = {
     "secured": {
         "label": "Public access secured by a legal duty (agreement, condition, highway, lease)",
         "shape": "circle",
+        "colour": "#1a6b3c",
     },
-    "open": {"label": "Owned by a public body, or open by the owner's choice", "shape": "square"},
-    "customers": {"label": "Customers only", "shape": "triangle"},
-    "unknown": {"label": "Not yet confirmed", "shape": "diamond"},
+    "open": {
+        "label": "Owned by a public body, or open by the owner's choice",
+        "shape": "square",
+        "colour": "#1d4e89",
+    },
+    "customers": {"label": "Customers only", "shape": "triangle", "colour": "#9a3d00"},
+    "unknown": {"label": "Not yet confirmed", "shape": "diamond", "colour": "#4d4d4d"},
+}
+# Shapes on a 24 by 24 grid, shared by the map, its key and the list.
+MARKER_SHAPES = {
+    "circle": '<circle cx="12" cy="12" r="8"/>',
+    "square": '<rect x="4.5" y="4.5" width="15" height="15"/>',
+    "triangle": '<polygon points="12,3 21.5,19.5 2.5,19.5"/>',
+    "diamond": '<polygon points="12,2 22,12 12,22 2,12"/>',
+}
+# Statuses where the space can be visited now. Others get a hollow, dashed symbol.
+OPEN_STATUSES = frozenset({"open", "partly_open"})
+# Filter groups (blueprint section 6.3): level is ground or above street level.
+LEVEL_GROUPS = {
+    "ground": ("Ground level", frozenset({"ground"})),
+    "raised": (
+        "Above street level (podium, walkway or rooftop)",
+        frozenset({"podium", "elevated", "rooftop"}),
+    ),
+    "indoor": ("Indoors", frozenset({"indoor"})),
+}
+STATUS_GROUPS = {
+    "open": ("Open or partly open", OPEN_STATUSES),
+    "not_yet": (
+        "Not open yet (proposed, approved or being built)",
+        frozenset({"proposed", "approved", "under_construction"}),
+    ),
+    "closed": ("Closed", frozenset({"closed"})),
+    "unknown": ("Not known", frozenset({"unknown"})),
 }
 SPACE_TYPE_LABELS = {
     "square": "Square or plaza",
@@ -254,8 +288,47 @@ def basis_group(basis: str) -> str:
     return "unknown"
 
 
+def group_of(groups: dict, value: str) -> str:
+    return next(key for key, (_, values) in groups.items() if value in values)
+
+
+def marker_svg(group: str, hollow: bool = False) -> str:
+    """One map symbol as SVG: filled for open spaces, hollow and dashed for the rest."""
+    colour = BASIS_GROUPS[group]["colour"]
+    shape = MARKER_SHAPES[BASIS_GROUPS[group]["shape"]]
+    if hollow:
+        paint = (
+            f'<g fill="#ffffff" stroke="#ffffff" stroke-width="5">{shape}</g>'
+            f'<g fill="#ffffff" stroke="{colour}" stroke-width="2.5" '
+            f'stroke-dasharray="3 2">{shape}</g>'
+        )
+    else:
+        paint = (
+            f'<g fill="#ffffff" stroke="#ffffff" stroke-width="5">{shape}</g>'
+            f'<g fill="{colour}" stroke="{colour}" stroke-width="1">{shape}</g>'
+        )
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" '
+        f'viewBox="0 0 24 24">{paint}</svg>\n'
+    )
+
+
+def marker_name(space: Space) -> str:
+    group = basis_group(space.access.basis)
+    return group if space.status in OPEN_STATUSES else f"{group}-hollow"
+
+
+def spreadsheet_safe(value: str) -> str:
+    """Stop spreadsheet programs reading a cell as a formula (CSV injection)."""
+    return f"'{value}" if value[:1] in ("=", "+", "-", "@", "\t", "\r") else value
+
+
 def space_path(space: Space) -> str:
     return f"spaces/{space.id}/"
+
+
+def council_path(council_id: str) -> str:
+    return f"councils/{council_id}/"
 
 
 def spaces_geojson(spaces: list[Space]) -> dict:
@@ -272,12 +345,14 @@ def spaces_geojson(spaces: list[Space]) -> dict:
                     "name": space.name,
                     "council": space.council,
                     "status": space.status,
-                    "open": space.status in {"open", "partly_open"},
+                    "status_label": STATUS_LABELS[space.status],
+                    "open": space.status in OPEN_STATUSES,
                     "space_type": space.space_type,
                     "level": space.level,
                     "access_basis": space.access.basis,
                     "access_basis_label": BASIS_LABELS[space.access.basis],
                     "basis_group": basis_group(space.access.basis),
+                    "marker": marker_name(space),
                     "free_to_enter": space.access.free_to_enter,
                     "verification_level": space.verification.level,
                     "last_reviewed": space.verification.last_reviewed.isoformat(),
@@ -300,26 +375,28 @@ def spaces_csv(spaces: list[Space]) -> str:
     writer.writeheader()
     for space in spaces:
         longitude, latitude = space.location.point
+        row = {
+            "id": space.id,
+            "name": space.name,
+            "council": space.council,
+            "status": space.status,
+            "space_type": space.space_type,
+            "level": space.level,
+            "longitude": longitude,
+            "latitude": latitude,
+            "access_basis": space.access.basis,
+            "access_basis_label": BASIS_LABELS[space.access.basis],
+            "free_to_enter": space.access.free_to_enter,
+            "hours": space.access.hours or "",
+            "owner": space.ownership.owner or "",
+            "manager": space.ownership.manager or "",
+            "verification_level": space.verification.level,
+            "last_reviewed": space.verification.last_reviewed.isoformat(),
+            "page": SITE_URL + space_path(space),
+        }
+        # Coordinates are numbers; only text can be mistaken for a formula.
         writer.writerow(
-            {
-                "id": space.id,
-                "name": space.name,
-                "council": space.council,
-                "status": space.status,
-                "space_type": space.space_type,
-                "level": space.level,
-                "longitude": longitude,
-                "latitude": latitude,
-                "access_basis": space.access.basis,
-                "access_basis_label": BASIS_LABELS[space.access.basis],
-                "free_to_enter": space.access.free_to_enter,
-                "hours": space.access.hours or "",
-                "owner": space.ownership.owner or "",
-                "manager": space.ownership.manager or "",
-                "verification_level": space.verification.level,
-                "last_reviewed": space.verification.last_reviewed.isoformat(),
-                "page": SITE_URL + space_path(space),
-            }
+            {k: spreadsheet_safe(v) if isinstance(v, str) else v for k, v in row.items()}
         )
     return buffer.getvalue()
 
@@ -356,15 +433,27 @@ def third_party_notices() -> str:
     return "\n".join(parts)
 
 
+def long_date(value: date | str) -> str:
+    """13 December 2026, or December 2026 for a month-only date (site visits)."""
+    if isinstance(value, str):
+        if len(value) == 7:
+            year, month = value.split("-")
+            return date(int(year), int(month), 1).strftime("%B %Y")
+        value = date.fromisoformat(value)
+    return f"{value.day} {value.strftime('%B %Y')}"
+
+
 def environment() -> Environment:
     # Autoescaping for every template, including .j2 files, so text is never markup.
-    return Environment(
+    env = Environment(
         loader=FileSystemLoader(TEMPLATES),
         autoescape=select_autoescape(default=True, default_for_string=True),
         undefined=StrictUndefined,
         trim_blocks=True,
         lstrip_blocks=True,
     )
+    env.filters["long_date"] = long_date
+    return env
 
 
 def sitemap(paths: list[str]) -> str:
@@ -401,6 +490,12 @@ def build(
     out.mkdir(parents=True, exist_ok=True)
     shutil.copytree(SITE / "assets", out / "assets", dirs_exist_ok=True)
     shutil.copytree(SITE / ".well-known", out / ".well-known", dirs_exist_ok=True)
+
+    markers = out / "assets" / "markers"
+    markers.mkdir(parents=True, exist_ok=True)
+    for group in BASIS_GROUPS:
+        (markers / f"{group}.svg").write_text(marker_svg(group), encoding="utf-8")
+        (markers / f"{group}-hollow.svg").write_text(marker_svg(group, True), encoding="utf-8")
 
     vendor = out / "vendor" / "maplibre-gl"
     vendor.mkdir(parents=True, exist_ok=True)
@@ -452,8 +547,13 @@ def build(
             "booking": BOOKING_LABELS,
         },
         "groups": BASIS_GROUPS,
+        "level_groups": LEVEL_GROUPS,
+        "status_groups": STATUS_GROUPS,
         "basis_group": basis_group,
+        "group_of": group_of,
+        "marker_name": marker_name,
         "space_path": space_path,
+        "council_path": council_path,
     }
     by_council = [
         (council, [space for space in spaces if space.council == council.id])
@@ -500,6 +600,22 @@ def build(
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
         written.append(path)
+    template = env.get_template("pages/council.html.j2")
+    for council, council_spaces in by_council:
+        path = council_path(council.id)
+        html = template.render(
+            **common,
+            path=path,
+            root="../" * path.count("/"),
+            title=council.name,
+            description=f"Privately owned public spaces listed for {council.name}, and where "
+            "its planning documents can be found.",
+            council=council,
+            council_spaces=council_spaces,
+        )
+        (out / path).mkdir(parents=True, exist_ok=True)
+        (out / path / "index.html").write_text(html, encoding="utf-8")
+        written.append(path)
     html = env.get_template("pages/404.html.j2").render(
         **common, path="404.html", root=BASE_PATH, title="Page not found", description=DESCRIPTION
     )
@@ -509,7 +625,7 @@ def build(
     )
     (out / "sitemap.xml").write_text(sitemap(written), encoding="utf-8")
     return [
-        f"built {len(written)} pages ({len(spaces)} space pages) and 404.html in {out}",
+        f"built {len(written)} pages ({len(spaces)} spaces, {len(councils)} councils) and 404.html",
         f"added MapLibre GL JS {version} to {vendor.relative_to(out)}",
         f"map style: {config['style']}",
         f"wrote sitemap.xml listing {len(written)} pages ({date.today().isoformat()})",

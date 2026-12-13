@@ -1,0 +1,39 @@
+{% extends "base.html.j2" %}
+{% from "macros.html.j2" import marker %}
+{% block main %}
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}">All spaces</a></li></ol></nav>
+<h1>{{ council.name }}</h1>
+<p>{{ site_name }} lists {{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} in the area of {{ council.name }}. The list grows as documents are checked, so a space missing here may simply not have been researched yet.</p>
+
+<h2>Spaces</h2>
+{% if council_spaces %}
+<ul class="space-list">
+  {% for space in council_spaces %}
+  <li class="space-item">
+    {{ marker(root, marker_name(space)) }}
+    <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
+    <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ labels.status[space.status] }}.</span>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No spaces are listed for this council yet.</p>
+{% endif %}
+
+<h2>Where its planning documents are</h2>
+<dl class="facts">
+  <dt>Planning register</dt><dd>{% if council.planning_register_url %}<a href="{{ council.planning_register_url }}">Search the council's planning applications</a>{% else %}Not yet recorded{% endif %}</dd>
+  <dt>Section 106 publications</dt><dd>{% if council.s106_publications %}<ul>{% for url in council.s106_publications %}<li><a href="{{ url }}">Published list or report {{ loop.index }}</a></li>{% endfor %}</ul>{% else %}None recorded yet{% endif %}</dd>
+  <dt>Terms for its documents</dt><dd>{{ council.document_terms or "Not yet recorded" }}</dd>
+  {% if council.notes %}<dt>Notes</dt><dd>{{ council.notes }}</dd>{% endif %}
+</dl>
+<p>A section 106 agreement is a legal agreement between a council and a developer, made when planning permission is granted. Some of them require a new space to stay open to the public.</p>
+
+<h2>Sources for this page</h2>
+<ul>
+  {% for source in council.sources %}
+  <li>{{ source.about }}: <a href="{{ source.url }}">source</a>, checked {{ source.checked | long_date }}.</li>
+  {% endfor %}
+</ul>
+{% if council.ons_code %}<p>Office for National Statistics code: {{ council.ons_code }}.</p>{% endif %}
+{% endblock %}

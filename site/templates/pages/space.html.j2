@@ -1,12 +1,13 @@
 {% extends "base.html.j2" %}
+{% from "macros.html.j2" import marker %}
 {% block main %}
-<p class="breadcrumb"><a href="{{ root }}">All spaces</a> / {{ council.name }}</p>
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></li></ol></nav>
 <h1>{{ space.name }}</h1>
 {% if space.other_names %}<p>Also known as: {{ space.other_names | join(", ") }}.</p>{% endif %}
 
-<p class="basis basis-{{ basis_group(space.access.basis) }}"><span class="marker marker-{{ basis_group(space.access.basis) }}" aria-hidden="true"></span> <strong>{{ labels.basis[space.access.basis] }}</strong></p>
+<p class="basis">{{ marker(root, marker_name(space), 24) }} <strong>{{ labels.basis[space.access.basis] }}</strong>. {{ labels.status[space.status] }}.</p>
 {% if out_of_date %}
-<p class="notice">This page was last reviewed on {{ space.verification.last_reviewed.strftime("%-d %B %Y") }}, more than 18 months ago, so it may be out of date.</p>
+<p class="notice">This page was last reviewed on {{ space.verification.last_reviewed | long_date }}, more than 18 months ago, so it may be out of date.</p>
 {% endif %}
 <p>{{ space.summary }}</p>
 
@@ -34,8 +35,9 @@
 <dl class="facts">
   <dt>Type</dt><dd>{{ labels.type[space.space_type] }}</dd>
   <dt>Level</dt><dd>{{ labels.level[space.level] }}</dd>
-  <dt>Council</dt><dd>{{ council.name }}</dd>
-  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(space.location.point[1]) }}, longitude {{ "%.5f" | format(space.location.point[0]) }}. {{ space.location.how_placed }}.</dd>
+  <dt>Council</dt><dd><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></dd>
+  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(space.location.point[1]) }}, longitude {{ "%.5f" | format(space.location.point[0]) }}. <a href="{{ root }}#17/{{ "%.5f" | format(space.location.point[1]) }}/{{ "%.5f" | format(space.location.point[0]) }}">Show on the map</a>.</dd>
+  <dt>How the point was placed</dt><dd>{{ space.location.how_placed }}</dd>
 </dl>
 
 <h2>Ownership</h2>
@@ -56,8 +58,8 @@
       {% if source.publisher %}<li>Published by: {{ source.publisher }}</li>{% endif %}
       {% if source.planning_reference %}<li>Planning reference: {{ source.planning_reference }}</li>{% endif %}
       {% if source.clause %}<li>Clause or condition: {{ source.clause }}</li>{% endif %}
-      {% if source.document_date %}<li>Document dated: {{ source.document_date.strftime("%-d %B %Y") }}</li>{% endif %}
-      <li>Checked: {{ source.checked }}</li>
+      {% if source.document_date %}<li>Document dated: {{ source.document_date | long_date }}</li>{% endif %}
+      <li>Checked: {{ source.checked | long_date }}</li>
       {% if source.url %}<li><a href="{{ source.url }}">Open the source on the publisher's site</a></li>{% endif %}
     </ul>
   </li>
@@ -65,6 +67,6 @@
 </ol>
 
 <h2>How this was checked</h2>
-<p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed.strftime("%-d %B %Y") }}.</p>
-<p>Something wrong or out of date? <a href="{{ repository }}/issues">Report a correction on GitHub</a>. Please do not include personal details.</p>
+<p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed | long_date }}.</p>
+<p>Something wrong or out of date? <a href="{{ repository }}/issues/new/choose">Report a correction on GitHub</a>. Issues on GitHub are public, so please do not include personal details.</p>
 {% endblock %}
