@@ -84,6 +84,43 @@ NAMED_PART = re.compile(
     re.I,
 )
 NUMBERED_LINE = re.compile(r"(?m)^\s*(\d{1,3}(?:\.\d{1,3})*)[.)]?\s+[A-Z(]")
+# Personal details can sit anywhere in a PDF's text, not only at the start of a line:
+# letter headers put "Applicant:", "Agent:" and "Case officer:" mid-line. Each is removed
+# with the few words after it, and so are e-mail addresses, phone numbers and titled names.
+LABELLED = re.compile(
+    r"\b(Applicant|Agent(?:\s*\(if any\))?|Case officer|Officer|Contact(?:\s+name)?|"
+    r"Signed|Name|Tel|Telephone|Email|E-mail)\s*:\s*(?:\S+\s*){1,6}",
+    re.IGNORECASE,
+)
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+PHONE = re.compile(r"(?<!\d)(?:\+44\s?|0)\d{2,4}[\s-]?\d{3,4}[\s-]?\d{3,4}(?!\d)")
+TITLED_NAME = re.compile(
+    r"\b(?:Mr|Mrs|Ms|Miss|Mx|Dr|Sir|Dame|Cllr|Councillor)\.?\s+[A-Z][\w'-]*"
+    r"(?:\s+[A-Z][\w'-]*){0,2}"
+)
+# Letter headers list the people before "Proposal:"; keep only what follows it.
+HEADER_END = re.compile(r"\bProposal\s*:", re.IGNORECASE)
+# Management plans about building works, waste or traffic say nothing about public use.
+NOT_ABOUT_ACCESS = re.compile(
+    r"construction (?:environmental )?management|waste management|traffic management|"
+    r"dust management|noise management",
+    re.IGNORECASE,
+)
+
+
+def scrub(passage: str) -> str:
+    """Remove personal details from a passage that is already on one line."""
+    header = HEADER_END.search(passage)
+    before = passage[: header.start()] if header else ""
+    if header and (LABELLED.search(before) or re.search(r"Particulars", before, re.I)):
+        passage = "..." + passage[header.start() :]
+    passage = EMAIL.sub("[email removed]", passage)
+    passage = LABELLED.sub(lambda m: f"{m.group(1)}: [removed] ", passage)
+    passage = PHONE.sub("[phone removed]", passage)
+    passage = TITLED_NAME.sub("[name removed]", passage)
+    return re.sub(r"\s+", " ", passage).strip()
+
+
 FINDING_COLUMNS = (
     "council",
     "reference",
@@ -199,7 +236,9 @@ def passages(pages: list[Page | str]) -> list[dict]:
             # Names are removed line by line, before sentences are joined onto one line.
             text = redact(page)
             for match in pattern.finditer(text):
-                sentence = sentence_around(text, match.start(), match.end())
+                sentence = scrub(sentence_around(text, match.start(), match.end()))
+                if topic == "management plan" and NOT_ABOUT_ACCESS.search(sentence):
+                    continue
                 if sentence in seen:
                     continue
                 seen.add(sentence)
@@ -445,7 +484,8 @@ def main(argv: list[str] | None = None) -> int:
     from playwright.sync_api import sync_playwright
 
     def log(message: str) -> None:
-        print(redact(message), flush=True)
+        indent = message[: len(message) - len(message.lstrip())]
+        print(indent + scrub(redact(message)), flush=True)
 
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(executable_path=os.environ.get("CHROME_PATH"))
