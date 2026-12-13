@@ -72,3 +72,9 @@ with their page and the nearest condition, clause or schedule number. Passages a
 read the document by eye; the clause recorded in a space file comes from that reading. Not
 yet tried against the real registers when written: whether the download links work for a
 guest without a browser session needs checking on the first run.
+
+Scanned documents (added 13 December 2026, at the owner's question): pages with no text
+layer are read with Tesseract OCR (5.3.4 when tested here), via a temporary image that is
+deleted at once. Each passage records whether it came from OCR and the mean word
+confidence; under 80 per cent it is marked for word-by-word checking, and every OCR
+passage is checked against the council's own copy before anything is published.
