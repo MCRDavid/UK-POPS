@@ -83,6 +83,9 @@ FIELDS = (
     "last_different",
     "n_documents",
 )
+# PlanIt refused n_documents in "select" on 13 December 2026 (HTTP 400, column does not
+# exist), so it is not asked for. It is kept from the record when PlanIt sends it anyway.
+SELECT_FIELDS = tuple(name for name in FIELDS if name != "n_documents")
 CSV_COLUMNS = ("change", "keywords", *FIELDS)
 
 
@@ -179,7 +182,7 @@ def query_url(
         "start_date": settings.start_date,
         "pg_sz": settings.page_size,
         "page": page,
-        "select": ",".join(FIELDS),
+        "select": ",".join(SELECT_FIELDS),
         "sort": "-start_date",
     }
     if since:

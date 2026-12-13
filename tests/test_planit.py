@@ -63,7 +63,8 @@ def test_the_query_asks_only_for_the_fields_needed():
     assert query["auth"] == ["Example"]
     assert query["search"] == ["walkway"]
     assert query["start_date"] == ["2015-01-01"]
-    assert query["select"] == [",".join(planit.FIELDS)]
+    assert query["select"] == [",".join(planit.SELECT_FIELDS)]
+    assert "n_documents" not in query["select"][0]  # PlanIt refuses it (HTTP 400)
     assert planit.query_url("A", "b", settings(), 1).startswith(planit.API + "?")
 
 
