@@ -1,0 +1,89 @@
+# Dependabot version updates for UK-POPS.
+#
+# Dependabot alerts and security updates are switched on in the repository settings, not
+# in this file (see docs/GITHUB_SETTINGS.md). Security updates do not wait for the
+# cooldown below: they arrive as soon as GitHub has a fix.
+#
+# Cooldown: a new release must be 7 days old before Dependabot offers it as a version
+# update, so a broken or malicious release has time to be noticed and withdrawn first.
+# GitHub's own default is 3 days. Allowed values are 1 to 90.
+#
+# Until the files each ecosystem reads exist (pyproject.toml and uv.lock, package.json
+# and package-lock.json, .pre-commit-config.yaml, and the workflow files), Dependabot may
+# report that it found nothing to update. That clears once blueprint task 1 is merged.
+#
+# Checked against GitHub's Dependabot options reference on 13 December 2026.
+version: 2
+updates:
+  # Python packages for the data pipeline, site builder and tests (pyproject.toml, uv.lock).
+  # Minor and patch releases are grouped into one pull request; major releases come one
+  # at a time so they can be checked separately.
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
+    groups:
+      python-minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
+
+  # Actions used by the workflows in .github/workflows. Every action is pinned to a full
+  # commit SHA with its version in a comment, for example "@<40-character sha> # v7.0.1".
+  # Dependabot updates both the SHA and the comment, so keep the comment on the same line.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        applies-to: version-updates
+        patterns:
+          - "*"
+
+  # MapLibre GL JS (served with the site, never from a CDN) and the test tools (axe-core,
+  # Lighthouse). Major releases come one at a time. After any MapLibre update, run the
+  # storage check in blueprint section 8 and refresh the third-party notices.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
+    groups:
+      npm-minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
+
+  # Hook versions in .pre-commit-config.yaml. Local hooks (the em dash and British
+  # spelling checks) have no version and are skipped.
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
+    groups:
+      pre-commit-hooks:
+        applies-to: version-updates
+        patterns:
+          - "*"

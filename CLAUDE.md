@@ -1,0 +1,84 @@
+# CLAUDE.md
+
+## What this is
+A free, open map and directory of privately owned public spaces (POPS) in the UK, starting
+with Manchester and Salford. Static site on GitHub Pages, deployed by GitHub Actions; Python
+build that validates one YAML file per space. A personal, experimental, AI-assisted
+learning project run by one hobbyist. The plan is docs/BLUEPRINT.md; decisions go in
+docs/adr/; the session log is docs/PROGRESS.md.
+
+Sister project: OEVM (https://github.com/MCRDavid/OEVM). Reuse its patterns for the map,
+privacy, CI, pre-commit and deploy (see its docs/adr/0008-map-front-end.md and
+docs/PRIVACY_AND_COOKIES.md), never its charger-specific code or rules.
+
+## Commands
+Fill these in as blueprint task 1 creates them, and keep them accurate.
+- Lint: uv run ruff check . && uv run ruff format --check .
+- Test: uv run pytest -q
+- Validate data: uv run python -m pipeline.validate
+- Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
+- Browser, storage and accessibility tests: uv run pytest -q -m e2e
+- Secret scan and file checks: uv run pre-commit run --all-files
+
+## How to work
+- Commit and push after every working step and before anything long, so nothing is lost if
+  the session ends.
+- One branch and one pull request per task. Never push to main (the only exception is the
+  first commit of an empty repository). Never merge your own pull requests.
+- Update docs/PROGRESS.md at the end of each task: date, what was done, what is next,
+  anything blocked or needing the owner.
+- Save research findings to files straight away (docs/research/ or the PR description),
+  with the URL and the date read.
+- Anything marked "decision for the owner" in the blueprint waits for the owner. Record each
+  decision, with its date, in docs/adr/.
+
+## Hard rules: accuracy
+- Never type a URL, reference number, code, clause number, date or commit SHA from memory.
+  Look it up on the day and record where it came from. Otherwise write "unknown" or
+  "needs checking".
+- Show a legal access basis (public highway, planning obligation, planning condition, lease
+  or licence) only with a primary document, its clause or condition number, its URL and
+  the date it was checked (blueprint section 3.3). Otherwise show "Not yet confirmed".
+- Never infer an access basis from how a space looks, from news or from a lead.
+- PlanIt and other discovery tools find leads only. Never publish their records or cite
+  them as evidence.
+- Tests use fictional fixtures. Real space files hold only sourced facts.
+
+## Hard rules: legal and fairness (general information, not legal advice)
+- Neutral, dated, evidenced wording. Never state or imply that anyone is breaking an
+  agreement or the law. Do not label a place "pseudo-public".
+- Organisations only: never the name of a private individual, signatory, member of staff
+  or neighbour, even if a published document includes it.
+- No personal details of the repository owner anywhere: no name, home area or places they
+  go. Site visits are recorded by month only.
+- Link to council documents on the council's own site. Never commit, upload or republish
+  council documents, plans or drawings. Write in our own words; quote at most a sentence,
+  only where the exact words matter, naming the document and clause.
+- Data keeps its source's licence; every source gets a row in DATA_LICENCES.md. Never use
+  logos or suggest anyone endorses the project.
+
+## Hard rules: the site
+- No cookies, localStorage, sessionStorage, IndexedDB, Cache Storage or service workers.
+  No analytics, tracking, embeds, web fonts or scripts from other hosts.
+- OpenFreeMap (tiles.openfreemap.org) is the only outside host. Tests never contact it:
+  use the offline style with every outside host blocked.
+- MapLibre GL JS is served from the site, pinned in package.json. No CDN.
+- Text from data goes into pages as text only (Jinja2 autoescaping, textContent), never
+  as HTML. No MapLibre popups.
+- WCAG 2.2 AA. The list and the space pages work without JavaScript; the map is an extra
+  with zoom and pan buttons. Colour is never the only cue.
+- Every page shows the short disclaimer and links to the privacy notice, accessibility
+  statement, disclaimer, data licences and security policy.
+
+## Hard rules: security
+- Never commit or print secrets. None are needed yet.
+- Pin every action to a full commit SHA with its version in a comment on the same line,
+  looked up with git ls-remote or the GitHub API on the day.
+- Workflows: contents read by default; only the deploy job gets pages write and id-token
+  write; persist-credentials false; no pull_request_target.
+- Vulnerabilities, leaked keys and personal data are reported privately (SECURITY.md),
+  never in public issues.
+
+## Style
+- British English, plain English, no em dashes (pre-commit checks both).
+- Short sentences. Explain planning terms the first time they appear.
