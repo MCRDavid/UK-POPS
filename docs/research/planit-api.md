@@ -39,7 +39,9 @@ Other), `location_x` (longitude), `location_y` (latitude).
 - `last_different`: when PlanIt last found the council's page for the application had
   changed. `last_changed`: when PlanIt's own record last changed (includes derived
   fields). `last_scraped`: when PlanIt last checked, not when anything changed.
-- `n_documents`: number of documents for the application.
+- `n_documents`: number of documents for the application. PlanIt refused it in `select`
+  on 13 December 2026 (HTTP 400, "column planapplics.n_documents does not exist"), so the
+  finder no longer asks for it; changes are spotted by `last_different` alone.
 - Filters: `different`, `different_start` and `different_end` work on `last_different`;
   `changed`, `changed_start` and `changed_end` on `last_changed`. When `different` (days)
   is given, `different_start` and `different_end` are ignored.
