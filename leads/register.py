@@ -1,0 +1,592 @@
+"""Find leads in the councils' own planning registers (blueprint section 5.2, Phase 2).
+
+    uv run python -m leads.register --out leads/output
+    uv run python -m leads.register --references leads/output/planit-leads.csv
+
+For each council in data/councils/*.yaml with a planning_register_url, this types each
+search term from leads/config.yaml (and any application references given) into the
+register's quick search, opens each planning application found, reads its details and
+its list of files, and flags the files most likely to matter: the decision notice, any
+section 106 or other legal agreement, and management or public realm plans. It writes a
+review queue to leads/output/ (gitignored): register-applications.csv,
+register-files.csv and register-summary.txt. It does not download the files.
+
+How the registers work is in docs/research/council-registers.md. Both are Salesforce
+sites built by JavaScript, so a headless browser is used.
+
+Polite access (blueprint section 5.4): an honest User-Agent naming the project and its
+contact address; one page at a time with a gap between pages (at least 5 seconds, decision
+D7); a cap on pages per run; a stop on HTTP 429 or 503; and a stop, never a work-round, if
+a page refuses us or shows a bot check. robots.txt on both registers allowed all
+crawlers when read on 13 December 2026.
+
+Organisations only: the values of fields that can name a person (applicant, agent,
+officer) are removed before anything is logged or saved. Leads are not evidence; the
+facts come from the council's documents (blueprint section 3.3).
+"""
+
+import argparse
+import contextlib
+import csv
+import json
+import math
+import os
+import re
+import sys
+import time
+from collections.abc import Callable
+from dataclasses import dataclass, field
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import yaml
+
+from leads.planit import user_agent
+from pipeline.validate import load_yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "leads" / "config.yaml"
+COUNCILS = ROOT / "data" / "councils"
+STATE = ROOT / "cache" / "register-state.json"
+VERSION = "0.1.0"
+MIN_GAP_SECONDS = 5  # decision D7
+SETTLE_MS = 4000
+
+# Fields on a register record that can hold a person's name. Their values are removed.
+PERSON_FIELDS = re.compile(
+    r"^(\s*(?:Applicant|Agent|Officer|Case officer|Contact name|Name)\b[^\t\n]*[\t ]+).*$",
+    re.IGNORECASE | re.MULTILINE,
+)
+PERSON_LABELS = {"applicant", "agent", "officer", "case officer", "contact name", "name"}
+
+# Labels in the quick search results, as the registers showed them on 13 December 2026.
+RESULT_LABELS = (
+    "Reference",
+    "Application type",
+    "Site address",
+    "Description",
+    "Status",
+    "Valid Date",
+    "Decision date",
+)
+# Words in a file's description that suggest it matters. First match wins.
+FILE_KINDS = (
+    ("decision notice", re.compile(r"decision notice|decision letter|\bdecision\b", re.I)),
+    (
+        "legal agreement",
+        re.compile(
+            r"s\.?\s?106|section 106|legal agreement|unilateral|undertaking|deed|"
+            r"planning obligation",
+            re.I,
+        ),
+    ),
+    (
+        "management or public realm plan",
+        re.compile(
+            r"management plan|management strategy|public realm|public access|"
+            r"landscap|open space|public space",
+            re.I,
+        ),
+    ),
+)
+# Files never flagged: emails and comments can hold personal data.
+NEVER_FLAG = re.compile(r"\.eml\b|comment|representation|objection|letter from", re.I)
+FILE_ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\t(.*?)\t(Download \((\w+), ([^)]+)\))\s*$")
+BOT_CHECK = re.compile(
+    r"verify (that )?you are (a )?human|are you a robot|captcha|access denied|"
+    r"unusual traffic|request blocked",
+    re.I,
+)
+APPLICATION_COLUMNS = (
+    "council",
+    "reference",
+    "application_type",
+    "site_address",
+    "description",
+    "status",
+    "decision",
+    "decision_date",
+    "ward",
+    "files",
+    "flagged_files",
+    "found_by",
+    "url",
+)
+FILE_COLUMNS = ("council", "reference", "date", "description", "kind", "format", "size", "url")
+
+
+class Stopped(Exception):
+    """The register refused us, asked us to slow down or showed a bot check."""
+
+
+def redact(value):
+    """Remove the values of fields that can name a person, in every string."""
+    if isinstance(value, str):
+        return PERSON_FIELDS.sub(lambda m: m.group(1).rstrip() + " [removed]", value)
+    if isinstance(value, list):
+        return [redact(item) for item in value]
+    if isinstance(value, dict):
+        return {key: redact(item) for key, item in value.items()}
+    return value
+
+
+def finder_user_agent() -> str:
+    return user_agent().replace("UK-POPS/", f"UK-POPS-register/{VERSION} ", 1)
+
+
+# ---------------------------------------------------------------------------------------
+# Reading the text of the register's pages (pure functions, tested with invented text)
+
+
+def parse_results(text: str) -> list[dict]:
+    """Planning applications from the quick search results text."""
+    lines = [line.strip() for line in text.splitlines()]
+    try:
+        start = lines.index("Planning Applications")
+    except ValueError:
+        return []
+    found: list[dict] = []
+    label = None
+    for line in lines[start + 1 :]:
+        if line in ("Planning Appeals", "Planning Enforcements", "Building Control Applications"):
+            break
+        if line in RESULT_LABELS:
+            label = line
+            if label == "Reference":
+                found.append({})
+            continue
+        if found and label and line:
+            key = label.lower().replace(" ", "_")
+            found[-1][key] = f"{found[-1].get(key, '')}, {line}".lstrip(", ")
+    return [item for item in found if item.get("reference")]
+
+
+def parse_details(text: str) -> dict[str, str]:
+    """The "Label<tab>value" lines of a record page, without fields that name people."""
+    details = {}
+    for line in text.splitlines():
+        if "\t" not in line:
+            continue
+        label, _, value = line.partition("\t")
+        label, value = label.strip(), value.strip()
+        if not label or label.lower() in PERSON_LABELS:
+            continue
+        details.setdefault(label, value)
+    return details
+
+
+def reference_of(text: str) -> str:
+    """The application reference shown at the top of a record page."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    for label in ("Application Reference", "Planning Application"):
+        if label in lines:
+            index = lines.index(label)
+            if index + 1 < len(lines):
+                return lines[index + 1]
+    return ""
+
+
+END_OF_HEADER = {"Details", "Comments", "Files", "Link to Map", "Back", ""}
+
+
+def field_after(text: str, labels: tuple[str, ...]) -> str:
+    """The value under a heading line, such as "Site address", up to the next heading."""
+    lines = [line.strip() for line in text.splitlines()]
+    for label in labels:
+        if label in lines:
+            values = []
+            for line in lines[lines.index(label) + 1 :]:
+                if not line and not values:
+                    continue  # blank lines before the value
+                if line in END_OF_HEADER or line in labels or line in RESULT_LABELS:
+                    break
+                values.append(line)
+            return ", ".join(values)
+    return ""
+
+
+def parse_files(text: str, links: list[dict]) -> list[dict]:
+    """File rows (date, description, format, size) matched in order to their links."""
+    rows = [FILE_ROW.match(line.strip("\n")) for line in text.splitlines()]
+    rows = [row for row in rows if row]
+    downloads = [link["href"] for link in links if link["text"].startswith("Download (")]
+    return [
+        {
+            "date": row.group(1),
+            "description": row.group(2).strip(),
+            "format": row.group(4),
+            "size": row.group(5),
+            "url": downloads[number] if number < len(downloads) else "",
+        }
+        for number, row in enumerate(rows)
+    ]
+
+
+def _day(value: str) -> tuple[int, int, int] | None:
+    match = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", value.strip())
+    return (int(match[3]), int(match[2]), int(match[1])) if match else None
+
+
+def file_kind(file: dict, decision_date: str = "") -> str:
+    """Why a file is worth reading, or "" if it is not flagged."""
+    description = file["description"]
+    if NEVER_FLAG.search(description):
+        return ""
+    for kind, pattern in FILE_KINDS:
+        if pattern.search(description):
+            return kind
+    # Some decision notices are named only by a number; the date gives them away.
+    if decision_date and _day(file["date"]) == _day(decision_date) and file["format"] == "PDF":
+        return "decision notice (by date)"
+    return ""
+
+
+def decision_date_of(details: dict[str, str]) -> str:
+    for label in ("Decision notice sent date", "Decision date", "Decision issued date"):
+        if details.get(label):
+            return details[label]
+    return ""
+
+
+# ---------------------------------------------------------------------------------------
+# Settings, state and output
+
+
+@dataclass
+class Settings:
+    keywords: list[str]
+    gap_seconds: float = 10
+    max_pages: int = 150
+    max_results_per_search: int = 20
+
+    @classmethod
+    def load(cls, path: Path = CONFIG) -> "Settings":
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))["register"]
+        settings = cls(**data)
+        settings.gap_seconds = max(settings.gap_seconds, MIN_GAP_SECONDS)
+        return settings
+
+
+@dataclass
+class State:
+    """What earlier runs did. records: record address -> {"status", "files"}.
+    pending: council -> application references still to look up (from other finders'
+    review queues), kept until they are read, so a capped run carries on next time."""
+
+    records: dict[str, dict] = field(default_factory=dict)
+    pending: dict[str, list[str]] = field(default_factory=dict)
+
+    @classmethod
+    def load(cls, path: Path) -> "State":
+        if not path.exists():
+            return cls()
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return cls(records=data.get("records", {}), pending=data.get("pending", {}))
+
+    def save(self, path: Path) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        data = {"records": self.records, "pending": self.pending}
+        path.write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
+
+    def add_pending(self, council: str, references: list[str]) -> None:
+        queue = self.pending.setdefault(council, [])
+        queue += [reference for reference in references if reference not in queue]
+
+
+@dataclass
+class Result:
+    applications: list[dict] = field(default_factory=list)
+    files: list[dict] = field(default_factory=list)
+    pages: int = 0
+    skipped: int = 0
+    stopped: str = ""
+    capped: bool = False
+    pending: int = 0
+    notes: list[str] = field(default_factory=list)
+
+
+def registers(councils: Path = COUNCILS) -> list[tuple[str, str]]:
+    found = []
+    for path in sorted(councils.glob("*.yaml")):
+        data = load_yaml(path) or {}
+        if data.get("planning_register_url"):
+            found.append((data["id"], data["planning_register_url"]))
+    return found
+
+
+def references_from(path: Path) -> dict[str, list[str]]:
+    """Application references by council from a lead finder's CSV (PlanIt or S106)."""
+    by_council: dict[str, list[str]] = {}
+    with path.open(encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            council = (row.get("council") or row.get("area_name") or "").strip().lower()
+            reference = (row.get("reference") or "").strip()
+            if council and reference:
+                by_council.setdefault(council, []).append(reference)
+    return by_council
+
+
+def write(result: Result, out: Path) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    for name, columns, rows in (
+        ("register-applications.csv", APPLICATION_COLUMNS, result.applications),
+        ("register-files.csv", FILE_COLUMNS, result.files),
+    ):
+        with (out / name).open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=columns, extrasaction="ignore")
+            writer.writeheader()
+            writer.writerows(redact(rows))
+    (out / "register-summary.txt").write_text(summary_text(result), encoding="utf-8")
+
+
+def summary_text(result: Result) -> str:
+    lines = [
+        "Council register lead finder. Leads only: never evidence.",
+        f"Pages opened: {result.pages}",
+        f"Applications read: {len(result.applications)}",
+        f"Applications skipped as unchanged since an earlier run: {result.skipped}",
+        f"Files flagged for reading: {len(result.files)}",
+        f"References still to look up next time: {result.pending}",
+        *result.notes,
+    ]
+    if result.capped:
+        lines.append("Stopped at the page limit for one run. The rest is read next time.")
+    if result.stopped:
+        lines.append(f"Stopped early: {result.stopped}")
+    return "\n".join(lines) + "\n"
+
+
+# ---------------------------------------------------------------------------------------
+# The browser part
+
+
+DESCRIBE = """() => {
+  const walk = (root, out) => {
+    for (const el of root.querySelectorAll('*')) {
+      out.push(el);
+      if (el.shadowRoot) walk(el.shadowRoot, out);
+    }
+    return out;
+  };
+  const links = walk(document, []).filter(el => el.tagName === 'A' && el.href)
+    .map(a => ({text: (a.innerText || '').trim(), href: String(a.href)}));
+  return {title: document.title, text: document.body ? document.body.innerText : '', links};
+}"""
+
+
+class Browser:
+    """One page at a time, with the gap before every page after the first."""
+
+    def __init__(self, page, settings: Settings, result: Result, log, sleep=time.sleep):
+        self.page = page
+        self.settings = settings
+        self.result = result
+        self.log = log
+        self.sleep = sleep
+
+    def _before(self) -> None:
+        if self.result.pages >= self.settings.max_pages:
+            self.result.capped = True
+            raise Stopped(f"the limit of {self.settings.max_pages} pages for one run")
+        if self.result.pages:
+            self.sleep(self.settings.gap_seconds)
+        self.result.pages += 1
+
+    def _settle(self) -> dict:
+        with contextlib.suppress(Exception):  # a busy page is read as it is
+            self.page.wait_for_load_state("networkidle", timeout=30000)
+        self.page.wait_for_timeout(SETTLE_MS)
+        seen = self.page.evaluate(DESCRIBE)
+        if BOT_CHECK.search(seen["title"]) or BOT_CHECK.search(seen["text"][:2000]):
+            raise Stopped(f"{self.page.url} showed a bot check; it is not worked round")
+        return seen
+
+    def open(self, url: str) -> dict:
+        self._before()
+        response = self.page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        status = response.status if response else 0
+        if status in (401, 403, 429, 503):
+            raise Stopped(f"{url} answered HTTP {status}")
+        return self._settle()
+
+    def search(self, term: str) -> dict:
+        self._before()
+        box = self.page.locator("input[type=text]").first
+        box.fill(term)
+        box.press("Enter")
+        return self._settle()
+
+    def click(self, text: str) -> dict:
+        self._before()
+        self.page.get_by_role("link", name=text, exact=True).first.click()
+        return self._settle()
+
+
+def _record_links(seen: dict, host: str) -> list[str]:
+    skip = ("register-view", "/login", "/subscribe", "#", "nocache=", "tabset-")
+    links = []
+    for link in seen["links"]:
+        href = link["href"]
+        wanted = host in href and "/pr/s/" in href and not any(p in href for p in skip)
+        if wanted and href not in links:
+            links.append(href)
+    return links
+
+
+def read_record(browser: Browser, council: str, url: str, found_by: str, state: State) -> None:
+    result = browser.result
+    seen = browser.open(url)
+    reference = reference_of(seen["text"])
+    details = parse_details(seen["text"])
+    decision_date = decision_date_of(details)
+    files: list[dict] = []
+    files_links = [link["href"] for link in seen["links"] if link["text"] == "Files"]
+    if files_links:
+        page = browser.open(files_links[0])
+        files += parse_files(page["text"], page["links"])
+        # Files come 20 to a page; follow "Next" up to five more pages.
+        for _ in range(5):
+            if not re.search(r"Showing \d+ to (\d+) of (\d+)", page["text"]):
+                break
+            shown, total = map(int, re.findall(r"Showing \d+ to (\d+) of (\d+)", page["text"])[0])
+            if shown >= total:
+                break
+            page = browser.click("Next")
+            files += parse_files(page["text"], page["links"])
+    flagged = []
+    for file in files:
+        kind = file_kind(file, decision_date)
+        if kind:
+            flagged.append({"council": council, "reference": reference, "kind": kind, **file})
+    result.files += flagged
+    result.applications.append(
+        {
+            "council": council,
+            "reference": reference,
+            "application_type": details.get("Application type", ""),
+            "site_address": field_after(seen["text"], ("Site address",)),
+            "description": field_after(seen["text"], ("Description", "Proposal")),
+            "status": details.get("Status", ""),
+            "decision": details.get("Decision", ""),
+            "decision_date": decision_date,
+            "ward": details.get("Wards", details.get("Ward", "")),
+            "files": len(files),
+            "flagged_files": len(flagged),
+            "found_by": found_by,
+            "url": url,
+        }
+    )
+    state.records[url] = {"status": details.get("Status", ""), "files": len(files)}
+
+
+def find(
+    settings: Settings,
+    page,
+    targets: list[tuple[str, str]],
+    terms: dict[str, list[str]],
+    state: State,
+    always: set[str] = frozenset(),
+    log: Callable[[str], None] = print,
+    sleep: Callable[[float], None] = time.sleep,
+) -> Result:
+    result = Result()
+    browser = Browser(page, settings, result, log, sleep)
+    searches = [(council, url, term) for council, url in targets for term in terms.get(council, [])]
+    log(
+        f"Starting: {len(searches)} search(es) on {len(targets)} register(s), "
+        f"{settings.gap_seconds:g} seconds between pages, at most {settings.max_pages} pages."
+    )
+    try:
+        for number, (council, url, term) in enumerate(searches, start=1):
+            host = urlsplit(url).netloc
+            browser.open(url)
+            seen = browser.search(term)
+            listed = parse_results(seen["text"])
+            records = _record_links(seen, host)[: settings.max_results_per_search]
+            log(
+                f"[page {result.pages}] search {number} of {len(searches)}: {council} | "
+                f"{term}: {len(listed)} planning application(s) listed, opening "
+                f"{len(records)}."
+            )
+            for index, link in enumerate(records):
+                # Keyword searches skip records read before. A reference search is for a
+                # lead that is new or changed (for example new documents), so it is read.
+                if link in state.records and term not in always:
+                    result.skipped += 1
+                    continue
+                read_record(browser, council, link, term, state)
+                latest = result.applications[-1]
+                # Each search takes 2 pages and each record about 2 (details and files).
+                pages_left = (len(searches) - number) * 2 + (len(records) - index - 1) * 2
+                pages_left = min(pages_left, settings.max_pages - result.pages)
+                minutes = math.ceil(pages_left * (settings.gap_seconds + 5) / 60)
+                log(
+                    f"[page {result.pages}/{settings.max_pages}] {council} "
+                    f"{latest['reference']}: {latest['files']} file(s), "
+                    f"{latest['flagged_files']} flagged. Read so far: "
+                    f"{len(result.applications)}. Left: at least {pages_left} page(s), "
+                    f"about {minutes} minute(s)."
+                )
+            if term in always and term in state.pending.get(council, []):
+                state.pending[council].remove(term)
+    except Stopped as exc:
+        result.stopped = str(exc)
+        log(f"Stopped: {exc}")
+    else:
+        log("Finished every search.")
+    result.pending = sum(len(queue) for queue in state.pending.values())
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="python -m leads.register", description=__doc__)
+    parser.add_argument("--out", type=Path, default=ROOT / "leads" / "output")
+    parser.add_argument("--config", type=Path, default=CONFIG)
+    parser.add_argument("--councils", type=Path, default=COUNCILS)
+    parser.add_argument("--state", type=Path, default=STATE)
+    parser.add_argument("--fresh", action="store_true", help="ignore earlier runs")
+    parser.add_argument(
+        "--references",
+        type=Path,
+        action="append",
+        default=[],
+        help="a lead CSV with council (or area_name) and reference columns",
+    )
+    parser.add_argument("--no-keywords", action="store_true", help="search references only")
+    parser.add_argument("--max-pages", type=int, help="a lower page limit, for a short test")
+    args = parser.parse_args(argv)
+    settings = Settings.load(args.config)
+    if args.max_pages:
+        settings.max_pages = min(args.max_pages, settings.max_pages)
+    state = State() if args.fresh else State.load(args.state)
+    targets = registers(args.councils)
+    for path in args.references:
+        for council, references in references_from(path).items():
+            state.add_pending(council, references)
+    # References still to look up come first, then the keyword searches.
+    terms: dict[str, list[str]] = {}
+    always: set[str] = set()
+    for council, _ in targets:
+        terms[council] = list(state.pending.get(council, []))
+        always.update(terms[council])
+        if not args.no_keywords:
+            terms[council] += [k for k in settings.keywords if k not in terms[council]]
+
+    from playwright.sync_api import sync_playwright
+
+    def log(message: str) -> None:
+        print(redact(message), flush=True)
+
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(executable_path=os.environ.get("CHROME_PATH"))
+        context = browser.new_context(user_agent=finder_user_agent(), locale="en-GB")
+        result = find(settings, context.new_page(), targets, terms, state, always, log)
+        browser.close()
+    state.save(args.state)
+    write(result, args.out)
+    print(summary_text(result), end="")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

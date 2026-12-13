@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><title>Register View</title></head>
+<body>
+<h1>Example Register (invented for tests)</h1>
+<input type="text" aria-label="Search">
+<div id="results"></div>
+<script>
+document.querySelector('input').addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter') return;
+  document.getElementById('results').innerHTML =
+    '<p>Planning Applications</p>' +
+    '<p>Reference</p><p>EX/0001/2020</p><p>Application type</p><p>Full planning permission</p>' +
+    '<p>Site address</p><p>1 Example Square</p><p>Exampletown</p>' +
+    '<p>Description</p><p>New public square</p><p>Status</p><p>Final</p>' +
+    '<a href="/pr/s/detail/rec1">EX/0001/2020</a>' +
+    '<p>Planning Appeals</p><p>No results found</p>';
+});
+</script>
+</body></html>
