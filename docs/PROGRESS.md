@@ -4,6 +4,22 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: S106 reader reads whole agreements (branch claude/s106-records)
+
+Done:
+- The owner downloaded Manchester's schedule by hand (the council's site gave a bot
+  check). Not committed.
+- The S106 reader now splits a schedule into one record per agreement, with its ward,
+  reference and status, instead of matching single lines. It found 129 agreements, 33 of
+  them about public space. Notes in docs/research/manchester-s106-schedule.md.
+- The schedule is dated 3 October 2023, so it may be out of date.
+
+Ideas for the owner:
+- A possible side project: whether S106 agreements generally were collected, spent,
+  carried out or enforced. Recorded in the research note; not in the plan yet.
+
+Next: the owner re-runs "Find leads" (the contact email is now set), then task 5.
+
 ## 2026-12-13: first "Find leads" run and fixes (branch claude/finder-fixes)
 
 First run (workflow run 49147765265, 13 December 2026):

@@ -6,13 +6,18 @@
 A section 106 agreement is a legal agreement between a council and a developer, made when
 planning permission is granted. Some councils publish a schedule listing their
 agreements. This reader takes each schedule named under s106_publications in
-data/councils/*.yaml (or a PDF given with --pdf), pulls out the text of every page and
-lists the lines that mention public access or public space, with any planning
-references found on the same line.
+data/councils/*.yaml (or a PDF given with --pdf), pulls out the text of every page,
+splits it into one record per agreement and lists the records that mention public access
+or public space.
 
-The layout of Manchester's schedule could not be seen when this was written (13 December
-2026), so the reader works line by line and does not assume any columns. Check its output
-against the schedule itself.
+How a record is found, from Manchester's "S106 Obligations Schedule 2022" (version dated
+3 October 2023, read 13 December 2026 from a copy the owner downloaded): each ward starts
+a new page with the ward's name under the "Version:" line; each agreement starts with its
+application reference at the start of a line (six digits, two letters, a year, and
+sometimes a suffix, such as the form 000000/XX/0000/X0); the cells of a row are spread
+over several lines. Columns: Application, Location, Obligations, Trigger, Required,
+Received, Balance, Account No, Status, Notes. Text that cannot be put in a record is
+ignored, so check the output against the schedule itself.
 
 Leads are not evidence. The output goes to leads/output/ (gitignored); downloaded PDFs
 are kept only in cache/ (gitignored) and are never committed or republished (blueprint
@@ -46,10 +51,23 @@ KEYWORDS = re.compile(
     r"walkway|footpath|pedestrian route|roof garden|terrace|viewing|management plan",
     re.IGNORECASE,
 )
-# Anything shaped like a planning reference: letters and digits joined by slashes, with
-# at least two slashes and at least one digit. Councils' formats differ, so this is loose.
-REFERENCE = re.compile(r"\b(?=[\w/-]*\d)[A-Za-z0-9-]+(?:/[A-Za-z0-9-]+){2,}\b")
-COLUMNS = ("council", "source", "page", "references", "keywords", "line")
+# A line that starts a record: an application reference as Manchester's schedule writes it.
+RECORD_START = re.compile(r"^\s*(\d{6}/[A-Z]{2}/\d{4}(?:/[A-Z0-9]+)?)\b")
+# Status phrases seen in Manchester's schedule, longest first.
+STATUSES = (
+    "Balance of Funds Committed",
+    "Funds Committed (Spend Commenced)",
+    "Funds Committed",
+    "Trigger Not Met",
+    "Viability Appraisal",
+    "Non-Financial",
+    "Reserved",
+    "Pending",
+)
+# A table of contents line: a ward name, a row of dots, a page number.
+CONTENTS = re.compile(r"^(.+?)\s*\.{5,}\s*\d+$")
+HEADER = "Application Location Obligations"
+COLUMNS = ("council", "source", "page", "ward", "reference", "keywords", "status", "text")
 
 
 class Stopped(Exception):
@@ -76,9 +94,11 @@ class Match:
     council: str
     source: str
     page: int
-    references: list[str]
+    ward: str
+    reference: str
     keywords: list[str]
-    line: str
+    status: str
+    text: str
 
 
 def schedules(councils: Path = COUNCILS) -> list[tuple[str, str]]:
@@ -115,14 +135,55 @@ def download(
     return body
 
 
+def _ward(lines: list[str], current: str, known: set[str]) -> str:
+    """The ward named at the top of a page, or the current one on a continuation page.
+    When the schedule has a table of contents, only the names it lists count as wards."""
+    for number, line in enumerate(lines):
+        if line.startswith("Version:"):
+            for following in lines[number + 1 : number + 3]:
+                if not following or following.startswith(HEADER) or RECORD_START.match(following):
+                    continue
+                if known and following not in known:
+                    continue
+                if len(following) <= 40 and not re.search(r"\d", following):
+                    return following
+            break
+    return current
+
+
+def _status(text: str) -> str:
+    flat = text.lower()
+    return next((status for status in STATUSES if status.lower() in flat), "")
+
+
+def records(pdf: bytes) -> list[tuple[int, str, str, str]]:
+    """(page, ward, reference, text) for every agreement in the schedule."""
+    found: list[list] = []
+    ward = ""
+    pages = [
+        [" ".join(raw.split()) for raw in (page.extract_text() or "").splitlines()]
+        for page in PdfReader(io.BytesIO(pdf)).pages
+    ]
+    known = {m.group(1).strip() for lines in pages for m in map(CONTENTS.match, lines) if m}
+    for number, lines in enumerate(pages, start=1):
+        ward = _ward(lines, ward, known)
+        for line in lines:
+            start = RECORD_START.match(line)
+            if start:
+                found.append([number, ward, start.group(1), line])
+            elif found and found[-1][0] == number and line and not line.startswith(HEADER):
+                found[-1][3] += " " + line
+    return [tuple(record) for record in found]
+
+
 def read(pdf: bytes, council: str, source: str) -> list[Match]:
     matches = []
-    for number, page in enumerate(PdfReader(io.BytesIO(pdf)).pages, start=1):
-        for raw in (page.extract_text() or "").splitlines():
-            line = " ".join(raw.split())
-            words = sorted({m.group(0).lower() for m in KEYWORDS.finditer(line)})
-            if words:
-                matches.append(Match(council, source, number, REFERENCE.findall(line), words, line))
+    for page, ward, reference, text in records(pdf):
+        words = sorted({m.group(0).lower() for m in KEYWORDS.finditer(text)})
+        if words:
+            matches.append(
+                Match(council, source, page, ward, reference, words, _status(text), text)
+            )
     return matches
 
 
@@ -133,13 +194,7 @@ def write(matches: list[Match], out: Path) -> Path:
         writer = csv.DictWriter(handle, fieldnames=COLUMNS)
         writer.writeheader()
         for match in matches:
-            writer.writerow(
-                {
-                    **match.__dict__,
-                    "references": "; ".join(match.references),
-                    "keywords": "; ".join(match.keywords),
-                }
-            )
+            writer.writerow({**match.__dict__, "keywords": "; ".join(match.keywords)})
     return path
 
 
@@ -171,7 +226,7 @@ def main(argv: list[str] | None = None, fetch: Fetch = http_fetch, sleep=time.sl
                 return 1
             matches += read(pdf, council, url)
     path = write(matches, args.out)
-    summary = [f"Wrote {len(matches)} matching line(s) to {path.name}", *notes]
+    summary = [f"Wrote {len(matches)} matching agreement(s) to {path.name}", *notes]
     (args.out / "s106-summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
     print(summary[0])
     return 0
