@@ -205,3 +205,15 @@ def test_building_works_management_plans_are_not_listed():
     )
     found = documents.passages([text])
     assert [item["near"] for item in found] == ["numbered item 7"]
+
+
+def test_wider_words_find_plazas_routes_and_hours():
+    text = (
+        "9) The new plaza shall be completed before first occupation.\n\n"
+        "10) The pedestrian through route shall be kept open between 07:00 and 23:00 "
+        "and at all times during events.\n\n"
+        "11) The pocket park shall not be closed to the public except for maintenance.\n\n"
+        "12) The gates shall stay open 24 hours a day."
+    )
+    topics = {item["topic"] for item in documents.passages([text])}
+    assert {"public space", "hours or closures"} <= topics

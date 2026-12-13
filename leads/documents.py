@@ -50,7 +50,7 @@ from leads.register import CONFIG, MIN_GAP_SECONDS, finder_user_agent, redact
 
 ROOT = Path(__file__).resolve().parent.parent
 SNIPPET_LIMIT = 300
-PASSAGES_PER_FILE = 8
+PASSAGES_PER_FILE = 10
 LOW_CONFIDENCE = 80  # mean OCR word confidence, in per cent
 OCR_DPI = 300
 
@@ -69,11 +69,21 @@ PATTERNS = (
     (
         "public space",
         re.compile(
-            r"public\s+(?:square|space|open\s+space|route|walkway|thoroughfare|plaza|garden)",
+            r"public\s+(?:square|space|open\s+space|route|walkway|thoroughfare|plaza|garden|"
+            r"park|footpath|path)|plaza|piazza|pocket\s+park|pedestrian\s+route|"
+            r"through[\s-]+route|linear\s+park|riverside\s+walk",
             re.I,
         ),
     ),
     ("public realm", re.compile(r"public\s+realm", re.I)),
+    (
+        "hours or closures",
+        re.compile(
+            r"24\s+hours|at\s+all\s+times|dawn\s+(?:to|until|till)\s+dusk|opening\s+hours|"
+            r"hours\s+of\s+(?:public\s+)?(?:access|opening|use)|clos(?:e|ed|ure)\s+to\s+the\s+public",
+            re.I,
+        ),
+    ),
     ("management plan", re.compile(r"management\s+(?:plan|strategy|scheme)", re.I)),
 )
 # The nearest numbered part of the document before a passage. Decision notices number
