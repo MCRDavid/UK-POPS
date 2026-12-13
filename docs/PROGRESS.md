@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: nightly lead finders (branch claude/nightly-timer)
+
+The owner asked for the finders to run on their own, using a Cloudflare timer as in OEVM.
+
+Done:
+- timer/: a Cloudflare Worker that starts "Find leads" at 21:13 UTC; GitHub's schedule as
+  a backup; a first job that keeps automatic runs to PlanIt's overnight window and to one
+  successful run a night (ADR 0005). The S106 reader now runs by hand only.
+- Worker tests (npm test) run in CI.
+
+Needs the owner: the token and Cloudflare setup in docs/GITHUB_SETTINGS.md section 10
+(done together in Chrome on 13 December 2026, if completed).
+
 ## 2026-12-13: council register lead finder (branch claude/register-probe)
 
 The owner asked for lead finders that use the councils' own sites, because PlanIt does

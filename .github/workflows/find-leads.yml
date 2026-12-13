@@ -2,15 +2,30 @@ name: Find leads
 
 # Searches PlanIt for candidate spaces, the councils' own planning registers
 # (docs/research/council-registers.md) and the councils' published section 106 schedules
-# (blueprint section 5.2). Run by hand only, from the
-# Actions tab, at most weekly. The results are leads, not evidence: they are kept as a
+# (blueprint section 5.2). Runs every night (ADR 0005): a Cloudflare timer starts it at
+# 21:13 UTC (timer/), GitHub's schedule is a backup, and the first job stops automatic runs
+# outside PlanIt's 18:00 to 06:00 window or after tonight's run has already worked. It can
+# also be run by hand from the Actions tab. The results are leads, not evidence: they are kept as a
 # workflow artifact for 7 days and are never committed or published (PlanIt states no
 # licence for its records). Turn a lead worth checking into an issue that links to the
 # council's own page for the application.
 
+run-name: >-
+  Find leads (${{ github.event_name == 'schedule' && 'GitHub schedule' ||
+  inputs.started_by == 'timer' && 'Cloudflare timer' || 'by hand' }})
+
 on:
+  # Backup for the Cloudflare timer: GitHub's schedule can start hours late or not at all.
+  schedule:
+    - cron: "43 23 * * *"
+    - cron: "43 2 * * *"
   workflow_dispatch:
     inputs:
+      started_by:
+        description: "Who started the run (the timer sends 'timer')"
+        type: choice
+        options: [hand, timer]
+        default: hand
       fresh:
         description: "Ignore earlier runs and search everything again"
         type: boolean
@@ -24,8 +39,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    name: Check whether tonight's run should go ahead
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      run: ${{ steps.guard.outputs.run }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Decide (standard library only)
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STARTED_BY: ${{ github.event_name == 'schedule' && 'schedule' || inputs.started_by || 'hand' }}
+        run: python3 -m leads.nightly_guard --started-by "$STARTED_BY"
+
   planit:
     name: PlanIt lead finder
+    needs: check
+    if: ${{ needs.check.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     # Up to 60 requests, 60 seconds apart.
     timeout-minutes: 90
@@ -75,6 +113,10 @@ jobs:
 
   s106-schedules:
     name: Section 106 schedule reader
+    needs: check
+    # By hand only: Manchester's committee papers site refuses automated clients (HTTP
+    # 403), so asking every night would only repeat a refusal.
+    if: ${{ needs.check.outputs.run == 'true' && github.event_name == 'workflow_dispatch' && inputs.started_by != 'timer' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -105,8 +147,8 @@ jobs:
   register:
     name: Council register finder
     # Runs after PlanIt so it can look up PlanIt's new and changed applications too.
-    needs: planit
-    if: ${{ !cancelled() }}
+    needs: [check, planit]
+    if: ${{ !cancelled() && needs.check.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     # Up to 150 pages, 10 seconds apart, each taking a few seconds to load.
     timeout-minutes: 90

@@ -1,0 +1,20 @@
+# Wrangler settings for the UK-POPS timer Worker (timer/worker.js, ADR 0005).
+#
+# Cloudflare's Git integration deploys it from main by running "npx wrangler deploy" in
+# this folder (the path set in the Worker's build settings). The name must match the
+# Worker's name in the Cloudflare dashboard. Its one secret, GITHUB_DISPATCH_TOKEN, is set
+# in the dashboard; it is never in this file, and deploys keep it.
+name = "uk-pops-timer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+# Start Find leads at 21:13 UTC every night (21:13 in winter, 22:13 in summer, UK time),
+# inside PlanIt's 18:00 to 06:00 window. Cloudflare's free plan allows five Cron Triggers
+# per account; OEVM's relay uses three, so this is the fourth.
+[triggers]
+crons = ["13 21 * * *"]
