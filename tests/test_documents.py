@@ -176,3 +176,32 @@ def test_real_ocr_reads_a_rendered_page():
     page = documents.ocr_page(pdf, 1)
     assert "open to the public" in page.text
     assert page.ocr_confidence > 50
+
+
+def test_personal_details_mid_line_are_removed():
+    # Invented people and details, laid out as a council letter header on one line.
+    text = (
+        "Address: Example Square Ward(s): Example Ward Applicant: Mr Alex Invented Example "
+        "Estates Ltd Agent (if any): Ms Sam Madeup Example Planning LLP Case officer: "
+        "Robin Fictional Tel: 0161 000 0000 Email: robin.fictional@example.invalid "
+        "Proposal: Change of use of the public realm to an events space. Signed: Jo Notreal."
+    )
+    found = documents.passages([text])
+    joined = " ".join(item["passage"] for item in found)
+    for detail in ("Alex", "Invented", "Madeup", "Robin", "Fictional", "0161", "@", "Notreal"):
+        assert detail not in joined, detail
+    assert "public realm to an events space" in joined
+
+
+def test_scrub_keeps_ordinary_text():
+    sentence = "The square shall be open to the public between 07:00 and 23:00."
+    assert documents.scrub(sentence) == sentence
+
+
+def test_building_works_management_plans_are_not_listed():
+    text = (
+        "6) The development shall follow the construction management plan.\n\n"
+        "7) A management plan for the public square shall be agreed before first use."
+    )
+    found = documents.passages([text])
+    assert [item["near"] for item in found] == ["numbered item 7"]
