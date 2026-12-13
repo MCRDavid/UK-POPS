@@ -1,0 +1,453 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Access": {
+      "additionalProperties": false,
+      "properties": {
+        "basis": {
+          "default": "unknown",
+          "enum": [
+            "public_highway",
+            "planning_obligation",
+            "planning_condition",
+            "lease_or_licence",
+            "public_land",
+            "permissive",
+            "customers_only",
+            "unknown"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "free_to_enter": {
+          "default": "unknown",
+          "enum": [
+            "yes",
+            "no",
+            "unknown"
+          ],
+          "title": "Free To Enter",
+          "type": "string"
+        },
+        "booking": {
+          "default": "unknown",
+          "enum": [
+            "none",
+            "required",
+            "recommended",
+            "unknown"
+          ],
+          "title": "Booking",
+          "type": "string"
+        },
+        "hours": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hours"
+        },
+        "closures": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Closures"
+        },
+        "step_free": {
+          "default": "unknown",
+          "enum": [
+            "yes",
+            "partly",
+            "no",
+            "unknown"
+          ],
+          "title": "Step Free",
+          "type": "string"
+        },
+        "rules": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Rule"
+          },
+          "title": "Rules",
+          "type": "array"
+        },
+        "sources": {
+          "default": [],
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "title": "Access",
+      "type": "object"
+    },
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "point": {
+          "description": "[longitude, latitude] in WGS84",
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Point",
+          "type": "array"
+        },
+        "how_placed": {
+          "minLength": 1,
+          "title": "How Placed",
+          "type": "string"
+        }
+      },
+      "required": [
+        "point",
+        "how_placed"
+      ],
+      "title": "Location",
+      "type": "object"
+    },
+    "Ownership": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "private",
+            "public_private_partnership",
+            "public_body",
+            "charity",
+            "university",
+            "unknown"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Owner"
+        },
+        "manager": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manager"
+        },
+        "sources": {
+          "default": [],
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Ownership",
+      "type": "object"
+    },
+    "Rule": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "source"
+      ],
+      "title": "Rule",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "s106_agreement",
+            "unilateral_undertaking",
+            "decision_notice",
+            "committee_report",
+            "management_plan",
+            "regeneration_framework",
+            "council_report",
+            "listing",
+            "research",
+            "news",
+            "site_visit",
+            "openstreetmap",
+            "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "planning_reference": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Planning Reference"
+        },
+        "clause": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Clause, schedule paragraph or condition number",
+          "title": "Clause"
+        },
+        "document_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Document Date"
+        },
+        "checked": {
+          "description": "YYYY-MM-DD when the source was read; YYYY-MM (month only) for site visits",
+          "title": "Checked",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "title",
+        "checked"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Verification": {
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "enum": [
+            "unverified",
+            "document_checked",
+            "site_checked"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "last_reviewed": {
+          "format": "date",
+          "title": "Last Reviewed",
+          "type": "string"
+        }
+      },
+      "required": [
+        "level",
+        "last_reviewed"
+      ],
+      "title": "Verification",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "<council-id>/<slug>",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*/[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "other_names": {
+      "default": [],
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Other Names",
+      "type": "array"
+    },
+    "council": {
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "title": "Council",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "partly_open",
+        "under_construction",
+        "approved",
+        "proposed",
+        "closed",
+        "unknown"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "space_type": {
+      "enum": [
+        "square",
+        "park",
+        "route",
+        "courtyard",
+        "terrace",
+        "roof_garden",
+        "viewing_gallery",
+        "atrium",
+        "other"
+      ],
+      "title": "Space Type",
+      "type": "string"
+    },
+    "level": {
+      "enum": [
+        "ground",
+        "podium",
+        "elevated",
+        "rooftop",
+        "indoor"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "location": {
+      "$ref": "#/$defs/Location"
+    },
+    "ownership": {
+      "$ref": "#/$defs/Ownership"
+    },
+    "access": {
+      "$ref": "#/$defs/Access"
+    },
+    "sources": {
+      "minProperties": 1,
+      "patternProperties": {
+        "^[a-z][a-z0-9_]*$": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "title": "Sources",
+      "type": "object"
+    },
+    "verification": {
+      "$ref": "#/$defs/Verification"
+    },
+    "summary": {
+      "maxLength": 1200,
+      "minLength": 1,
+      "title": "Summary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "council",
+    "status",
+    "space_type",
+    "level",
+    "location",
+    "ownership",
+    "access",
+    "sources",
+    "verification",
+    "summary"
+  ],
+  "title": "Space",
+  "type": "object"
+}

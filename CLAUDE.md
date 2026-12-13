@@ -18,7 +18,8 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Test: uv run pytest -q
 - Audit packages: npm audit, and pip-audit on an export of uv.lock (see .github/workflows/ci.yml)
 - Secret scan and file checks: uv run pre-commit run --all-files
-- Validate data (from task 2): uv run python -m pipeline.validate
+- Validate data: uv run python -m pipeline.validate (add --data tests/fixtures/data for the fictional fixtures)
+- Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
 - Build the site (from task 3): npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
 - Browser, storage and accessibility tests (from task 3): uv run pytest -q -m e2e
 

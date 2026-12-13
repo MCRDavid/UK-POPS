@@ -39,6 +39,12 @@ jobs:
       - name: Run tests (offline, fictional fixtures only)
         run: uv run pytest -q
 
+      - name: Check the exported JSON Schema is up to date
+        run: uv run python -m schema.export --check
+
+      - name: Validate the data files against the schema and publication rules
+        run: uv run python -m pipeline.validate
+
       - name: Check locked Python packages for known vulnerabilities
         # GitHub's dependency graph may not read uv.lock, so audit an export of it.
         run: |

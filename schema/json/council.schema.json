@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "nation": {
+      "enum": [
+        "england",
+        "wales",
+        "scotland",
+        "northern_ireland"
+      ],
+      "title": "Nation",
+      "type": "string"
+    },
+    "ons_code": {
+      "anyOf": [
+        {
+          "pattern": "^[ENSW]\\d{8}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ons Code"
+    },
+    "local_planning_authority_code": {
+      "anyOf": [
+        {
+          "pattern": "^[ENSW]\\d{8}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Local Planning Authority Code"
+    },
+    "planning_data_organisation": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z-]+:[A-Za-z0-9-]+$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Planning Data Organisation"
+    },
+    "planning_register_url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Planning Register Url"
+    },
+    "document_terms": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Document Terms"
+    },
+    "s106_publications": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "S106 Publications",
+      "type": "array"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "nation"
+  ],
+  "title": "Council",
+  "type": "object"
+}
