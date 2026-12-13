@@ -20,7 +20,8 @@ out.
 | Angel Square public realm, north of Miller Street (145031/NMC/2026, amending 135551/FO/2022) | Officer report and decision letter of 30 January 2026: an area of public realm; amends conditions 2 and 6 only | Owner, access basis (no S106 clause or access condition found yet) and a sourced location. Next: read the decision notice for 135551/FO/2022 and any S106 |
 | One St John's (PLA-2026-002206) | Operational management plan by the building's management company: public realm kept in good repair for residents and the general public, with CCTV | Proposed, not built (operational 2030 or 2031); no access duty found. Next: the decision notice once decided |
 | Land at Baring Street (145635/FO/2026) | Draft S106 with the council: mentions public realm only in describing the scheme | No public access obligation in the agreement |
-| Gorton public square (140644/VO/2024), Piccadilly Gardens (PLA-2026-001348), Exchange Square (138477/VO/2023) | City Council developments | Council spaces, not privately owned; out of scope unless ownership shows otherwise |
+| Gorton public square, Garratt Way (140644/VO/2024; ramp and trees amended by 142062/NMC/2025) | City Council development turning part of the market car park into a public square. Officer report: Tesco owns the land between its store and the square; condition 10(b) needs management and maintenance arrangements, without saying who; no access terms | Who owns the square itself. Next: the ownership boundary plan named in condition 2. Raised by the owner on 13 December 2026 |
+| Piccadilly Gardens (PLA-2026-001348), Exchange Square (138477/VO/2023) | City Council developments | Council spaces, not privately owned; out of scope unless ownership shows otherwise |
 | All Saints library public realm (144697/FO/2025) | New library with public realm and a route; condition 35 requires disabled access to all areas of public realm | Owner and access basis need checking |
 
 ## Lessons
