@@ -1,0 +1,78 @@
+name: Correction
+description: Tell us about something on a space's page that looks wrong or out of date. Issues are public.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Owners, managers, councils and anyone else can use this form. How
+        requests are handled is explained at https://mcrdavid.github.io/UK-POPS/corrections/.
+        This is a hobby project, so handling is best effort.
+
+        **Issues are public.** Please do not include personal information: no names of
+        people, email addresses, phone numbers, home addresses, or details of where you go
+        and when. If personal data has already been published by mistake, report it
+        privately instead, using the "Report a vulnerability" button on the Security and
+        quality tab (called Security on older pages).
+
+        Please link to documents on their publisher's own site rather than attaching
+        copies, and do not attach photos that show people or vehicle number plates.
+  - type: input
+    id: space
+    attributes:
+      label: Which space?
+      description: The link to the space's page, or its name and council.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What looks wrong or out of date?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know?
+      description: >-
+        A link to a published document (for example, a planning decision notice or legal
+        agreement on the council's own site, with the condition or clause number), or what
+        you saw on site. A primary document is needed before an access basis can be shown.
+    validations:
+      required: true
+  - type: input
+    id: seen
+    attributes:
+      label: When did you check or see this?
+      description: Month and year is enough, for example "December 2026".
+    validations:
+      required: false
+  - type: dropdown
+    id: role
+    attributes:
+      label: Are you asking on behalf of an organisation connected to the space?
+      description: >-
+        This helps us know where to look. Please do not name yourself or anyone else;
+        naming an organisation is fine.
+      options:
+        - "Yes: the owner or manager of the space"
+        - "Yes: a council"
+        - "Yes: another organisation"
+        - "No"
+        - "Prefer not to say"
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: I understand this issue is public and I have not included personal information.
+          required: true

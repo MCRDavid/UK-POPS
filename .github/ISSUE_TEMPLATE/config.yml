@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem or personal data privately
+    url: https://github.com/MCRDavid/UK-POPS/security/advisories/new
+    about: >-
+      Security problems, leaked keys and personal data published by mistake (for example,
+      the name of a private individual) go here, not in a public issue. Only you and the
+      maintainer can see the report.
+  - name: How corrections are handled
+    url: https://mcrdavid.github.io/UK-POPS/corrections/
+    about: What happens after you ask for a correction, and how long it may take.

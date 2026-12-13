@@ -68,8 +68,10 @@ A ruleset cannot protect `main` until `main` exists, so do this after task 0.
 
 ## 8. Labels for the issue forms (task 7)
 
-- [ ] Create the labels `correction`, `suggestion` and `privacy` at
-  `https://github.com/MCRDavid/UK-POPS/labels`.
+- [x] Create the labels `correction`, `suggestion` and `privacy` at
+  `https://github.com/MCRDavid/UK-POPS/labels`. Claude created them through the GitHub
+  API on 13 December 2026. A new label used by a form must be created there too, because
+  GitHub leaves out labels that do not exist.
 
 ## 9. Your account
 

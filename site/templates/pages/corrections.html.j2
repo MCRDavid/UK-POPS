@@ -1,0 +1,39 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>Corrections and suggestions</h1>
+<p>{{ site_name }} tries to say only what published documents say, with dates and sources. It will still get things wrong, and facts change. Anyone can ask for a correction, including the owners and managers of a space, councils and members of the public.</p>
+
+<h2>How to ask</h2>
+<ul>
+  <li>Something wrong or out of date on a space's page: use the <a href="{{ correction_form }}">Correction form</a>. Each space's page will link to it with the space already filled in.</li>
+  <li>A space that is missing: use the <a href="{{ suggestion_form }}">Suggest a space form</a>.</li>
+  <li>A question about privacy or cookies: use the <a href="{{ privacy_form }}">Privacy question form</a>.</li>
+  <li>Anything else, including an accessibility barrier: use the <a href="{{ other_form }}">"Something else" form</a>.</li>
+</ul>
+<p>The forms are GitHub issues, so they need a free GitHub account, and <strong>everything you write in them is public</strong>. Please do not include personal information: no names of people, email addresses, phone numbers, home addresses, or details of where you go and when. Please link to documents on the publisher's own website rather than attaching copies.</p>
+<p>If you find personal data published by mistake, or a security problem, please do not open an issue. Report it privately instead, as the <a href="{{ root }}security/">security page</a> explains.</p>
+
+<h2>What helps most</h2>
+<ul>
+  <li>A link to the page for the space, or its name and council.</li>
+  <li>What looks wrong, and what it should say.</li>
+  <li>A link to a published document that shows it, such as a planning decision notice or a legal agreement on the council's own website, with the condition or clause number. A planning condition is a requirement attached to a planning permission; a planning obligation is a legal agreement made at the same time (often called a section 106 agreement).</li>
+  <li>If you saw something on site, the month you saw it.</li>
+</ul>
+
+<h2>What happens next</h2>
+<ol>
+  <li>We read the request and, where we can, check it against the published documents.</li>
+  <li>If a document supports the change, we update the space's record and say in the issue what changed. Every change is kept in the project's public history on GitHub, with its date.</li>
+  <li>If we cannot confirm it from a document yet, we say so in the issue. Where a reason for public access cannot be confirmed, the site shows "Not yet confirmed" rather than guess.</li>
+  <li>We close the issue once the change is made, or once we have explained why it was not.</li>
+</ol>
+<p>A suggested space is a lead, not evidence. It is added only once published documents about it have been read, and some suggestions cannot be confirmed.</p>
+
+<h2>For owners and managers</h2>
+<p>If you own or manage a space, you can ask for a correction in the same way. It helps to say which organisation you are writing for, but please do not name yourself or other people: the site names organisations only. If a later document has changed the arrangements for a space (for example, a varied agreement or a new permission), a link to it is the quickest way to get the page updated. Pages describe what documents say, in neutral words, and never say whether anyone is or is not keeping to an agreement.</p>
+
+<h2>How long it takes</h2>
+<p>{{ site_name }} is a personal hobby project run by one person, so handling is best effort. We aim to reply within 14 days, but cannot promise it. Personal data published by mistake is removed as a priority once it is reported privately.</p>
+<p>Nothing here is legal advice. See the <a href="{{ root }}disclaimer/">disclaimer</a>.</p>
+{% endblock %}
