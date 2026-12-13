@@ -1,0 +1,23 @@
+{
+  "from": 2,
+  "to": 3,
+  "total": 3,
+  "secs_taken": 0.1,
+  "records": [
+    {
+      "name": "Example/EX/0003/2022",
+      "reference": "EX/0003/2022",
+      "uid": "EX/0003/2022",
+      "area_name": "Example",
+      "address": "3 Example Terrace, Exampletown",
+      "description": "Roof terrace open to the public",
+      "url": "https://example.invalid/planning/EX-0003-2022",
+      "link": "https://example.invalid/planit/EX-0003-2022",
+      "start_date": "2022-01-10",
+      "decided_date": "2022-06-01",
+      "app_state": "Conditions",
+      "location_x": -2.23,
+      "location_y": 53.479
+    }
+  ]
+}

@@ -4,6 +4,33 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: PlanIt lead finder (branch claude/planit-lead-finder)
+
+Stacked on task 4's branch until that pull request is merged.
+
+Done:
+- `docs/research/planit-api.md`: the PlanIt API and data dictionary as read on 13 December
+  2026 (stored copies), with what is still unknown.
+- `leads/planit.py` and `leads/config.yaml`: searches each area (Manchester, Salford) for
+  the keywords in blueprint section 5.2, page by page, one request at a time, 5 seconds
+  apart, with the project's User-Agent. Stops on HTTP 429 or 503, keeps what it found and
+  says to wait at least 10 minutes. Writes `planit-leads.csv` and `planit-summary.txt` to
+  `leads/output/` (gitignored).
+- `.github/workflows/find-leads.yml`: run by hand only; the review queue is kept as a
+  workflow artifact for 7 days. `actions/upload-artifact` v7.0.2 pinned to
+  cf430e030ddbb5b0abf93d22962f4752f3646cd9 (git ls-remote, 13 December 2026).
+- 14 tests on invented PlanIt responses; nothing contacts PlanIt.
+
+Needs the owner:
+- Run "Find leads" once from the Actions tab. Its summary shows the total for each area
+  and keyword; a zero total for an area means its name needs changing in
+  `leads/config.yaml`.
+- The artifact holds PlanIt's descriptions and addresses for 7 days. In a public
+  repository, signed-in GitHub users can download artifacts. If that is too public for
+  PlanIt's records, the finder can be run on a computer instead.
+
+Next: the Manchester S106 schedule reader.
+
 ## 2026-12-13: task 4, council files, and the new order (branch claude/task-4-councils)
 
 Done:

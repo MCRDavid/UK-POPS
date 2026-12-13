@@ -21,6 +21,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Validate data: uv run python -m pipeline.validate (add --data tests/fixtures/data for the fictional fixtures)
 - Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
 - Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
+- PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output, or the "Find leads" workflow (run by hand)
 - Browser, storage and accessibility tests: uv run pytest -q -m e2e (set CHROME_PATH if Playwright has no browser of its own; CI sets UKPOPS_REQUIRE_SITE_TESTS=1 so missing tools fail)
 
 ## How to work

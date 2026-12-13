@@ -1,0 +1,23 @@
+# Settings for the lead finders (blueprint section 5.2). Leads are never evidence.
+#
+# PlanIt area names: "needs checking". The first run prints the total found for each; a
+# total of zero for every keyword probably means the name is wrong.
+planit:
+  areas:
+    - Manchester
+    - Salford
+  # Search phrases from blueprint section 5.2. Quoted phrases match the words together.
+  keywords:
+    - '"public realm"'
+    - '"public square"'
+    - '"public access"'
+    - walkway
+    - terrace
+    - '"roof garden"'
+    - '"viewing gallery"'
+    - '"management plan"'
+  # Only applications made on or after this date.
+  start_date: "2015-01-01"
+  page_size: 100
+  # Seconds between requests. One request at a time.
+  gap_seconds: 5
