@@ -1,0 +1,59 @@
+# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+id: manchester/gorton-public-square
+name: Gorton public square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.172478, 53.462419]
+  how_placed: >-
+    Placed at the centre of postcode M18 8LD, the address on the decision notice
+    (postcodes.io, read 13 December 2026), not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 140644/VO/2024 (planning permission)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QLUBIIA5
+    planning_reference: 140644/VO/2024
+    clause: Conditions 7, 8 and 10(b) (before first public use; management and maintenance)
+    document_date: 2024-10-16
+    checked: 2026-12-13
+  s2:
+    kind: council_report
+    title: Officer report for application 140644/VO/2024
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QLXHAIA5
+    planning_reference: 140644/VO/2024
+    checked: 2026-12-13
+  s3:
+    kind: council_report
+    title: Officer report for application 142062/NMC/2025 (ramp and planting changes)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL01JIAT
+    planning_reference: 142062/NMC/2025
+    document_date: 2025-02-26
+    checked: 2026-12-13
+  s4:
+    kind: other
+    title: Postcode M18 8LD, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M18%208LD
+    checked: 2026-12-13
+verification:
+  level: unverified
+  last_reviewed: 2026-12-13
+summary: >-
+  A new public square made from part of the Gorton Retail Market car park on Garratt Way,
+  approved on 16 October 2024 as a City Council development. A later change added a ramp
+  from Garratt Way and altered the planting. The permission requires lighting and soil
+  checks before the public uses the square, and management and maintenance arrangements,
+  but none of the documents read says who owns the square, sets opening hours or states a
+  legal right of public access. The officer report says Tesco owns the land between its
+  store and the square. Whether the square is open yet is not known.

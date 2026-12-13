@@ -1,0 +1,43 @@
+# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+id: manchester/piccadilly-gardens
+name: Piccadilly Gardens
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  point: [-2.237064, 53.481669]
+  how_placed: >-
+    Placed at the centre of postcode M1 1LS, the address on the decision notice
+    (postcodes.io, read 13 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application PLA-2026-001348 (redevelopment of Piccadilly Gardens)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000bhHzZIAU
+    planning_reference: PLA-2026-001348
+    clause: Conditions 14 (30-year landscape management plan), 22 (disabled access) and 26 (events)
+    document_date: 2026-09-25
+    checked: 2026-12-13
+  s2:
+    kind: other
+    title: Postcode M1 1LS, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M1%201LS
+    checked: 2026-12-13
+verification:
+  level: unverified
+  last_reviewed: 2026-12-13
+summary: >-
+  A city centre open space. On 25 September 2026 the council approved its own application
+  to redevelop the gardens, with public open space, events, play space, a lawn and new
+  landscaping, and the removal of the fountain. Conditions require a 30-year landscape
+  management plan, full disabled access to the walkways and lawn, and an event management
+  strategy with hours for events. The decision notice does not say who owns the land or
+  set general opening hours. Whether works have started is not known.
