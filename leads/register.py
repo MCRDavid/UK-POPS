@@ -258,6 +258,8 @@ class Settings:
     gap_seconds: float = 10
     max_pages: int = 150
     max_results_per_search: int = 20
+    # PlanIt keywords too broad on their own to look up in the register.
+    weak_keywords: list[str] = field(default_factory=list)
 
     @classmethod
     def load(cls, path: Path = CONFIG) -> "Settings":
@@ -314,11 +316,16 @@ def registers(councils: Path = COUNCILS) -> list[tuple[str, str]]:
     return found
 
 
-def references_from(path: Path) -> dict[str, list[str]]:
-    """Application references by council from a lead finder's CSV (PlanIt or S106)."""
+def references_from(path: Path, weak: tuple[str, ...] = ()) -> dict[str, list[str]]:
+    """Application references by council from a lead finder's CSV (PlanIt or S106).
+    A row found only by a weak keyword (one that matches many unrelated applications,
+    such as construction management plans) is left out."""
     by_council: dict[str, list[str]] = {}
     with path.open(encoding="utf-8") as handle:
         for row in csv.DictReader(handle):
+            keywords = [k.strip() for k in (row.get("keywords") or "").split(";") if k.strip()]
+            if keywords and all(k in weak for k in keywords):
+                continue
             council = (row.get("council") or row.get("area_name") or "").strip().lower()
             reference = (row.get("reference") or "").strip()
             if council and reference:
@@ -561,7 +568,7 @@ def main(argv: list[str] | None = None) -> int:
     state = State() if args.fresh else State.load(args.state)
     targets = registers(args.councils)
     for path in args.references:
-        for council, references in references_from(path).items():
+        for council, references in references_from(path, tuple(settings.weak_keywords)).items():
             state.add_pending(council, references)
     # References still to look up come first, then the keyword searches.
     terms: dict[str, list[str]] = {}

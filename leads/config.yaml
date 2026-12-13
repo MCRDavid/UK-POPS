@@ -39,3 +39,8 @@ register:
   gap_seconds: 10
   max_pages: 150
   max_results_per_search: 20
+  # PlanIt leads found only by these keywords are not looked up in the registers.
+  # "management plan" matched 810 Manchester and 246 Salford applications on 13 December
+  # 2026, mostly construction and other management plans.
+  weak_keywords:
+    - '"management plan"'

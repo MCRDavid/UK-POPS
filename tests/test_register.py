@@ -198,3 +198,13 @@ def test_references_wait_in_a_queue_until_read(tmp_path):
     path = tmp_path / "state.json"
     state.save(path)
     assert register.State.load(path).pending == {"manchester": ["EX/1", "EX/2", "EX/3"]}
+
+
+def test_leads_found_only_by_a_weak_keyword_are_not_queued(tmp_path):
+    path = tmp_path / "planit.csv"
+    path.write_text(
+        'keywords,area_name,reference\n"""management plan""",Manchester,EX/1\n'
+        '"""management plan""; walkway",Manchester,EX/2\n'
+    )
+    found = register.references_from(path, ('"management plan"',))
+    assert found == {"manchester": ["EX/2"]}
