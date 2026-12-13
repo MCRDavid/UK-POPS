@@ -3,10 +3,15 @@
     npm ci                                              # installs MapLibre
     uv run python -m pipeline.build_site --out build
 
-renders the Jinja2 templates in site/templates (autoescaping on, so any text from data is
-shown as text, never as markup), copies site/assets and site/.well-known, adds MapLibre GL
-JS from node_modules with its licence and the notices of the packages it bundles, and
-writes assets/config.json and sitemap.xml. The committed site/ folder is never written to.
+checks data/ with pipeline.validate (a build with any data problem stops), renders the
+Jinja2 templates in site/templates (autoescaping on, so any text from data is shown as
+text, never as markup), writes a page for every space, the list of spaces on the home page
+and the downloads (spaces.geojson and spaces.csv), copies site/assets and site/.well-known,
+adds MapLibre GL JS from node_modules with its licence and the notices of the packages it
+bundles, and writes assets/config.json and sitemap.xml. The committed site/ folder is never
+written to.
+
+--data builds from another data folder (the tests use the fictional fixtures).
 
 --offline-style points the map at a plain local style instead of OpenFreeMap. Tests and
 CI use it, because OpenFreeMap's terms forbid automated collection and tests must never
@@ -14,6 +19,8 @@ contact an outside host.
 """
 
 import argparse
+import csv
+import io
 import json
 import shutil
 import sys
@@ -22,6 +29,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
+
+from pipeline.validate import DATA, validate
+from schema.models import BASIS_LABELS, LEGAL_BASES, Space
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -132,7 +142,186 @@ PAGES = [
         "Security",
         "How to report a security problem or personal data published by mistake.",
     ),
+    (
+        "pages/data.html.j2",
+        "data/",
+        "Download the data",
+        "Every space as GeoJSON and CSV, under the Open Database Licence 1.0.",
+    ),
 ]
+
+# Map and legend groups for the access basis (blueprint section 6.2). Each group has its
+# own shape as well as its own colour, so colour is never the only cue.
+BASIS_GROUPS = {
+    "secured": {
+        "label": "Public access secured by a legal duty (agreement, condition, highway, lease)",
+        "shape": "circle",
+    },
+    "open": {"label": "Owned by a public body, or open by the owner's choice", "shape": "square"},
+    "customers": {"label": "Customers only", "shape": "triangle"},
+    "unknown": {"label": "Not yet confirmed", "shape": "diamond"},
+}
+SPACE_TYPE_LABELS = {
+    "square": "Square or plaza",
+    "park": "Park or garden",
+    "route": "Walkway or route",
+    "courtyard": "Courtyard",
+    "terrace": "Terrace",
+    "roof_garden": "Roof garden",
+    "viewing_gallery": "Viewing gallery",
+    "atrium": "Indoor atrium",
+    "other": "Other",
+}
+STATUS_LABELS = {
+    "open": "Open",
+    "partly_open": "Partly open",
+    "under_construction": "Under construction",
+    "approved": "Approved, not built yet",
+    "proposed": "Proposed",
+    "closed": "Closed",
+    "unknown": "Not known",
+}
+LEVEL_LABELS = {
+    "ground": "Ground level",
+    "podium": "Podium (raised, above street level)",
+    "elevated": "Elevated walkway or bridge",
+    "rooftop": "Rooftop",
+    "indoor": "Indoors",
+}
+VERIFICATION_LABELS = {
+    "unverified": "Not yet checked against a primary document",
+    "document_checked": "Checked against the documents listed below",
+    "site_checked": "Checked against the documents below and on a site visit",
+}
+OWNERSHIP_LABELS = {
+    "private": "Private",
+    "public_private_partnership": "Public and private partnership",
+    "public_body": "Public body",
+    "charity": "Charity",
+    "university": "University",
+    "unknown": "Not yet confirmed",
+}
+SOURCE_KIND_LABELS = {
+    "s106_agreement": "Section 106 agreement",
+    "unilateral_undertaking": "Unilateral undertaking",
+    "decision_notice": "Decision notice",
+    "committee_report": "Committee report",
+    "management_plan": "Management plan",
+    "regeneration_framework": "Regeneration framework",
+    "council_report": "Council report",
+    "listing": "Listing",
+    "research": "Research",
+    "news": "News",
+    "site_visit": "Site visit",
+    "openstreetmap": "OpenStreetMap",
+    "other": "Other",
+}
+ANSWER_LABELS = {"yes": "Yes", "no": "No", "partly": "Partly", "unknown": "Not known"}
+BOOKING_LABELS = {
+    "none": "Not needed",
+    "required": "Required",
+    "recommended": "Recommended",
+    "unknown": "Not known",
+}
+CSV_FIELDS = (
+    "id",
+    "name",
+    "council",
+    "status",
+    "space_type",
+    "level",
+    "longitude",
+    "latitude",
+    "access_basis",
+    "access_basis_label",
+    "free_to_enter",
+    "hours",
+    "owner",
+    "manager",
+    "verification_level",
+    "last_reviewed",
+    "page",
+)
+
+
+def basis_group(basis: str) -> str:
+    if basis in LEGAL_BASES:
+        return "secured"
+    if basis in {"public_land", "permissive"}:
+        return "open"
+    if basis == "customers_only":
+        return "customers"
+    return "unknown"
+
+
+def space_path(space: Space) -> str:
+    return f"spaces/{space.id}/"
+
+
+def spaces_geojson(spaces: list[Space]) -> dict:
+    """The map's data and the GeoJSON download: one point for each space."""
+    features = []
+    for space in spaces:
+        features.append(
+            {
+                "type": "Feature",
+                "id": space.id,
+                "geometry": {"type": "Point", "coordinates": list(space.location.point)},
+                "properties": {
+                    "id": space.id,
+                    "name": space.name,
+                    "council": space.council,
+                    "status": space.status,
+                    "open": space.status in {"open", "partly_open"},
+                    "space_type": space.space_type,
+                    "level": space.level,
+                    "access_basis": space.access.basis,
+                    "access_basis_label": BASIS_LABELS[space.access.basis],
+                    "basis_group": basis_group(space.access.basis),
+                    "free_to_enter": space.access.free_to_enter,
+                    "verification_level": space.verification.level,
+                    "last_reviewed": space.verification.last_reviewed.isoformat(),
+                    "page": space_path(space),
+                },
+            }
+        )
+    return {
+        "type": "FeatureCollection",
+        "licence": "Open Database License (ODbL) 1.0",
+        "licence_url": DATA_LICENCE_URL,
+        "attribution": f"{SITE_NAME}, {SITE_URL}",
+        "features": features,
+    }
+
+
+def spaces_csv(spaces: list[Space]) -> str:
+    buffer = io.StringIO()
+    writer = csv.DictWriter(buffer, fieldnames=CSV_FIELDS, lineterminator="\n")
+    writer.writeheader()
+    for space in spaces:
+        longitude, latitude = space.location.point
+        writer.writerow(
+            {
+                "id": space.id,
+                "name": space.name,
+                "council": space.council,
+                "status": space.status,
+                "space_type": space.space_type,
+                "level": space.level,
+                "longitude": longitude,
+                "latitude": latitude,
+                "access_basis": space.access.basis,
+                "access_basis_label": BASIS_LABELS[space.access.basis],
+                "free_to_enter": space.access.free_to_enter,
+                "hours": space.access.hours or "",
+                "owner": space.ownership.owner or "",
+                "manager": space.ownership.manager or "",
+                "verification_level": space.verification.level,
+                "last_reviewed": space.verification.last_reviewed.isoformat(),
+                "page": SITE_URL + space_path(space),
+            }
+        )
+    return buffer.getvalue()
 
 
 class BuildError(Exception):
@@ -187,11 +376,22 @@ def sitemap(paths: list[str]) -> str:
     )
 
 
-def build(out: Path, *, offline_style: bool = False) -> list[str]:
+def build(
+    out: Path, *, offline_style: bool = False, data: Path = DATA, today: date | None = None
+) -> list[str]:
     """Write the site into out. Returns a line for each step."""
     target, site = out.resolve(), SITE.resolve()
     if target == site or target.is_relative_to(site) or site.is_relative_to(target):
         raise BuildError("build into a separate folder, not site/ or a folder around it")
+    today = today or date.today()
+    checked = validate(data, today=today)
+    if checked.errors:
+        raise BuildError(
+            "the data has problems; run 'python -m pipeline.validate':\n"
+            + "\n".join(checked.errors)
+        )
+    councils = checked.councils
+    spaces = sorted(checked.spaces.values(), key=lambda s: (councils[s.council].name, s.name))
     version = _package("maplibre-gl")["version"]
     if version != MAPLIBRE_VERSION:
         raise BuildError(
@@ -239,12 +439,63 @@ def build(out: Path, *, offline_style: bool = False) -> list[str]:
         "accessibility_tested": ACCESSIBILITY_TESTED,
         "maplibre_version": MAPLIBRE_VERSION,
         "data_licence_url": DATA_LICENCE_URL,
+        "labels": {
+            "basis": BASIS_LABELS,
+            "group": {key: value["label"] for key, value in BASIS_GROUPS.items()},
+            "type": SPACE_TYPE_LABELS,
+            "status": STATUS_LABELS,
+            "level": LEVEL_LABELS,
+            "verification": VERIFICATION_LABELS,
+            "ownership": OWNERSHIP_LABELS,
+            "kind": SOURCE_KIND_LABELS,
+            "answer": ANSWER_LABELS,
+            "booking": BOOKING_LABELS,
+        },
+        "groups": BASIS_GROUPS,
+        "basis_group": basis_group,
+        "space_path": space_path,
     }
+    by_council = [
+        (council, [space for space in spaces if space.council == council.id])
+        for council in sorted(councils.values(), key=lambda c: c.name)
+    ]
+    data_files = {
+        "geojson": json.dumps(spaces_geojson(spaces), indent=2, ensure_ascii=False) + "\n",
+        "csv": spaces_csv(spaces),
+    }
+    (out / "data").mkdir(parents=True, exist_ok=True)
+    (out / "data" / "spaces.geojson").write_text(data_files["geojson"], encoding="utf-8")
+    (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
+
     written = []
     for template, path, title, description in PAGES:
         root = "../" * path.count("/") or "./"
         html = env.get_template(template).render(
-            **common, path=path, root=root, title=title, description=description
+            **common,
+            path=path,
+            root=root,
+            title=title,
+            description=description,
+            spaces=spaces,
+            by_council=by_council,
+            bases_used=sorted({s.access.basis for s in spaces}, key=list(BASIS_LABELS).index),
+        )
+        (out / path).mkdir(parents=True, exist_ok=True)
+        (out / path / "index.html").write_text(html, encoding="utf-8")
+        written.append(path)
+    template = env.get_template("pages/space.html.j2")
+    for space in spaces:
+        path = space_path(space)
+        html = template.render(
+            **common,
+            path=path,
+            root="../" * path.count("/"),
+            title=space.name,
+            description=f"{space.name}: {BASIS_LABELS[space.access.basis]}. "
+            f"Who owns it, what keeps it open and the documents that say so.",
+            space=space,
+            council=councils[space.council],
+            out_of_date=space.may_be_out_of_date(today),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
@@ -258,7 +509,7 @@ def build(out: Path, *, offline_style: bool = False) -> list[str]:
     )
     (out / "sitemap.xml").write_text(sitemap(written), encoding="utf-8")
     return [
-        f"built {len(written)} pages and 404.html in {out}",
+        f"built {len(written)} pages ({len(spaces)} space pages) and 404.html in {out}",
         f"added MapLibre GL JS {version} to {vendor.relative_to(out)}",
         f"map style: {config['style']}",
         f"wrote sitemap.xml listing {len(written)} pages ({date.today().isoformat()})",
@@ -273,9 +524,10 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="use a plain local map style instead of OpenFreeMap (tests, CI)",
     )
+    parser.add_argument("--data", type=Path, default=DATA, help="data folder (default: data/)")
     args = parser.parse_args(argv)
     try:
-        lines = build(args.out, offline_style=args.offline_style)
+        lines = build(args.out, offline_style=args.offline_style, data=args.data)
     except BuildError as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
