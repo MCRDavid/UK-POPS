@@ -17,6 +17,12 @@ are removed first. A passage is a lead to read the document, never evidence by i
 facts and clause numbers on the site come from a person reading the document (blueprint
 section 3.3).
 
+Scanned documents: a page with no text layer is turned into an image (pdftoppm, from
+poppler) and read with Tesseract OCR, in a temporary folder that is deleted straight
+after. Each passage says whether it came from the text layer or from OCR, with OCR's mean
+word confidence; OCR text below LOW_CONFIDENCE percent is marked for extra checking, and
+every OCR passage must be checked against the council's own copy before it is used.
+
 Polite access as leads.register: an honest User-Agent with the contact address, a gap
 between downloads (at least 5 seconds, decision D7), a cap on files per run, and a stop on
 HTTP 401, 403, 429 or 503.
@@ -27,7 +33,10 @@ import csv
 import io
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -42,6 +51,8 @@ from leads.register import CONFIG, MIN_GAP_SECONDS, finder_user_agent, redact
 ROOT = Path(__file__).resolve().parent.parent
 SNIPPET_LIMIT = 300
 PASSAGES_PER_FILE = 8
+LOW_CONFIDENCE = 80  # mean OCR word confidence, in per cent
+OCR_DPI = 300
 
 # Words that suggest a passage is about the public's right to use a space. The strong
 # ones come first; a file's passages are listed strongest first.
@@ -84,6 +95,8 @@ FINDING_COLUMNS = (
     "page",
     "near",
     "topic",
+    "text_from",
+    "check",
     "passage",
 )
 
@@ -97,6 +110,7 @@ class Settings:
     gap_seconds: float = 10
     max_files: int = 40
     max_megabytes: float = 30
+    ocr_max_pages: int = 40
 
     @classmethod
     def load(cls, path: Path) -> "Settings":
@@ -112,6 +126,7 @@ class Result:
     findings: list[dict] = field(default_factory=list)
     read: int = 0
     no_text: int = 0
+    ocr_files: int = 0
     not_pdf: int = 0
     failed: int = 0
     left: int = 0
@@ -153,12 +168,34 @@ def nearest_part(text: str, position: int) -> str:
     return best
 
 
-def passages(pages: list[str]) -> list[dict]:
+@dataclass
+class Page:
+    text: str
+    ocr_confidence: float | None = None  # None: the PDF's own text layer
+
+    @property
+    def text_from(self) -> str:
+        if self.ocr_confidence is None:
+            return "text layer"
+        return f"OCR, mean confidence {self.ocr_confidence:.0f}%"
+
+    @property
+    def check(self) -> str:
+        if self.ocr_confidence is None:
+            return "read the document"
+        if self.ocr_confidence < LOW_CONFIDENCE:
+            return "low OCR confidence: check every word against the council's copy"
+        return "OCR: check the wording against the council's copy"
+
+
+def passages(pages: list[Page | str]) -> list[dict]:
     """Passages about public access, strongest topic first, one per sentence."""
+    pages = [page if isinstance(page, Page) else Page(page) for page in pages]
     found: list[dict] = []
     seen: set[str] = set()
     for rank, (topic, pattern) in enumerate(PATTERNS):
-        for number, page in enumerate(pages, start=1):
+        for number, whole in enumerate(pages, start=1):
+            page = whole.text
             # Names are removed line by line, before sentences are joined onto one line.
             text = redact(page)
             for match in pattern.finditer(text):
@@ -172,6 +209,8 @@ def passages(pages: list[str]) -> list[dict]:
                         "page": number,
                         "near": nearest_part(text, match.start()) or "not found",
                         "topic": topic,
+                        "text_from": whole.text_from,
+                        "check": whole.check,
                         "passage": sentence,
                     }
                 )
@@ -182,6 +221,93 @@ def passages(pages: list[str]) -> list[dict]:
 def pdf_pages(data: bytes) -> list[str]:
     reader = PdfReader(io.BytesIO(data))
     return [page.extract_text() or "" for page in reader.pages]
+
+
+def ocr_available() -> bool:
+    return bool(shutil.which("tesseract") and shutil.which("pdftoppm"))
+
+
+def tsv_to_page(tsv: str) -> Page:
+    """Text and mean word confidence from Tesseract's TSV output."""
+    lines: dict[tuple, list[str]] = {}
+    confidences = []
+    rows = tsv.splitlines()
+    for row in rows[1:]:
+        parts = row.split("\t")
+        if len(parts) < 12 or parts[0] != "5":  # level 5 is a word
+            continue
+        word, confidence = parts[11].strip(), float(parts[10])
+        if not word or confidence < 0:
+            continue
+        lines.setdefault((parts[2], parts[3], parts[4]), []).append(word)
+        confidences.append(confidence)
+    # Blocks and paragraphs end with a blank line, so sentences do not run across them.
+    text, last_block = [], None
+    for (block, paragraph, _line), words in lines.items():
+        if last_block is not None and (block, paragraph) != last_block:
+            text.append("")
+        text.append(" ".join(words))
+        last_block = (block, paragraph)
+    mean = sum(confidences) / len(confidences) if confidences else 0.0
+    return Page("\n".join(text), mean)
+
+
+def ocr_page(data: bytes, number: int) -> Page:
+    """OCR one page (counted from 1) in a temporary folder that is deleted at once."""
+    with tempfile.TemporaryDirectory(prefix="ukpops-ocr-") as folder:
+        pdf = Path(folder) / "document.pdf"
+        pdf.write_bytes(data)
+        image = Path(folder) / "page"
+        subprocess.run(
+            [
+                "pdftoppm",
+                "-r",
+                str(OCR_DPI),
+                "-gray",
+                "-png",
+                "-singlefile",
+                "-f",
+                str(number),
+                "-l",
+                str(number),
+                str(pdf),
+                str(image),
+            ],
+            check=True,
+            capture_output=True,
+            timeout=120,
+        )
+        done = subprocess.run(
+            ["tesseract", f"{image}.png", "stdout", "-l", "eng", "tsv"],
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=180,
+        )
+    return tsv_to_page(done.stdout)
+
+
+def read_pages(
+    data: bytes, settings: Settings, ocr: Callable[[bytes, int], Page] | None = None
+) -> tuple[list[Page], int]:
+    """Every page's text, with OCR for pages that have no text layer. Also returns how
+    many pages were left unread because OCR is missing or the OCR page cap was reached."""
+    pages = [Page(text) for text in pdf_pages(data)]
+    if ocr is None and ocr_available():
+        ocr = ocr_page
+    unread, used = 0, 0
+    for index, page in enumerate(pages):
+        if page.text.strip():
+            continue
+        if ocr is None or used >= settings.ocr_max_pages:
+            unread += 1
+            continue
+        used += 1
+        try:
+            pages[index] = ocr(data, index + 1)
+        except (subprocess.SubprocessError, OSError, ValueError):
+            unread += 1
+    return pages, unread
 
 
 def read_files_csv(path: Path) -> list[dict]:
@@ -202,6 +328,7 @@ def read_all(
     settings: Settings,
     log: Callable[[str], None] = print,
     sleep: Callable[[float], None] = time.sleep,
+    ocr: Callable[[bytes, int], Page] | None = None,
 ) -> Result:
     result = Result()
     todo = [row for row in files if (row.get("format") or "PDF").upper() == "PDF"]
@@ -237,7 +364,7 @@ def read_all(
             log(f"{label}: larger than {settings.max_megabytes:g} MB, skipped.")
             continue
         try:
-            pages = pdf_pages(data)
+            pages, unread = read_pages(data, settings, ocr)
         except Exception as exc:
             result.failed += 1
             log(f"{label}: the PDF could not be read ({type(exc).__name__}).")
@@ -245,15 +372,19 @@ def read_all(
         finally:
             del data  # the document is never kept
         result.read += 1
-        if not any(page.strip() for page in pages):
+        scanned = sum(1 for page in pages if page.ocr_confidence is not None)
+        if scanned:
+            result.ocr_files += 1
+        note = f" {scanned} scanned page(s) read with OCR." if scanned else ""
+        if unread:
             result.no_text += 1
-            log(f"{label}: {len(pages)} page(s), no text layer (scanned); read it by eye.")
-            continue
+            note += f" {unread} page(s) without text could not be read; read them by eye."
         found = passages(pages)
-        log(f"{label}: {len(pages)} page(s), {len(found)} passage(s) about public access.")
+        log(f"{label}: {len(pages)} page(s), {len(found)} passage(s) about public access.{note}")
         for item in found:
             log(
-                f"    page {item['page']}, near {item['near']} ({item['topic']}): {item['passage']}"
+                f"    page {item['page']}, near {item['near']} ({item['topic']}; "
+                f"{item['text_from']}): {item['passage']}"
             )
             log(f"    file: {row['url']}")
             result.findings.append(
@@ -265,7 +396,10 @@ def read_all(
                     "file_kind": row.get("kind", ""),
                     "url": row["url"],
                     "pages": len(pages),
-                    **{key: item[key] for key in ("page", "near", "topic", "passage")},
+                    **{
+                        key: item[key]
+                        for key in ("page", "near", "topic", "text_from", "check", "passage")
+                    },
                 }
             )
     return result
@@ -274,7 +408,8 @@ def read_all(
 def summary_text(result: Result) -> str:
     lines = [
         "Document reader. Passages are leads to read the document, never evidence.",
-        f"PDFs read: {result.read} ({result.no_text} without a text layer)",
+        f"PDFs read: {result.read} ({result.ocr_files} with scanned pages read by OCR, "
+        f"{result.no_text} with pages that could not be read)",
         f"Passages about public access: {len(result.findings)}",
         f"Files not read: {result.failed} failed, {result.not_pdf} not PDFs, "
         f"{result.left} left for another run",
@@ -304,6 +439,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.max_files:
         settings.max_files = min(args.max_files, settings.max_files)
     files = read_files_csv(args.files) if args.files.exists() else []
+    if not ocr_available():
+        print("OCR is not installed (tesseract and pdftoppm): scanned pages will be listed only.")
 
     from playwright.sync_api import sync_playwright
 

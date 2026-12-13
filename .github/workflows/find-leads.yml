@@ -189,6 +189,13 @@ jobs:
           uv run python -m leads.register --out leads/output $REFERENCES $FRESH
           cat leads/output/register-summary.txt >> "$GITHUB_STEP_SUMMARY"
 
+      # Tesseract reads scanned pages; pdftoppm (poppler) turns a page into an image first.
+      - name: Install OCR tools for scanned documents
+        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv') != '' }}
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr poppler-utils
+
       # Downloads each flagged PDF into memory only, lists one-sentence passages about
       # public access with their page and condition or clause, and keeps no copy.
       - name: Read the flagged documents (one at a time, 10 seconds apart)

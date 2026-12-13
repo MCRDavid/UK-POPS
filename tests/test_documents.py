@@ -1,5 +1,6 @@
 """Tests for leads.documents with invented documents (tests/fixtures/README.md)."""
 
+import pytest
 from pdf_helper import make_pdf
 
 from leads import documents
@@ -91,7 +92,8 @@ def test_stops_when_refused_and_waits_between_files():
     assert result.left == 3
 
 
-def test_scanned_and_broken_files_are_reported_not_fatal():
+def test_scanned_and_broken_files_are_reported_not_fatal(monkeypatch):
+    monkeypatch.setattr(documents, "ocr_available", lambda: False)
     blank = make_pdf([[]])
     answers = iter([(200, blank), (200, b"<html>login</html>"), (200, b"%PDF-broken")])
     files = [row(url=f"https://register.invalid/{n}") for n in range(3)]
@@ -121,3 +123,56 @@ def test_settings_refuse_a_gap_under_five_seconds(tmp_path):
     except ValueError:
         return
     raise AssertionError("a 2 second gap was accepted")
+
+
+def test_scanned_pages_are_read_with_ocr_and_marked_for_checking():
+    scanned = make_pdf([["A page with a text layer."], []])
+    calls = []
+
+    def fake_ocr(data, number):
+        calls.append(number)
+        return documents.Page("12) The square shall be open to the public at all times.", 64.0)
+
+    logged = []
+    result = documents.read_all(
+        [row()], lambda _: (200, scanned), settings(), logged.append, lambda _: None, fake_ocr
+    )
+    assert calls == [2]  # only the page without text
+    assert result.ocr_files == 1 and result.no_text == 0
+    finding = result.findings[0]
+    assert finding["page"] == 2
+    assert finding["text_from"] == "OCR, mean confidence 64%"
+    assert finding["check"].startswith("low OCR confidence")
+    assert any("OCR, mean confidence 64%" in line for line in logged)
+
+
+def test_ocr_page_cap_leaves_the_rest_for_reading_by_eye():
+    blank = make_pdf([[], [], []])
+    pages, unread = documents.read_pages(
+        blank, settings(ocr_max_pages=1), lambda data, n: documents.Page("text", 95.0)
+    )
+    assert [p.ocr_confidence for p in pages] == [95.0, None, None]
+    assert unread == 2
+
+
+def test_tesseract_tsv_becomes_text_with_a_mean_confidence():
+    names = "level page_num block_num par_num line_num word_num left top width height conf text"
+    header = names.replace(" ", "\t")
+    rows = [
+        "5\t1\t1\t1\t1\t1\t0\t0\t1\t1\t90\tPublic",
+        "5\t1\t1\t1\t1\t2\t0\t0\t1\t1\t70\taccess.",
+        "4\t1\t2\t1\t1\t0\t0\t0\t1\t1\t-1\t",
+        "5\t1\t2\t1\t1\t1\t0\t0\t1\t1\t80\tReason",
+    ]
+    page = documents.tsv_to_page("\n".join([header, *rows]))
+    assert page.text == "Public access.\n\nReason"
+    assert page.ocr_confidence == 80.0
+
+
+def test_real_ocr_reads_a_rendered_page():
+    if not documents.ocr_available():
+        pytest.skip("tesseract and pdftoppm are not installed")
+    pdf = make_pdf([["The square shall be open to the public."]])
+    page = documents.ocr_page(pdf, 1)
+    assert "open to the public" in page.text
+    assert page.ocr_confidence > 50
