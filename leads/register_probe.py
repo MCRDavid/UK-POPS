@@ -49,18 +49,27 @@ def probe_user_agent() -> str:
 
 
 DESCRIBE = """() => {
+  // Salesforce pages build their parts inside shadow roots, so walk into them.
+  const walk = (root, out) => {
+    for (const el of root.querySelectorAll('*')) {
+      out.push(el);
+      if (el.shadowRoot) walk(el.shadowRoot, out);
+    }
+    return out;
+  };
+  const els = walk(document, []);
   const label = (el) => (el.getAttribute('aria-label') || el.getAttribute('placeholder')
     || el.getAttribute('title') || el.getAttribute('name') || el.innerText || '').trim()
     .slice(0, 80);
-  const visible = (el) => !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
-  const all = (sel) => [...document.querySelectorAll(sel)];
+  const is = (el, tags) => tags.includes(el.tagName.toLowerCase());
   return {
     title: document.title,
-    inputs: all('input, select, textarea').filter(visible).map(el =>
+    inputs: els.filter(el => is(el, ['input', 'select', 'textarea'])).map(el =>
       ({tag: el.tagName.toLowerCase(), type: el.type || '', label: label(el)})),
-    buttons: all('button, [role=button]').filter(visible).map(label).filter(Boolean),
-    links: all('a[href]').map(a => ({text: (a.innerText || '').trim().slice(0, 80),
-      href: a.href})).slice(0, 200),
+    buttons: els.filter(el => is(el, ['button']) || el.getAttribute('role') === 'button')
+      .map(label).filter(Boolean),
+    links: els.filter(el => is(el, ['a']) && el.href).map(a =>
+      ({text: (a.innerText || '').trim().slice(0, 80), href: String(a.href)})).slice(0, 200),
     text: (document.body ? document.body.innerText : '').slice(0, TEXT_LIMIT),
   };
 }""".replace("TEXT_LIMIT", str(TEXT_LIMIT))
@@ -75,6 +84,10 @@ def probe(url: str, browser) -> dict:
     try:
         response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
         result["status"] = response.status if response else None
+        try:
+            page.wait_for_load_state("networkidle", timeout=30000)
+        except Exception:
+            result["note"] = "the page was still busy after 30 seconds"
         page.wait_for_timeout(SETTLE_MS)
         result["final_url"] = page.url
         result.update(page.evaluate(DESCRIBE))
@@ -114,7 +127,9 @@ def main(argv: list[str] | None = None) -> int:
             results.append(result)
         browser.close()
     args.out.mkdir(parents=True, exist_ok=True)
-    (args.out / "register-probe.json").write_text(json.dumps(results, indent=1), "utf-8")
+    text = json.dumps(results, indent=1)
+    (args.out / "register-probe.json").write_text(text, "utf-8")
+    print("Findings:", text, sep="\n")
     return 0
 
 
