@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13 (midnight): wider scope and keywords (branch claude/widen-scope)
+
+- The owner checked condition 3 against the council's copy; PR 22 (first space) merged.
+- Decision D9 (ADR 0007): list open spaces on public land too, with ownership shown or
+  "Not yet confirmed". The map side (different pins) is with the task 6 work.
+- Added Gorton public square, Piccadilly Gardens and All Saints library public realm, all
+  unverified, with ownership and access basis not yet confirmed.
+- Wider keywords for PlanIt, the registers and the document reader
+  (docs/research/council-registers.md, "Keyword review").
+
+Next: Angel Square and Exchange Square need a sourced location and the original
+permissions; Salford has not been searched yet.
+
 ## 2026-12-13 (late): first real space (branch claude/first-spaces)
 
 The owner asked to start publishing rather than wait for the nightly run.

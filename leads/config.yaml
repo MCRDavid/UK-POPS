@@ -18,6 +18,15 @@ planit:
     - '"roof garden"'
     - '"viewing gallery"'
     - '"management plan"'
+    # Added 13 December 2026 after the owner asked for wider searches: spaces described
+    # without the word "public realm". Repeat runs ask only for changes, so each extra
+    # keyword costs about one request a night after its first full search.
+    - '"public open space"'
+    - plaza or piazza
+    - '"pocket park"'
+    - '"pedestrian route" or "public route" or "through route"'
+    - '"permissive path" or "permissive route"'
+    - '"open to the public"'
   # Only applications made on or after this date.
   start_date: "2015-01-01"
   # PlanIt's FAQ (read 13 December 2026): at least 60 seconds between requests, no more
@@ -34,6 +43,12 @@ register:
     - public access
     - public square
     - management plan
+    # Added 13 December 2026 (owner asked for wider searches).
+    - public open space
+    - plaza
+    - piazza
+    - pedestrian route
+    - open to the public
   # At least 5 seconds between pages (decision D7); 10 to be gentle, as each page makes
   # about 25 to 30 requests to the council's site while it loads.
   gap_seconds: 10
