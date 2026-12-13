@@ -1,0 +1,8 @@
+# A fictional council for tests. No codes, because invented codes could be mistaken for
+# real ones.
+id: example
+name: Example Council
+nation: england
+planning_register_url: https://example.invalid/planning/search
+document_terms: Fictional terms for tests only.
+notes: A fictional council used by the tests.

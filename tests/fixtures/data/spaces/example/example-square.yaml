@@ -1,0 +1,47 @@
+# Fictional: the example from blueprint section 3.2.
+id: example/example-square
+name: Example Square
+other_names: []
+council: example
+status: open
+space_type: square
+level: ground
+location:
+  point: [-2.2400, 53.4800]
+  how_placed: Placed by hand at the centre of the space shown on the council's site plan
+ownership:
+  type: private
+  owner: Example Estates Ltd
+  manager: Example Estate Management Ltd
+  sources: [s1]
+access:
+  basis: planning_obligation
+  free_to_enter: "yes"
+  booking: none
+  hours: "07:00 to 23:00 every day"
+  closures: May close for events and maintenance
+  step_free: unknown
+  rules:
+    - text: No cycling
+      source: s2
+  sources: [s1]
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for application EX/0000/2020
+    publisher: Example Council
+    url: https://example.invalid/planning/EX-0000-2020
+    planning_reference: EX/0000/2020
+    clause: Schedule 4, paragraph 2
+    document_date: 2020-06-01
+    checked: 2026-12-13
+  s2:
+    kind: site_visit
+    title: Sign at the north entrance
+    checked: 2026-12
+verification:
+  level: document_checked
+  last_reviewed: 2026-12-13
+summary: >-
+  A fictional square used by the tests. A fictional planning agreement keeps it open to
+  the public.

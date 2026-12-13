@@ -4,6 +4,29 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: task 2, schema and validator (branch claude/task-2-schema-validator)
+
+Stacked on task 1's branch until that pull request is merged.
+
+Done:
+- `schema/models.py`: Council, Space, Source, Access, Ownership, Location, Rule and
+  Verification, with the publication rules of blueprint sections 3.3 and 3.5.
+- `schema/export.py` writes `schema/json/space.schema.json` and `council.schema.json`; CI
+  fails if they are out of date.
+- `pipeline/validate.py` checks `data/` (or `--data PATH`); CI runs it. `data/` has no real
+  files yet, so it reports 0 councils and 0 spaces.
+- Fictional fixtures in `tests/fixtures/data/` (Example Council, Example Square from blueprint
+  section 3.2, and Example Riverside Walk with its basis not yet confirmed).
+- 59 new tests, one or more for every rule. ADR 0001 records how the rules were turned
+  into checks, including which source kinds can prove each legal basis.
+- Dependabot's first runs on `main` (13 December 2026) all failed with "file not found"
+  for each ecosystem, as expected before task 1 adds the files. Logs read the same day.
+
+Needs the owner: ADR 0001's list of source kinds for each legal basis is an
+interpretation of blueprint section 3.3; please check it.
+
+Next: task 3, site skeleton and deploy.
+
 ## 2026-12-13: task 1, scaffold and CI (branch claude/project-thread-dwj09t)
 
 Done:

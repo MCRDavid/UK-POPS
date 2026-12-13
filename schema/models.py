@@ -179,9 +179,7 @@ class Location(Model):
         if not (MIN_LONGITUDE <= longitude <= MAX_LONGITUDE) or not (
             MIN_LATITUDE <= latitude <= MAX_LATITUDE
         ):
-            raise ValueError(
-                "point must be [longitude, latitude] inside the UK; check the order"
-            )
+            raise ValueError("point must be [longitude, latitude] inside the UK; check the order")
         return self
 
 
@@ -351,9 +349,7 @@ class Council(Model):
     nation: Literal["england", "wales", "scotland", "northern_ireland"]
     ons_code: str | None = Field(default=None, pattern=r"^[ENSW]\d{8}$")
     local_planning_authority_code: str | None = Field(default=None, pattern=r"^[ENSW]\d{8}$")
-    planning_data_organisation: str | None = Field(
-        default=None, pattern=r"^[a-z-]+:[A-Za-z0-9-]+$"
-    )
+    planning_data_organisation: str | None = Field(default=None, pattern=r"^[a-z-]+:[A-Za-z0-9-]+$")
     planning_register_url: Url | None = None
     document_terms: Text | None = None
     s106_publications: list[Url] = []

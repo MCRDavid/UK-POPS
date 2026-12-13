@@ -1,0 +1,28 @@
+# Fictional: a space whose access basis is not yet confirmed.
+id: example/example-walk
+name: Example Riverside Walk
+council: example
+status: open
+space_type: route
+level: elevated
+location:
+  point: [-2.2500, 53.4850]
+  how_placed: Placed by hand at the middle of the walk
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  free_to_enter: "yes"
+  step_free: partly
+  rules:
+    - text: Dogs on leads
+      source: v1
+sources:
+  v1:
+    kind: site_visit
+    title: Signs along the walk
+    checked: 2026-11
+verification:
+  level: unverified
+  last_reviewed: 2026-12-01
+summary: A fictional walk used by the tests. Its access basis is not yet confirmed.
