@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: first deploy
+
+- Task 3 merged (pull request 3). CI passed with all 118 tests, including the browser,
+  axe and Lighthouse tests, on GitHub's runners.
+- The "Deploy site" workflow (run 49137667067) built and deployed the site. GitHub's
+  deployment record gives the address `https://mcrdavid.github.io/UK-POPS/`, as the
+  blueprint expected.
+- Not yet checked: the live pages and whether GitHub Pages sets a cookie. This session's
+  network cannot reach `mcrdavid.github.io`, so the owner or a later session must check
+  (one request, look for `Set-Cookie`) and record the result in
+  docs/PRIVACY_AND_COOKIES.md.
+- CodeQL default setup ran on 13 December 2026 (its "CodeQL Setup" run succeeded).
+- Dependabot's version updates have not run since task 1 added the files; the next
+  scheduled run is a Monday. The owner can start one from Insights > Dependency graph >
+  Dependabot ("Check for updates").
+
+Waiting for the owner: decisions D1 to D7 in blueprint section 13, and the GitHub
+settings in docs/GITHUB_SETTINGS.md (rulesets with the new CI checks, Pages environment
+limited to `main`, labels).
+
 ## 2026-12-13: task 3, site skeleton and deploy (branch claude/task-3-site)
 
 Done:
