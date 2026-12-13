@@ -4,6 +4,43 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: task 3, site skeleton and deploy (branch claude/task-3-site)
+
+Done:
+- Tasks 1 and 2 merged (pull requests 1 and 2), after the owner said on 13 December 2026
+  that Claude may merge its own pull requests when checks are green. CLAUDE.md updated.
+- `pipeline/build_site.py` renders `site/templates/` with Jinja2 (autoescaping on):
+  home page with a map preview and no data, about, privacy, accessibility, disclaimer,
+  data licences, security and 404 pages; MapLibre GL JS 6.22.0 with its licence and
+  notices; `assets/config.json`; an offline map style (`--offline-style`); `sitemap.xml`,
+  `robots.txt` and `.well-known/security.txt`.
+- `DISCLAIMER.md`, `DATA_LICENCES.md`, `docs/PRIVACY_AND_COOKIES.md`, ADR 0002.
+- Tests: build checks (Content Security Policy, referrer policy, footer links, disclaimer,
+  no inline scripts or styles, escaping, links, no storage interfaces in the site's or
+  MapLibre's code, security.txt expiry) and browser tests (no cookies, storage, service
+  workers or outside requests on any page; map buttons; dark style; works without
+  JavaScript; keyboard; axe WCAG 2.2 AA on phone and wide screens; reflow at 320 pixels;
+  Lighthouse accessibility at least 0.95 on a phone). 118 tests pass locally.
+- `.github/workflows/deploy.yml` and a CI job that runs the browser tests.
+
+Blueprint points found out of date (for the owner):
+- Section 8.3 says MapLibre has "three production bundles". In 6.22.0,
+  `maplibre-gl-shared.mjs` is an empty file in the published package (checked with
+  `npm pack --dry-run` on 13 December 2026), so there are two bundles plus the CSS.
+- Section 8.3 and the draft notice in 8.4: OpenFreeMap's privacy page, dated 11 December
+  2026, also says IP addresses may be logged for up to 30 days during a security
+  incident. The notice on the site says so.
+
+Not yet checked (after the first deploy):
+- The site address. Expected `https://mcrdavid.github.io/UK-POPS/` (blueprint 6.5).
+- Whether GitHub Pages sets any cookie (one request, look for `Set-Cookie`).
+- Some outside web addresses on the pages (GitHub's privacy statement and OpenFreeMap's
+  terms) could not be opened from this session's network on 13 December 2026. OpenFreeMap's
+  privacy page and GitHub's Pages page were read as stored copies.
+
+Next: merge task 3, check the first deploy, then the owner's decisions (blueprint section
+13) before task 4.
+
 ## 2026-12-13: task 2, schema and validator (branch claude/task-2-schema-validator)
 
 Stacked on task 1's branch until that pull request is merged.

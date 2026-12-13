@@ -74,10 +74,10 @@ jobs:
           echo "The secret scanner blocked the fake key, as expected."
           rm canary_fake_key.txt
 
-  front-end:
-    name: Front-end packages
+  site:
+    name: Site (build, browser, storage and accessibility tests)
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -88,8 +88,20 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Install front-end packages from the lock file
-        run: npm ci
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock files
+        run: |
+          npm ci
+          uv sync --locked
 
       - name: Check locked front-end packages for known vulnerabilities
         run: npm audit
+
+      - name: Build, browser, storage, axe and Lighthouse tests (offline style, no outside hosts)
+        # Uses the Chrome that GitHub's Ubuntu runners include. The required flag makes a
+        # missing browser or node_modules fail the run instead of skipping the tests.
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          UKPOPS_REQUIRE_SITE_TESTS: "1"
+        run: uv run pytest -q -m "e2e or not e2e"

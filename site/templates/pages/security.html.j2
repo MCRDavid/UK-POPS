@@ -1,0 +1,12 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>Security</h1>
+<p>Please report security problems privately, not in a public issue. The same applies if you find a key, password or personal data (for example, the name of a private individual) published by mistake.</p>
+<ol>
+  <li>Open the repository's <a href="{{ repository }}/security">Security and quality tab</a> (called Security on older pages).</li>
+  <li>Choose "Report a vulnerability".</li>
+  <li>Describe the problem, how to reproduce it and what it could affect.</li>
+</ol>
+<p>Only you and the maintainer can see the report. It needs a GitHub account. The full policy, including what is in scope, is in the repository's <a href="{{ repository }}/blob/main/SECURITY.md">SECURITY.md</a>.</p>
+<p>This is a hobby project, so replies are best effort, usually within 14 days. There is no bug bounty.</p>
+{% endblock %}

@@ -20,14 +20,16 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Secret scan and file checks: uv run pre-commit run --all-files
 - Validate data: uv run python -m pipeline.validate (add --data tests/fixtures/data for the fictional fixtures)
 - Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
-- Build the site (from task 3): npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
-- Browser, storage and accessibility tests (from task 3): uv run pytest -q -m e2e
+- Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests)
+- Browser, storage and accessibility tests: uv run pytest -q -m e2e (set CHROME_PATH if Playwright has no browser of its own; CI sets UKPOPS_REQUIRE_SITE_TESTS=1 so missing tools fail)
 
 ## How to work
 - Commit and push after every working step and before anything long, so nothing is lost if
   the session ends.
 - One branch and one pull request per task. Never push to main (the only exception is the
-  first commit of an empty repository). Never merge your own pull requests.
+  first commit of an empty repository). The owner said on 13 December 2026 that Claude may
+  merge its own pull requests to keep the project moving, but only when every check is
+  green.
 - Update docs/PROGRESS.md at the end of each task: date, what was done, what is next,
   anything blocked or needing the owner.
 - Save research findings to files straight away (docs/research/ or the PR description),

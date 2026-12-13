@@ -1,0 +1,102 @@
+name: Deploy site
+
+# Builds the site from main and deploys it to GitHub Pages, after each change to main and
+# when run by hand. The build job can only read; the deploy job alone may write to Pages.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time; a waiting deploy is not cancelled, so the newest main wins.
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the site
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock files
+        run: |
+          npm ci
+          uv sync --locked
+
+      - name: Validate the data files
+        run: uv run python -m pipeline.validate
+
+      - name: Build the site (OpenFreeMap basemap)
+        run: uv run python -m pipeline.build_site --out build
+
+      - name: Check the site has every page
+        run: |
+          for file in index.html 404.html about/index.html privacy/index.html \
+            accessibility/index.html disclaimer/index.html data-licences/index.html \
+            security/index.html assets/config.json vendor/maplibre-gl/maplibre-gl.mjs \
+            .well-known/security.txt sitemap.xml robots.txt; do
+            test -s "build/$file" || { echo "::error::build/$file is missing"; exit 1; }
+          done
+
+      - name: Package the site for GitHub Pages
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: build
+          # Keeps .well-known/security.txt, which is left out unless this is set.
+          include-hidden-files: true
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deploy-again.outputs.page_url || steps.deploy-last.outputs.page_url }}
+    steps:
+      # GitHub sometimes does not yet list a package it has just stored, and the deploy
+      # then fails at once (seen several times by OEVM in November 2026). So a failed
+      # deploy waits 30 seconds and tries again, then 2 minutes and tries a last time.
+      - name: Deploy to GitHub Pages
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      - name: Wait 30 seconds before trying again
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages again
+        id: deploy-again
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      - name: Wait 2 minutes before the last try
+        if: steps.deploy-again.outcome == 'failure'
+        run: sleep 120
+
+      - name: Deploy to GitHub Pages a last time
+        id: deploy-last
+        if: steps.deploy-again.outcome == 'failure'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

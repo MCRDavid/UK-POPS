@@ -1,0 +1,237 @@
+/* UK-POPS site styles. System fonts only; no web fonts. Light and dark themes follow the
+   device's setting. Text contrast is at least 4.5:1 and focus outlines at least 3:1. */
+
+:root {
+  color-scheme: light dark;
+  --text: #1b1f23;
+  --muted: #4a5560;
+  --background: #ffffff;
+  --surface: #f2f5f8;
+  --link: #0b4f9c;
+  --focus: #b3006b;
+  --border: #6b7782;
+  --button-text: #ffffff;
+  --button: #1d4e89;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #eef1f4;
+    --muted: #c3ccd5;
+    --background: #121518;
+    --surface: #1e2328;
+    --link: #8cc4ff;
+    --focus: #ffb3e0;
+    --border: #98a4af;
+    --button-text: #121518;
+    --button: #8cc4ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--background);
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -10rem;
+  padding: 0.75rem 1rem;
+  background: var(--background);
+  color: var(--link);
+  border: 2px solid var(--focus);
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.site-header,
+.site-footer,
+main {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-name {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.site-name a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  min-height: 24px;
+  padding: 0.25rem 0;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+}
+
+.lead {
+  font-size: 1.2rem;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.site-footer a {
+  color: var(--link);
+}
+
+.disclaimer {
+  font-style: italic;
+}
+
+.updated {
+  color: var(--muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0.5rem 0;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Map preview. The controls are real buttons, at least 44 by 44 CSS pixels. */
+.map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.map-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  color: var(--button-text);
+  background: var(--button);
+  border: 2px solid transparent;
+  border-radius: 0.35rem;
+  cursor: pointer;
+}
+
+.map-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.map-status {
+  color: var(--muted);
+}
+
+.map {
+  width: 100%;
+  height: 22rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.map[hidden] {
+  display: none;
+}
+
+/* MapLibre's attribution must stay readable in both themes. */
+.maplibregl-ctrl-attrib {
+  color: #1b1f23;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #0b4f9c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .map-controls button {
+    border-color: ButtonText;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline-color: Highlight;
+  }
+}

@@ -1,0 +1,26 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>Accessibility statement</h1>
+<p>{{ site_name }} aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA on every page.</p>
+
+<h2>How the site is built for access</h2>
+<ul>
+  <li>Every page works without JavaScript. The list of spaces and each space's own page will be the main way to find information; the map is an extra.</li>
+  <li>The map can be zoomed and moved with buttons, without dragging.</li>
+  <li>The site follows your device's settings for dark mode, reduced motion and high contrast, and works at 400% zoom.</li>
+  <li>Colour is never the only way information is shown.</li>
+</ul>
+
+<h2>Known problems</h2>
+<ul>
+  <li>Points drawn on the map cannot be reached with a keyboard or screen reader. When spaces are added, use the list instead, which shows the same spaces.</li>
+  <li>Council documents linked from the site are often PDF files that are hard to read with assistive technology. Each space page will summarise what they say in plain English.</li>
+</ul>
+
+<h2>How it is tested</h2>
+<p>Automated tests run on every change: axe-core checks for WCAG 2.2 A and AA problems, a Lighthouse accessibility check on a phone-sized screen, and a keyboard check. Testing by hand with screen readers, at 400% zoom and with Windows high contrast has not been done yet; it will be recorded here before the site launches.</p>
+<p>Last tested: {{ accessibility_tested }} (automated tests only).</p>
+
+<h2>Report a problem</h2>
+<p>If you find a barrier on this site, please open an issue on the project's <a href="{{ repository }}/issues">GitHub page</a>. Issues are public, so please do not include personal information. This is a hobby project, so replies are best effort.</p>
+{% endblock %}

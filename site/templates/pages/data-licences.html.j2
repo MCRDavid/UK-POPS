@@ -1,0 +1,28 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>Data licences and credits</h1>
+<p>Every source keeps its own licence. This page lists each one and how it is credited.</p>
+
+<h2>Spaces</h2>
+<p>There is no data about spaces yet. The licence for the project's own dataset has not been chosen. Each space will list its sources, linked on the publisher's own website.</p>
+
+<h2>The background map and software served with the site</h2>
+<div class="table-wrap" role="region" aria-labelledby="map-credits" tabindex="0">
+<table>
+  <caption id="map-credits">Background map and software</caption>
+  <thead><tr><th scope="col">What</th><th scope="col">From</th><th scope="col">Licence and credit</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Background map files</td>
+      <td>OpenFreeMap (tiles.openfreemap.org)</td>
+      <td>Map data © OpenStreetMap contributors, available under the Open Database Licence; tiles built to the OpenMapTiles schema. Used under <a href="https://openfreemap.org/tos/">OpenFreeMap's terms</a>. The map shows the credit at all times.</td>
+    </tr>
+    <tr>
+      <td>MapLibre GL JS {{ maplibre_version }}</td>
+      <td>The maplibre-gl package, served from this site</td>
+      <td>BSD-3-Clause: <a href="{{ root }}vendor/maplibre-gl/LICENSE.txt">licence</a> and <a href="{{ root }}vendor/maplibre-gl/THIRD_PARTY_NOTICES.txt">notices for the packages it bundles</a>.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+{% endblock %}

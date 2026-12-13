@@ -1,0 +1,21 @@
+{% extends "base.html.j2" %}
+{% block main %}
+<h1>About {{ site_name }}</h1>
+<p>{{ site_name }} is a free, open map and directory of privately owned public spaces (POPS) in the UK. A privately owned public space is a place the public can use that is owned or run by a private organisation, often under rules set by the owner.</p>
+<p>It starts with Manchester and Salford and is built to grow one council at a time.</p>
+
+<h2>What it will show</h2>
+<ul>
+  <li>Who owns and runs each space, where a published source says so.</li>
+  <li>What keeps it open to the public, if anything: for example a planning agreement (a legal agreement between a council and a developer, made when planning permission is granted).</li>
+  <li>The rules and opening hours that a dated source states.</li>
+  <li>Links to the documents that say so, on the council's or publisher's own website.</li>
+</ul>
+
+<h2>How facts are checked</h2>
+<p>A legal reason for public access is shown only when the primary document has been read and its clause or condition number recorded, with the date it was checked. Until then the site says "Not yet confirmed". Nothing is assumed from how a place looks or from news coverage.</p>
+
+<h2>Who runs it</h2>
+<p>{{ site_name }} is a personal, experimental, non-commercial project run by one hobbyist, built with the help of an AI assistant. It is not connected to, or endorsed by, any council, landowner or public body. See the <a href="{{ root }}disclaimer/">disclaimer</a>.</p>
+<p>The source code is on <a href="{{ repository }}">GitHub</a> under the Apache License 2.0.</p>
+{% endblock %}
