@@ -1,0 +1,38 @@
+{
+  "from": 0,
+  "to": 2,
+  "total": 3,
+  "secs_taken": 0.1,
+  "records": [
+    {
+      "name": "Example/EX/0001/2020",
+      "reference": "EX/0001/2020",
+      "uid": "EX/0001/2020",
+      "area_name": "Example",
+      "address": "1 Example Square, Exampletown",
+      "description": "New public square with public realm improvements",
+      "url": "https://example.invalid/planning/EX-0001-2020",
+      "link": "https://example.invalid/planit/EX-0001-2020",
+      "start_date": "2020-03-01",
+      "decided_date": "2020-09-01",
+      "app_state": "Permitted",
+      "location_x": -2.24,
+      "location_y": 53.48
+    },
+    {
+      "name": "Example/EX/0002/2021",
+      "reference": "EX/0002/2021",
+      "uid": "EX/0002/2021",
+      "area_name": "Example",
+      "address": "2 Example Walk, Exampletown",
+      "description": "Riverside walkway and public realm",
+      "url": "https://example.invalid/planning/EX-0002-2021",
+      "link": "https://example.invalid/planit/EX-0002-2021",
+      "start_date": "2021-05-01",
+      "decided_date": null,
+      "app_state": "Undecided",
+      "location_x": -2.25,
+      "location_y": 53.485
+    }
+  ]
+}
