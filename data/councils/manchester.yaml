@@ -1,0 +1,28 @@
+# Every value below was read on 13 December 2026 from the source listed under sources.
+id: manchester
+name: Manchester City Council
+nation: england
+ons_code: E08000003
+local_planning_authority_code: E60000027
+planning_data_organisation: local-authority:MAN
+planning_register_url: https://arcusbe.manchester.gov.uk/pr/s/register-view?c__r=Arcus_BE_Public_Register
+document_terms: >-
+  The council's planning page says plans, drawings and other material submitted to it are
+  protected by copyright (section 47 of the Copyright, Designs and Patents Act 1988), and
+  that further copies need the copyright owner's permission. UK-POPS links to documents on
+  the council's own site and never copies them.
+s106_publications:
+  - https://democracy.manchester.gov.uk/documents/s42503/Appendix%202%20Schedule%20of%20Agreements.pdf
+notes: >-
+  The register holds applications from 1974, with documents for applications from 1 October
+  2005 (as the council's page says). The S106 schedule listed is the October 2023 version
+  named in the blueprint; it could not be opened from this session on 13 December 2026, so
+  whether a newer one exists needs checking. Manchester supplied no developer agreements to
+  planning.data.gov.uk when checked on 10 December 2026 (blueprint section 2).
+sources:
+  - about: Name, ONS code, local planning authority code and planning.data.gov.uk organisation
+    url: https://www.planning.data.gov.uk/entity/207
+    checked: 2026-12-13
+  - about: Planning register address and the copyright notice for submitted documents
+    url: https://www.manchester.gov.uk/planning/publicaccess
+    checked: 2026-12-13

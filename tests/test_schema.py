@@ -233,6 +233,15 @@ def test_slugs_are_lower_case_with_single_hyphens(slug):
     refused(data, "String should match pattern")
 
 
+def test_councils_need_a_dated_source():
+    council = load_yaml(FIXTURES / "councils" / "example.yaml")
+    with pytest.raises(ValidationError):
+        Council.model_validate({**council, "sources": []})
+    undated = {**council, "sources": [{"about": "Name", "url": "https://example.invalid/"}]}
+    with pytest.raises(ValidationError):
+        Council.model_validate(undated)
+
+
 def test_council_codes_have_the_right_shape():
     council = load_yaml(FIXTURES / "councils" / "example.yaml")
     Council.model_validate(council)

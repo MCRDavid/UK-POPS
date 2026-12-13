@@ -104,6 +104,11 @@ def validate(data: Path = DATA, today: date | None = None) -> Result:
         if council.id != path.stem:
             errors.append(f"{path.relative_to(root)}: id '{council.id}' must match the file name")
             continue
+        for number, source in enumerate(council.sources):
+            if source.checked > today:
+                errors.append(
+                    f"{path.relative_to(root)}: sources.{number}.checked is in the future"
+                )
         councils[council.id] = council
 
     spaces_folder = data / "spaces"
