@@ -578,7 +578,8 @@ endorses the project.
 - Workflows: `permissions: contents: read` at the top; the deploy job alone gets
   `pages: write` and `id-token: write`. `persist-credentials: false` on checkout. No
   `pull_request_target`. Concurrency group for deploys. Retry `deploy-pages` as OEVM does.
-- No secrets are needed in Phases 1 to 3. If one ever is, it goes in Actions secrets and
+- The only secret is `UKPOPS_CONTACT_EMAIL` (owner's choice, 13 December 2026), the contact
+  address PlanIt asks for. Any secret goes in Actions secrets and
   is referred to by name only.
 - Pre-commit: detect-secrets with a baseline, the standard file checks, and the two local
   hooks from OEVM (no em dashes; British spelling in Markdown and YAML). CI runs them on every

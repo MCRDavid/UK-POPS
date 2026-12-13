@@ -37,7 +37,7 @@ CONFIG = ROOT / "leads" / "config.yaml"
 API = "https://www.planit.org.uk/api/applics/json"
 VERSION = "0.2.0"
 # PlanIt asks for a contact email address in the User-Agent. It is read from the
-# UKPOPS_CONTACT_EMAIL environment variable (a repository variable in GitHub Actions),
+# UKPOPS_CONTACT_EMAIL environment variable (an Actions secret, so logs mask it),
 # so no address is written in the code.
 CONTACT_VARIABLE = "UKPOPS_CONTACT_EMAIL"
 

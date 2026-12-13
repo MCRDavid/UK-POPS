@@ -78,7 +78,8 @@ Keep these accurate as tasks add commands. Run them from the repository root.
   statement, disclaimer, data licences and security policy.
 
 ## Hard rules: security
-- Never commit or print secrets. None are needed yet.
+- Never commit or print secrets. The only one is UKPOPS_CONTACT_EMAIL (an Actions secret:
+  the contact address PlanIt asks for in the User-Agent).
 - Pin every action to a full commit SHA with its version in a comment on the same line,
   looked up with git ls-remote or the GitHub API on the day.
 - Workflows: contents read by default; only the deploy job gets pages write and id-token
