@@ -1,7 +1,10 @@
 """Tests for pipeline.build_site and the site's static files (blueprint task 3)."""
 
+import csv
+import io
 import json
 import re
+import shutil
 from datetime import UTC, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,7 +15,18 @@ from site_helpers import need_node_modules
 from pipeline import build_site
 
 ROOT = build_site.ROOT
-PAGE_PATHS = [path for _, path, _, _ in build_site.PAGES]
+FIXTURES = Path(__file__).parent / "fixtures" / "data"
+# Every page made from templates, plus the space and council pages of the fixtures.
+PAGE_PATHS = [
+    *(path for _, path, _, _ in build_site.PAGES),
+    "spaces/example/example-square/",
+    "spaces/example/example-walk/",
+    "spaces/example/example-gardens/",
+    "spaces/example/example-cafe-terrace/",
+    "spaces/sample/sample-yard/",
+    "councils/example/",
+    "councils/sample/",
+]
 FOOTER_LINKS = [
     "privacy/",
     "accessibility/",
@@ -31,7 +45,7 @@ STORAGE = re.compile(
 def built(tmp_path_factory) -> Path:
     need_node_modules()
     out = tmp_path_factory.mktemp("build")
-    build_site.build(out, offline_style=True)
+    build_site.build(out, offline_style=True, data=FIXTURES)
     return out
 
 
@@ -115,7 +129,7 @@ def test_links_inside_the_site_point_at_pages_that_exist(built):
             href = tag[1].get("href") or tag[1].get("src")
             if not href or href.startswith(("#", "http")):
                 continue
-            target = (folder / href).resolve()
+            target = (folder / href.split("#")[0].split("?")[0]).resolve()
             if target.is_dir():
                 target = target / "index.html"
             assert target.exists(), f"{path} links to {href}, which is missing"
@@ -209,3 +223,124 @@ def test_data_licence_is_odbl_everywhere(built):
     assert "ODbL" in page
     for name in ("README.md", "DATA_LICENCES.md", "data/LICENCE.md"):
         assert "ODbL" in (ROOT / name).read_text(encoding="utf-8"), name
+
+
+def test_every_space_and_council_has_a_page(built):
+    sitemap = (built / "sitemap.xml").read_text()
+    for path in PAGE_PATHS:
+        assert (built / path / "index.html").exists(), path
+        assert f"<loc>{build_site.SITE_URL}{path}</loc>" in sitemap, path
+
+
+def test_geojson_has_one_point_per_space_and_the_licence(built):
+    data = json.loads((built / "data" / "spaces.geojson").read_text(encoding="utf-8"))
+    assert data["type"] == "FeatureCollection"
+    assert data["licence_url"] == build_site.DATA_LICENCE_URL
+    features = {feature["id"]: feature for feature in data["features"]}
+    assert len(features) == 5
+    square = features["example/example-square"]
+    assert square["geometry"] == {"type": "Point", "coordinates": [-2.24, 53.48]}
+    assert square["properties"]["marker"] == "secured"
+    assert features["example/example-gardens"]["properties"]["marker"] == "secured-hollow"
+    assert features["example/example-cafe-terrace"]["properties"]["marker"] == "customers"
+    assert features["sample/sample-yard"]["properties"]["basis_group"] == "open"
+    assert features["example/example-walk"]["properties"]["access_basis_label"] == (
+        "Not yet confirmed"
+    )
+
+
+def test_csv_has_a_row_per_space(built):
+    rows = list(csv.DictReader(io.StringIO((built / "data" / "spaces.csv").read_text())))
+    assert [row["id"] for row in rows] == [
+        "example/example-cafe-terrace",
+        "example/example-gardens",
+        "example/example-walk",
+        "example/example-square",
+        "sample/sample-yard",
+    ]
+    assert rows[3]["longitude"] == "-2.24"
+    assert rows[3]["page"] == build_site.SITE_URL + "spaces/example/example-square/"
+
+
+@pytest.mark.parametrize("value", ["=SUM(A1)", "+1", "-1", "@cmd", "\tx"])
+def test_csv_text_cannot_start_a_formula(value):
+    assert build_site.spreadsheet_safe(value) == "'" + value
+    assert build_site.spreadsheet_safe("Example Square") == "Example Square"
+
+
+def test_every_marker_is_written(built):
+    for group in build_site.BASIS_GROUPS:
+        for name in (group, f"{group}-hollow"):
+            svg = (built / "assets" / "markers" / f"{name}.svg").read_text()
+            assert svg.startswith("<svg") and build_site.BASIS_GROUPS[group]["colour"] in svg
+
+
+def test_the_legend_names_every_symbol_in_words(built):
+    html = (built / "index.html").read_text(encoding="utf-8")
+    for group in build_site.BASIS_GROUPS.values():
+        assert f"{group['shape'].capitalize()}: {group['label']}" in html.replace("&#39;", "'")
+    assert "Hollow shape with a dashed edge" in html
+
+
+def test_the_list_carries_what_the_filters_need(built):
+    items = [
+        attrs
+        for tag, attrs in Page((built / "index.html").read_text()).tags
+        if tag == "li" and "data-id" in attrs
+    ]
+    by_id = {item["data-id"]: item for item in items}
+    assert len(by_id) == 5
+    terrace = by_id["example/example-cafe-terrace"]
+    assert terrace["data-basis"] == "customers_only"
+    assert terrace["data-level"] == "raised"
+    assert terrace["data-free"] == "no"
+    assert by_id["example/example-gardens"]["data-status"] == "not_yet"
+    assert "Example Sky Park" in by_id["example/example-gardens"]["data-name"]
+
+
+def test_space_page_shows_sources_dates_and_the_out_of_date_note(built):
+    html = (built / "spaces" / "example" / "example-gardens" / "index.html").read_text()
+    assert "Condition 12" in html
+    assert 'href="https://example.invalid/planning/EX-0001-2025"' in html
+    assert "15 January 2024" in html and "may be out of date" in html
+    square = (built / "spaces" / "example" / "example-square" / "index.html").read_text()
+    assert "may be out of date" not in square
+    assert "December 2026" in square  # the site visit, by month only
+
+
+def test_text_from_data_is_escaped_in_pages(tmp_path):
+    need_node_modules()
+    data = tmp_path / "data"
+    shutil.copytree(FIXTURES, data)
+    path = data / "spaces" / "example" / "example-walk.yaml"
+    path.write_text(
+        path.read_text().replace("name: Example Riverside Walk", 'name: Walk "A" & B'),
+        encoding="utf-8",
+    )
+    out = tmp_path / "out"
+    build_site.build(out, offline_style=True, data=data)
+    assert 'data-name="Walk &#34;A&#34; &amp; B"' in (out / "index.html").read_text()
+    page = (out / "spaces" / "example" / "example-walk" / "index.html").read_text()
+    assert "<h1>Walk &#34;A&#34; &amp; B</h1>" in page
+
+
+def test_a_data_problem_stops_the_build(tmp_path):
+    need_node_modules()
+    data = tmp_path / "data"
+    shutil.copytree(FIXTURES, data)
+    (data / "spaces" / "example" / "broken.yaml").write_text("id: [unclosed\n")
+    with pytest.raises(build_site.BuildError, match="data has problems"):
+        build_site.build(tmp_path / "out", offline_style=True, data=data)
+
+
+def test_long_dates():
+    assert build_site.long_date("2026-12") == "December 2026"
+    assert build_site.long_date("2026-12-03") == "3 December 2026"
+
+
+def test_space_page_links_to_the_correction_form_for_that_space(built):
+    html = (built / "spaces" / "example" / "example-square" / "index.html").read_text()
+    link = build_site.correction_link(
+        build_site.SITE_URL + "spaces/example/example-square/", "Example Square"
+    )
+    assert f'href="{link.replace("&", "&amp;")}"' in html

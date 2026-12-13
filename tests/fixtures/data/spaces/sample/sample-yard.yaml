@@ -1,0 +1,29 @@
+# Fictional: a space in a second fictional council, for the council filter.
+id: sample/sample-yard
+name: Sample Yard
+council: sample
+status: open
+space_type: courtyard
+level: ground
+location:
+  point: [-2.2700, 53.4870]
+  how_placed: Placed by hand at the centre of the yard
+ownership:
+  type: public_body
+  owner: Sample Borough Council
+  sources: [c1]
+access:
+  basis: public_land
+  free_to_enter: "yes"
+  sources: [c1]
+sources:
+  c1:
+    kind: council_report
+    title: A fictional report naming the owner
+    publisher: Sample Borough Council
+    url: https://example.invalid/sample/report
+    checked: 2026-12-13
+verification:
+  level: document_checked
+  last_reviewed: 2026-12-13
+summary: A fictional courtyard used by the tests, owned by a fictional council.

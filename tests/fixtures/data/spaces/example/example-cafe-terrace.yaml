@@ -1,0 +1,34 @@
+# Fictional: a roof terrace open only to customers, for the "Hide Customers only" filter.
+id: example/example-cafe-terrace
+name: Example Cafe Terrace
+council: example
+status: open
+space_type: terrace
+level: rooftop
+location:
+  point: [-2.2380, 53.4790]
+  how_placed: Placed by hand on the roof of the fictional building
+ownership:
+  type: private
+  owner: Example Hospitality Ltd
+  sources: [l1]
+access:
+  basis: customers_only
+  free_to_enter: "no"
+  booking: recommended
+  hours: "10:00 to 22:00 every day"
+  step_free: "yes"
+  sources: [l1]
+sources:
+  l1:
+    kind: listing
+    title: The fictional venue's own terms of entry
+    publisher: Example Hospitality Ltd
+    url: https://example.invalid/venue/terms
+    checked: 2026-12-13
+verification:
+  level: document_checked
+  last_reviewed: 2026-12-13
+summary: >-
+  A fictional roof terrace used by the tests. Its fictional terms say it is for customers
+  of the cafe only.

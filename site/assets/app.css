@@ -205,6 +205,170 @@ td {
   display: none;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+/* The list of spaces and its filters. */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem 1rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.filters h3,
+.filter-count,
+.filter-actions {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.filter label {
+  display: block;
+  font-weight: 600;
+}
+
+.filter input[type="search"],
+.filter select {
+  width: 100%;
+  min-height: 44px;
+  font: inherit;
+  color: var(--text);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  padding: 0.4rem 0.5rem;
+}
+
+.filter-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-check input {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  flex: none;
+}
+
+.filter-check label {
+  font-weight: 400;
+}
+
+.filter input:focus-visible,
+.filter select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.button-secondary {
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  color: var(--link);
+  background: var(--background);
+  border: 2px solid var(--link);
+  border-radius: 0.35rem;
+  cursor: pointer;
+}
+
+.space-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.space-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--surface);
+}
+
+.space-item a {
+  font-weight: 600;
+}
+
+.space-meta {
+  display: block;
+  color: var(--muted);
+  margin-left: 1.75rem;
+}
+
+.marker {
+  vertical-align: -0.2em;
+  margin-right: 0.35rem;
+}
+
+.legend ul {
+  list-style: none;
+  padding: 0;
+}
+
+.legend li {
+  margin: 0.25rem 0;
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.5rem;
+  color: var(--muted);
+}
+
+.facts dt {
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.facts dd {
+  margin-left: 0;
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--focus);
+  background: var(--surface);
+}
+
+.sources > li {
+  margin-bottom: 1rem;
+}
+
+/* The summary of a space opened from the map. */
+.space-details {
+  max-width: min(30rem, calc(100vw - 2rem));
+  color: var(--text);
+  background: var(--background);
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+
+.space-details::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.space-details h2 {
+  margin-top: 0;
+}
+
+.map-pointer canvas {
+  cursor: pointer;
+}
+
 /* MapLibre's attribution must stay readable in both themes. */
 .maplibregl-ctrl-attrib {
   color: #1b1f23;
@@ -225,7 +389,9 @@ td {
 }
 
 @media (forced-colors: active) {
-  .map-controls button {
+  .map-controls button,
+  .button-secondary,
+  .space-details {
     border-color: ButtonText;
   }
 

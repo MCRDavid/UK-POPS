@@ -25,8 +25,8 @@ def errors(data: Path) -> list[str]:
 def test_fixtures_pass(data):
     result = validate.validate(data, today=TODAY)
     assert result.errors == []
-    assert set(result.spaces) == {"example/example-square", "example/example-walk"}
-    assert set(result.councils) == {"example"}
+    assert {"example/example-square", "example/example-walk"} <= set(result.spaces)
+    assert set(result.councils) == {"example", "sample"}
 
 
 def test_the_real_data_folder_passes():

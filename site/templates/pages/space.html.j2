@@ -1,0 +1,72 @@
+{% extends "base.html.j2" %}
+{% from "macros.html.j2" import marker %}
+{% block main %}
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></li></ol></nav>
+<h1>{{ space.name }}</h1>
+{% if space.other_names %}<p>Also known as: {{ space.other_names | join(", ") }}.</p>{% endif %}
+
+<p class="basis">{{ marker(root, marker_name(space), 24) }} <strong>{{ labels.basis[space.access.basis] }}</strong>. {{ labels.status[space.status] }}.</p>
+{% if out_of_date %}
+<p class="notice">This page was last reviewed on {{ space.verification.last_reviewed | long_date }}, more than 18 months ago, so it may be out of date.</p>
+{% endif %}
+<p>{{ space.summary }}</p>
+
+<h2>Access</h2>
+<dl class="facts">
+  <dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}{% if space.access.sources %} (sources: {% for id in space.access.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}){% endif %}</dd>
+  <dt>Status</dt><dd>{{ labels.status[space.status] }}</dd>
+  <dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}</dd>
+  <dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}</dd>
+  <dt>Hours</dt><dd>{{ space.access.hours or "Not known" }}</dd>
+  {% if space.access.closures %}<dt>Closures</dt><dd>{{ space.access.closures }}</dd>{% endif %}
+  <dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}</dd>
+</dl>
+{% if space.access.rules %}
+<h3>Stated rules</h3>
+<ul>
+  {% for rule in space.access.rules %}
+  <li>{{ rule.text }} (source <a href="#source-{{ rule.source }}">{{ rule.source }}</a>)</li>
+  {% endfor %}
+</ul>
+{% endif %}
+<p>Always follow the signs and rules on site.</p>
+
+<h2>The space</h2>
+<dl class="facts">
+  <dt>Type</dt><dd>{{ labels.type[space.space_type] }}</dd>
+  <dt>Level</dt><dd>{{ labels.level[space.level] }}</dd>
+  <dt>Council</dt><dd><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></dd>
+  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(space.location.point[1]) }}, longitude {{ "%.5f" | format(space.location.point[0]) }}. <a href="{{ root }}#17/{{ "%.5f" | format(space.location.point[1]) }}/{{ "%.5f" | format(space.location.point[0]) }}">Show on the map</a>.</dd>
+  <dt>How the point was placed</dt><dd>{{ space.location.how_placed }}</dd>
+</dl>
+
+<h2>Ownership</h2>
+<dl class="facts">
+  <dt>Type of owner</dt><dd>{{ labels.ownership[space.ownership.type] }}</dd>
+  {% if space.ownership.owner %}<dt>Owner</dt><dd>{{ space.ownership.owner }}</dd>{% endif %}
+  {% if space.ownership.manager %}<dt>Manager</dt><dd>{{ space.ownership.manager }}</dd>{% endif %}
+  {% if space.ownership.sources %}<dt>Sources</dt><dd>{% for id in space.ownership.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
+</dl>
+
+<h2>Sources</h2>
+<ol class="sources">
+  {% for id, source in space.sources.items() %}
+  <li id="source-{{ id }}">
+    <p><strong>{{ id }}: {{ source.title }}</strong></p>
+    <ul>
+      <li>Kind: {{ labels.kind[source.kind] }}</li>
+      {% if source.publisher %}<li>Published by: {{ source.publisher }}</li>{% endif %}
+      {% if source.planning_reference %}<li>Planning reference: {{ source.planning_reference }}</li>{% endif %}
+      {% if source.clause %}<li>Clause or condition: {{ source.clause }}</li>{% endif %}
+      {% if source.document_date %}<li>Document dated: {{ source.document_date | long_date }}</li>{% endif %}
+      <li>Checked: {{ source.checked | long_date }}</li>
+      {% if source.url %}<li><a href="{{ source.url }}">Open the source on the publisher's site</a></li>{% endif %}
+    </ul>
+  </li>
+  {% endfor %}
+</ol>
+
+<h2>How this was checked</h2>
+<p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed | long_date }}.</p>
+<p>Something wrong or out of date? <a href="{{ correction_link(site_url ~ path, space.name) }}">Report a correction on GitHub</a>. Issues on GitHub are public, so please do not include personal details.</p>
+{% endblock %}

@@ -1,0 +1,2 @@
+{# A map symbol as a decorative image. Its meaning is always given in text beside it. #}
+{% macro marker(root, name, size=20) %}<img class="marker" src="{{ root }}assets/markers/{{ name }}.svg" alt="" width="{{ size }}" height="{{ size }}">{% endmacro %}

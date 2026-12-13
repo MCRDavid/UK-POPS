@@ -4,6 +4,27 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: task 6, map, filters, space pages and downloads (branch claude/project-thread-6oadqk)
+
+Done (ADR 0006):
+- The build checks the data first and writes a page for each space and each council, the
+  list of spaces on the home page and `/data/` with `spaces.geojson` and `spaces.csv`
+  (ODbL 1.0, decision D1). Built from an unfinished draft on `claude/task6-draft`.
+- Map symbols: four shapes and colours for the access basis groups, hollow and dashed for
+  spaces not open now; a key in words. Selecting a symbol opens a dialog filled with
+  `textContent`.
+- Filters for council, access basis, level, status, free to enter and "Hide Customers
+  only" (decision D3), plus a name search. They filter the list and the map together and
+  live in the page address; nothing is stored.
+- Three more fictional spaces and a second fictional council in the test fixtures.
+- Browser tests for the filters, the address, the dialog and Escape, the map following
+  the filters, and axe, storage and no-JavaScript checks on a space and a council page.
+
+Left out: schema.org `Dataset` on `/data/` (would need an inline JSON-LD block, which the
+tests refuse). OpenStreetMap outlines are designed in ADR 0006 but not built.
+
+Next: real spaces from the research thread show on the map as they land; task 8 (About
+page and glossary), task 9 (testing by hand).
 ## 2026-12-13: issue forms and corrections page (task 7, branch claude/project-thread-nx1yws)
 
 Done:

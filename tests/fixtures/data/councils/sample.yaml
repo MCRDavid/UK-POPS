@@ -1,0 +1,10 @@
+# A second fictional council for tests. No codes, because invented codes could be mistaken
+# for real ones.
+id: sample
+name: Sample Borough Council
+nation: england
+notes: A second fictional council used by the tests.
+sources:
+  - about: Name
+    url: https://example.invalid/sample
+    checked: 2026-12-13

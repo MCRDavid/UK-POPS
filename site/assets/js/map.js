@@ -1,4 +1,10 @@
-// The map preview on the home page (blueprint task 3).
+// The map on the home page (blueprint sections 6.2 and 7.2).
+//
+// The map is an extra: the page works without it, and the list of spaces above it holds
+// the same spaces. Each space is drawn as a symbol whose shape and colour show its access
+// basis group (the key on the page explains them in words). Selecting a symbol opens a
+// dialog built with textContent, never HTML, and never a MapLibre popup. The list's
+// filters decide which spaces the map shows (filters.js sends a "spaces-filtered" event).
 //
 // The map is an extra: the page works without it. MapLibre GL JS is served from this site
 // (vendor/), never from a script host. The only outside host the map may contact is the
@@ -9,7 +15,11 @@
 
 const STEP = 100; // pixels moved by each press of a pan button
 
+const MARKERS = ["secured", "open", "customers", "unknown"];
+const ANSWERS = { yes: "Yes", no: "No", unknown: "Not known" };
+
 const container = document.getElementById("map");
+const dialog = document.getElementById("space-details");
 const status = document.getElementById("map-status");
 const buttons = Array.from(document.querySelectorAll("[data-map]"));
 
@@ -83,7 +93,8 @@ async function start() {
       touchPitch: false,
       fadeDuration: reducedMotion ? 0 : 300,
       locale: {
-        "Map.Title": "Map preview. It shows no spaces yet; use the buttons to zoom and move it.",
+        "Map.Title":
+          "Map of the spaces. Its symbols cannot be reached by keyboard; the list of spaces above has the same information.",
       },
     });
   } catch {
@@ -104,13 +115,89 @@ async function start() {
   for (const button of buttons) {
     button.addEventListener("click", () => actions[button.dataset.map]?.());
   }
-  map.on("load", () => {
+
+  // The list's filters may finish before the map loads; keep the newest set of ids.
+  let shown = null;
+  document.addEventListener("spaces-filtered", (event) => {
+    shown = event.detail.ids;
+    if (map.getLayer("spaces")) showOnly(map, shown);
+  });
+
+  map.on("load", async () => {
+    try {
+      await addSpaces(map, configBase, container.dataset.spaces);
+    } catch {
+      setButtons(true);
+      say("The map loaded, but the spaces could not be drawn on it. Use the list instead.");
+      return;
+    }
+    document.dispatchEvent(new CustomEvent("spaces-ask"));
+    if (shown) showOnly(map, shown);
     setButtons(true);
-    say("Map preview loaded. It shows no spaces yet.");
+    say("Map loaded. Its symbols match the list of spaces above.");
   });
   map.on("error", () => {
     if (!map.isStyleLoaded()) say("The background map could not be loaded.");
   });
+  map.on("click", "spaces", (event) => {
+    const feature = event.features?.[0];
+    if (feature) openDetails(feature.properties, configBase, map);
+  });
+  map.on("mouseenter", "spaces", () => container.classList.add("map-pointer"));
+  map.on("mouseleave", "spaces", () => container.classList.remove("map-pointer"));
+}
+
+async function loadMarker(map, base, name) {
+  const image = new Image(48, 48);
+  image.src = new URL(`markers/${name}.svg`, base).href;
+  await image.decode();
+  map.addImage(name, image, { pixelRatio: 2 });
+}
+
+async function addSpaces(map, base, spacesUrl) {
+  const names = MARKERS.flatMap((name) => [name, `${name}-hollow`]);
+  await Promise.all(names.map((name) => loadMarker(map, base, name)));
+  map.addSource("spaces", {
+    type: "geojson",
+    data: new URL(spacesUrl, window.location.href).href,
+    promoteId: "id",
+  });
+  map.addLayer({
+    id: "spaces",
+    type: "symbol",
+    source: "spaces",
+    layout: {
+      "icon-image": ["get", "marker"],
+      "icon-allow-overlap": true,
+      "icon-ignore-placement": true,
+    },
+  });
+}
+
+function showOnly(map, ids) {
+  map.setFilter("spaces", ["in", ["get", "id"], ["literal", ids]]);
+}
+
+// A summary of one space in a modal dialog: the browser moves focus into it, makes the
+// rest of the page inert and closes it on Escape. Focus then returns to the map.
+function openDetails(properties, base, map) {
+  if (!dialog) return;
+  const text = (id, value) => {
+    document.getElementById(id).textContent = value;
+  };
+  text("space-details-name", properties.name);
+  text("space-details-basis", properties.access_basis_label);
+  text("space-details-status", properties.status_label);
+  text("space-details-free", ANSWERS[properties.free_to_enter] ?? "Not known");
+  const link = document.getElementById("space-details-link");
+  link.href = new URL(`../${properties.page}`, base).href;
+  link.textContent = `Read the full page about ${properties.name}`;
+  dialog.showModal();
+  dialog.addEventListener("close", () => map.getCanvas().focus(), { once: true });
+}
+
+if (dialog) {
+  document.getElementById("space-details-close").addEventListener("click", () => dialog.close());
 }
 
 start();
