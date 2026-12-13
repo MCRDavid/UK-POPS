@@ -3,6 +3,9 @@
   "private": true,
   "description": "Front-end dependencies for the UK-POPS site. There is no build tool: pipeline/build_site.py copies MapLibre next to the pages.",
   "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test \"tests/js/*.test.js\""
+  },
   "engines": {
     "node": ">=22"
   },

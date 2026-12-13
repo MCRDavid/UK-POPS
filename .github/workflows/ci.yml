@@ -98,6 +98,9 @@ jobs:
       - name: Check locked front-end packages for known vulnerabilities
         run: npm audit
 
+      - name: Timer Worker tests (GitHub is never contacted)
+        run: npm test
+
       - name: Build, browser, storage, axe and Lighthouse tests (offline style, no outside hosts)
         # Uses the Chrome that GitHub's Ubuntu runners include. The required flag makes a
         # missing browser or node_modules fail the run instead of skipping the tests.
