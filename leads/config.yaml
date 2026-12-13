@@ -44,3 +44,9 @@ register:
   # 2026, mostly construction and other management plans.
   weak_keywords:
     - '"management plan"'
+
+documents:
+  # Files flagged by the register finder, read one at a time (decision D7: at least 5 s).
+  gap_seconds: 10
+  max_files: 40
+  max_megabytes: 30
