@@ -142,7 +142,7 @@ def visit(browser, site):
 
 def _wait_for_map(page):
     expect(page.locator("#map-status")).to_have_text(
-        "Map loaded. Its symbols match the list of spaces above.", timeout=20_000
+        "Map loaded. Its symbols and shaded areas match the list of spaces above.", timeout=20_000
     )
 
 
@@ -403,3 +403,27 @@ def test_the_map_hides_filtered_spaces(visit, site):
     v.page.wait_for_timeout(300)
     v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
     expect(v.page.get_by_role("dialog", name="Example Cafe Terrace")).to_be_visible()
+
+
+def test_selecting_a_shaded_area_opens_its_details(visit, site):
+    v = visit(reduced_motion="reduce")
+    # The middle of the second, smaller part of Example Square's outline, away from its
+    # symbol.
+    v.page.goto(site + "#18/53.47985/-2.2395")
+    _wait_for_map(v.page)
+    canvas = v.page.locator("#map canvas")
+    canvas.scroll_into_view_if_needed()
+    box = canvas.bounding_box()
+    v.page.wait_for_timeout(500)
+    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    dialog = v.page.get_by_role("dialog", name="Example Square")
+    expect(dialog).to_be_visible()
+    v.page.keyboard.press("Escape")
+    # Filtering the space out hides its area too.
+    v.page.get_by_label("Who owns it", exact=True).select_option("unknown")
+    v.page.wait_for_timeout(300)
+    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    v.page.wait_for_timeout(300)
+    expect(v.page.get_by_role("dialog")).to_be_hidden()
+    assert v.outside() == []
+    assert v.errors == []

@@ -169,9 +169,28 @@ class Rule(Model):
     source: str = Field(pattern=SOURCE_ID)
 
 
+# Source kinds an outline may be drawn from. Council plans and drawings are their authors'
+# copyright, so an outline is never traced from them (ADR 0008): it comes from OpenStreetMap
+# (ODbL 1.0, the same licence as this dataset) or is drawn from a visit to the space.
+OUTLINE_KINDS = frozenset({"openstreetmap", "site_visit"})
+OSM_ELEMENT = r"^(way|relation)/[1-9][0-9]*$"
+
+
+class Outline(Model):
+    """The area of a space. The shape itself is in data/outlines/<council>/<slug>.geojson,
+    written by pipeline.outlines from OpenStreetMap, or drawn by hand on an open base map."""
+
+    osm: list[Annotated[str, Field(pattern=OSM_ELEMENT)]] = Field(
+        default=[], description="OpenStreetMap ways or relations, such as way/123"
+    )
+    source: str = Field(pattern=SOURCE_ID)
+    how_drawn: Text
+
+
 class Location(Model):
     point: tuple[float, float] = Field(description="[longitude, latitude] in WGS84")
     how_placed: Text
+    outline: Outline | None = None
 
     @model_validator(mode="after")
     def _in_the_uk(self):
@@ -293,6 +312,26 @@ class Space(Model):
             for source_id in ids:
                 if source_id not in self.sources:
                     raise ValueError(f"{where} names source '{source_id}', which is not listed")
+
+        outline = self.location.outline
+        if outline is not None:
+            if outline.source not in self.sources:
+                raise ValueError(
+                    f"location.outline names source '{outline.source}', which is not listed"
+                )
+            kind = self.sources[outline.source].kind
+            if kind not in OUTLINE_KINDS:
+                raise ValueError(
+                    "an outline comes from OpenStreetMap or a site visit, never from a "
+                    "council plan or other document (their drawings are copyright)"
+                )
+            if bool(outline.osm) != (kind == "openstreetmap"):
+                raise ValueError(
+                    "an outline from OpenStreetMap lists its elements in osm and names a "
+                    "source of kind openstreetmap; one drawn on a visit lists none"
+                )
+            if len(set(outline.osm)) != len(outline.osm):
+                raise ValueError("location.outline.osm lists an element twice")
 
         # Rule 1: at least one source with an address or a dated site visit.
         if not any(s.url or s.kind == "site_visit" for s in self.sources.values()):

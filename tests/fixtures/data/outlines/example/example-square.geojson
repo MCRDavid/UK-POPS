@@ -1,0 +1,66 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "example/example-square",
+  "osm": [
+   "way/1",
+   "way/2"
+  ],
+  "fetched": "2026-12-13",
+  "osm_data_as_of": "2026-12-13T00:00:00Z",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiPolygon",
+  "coordinates": [
+   [
+    [
+     [
+      -2.2405,
+      53.4797
+     ],
+     [
+      -2.2398,
+      53.4797
+     ],
+     [
+      -2.2398,
+      53.4803
+     ],
+     [
+      -2.2405,
+      53.4803
+     ],
+     [
+      -2.2405,
+      53.4797
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      -2.2397,
+      53.4797
+     ],
+     [
+      -2.2393,
+      53.4797
+     ],
+     [
+      -2.2393,
+      53.48
+     ],
+     [
+      -2.2397,
+      53.48
+     ],
+     [
+      -2.2397,
+      53.4797
+     ]
+    ]
+   ]
+  ]
+ }
+}

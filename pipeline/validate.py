@@ -5,13 +5,15 @@
 
 Each file is checked on its own by the models in schema/models.py. This module adds the
 checks that look across files: file names match ids, each space's council has a council
-file, and no id is used twice. YAML keys written twice in one file are refused too,
+file, no id is used twice, and each outline file in data/outlines matches a space that
+asks for it (pipeline.outlines.check_outline). YAML keys written twice in one file are refused too,
 because YAML would otherwise keep the last one silently.
 
 Exits with 0 when everything passes and 1 when anything fails, listing every problem.
 """
 
 import argparse
+import json
 import sys
 from dataclasses import dataclass
 from datetime import date
@@ -20,6 +22,7 @@ from pathlib import Path
 import yaml
 from pydantic import ValidationError
 
+from pipeline.outlines import check_outline, outline_path
 from schema.models import Council, Space
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,6 +60,7 @@ class Result:
     councils: dict[str, Council]
     spaces: dict[str, Space]
     errors: list[str]
+    outlines: dict[str, dict]
 
 
 def _describe(exc: ValidationError) -> list[str]:
@@ -85,7 +89,43 @@ def _load(path: Path, model, errors: list[str], root: Path):
         return None
 
 
-def validate(data: Path = DATA, today: date | None = None) -> Result:
+def _outlines(data: Path, spaces: dict[str, Space], errors: list[str]) -> dict[str, dict]:
+    root = data.parent
+    outlines = {}
+    wanted = {
+        outline_path(data, space.id): space for space in spaces.values() if space.location.outline
+    }
+    folder = data / "outlines"
+    found = sorted(folder.rglob("*")) if folder.exists() else []
+    for path in found:
+        if path.is_dir() or path.name.startswith(".") or path.name == "README.md":
+            continue
+        if path not in wanted:
+            errors.append(
+                f"{path.relative_to(root)}: no space file gives location.outline for this file"
+            )
+    for path, space in wanted.items():
+        relative = path.relative_to(root)
+        if not path.exists():
+            errors.append(
+                f"{relative}: missing; run 'python -m pipeline.outlines --space {space.id}'"
+            )
+            continue
+        try:
+            feature = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+            errors.append(f"{relative}: not valid JSON: {exc}")
+            continue
+        problems = check_outline(feature, space)
+        errors.extend(f"{relative}: {problem}" for problem in problems)
+        if not problems:
+            outlines[space.id] = feature
+    return outlines
+
+
+def validate(
+    data: Path = DATA, today: date | None = None, *, check_outlines: bool = True
+) -> Result:
     today = today or date.today()
     root = data.parent
     errors: list[str] = []
@@ -135,7 +175,8 @@ def validate(data: Path = DATA, today: date | None = None) -> Result:
                 errors.append(f"{relative}: sources.{source_id}.checked is in the future")
         spaces[space.id] = space
 
-    return Result(councils=councils, spaces=spaces, errors=errors)
+    outlines = _outlines(data, spaces, errors) if check_outlines else {}
+    return Result(councils=councils, spaces=spaces, errors=errors, outlines=outlines)
 
 
 def main(argv: list[str] | None = None) -> int:

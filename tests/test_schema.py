@@ -266,3 +266,44 @@ def test_fixtures_match_the_exported_json_schema():
             # JSON has no dates, so compare as the text YAML would hold.
             data = json.loads(json.dumps(load_yaml(file), default=str))
             jsonschema.validate(data, schema)
+
+
+# Outlines (ADR 0008): from OpenStreetMap or a visit, never from a council plan.
+
+
+def test_an_outline_names_a_listed_source():
+    data = square()
+    data["location"]["outline"]["source"] = "s9"
+    refused(data, "location.outline names source 's9'")
+
+
+@pytest.mark.parametrize("source", ["s1"])
+def test_an_outline_is_never_taken_from_a_council_document(source):
+    data = square()
+    data["location"]["outline"]["source"] = source
+    refused(data, "never from a council plan")
+
+
+def test_an_outline_from_a_visit_lists_no_openstreetmap_elements():
+    data = square()
+    data["location"]["outline"]["source"] = "s2"
+    refused(data, "one drawn on a visit lists none")
+
+
+def test_an_openstreetmap_outline_lists_its_elements():
+    data = square()
+    data["location"]["outline"]["osm"] = []
+    refused(data, "lists its elements in osm")
+
+
+@pytest.mark.parametrize("element", ["node/1", "way/0", "way/abc", "relation/"])
+def test_only_ways_and_relations_can_be_outlines(element):
+    data = square()
+    data["location"]["outline"]["osm"] = [element]
+    refused(data, "String should match pattern")
+
+
+def test_an_element_is_listed_once():
+    data = square()
+    data["location"]["outline"]["osm"] = ["way/1", "way/1"]
+    refused(data, "lists an element twice")

@@ -2,7 +2,9 @@
 //
 // The map is an extra: the page works without it, and the list of spaces above it holds
 // the same spaces. Each space is drawn as a symbol whose shape and colour show its access
-// basis group (the key on the page explains them in words). Selecting a symbol opens a
+// basis group, its colour and letter the owner (the key on the page explains them in
+// words). Where a space's outline is known, its area is shaded in the owner's colour
+// under the symbol, with a dashed edge when it is not open. Selecting either opens a
 // dialog built with textContent, never HTML, and never a MapLibre popup. The list's
 // filters decide which spaces the map shows (filters.js sends a "spaces-filtered" event).
 //
@@ -124,6 +126,7 @@ async function start() {
 
   map.on("load", async () => {
     try {
+      await addOutlines(map, container.dataset.outlines, config.outlines);
       await addSpaces(map, configBase, container.dataset.spaces, config.markers ?? []);
     } catch {
       setButtons(true);
@@ -133,17 +136,21 @@ async function start() {
     document.dispatchEvent(new CustomEvent("spaces-ask"));
     if (shown) showOnly(map, shown);
     setButtons(true);
-    say("Map loaded. Its symbols match the list of spaces above.");
+    say("Map loaded. Its symbols and shaded areas match the list of spaces above.");
   });
   map.on("error", () => {
     if (!map.isStyleLoaded()) say("The background map could not be loaded.");
   });
-  map.on("click", "spaces", (event) => {
-    const feature = event.features?.[0];
+  // A symbol sits above an area, so a click on both opens the symbol's space.
+  map.on("click", (event) => {
+    const layers = ["spaces", "outline-fill"].filter((id) => map.getLayer(id));
+    const feature = map.queryRenderedFeatures(event.point, { layers })[0];
     if (feature) openDetails(feature.properties, configBase, map);
   });
-  map.on("mouseenter", "spaces", () => container.classList.add("map-pointer"));
-  map.on("mouseleave", "spaces", () => container.classList.remove("map-pointer"));
+  for (const layer of ["spaces", "outline-fill"]) {
+    map.on("mouseenter", layer, () => container.classList.add("map-pointer"));
+    map.on("mouseleave", layer, () => container.classList.remove("map-pointer"));
+  }
 }
 
 async function loadMarker(map, base, name) {
@@ -172,8 +179,47 @@ async function addSpaces(map, base, spacesUrl, names) {
   });
 }
 
+// Outlines are drawn under the symbols: a see-through fill in the owner's colour and an
+// edge, solid for open spaces and dashed for the rest.
+async function addOutlines(map, outlinesUrl, style) {
+  if (!outlinesUrl || !style) return;
+  const colour = ["match", ["get", "owner_group"]];
+  for (const [group, value] of Object.entries(style.colours)) colour.push(group, value);
+  colour.push(style.colours.unknown);
+  map.addSource("outlines", {
+    type: "geojson",
+    data: new URL(outlinesUrl, window.location.href).href,
+    promoteId: "id",
+  });
+  map.addLayer({
+    id: "outline-fill",
+    type: "fill",
+    source: "outlines",
+    paint: { "fill-color": colour, "fill-opacity": style.fillOpacity },
+  });
+  map.addLayer({
+    id: "outline-edge",
+    type: "line",
+    source: "outlines",
+    filter: ["==", ["get", "open"], true],
+    paint: { "line-color": colour, "line-width": style.edgeWidth },
+  });
+  map.addLayer({
+    id: "outline-edge-dashed",
+    type: "line",
+    source: "outlines",
+    filter: ["!=", ["get", "open"], true],
+    paint: { "line-color": colour, "line-width": style.edgeWidth, "line-dasharray": [3, 2] },
+  });
+}
+
 function showOnly(map, ids) {
-  map.setFilter("spaces", ["in", ["get", "id"], ["literal", ids]]);
+  const chosen = ["in", ["get", "id"], ["literal", ids]];
+  map.setFilter("spaces", chosen);
+  if (!map.getLayer("outline-fill")) return;
+  map.setFilter("outline-fill", chosen);
+  map.setFilter("outline-edge", ["all", chosen, ["==", ["get", "open"], true]]);
+  map.setFilter("outline-edge-dashed", ["all", chosen, ["!=", ["get", "open"], true]]);
 }
 
 // A summary of one space in a modal dialog: the browser moves focus into it, makes the

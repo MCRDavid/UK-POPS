@@ -57,7 +57,7 @@ summary dialog name the owner group, and the downloads add `ownership_type` (and
 GeoJSON, `owner_group`). The build writes one symbol for every shape, owner and open or
 not open (40 files) and lists them in `assets/config.json`.
 
-## Outlines later (designed, not built)
+## Outlines later (built in ADR 0008)
 
 Outlines from OpenStreetMap are a later step. The plan, so nothing built now blocks it:
 

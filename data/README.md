@@ -2,6 +2,10 @@
 
 - `councils/<council-id>.yaml`: one file per council (blueprint section 3.4).
 - `spaces/<council-id>/<slug>.yaml`: one file per space (blueprint section 3.2).
+- `outlines/<council-id>/<slug>.geojson`: the outline of a space whose file gives
+  `location.outline` (ADR 0008). OpenStreetMap outlines are written by
+  `uv run python -m pipeline.outlines` or the "Fetch outlines" workflow, never typed or
+  traced from a council plan. OpenStreetMap data is © OpenStreetMap contributors, ODbL 1.0.
 
 There is no real data yet. Every value in a real file must come from a source recorded in
 the same file, checked on the day it is added. Test files with invented places live in

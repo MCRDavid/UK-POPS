@@ -38,6 +38,13 @@
   <dt>Council</dt><dd><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></dd>
   <dt>Location</dt><dd>Latitude {{ "%.5f" | format(space.location.point[1]) }}, longitude {{ "%.5f" | format(space.location.point[0]) }}. <a href="{{ root }}#17/{{ "%.5f" | format(space.location.point[1]) }}/{{ "%.5f" | format(space.location.point[0]) }}">Show on the map</a>.</dd>
   <dt>How the point was placed</dt><dd>{{ space.location.how_placed }}</dd>
+  {% set outline = space.location.outline %}
+  <dt>Outline</dt>
+  {% if outline %}
+  <dd>Shaded on the map. {{ outline.how_drawn }}. {% if outline.osm %}Drawn from OpenStreetMap ({% for element in outline.osm %}<a href="https://www.openstreetmap.org/{{ element }}">{{ element | replace("/", " ") }}</a>{% if not loop.last %}, {% endif %}{% endfor %}), {{ osm_credit }}. Source <a href="#source-{{ outline.source }}">{{ outline.source }}</a>.{% else %}Drawn by hand on an open base map after a visit (source <a href="#source-{{ outline.source }}">{{ outline.source }}</a>), never traced from a council plan.{% endif %}</dd>
+  {% else %}
+  <dd>Not yet known, so the map shows only the point.</dd>
+  {% endif %}
 </dl>
 
 <h2>Ownership</h2>

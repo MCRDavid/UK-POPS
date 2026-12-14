@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-14: shaded outlines on the map (branch claude/project-thread-06hx22)
+
+- The owner asked for a space's area to be shaded wherever it is known. Built (ADR 0008):
+  optional `location.outline` in space files, shapes in `data/outlines/`, checked by the
+  validator; the map shades each outline in the owner's colour under its symbol (dashed
+  edge when not open); clicking an area opens its summary; filters hide areas too; new
+  download `spaces-outlines.geojson`; `has_outline` in the other downloads; space pages
+  say where the outline came from.
+- Outlines come from OpenStreetMap (ODbL) or are drawn after a visit, never from council
+  plans (the validator refuses other source kinds).
+- The OpenStreetMap editing API must not be used for reading (its policy, read today), and
+  this cloud environment cannot reach Overpass. So outlines are fetched with a new "Fetch
+  outlines" workflow run by hand. Notes in docs/research/outlines-2026-12-14.md.
+- The deploy's list of files to check is now tested against a real build, so a renamed
+  file fails CI instead of the deploy.
+
+Next: run "Fetch outlines" on main for Exchange Square, Angel Square, Cathedral Gardens,
+Mayfield Park and Piccadilly Gardens (mapped as areas), then commit the files. Hardman
+Square is mapped only as lines, so it keeps its point.
+
 ## 2026-12-14: six more Manchester spaces (branch claude/project-thread-tujzvw, PR 28)
 
 - Added Angel Square, Exchange Square, One St John's public realm (proposed), Hardman
