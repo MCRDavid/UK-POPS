@@ -173,3 +173,33 @@ def test_bad_json_is_reported(data):
     (data / "outlines" / "example" / "example-walk.geojson").write_text("{", encoding="utf-8")
     errors = validate.validate(data, today=TODAY).errors
     assert any("not valid JSON" in e for e in errors)
+
+
+def test_a_busy_overpass_is_tried_again():
+    import urllib.error
+
+    calls = []
+
+    def busy_then_fine(elements):
+        calls.append(elements)
+        if len(calls) < 3:
+            raise urllib.error.HTTPError("https://example.invalid", 502, "Bad Gateway", {}, None)
+        return ANSWER
+
+    assert outlines.patiently(busy_then_fine, wait=0)(["way/1"]) == ANSWER
+    assert len(calls) == 3
+
+    def always_busy(elements):
+        raise urllib.error.HTTPError("https://example.invalid", 504, "Timeout", {}, None)
+
+    with pytest.raises(urllib.error.HTTPError):
+        outlines.patiently(always_busy, tries=2, wait=0)(["way/1"])
+
+    def not_found(elements):
+        calls.append("404")
+        raise urllib.error.HTTPError("https://example.invalid", 400, "Bad Request", {}, None)
+
+    calls.clear()
+    with pytest.raises(urllib.error.HTTPError):
+        outlines.patiently(not_found, wait=0)(["way/1"])
+    assert calls == ["404"]
