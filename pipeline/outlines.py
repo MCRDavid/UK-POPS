@@ -269,13 +269,14 @@ def patiently(
 def fetch_all(
     spaces: list[Space],
     out: Path,
-    fetch: Callable[[list[str]], dict] = patiently(fetch_overpass),
+    fetch: Callable[[list[str]], dict] | None = None,
     today: date | None = None,
     pause: float = PAUSE_SECONDS,
 ) -> tuple[list[str], list[str]]:
     """Write an outline file for every space whose outline comes from OpenStreetMap.
     Returns the lines written and the problems found."""
     today = today or date.today()
+    fetch = fetch or patiently(fetch_overpass)
     written, problems = [], []
     wanted = [s for s in spaces if s.location.outline and s.location.outline.osm]
     for number, space in enumerate(wanted):
