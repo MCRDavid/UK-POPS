@@ -8,6 +8,9 @@ level: elevated
 location:
   point: [-2.2500, 53.4850]
   how_placed: Placed by hand at the middle of the walk
+  outline:
+    source: v1
+    how_drawn: Drawn by hand on an open base map after walking the route
 ownership:
   type: unknown
 access:

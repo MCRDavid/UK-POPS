@@ -1,0 +1,35 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "example/example-walk",
+  "osm": [],
+  "how_drawn": "Fictional, drawn by hand for the tests"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.252,
+     53.48495
+    ],
+    [
+     -2.248,
+     53.48495
+    ],
+    [
+     -2.248,
+     53.48505
+    ],
+    [
+     -2.252,
+     53.48505
+    ],
+    [
+     -2.252,
+     53.48495
+    ]
+   ]
+  ]
+ }
+}

@@ -9,6 +9,10 @@ level: ground
 location:
   point: [-2.2400, 53.4800]
   how_placed: Placed by hand at the centre of the space shown on the council's site plan
+  outline:
+    osm: [way/1, way/2]
+    source: s3
+    how_drawn: The two fictional OpenStreetMap areas that make up the square
 ownership:
   type: private
   owner: Example Estates Ltd
@@ -39,6 +43,12 @@ sources:
     kind: site_visit
     title: Sign at the north entrance
     checked: 2026-12
+  s3:
+    kind: openstreetmap
+    title: Example Square (fictional OpenStreetMap ways 1 and 2)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://example.invalid/osm/way/1
+    checked: 2026-12-13
 verification:
   level: document_checked
   last_reviewed: 2026-12-13
