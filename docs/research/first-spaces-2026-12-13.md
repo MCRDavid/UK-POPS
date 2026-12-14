@@ -42,6 +42,19 @@ out.
 - The web fetch tool can read the register's download links, which makes checking a
   document much quicker than waiting for a run.
 
+## Placing spaces and drawing outlines (owner's idea, 14 December 2026)
+
+- Planning documents usually include a site or location plan, and their wording gives
+  clues such as "land west of" a named street. Both help to find exactly which space a
+  document means.
+- Location plans are normally drawn on Ordnance Survey mapping and are the applicant's
+  copyright, so their outlines are never traced into the data. The plan is used only to
+  identify the space; the outline is drawn from OpenStreetMap (ODbL, credited) or by
+  hand on an open base map, and the space records how it was placed.
+- Plans are drawings, so a person (or Claude looking through the owner's browser) has to
+  read them. Text clues can be read automatically.
+- Until outlines are supported by the map, spaces are points at a cited postcode or
+  address.
 ## 14 December 2026: more spaces added
 
 Read on 14 December 2026 from the Manchester register, in memory only. The register finder
