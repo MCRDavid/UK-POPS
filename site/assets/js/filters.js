@@ -2,7 +2,7 @@
 //
 // Without JavaScript the full list shows and the filter form stays hidden. With it, the
 // form appears and each change hides the list items that do not match. The filters live
-// in the page address (?q=...&council=...&basis=...&level=...&status=...&free=yes
+// in the page address (?q=...&council=...&basis=...&level=...&status=...&owner=...&free=yes
 // &hide=customers_only), written with history.replaceState, so a filtered view can be
 // shared. Nothing is stored on the device. After each change a "spaces-filtered" event
 // tells the map which spaces to show.
@@ -11,7 +11,7 @@ const form = document.getElementById("filters");
 const items = Array.from(document.querySelectorAll(".space-item[data-id]"));
 const count = document.getElementById("filter-count");
 const none = document.getElementById("no-matches");
-const SELECTS = ["council", "basis", "level", "status"];
+const SELECTS = ["council", "basis", "level", "status", "owner"];
 
 function current() {
   const filter = { q: form.elements.q.value.trim(), hide: form.elements.hide.checked };

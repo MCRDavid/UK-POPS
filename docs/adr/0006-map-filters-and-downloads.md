@@ -41,6 +41,22 @@ JavaScript, store nothing on the device and contact no host other than OpenFreeM
   ODbL 1.0. CSV text that starts with `=`, `+`, `-`, `@`, a tab or a carriage return gets a
   leading apostrophe, so spreadsheet programs cannot read it as a formula.
 
+## Update, 13 December 2026: who owns each space
+
+The owner asked for council-owned open spaces to show on the map with their own colour,
+and for unknown ownership to show clearly. Each symbol now carries two things:
+
+- **Shape:** what keeps it open (the four access basis groups above), as before.
+- **Colour and a letter inside:** who owns it. P private owner (purple), C council or
+  other public body (blue), M public and private partnership (teal), N charity or
+  university (brown), ? owner not yet confirmed (grey).
+
+The key lists shapes, owner letters and filled or hollow separately, in words. A "Who owns
+it" filter joins the others (`?owner=`), the list, council pages, space pages and the map's
+summary dialog name the owner group, and the downloads add `ownership_type` (and, in the
+GeoJSON, `owner_group`). The build writes one symbol for every shape, owner and open or
+not open (40 files) and lists them in `assets/config.json`.
+
 ## Outlines later (designed, not built)
 
 Outlines from OpenStreetMap are a later step. The plan, so nothing built now blocks it:

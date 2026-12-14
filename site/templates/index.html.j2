@@ -55,6 +55,15 @@
         {% endfor %}
       </select>
     </div>
+    <div class="filter">
+      <label for="filter-owner">Who owns it</label>
+      <select id="filter-owner" name="owner">
+        <option value="">Any owner</option>
+        {% for key, group in owner_groups.items() %}
+        <option value="{{ key }}">{{ group.label }}</option>
+        {% endfor %}
+      </select>
+    </div>
     <div class="filter filter-check">
       <input type="checkbox" id="filter-hide-customers" name="hide" value="customers_only">
       <label for="filter-hide-customers">Hide "Customers only" places</label>
@@ -70,10 +79,10 @@
   <h3 id="council-{{ council.id }}"><a href="{{ council_path(council.id) }}">{{ council.name }}</a></h3>
   <ul class="space-list">
     {% for space in council_spaces %}
-    <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}">
+    <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}" data-owner="{{ owner_group(space.ownership.type) }}">
       {{ marker(root, marker_name(space)) }}
       <a href="{{ space_path(space) }}">{{ space.name }}</a>
-      <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ labels.status[space.status] }}. {{ labels.type[space.space_type] }}, {{ labels.level[space.level] | lower }}.</span>
+      <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ owner_groups[owner_group(space.ownership.type)].label }}. {{ labels.status[space.status] }}. {{ labels.type[space.space_type] }}, {{ labels.level[space.level] | lower }}.</span>
     </li>
     {% endfor %}
   </ul>
@@ -89,12 +98,23 @@
   <h2 id="map-heading">Map</h2>
   <p id="map-help">The map is a visual extra; the list above has every space. Use the buttons to zoom and move it; it does not need dragging. Select a symbol to see a summary of the space.</p>
   <div class="legend">
-    <h3 id="legend-heading">Key to the map symbols</h3>
-    <ul aria-labelledby="legend-heading">
+    <h3>Key to the map symbols</h3>
+    <h4 id="legend-shape">The shape shows what keeps it open</h4>
+    <ul aria-labelledby="legend-shape">
       {% for key, group in groups.items() %}
-      <li>{{ marker(root, key) }} {{ group.shape | capitalize }}: {{ group.label }}</li>
+      <li>{{ marker(root, key ~ "-plain", 24) }} {{ group.shape | capitalize }}: {{ group.label }}</li>
       {% endfor %}
-      <li>{{ marker(root, "unknown-hollow") }} Hollow shape with a dashed edge: not open now (proposed, being built or closed) or its status is not known</li>
+    </ul>
+    <h4 id="legend-owner">The colour and letter show who owns it</h4>
+    <ul aria-labelledby="legend-owner">
+      {% for key, group in owner_groups.items() %}
+      <li>{{ marker(root, "secured-" ~ key, 24) }} Letter {{ group.letter }}: {{ group.label }}</li>
+      {% endfor %}
+    </ul>
+    <h4 id="legend-open">Filled or hollow</h4>
+    <ul aria-labelledby="legend-open">
+      <li>{{ marker(root, "secured-plain", 24) }} Filled: open now</li>
+      <li>{{ marker(root, "secured-plain-hollow", 24) }} Hollow with a dashed edge: not open now (proposed, being built or closed) or its status is not known</li>
     </ul>
   </div>
   <div class="map-controls" role="group" aria-label="Map controls">
@@ -114,6 +134,7 @@
   <dl class="facts">
     <dt>What keeps it open</dt><dd id="space-details-basis"></dd>
     <dt>Status</dt><dd id="space-details-status"></dd>
+    <dt>Owner</dt><dd id="space-details-owner"></dd>
     <dt>Free to enter</dt><dd id="space-details-free"></dd>
   </dl>
   <p><a id="space-details-link" href="./">Read the full page</a></p>

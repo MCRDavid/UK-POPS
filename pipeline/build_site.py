@@ -165,23 +165,53 @@ PAGES = [
     ),
 ]
 
-# Map and legend groups for the access basis (blueprint section 6.2). Each group has its
-# own shape as well as its own colour, so colour is never the only cue. Each colour has a
-# contrast of at least 4.5:1 with white and with the light map background, and every
-# symbol has a white ring so it also stands out on the dark map.
+# Map and legend groups for the access basis (blueprint section 6.2). The shape of a
+# symbol shows what keeps the space open; its colour and the letter inside show who owns
+# it (the owner asked on 13 December 2026 for ownership to show on the map, unknown
+# included). The key says every shape, colour and letter in words, so colour is never the
+# only cue.
 BASIS_GROUPS = {
     "secured": {
         "label": "Public access secured by a legal duty (agreement, condition, highway, lease)",
         "shape": "circle",
-        "colour": "#1a6b3c",
     },
-    "open": {
-        "label": "Owned by a public body, or open by the owner's choice",
-        "shape": "square",
+    "open": {"label": "Owned by a public body, or open by the owner's choice", "shape": "square"},
+    "customers": {"label": "Customers only", "shape": "triangle"},
+    "unknown": {"label": "Not yet confirmed", "shape": "diamond"},
+}
+# Ownership groups. Each colour has a contrast of at least 4.5:1 with white (the letter
+# and the ring round each symbol) and at least 3:1 with the light map background.
+OWNER_GROUPS = {
+    "private": {
+        "label": "Private owner",
+        "letter": "P",
+        "colour": "#6a1b9a",
+        "types": frozenset({"private"}),
+    },
+    "public": {
+        "label": "Council or other public body",
+        "letter": "C",
         "colour": "#1d4e89",
+        "types": frozenset({"public_body"}),
     },
-    "customers": {"label": "Customers only", "shape": "triangle", "colour": "#9a3d00"},
-    "unknown": {"label": "Not yet confirmed", "shape": "diamond", "colour": "#4d4d4d"},
+    "mixed": {
+        "label": "Public and private partnership",
+        "letter": "M",
+        "colour": "#00695c",
+        "types": frozenset({"public_private_partnership"}),
+    },
+    "nonprofit": {
+        "label": "Charity or university",
+        "letter": "N",
+        "colour": "#8a4b00",
+        "types": frozenset({"charity", "university"}),
+    },
+    "unknown": {
+        "label": "Owner not yet confirmed",
+        "letter": "?",
+        "colour": "#4d4d4d",
+        "types": frozenset({"unknown"}),
+    },
 }
 # Shapes on a 24 by 24 grid, shared by the map, its key and the list.
 MARKER_SHAPES = {
@@ -287,6 +317,7 @@ CSV_FIELDS = (
     "access_basis_label",
     "free_to_enter",
     "hours",
+    "ownership_type",
     "owner",
     "manager",
     "verification_level",
@@ -309,30 +340,55 @@ def group_of(groups: dict, value: str) -> str:
     return next(key for key, (_, values) in groups.items() if value in values)
 
 
-def marker_svg(group: str, hollow: bool = False) -> str:
-    """One map symbol as SVG: filled for open spaces, hollow and dashed for the rest."""
-    colour = BASIS_GROUPS[group]["colour"]
-    shape = MARKER_SHAPES[BASIS_GROUPS[group]["shape"]]
+def owner_group(ownership_type: str) -> str:
+    return next(key for key, group in OWNER_GROUPS.items() if ownership_type in group["types"])
+
+
+# Where the letter sits inside each shape (the triangle's centre is low).
+LETTER_Y = {"circle": 16, "square": 16, "triangle": 18.5, "diamond": 16}
+
+
+def marker_svg(group: str, owner: str | None = "unknown", hollow: bool = False) -> str:
+    """One map symbol as SVG: the shape for the access basis group, the colour and letter
+    for the owner; filled for open spaces, hollow and dashed for the rest."""
+    # owner None draws the shape alone, in grey, for the key.
+    colour = OWNER_GROUPS[owner]["colour"] if owner else "#4d4d4d"
+    letter = OWNER_GROUPS[owner]["letter"] if owner else ""
+    shape_name = BASIS_GROUPS[group]["shape"]
+    shape = MARKER_SHAPES[shape_name]
+    ring = f'<g fill="#ffffff" stroke="#ffffff" stroke-width="4">{shape}</g>'
     if hollow:
-        paint = (
-            f'<g fill="#ffffff" stroke="#ffffff" stroke-width="5">{shape}</g>'
-            f'<g fill="#ffffff" stroke="{colour}" stroke-width="2.5" '
+        body = (
+            f'<g fill="#ffffff" stroke="{colour}" stroke-width="2" '
             f'stroke-dasharray="3 2">{shape}</g>'
         )
+        ink = colour
     else:
-        paint = (
-            f'<g fill="#ffffff" stroke="#ffffff" stroke-width="5">{shape}</g>'
-            f'<g fill="{colour}" stroke="{colour}" stroke-width="1">{shape}</g>'
-        )
+        body = f'<g fill="{colour}" stroke="{colour}" stroke-width="1">{shape}</g>'
+        ink = "#ffffff"
+    text = (
+        f'<text x="12" y="{LETTER_Y[shape_name]}" text-anchor="middle" font-size="11" '
+        'font-weight="700" font-family="system-ui, -apple-system, Segoe UI, Roboto, '
+        f'Arial, sans-serif" fill="{ink}">{letter}</text>'
+    )
     return (
-        '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" '
-        f'viewBox="0 0 24 24">{paint}</svg>\n'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" '
+        f'viewBox="0 0 24 24">{ring}{body}{text}</svg>\n'
     )
 
 
+def marker_names() -> list[str]:
+    return [
+        f"{group}-{owner}{suffix}"
+        for group in BASIS_GROUPS
+        for owner in OWNER_GROUPS
+        for suffix in ("", "-hollow")
+    ]
+
+
 def marker_name(space: Space) -> str:
-    group = basis_group(space.access.basis)
-    return group if space.status in OPEN_STATUSES else f"{group}-hollow"
+    name = f"{basis_group(space.access.basis)}-{owner_group(space.ownership.type)}"
+    return name if space.status in OPEN_STATUSES else f"{name}-hollow"
 
 
 def spreadsheet_safe(value: str) -> str:
@@ -370,6 +426,10 @@ def spaces_geojson(spaces: list[Space]) -> dict:
                     "access_basis_label": BASIS_LABELS[space.access.basis],
                     "basis_group": basis_group(space.access.basis),
                     "marker": marker_name(space),
+                    "ownership_type": space.ownership.type,
+                    "owner_group": owner_group(space.ownership.type),
+                    "owner_label": OWNER_GROUPS[owner_group(space.ownership.type)]["label"],
+                    "owner": space.ownership.owner,
                     "free_to_enter": space.access.free_to_enter,
                     "verification_level": space.verification.level,
                     "last_reviewed": space.verification.last_reviewed.isoformat(),
@@ -405,6 +465,7 @@ def spaces_csv(spaces: list[Space]) -> str:
             "access_basis_label": BASIS_LABELS[space.access.basis],
             "free_to_enter": space.access.free_to_enter,
             "hours": space.access.hours or "",
+            "ownership_type": space.ownership.type,
             "owner": space.ownership.owner or "",
             "manager": space.ownership.manager or "",
             "verification_level": space.verification.level,
@@ -517,8 +578,16 @@ def build(
     markers = out / "assets" / "markers"
     markers.mkdir(parents=True, exist_ok=True)
     for group in BASIS_GROUPS:
-        (markers / f"{group}.svg").write_text(marker_svg(group), encoding="utf-8")
-        (markers / f"{group}-hollow.svg").write_text(marker_svg(group, True), encoding="utf-8")
+        for owner in OWNER_GROUPS:
+            for hollow in (False, True):
+                name = f"{group}-{owner}{'-hollow' if hollow else ''}"
+                svg = marker_svg(group, owner, hollow)
+                (markers / f"{name}.svg").write_text(svg, encoding="utf-8")
+        # Shapes without a letter, for the key.
+        for hollow in (False, True):
+            name = f"{group}-plain{'-hollow' if hollow else ''}"
+            svg = marker_svg(group, None, hollow)
+            (markers / f"{name}.svg").write_text(svg, encoding="utf-8")
 
     vendor = out / "vendor" / "maplibre-gl"
     vendor.mkdir(parents=True, exist_ok=True)
@@ -536,6 +605,7 @@ def build(
         "zoom": ZOOM,
         "maxBounds": MAX_BOUNDS,
         "maplibre": MAPLIBRE_VERSION,
+        "markers": marker_names(),
     }
     if offline_style:
         for name, style in [
@@ -570,6 +640,8 @@ def build(
             "booking": BOOKING_LABELS,
         },
         "groups": BASIS_GROUPS,
+        "owner_groups": OWNER_GROUPS,
+        "owner_group": owner_group,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
         "basis_group": basis_group,

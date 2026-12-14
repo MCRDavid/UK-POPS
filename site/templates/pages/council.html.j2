@@ -12,7 +12,7 @@
   <li class="space-item">
     {{ marker(root, marker_name(space)) }}
     <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
-    <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ labels.status[space.status] }}.</span>
+    <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ owner_groups[owner_group(space.ownership.type)].label }}. {{ labels.status[space.status] }}.</span>
   </li>
   {% endfor %}
 </ul>

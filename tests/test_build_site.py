@@ -240,10 +240,17 @@ def test_geojson_has_one_point_per_space_and_the_licence(built):
     assert len(features) == 5
     square = features["example/example-square"]
     assert square["geometry"] == {"type": "Point", "coordinates": [-2.24, 53.48]}
-    assert square["properties"]["marker"] == "secured"
-    assert features["example/example-gardens"]["properties"]["marker"] == "secured-hollow"
-    assert features["example/example-cafe-terrace"]["properties"]["marker"] == "customers"
-    assert features["sample/sample-yard"]["properties"]["basis_group"] == "open"
+    assert square["properties"]["marker"] == "secured-private"
+    assert square["properties"]["owner_label"] == "Private owner"
+    gardens = features["example/example-gardens"]["properties"]
+    assert gardens["marker"] == "secured-private-hollow"
+    assert features["example/example-cafe-terrace"]["properties"]["marker"] == "customers-private"
+    yard = features["sample/sample-yard"]["properties"]
+    assert yard["basis_group"] == "open"
+    assert yard["marker"] == "open-public"
+    walk = features["example/example-walk"]["properties"]
+    assert walk["marker"] == "unknown-unknown"
+    assert walk["owner_label"] == "Owner not yet confirmed"
     assert features["example/example-walk"]["properties"]["access_basis_label"] == (
         "Not yet confirmed"
     )
@@ -269,17 +276,31 @@ def test_csv_text_cannot_start_a_formula(value):
 
 
 def test_every_marker_is_written(built):
-    for group in build_site.BASIS_GROUPS:
-        for name in (group, f"{group}-hollow"):
-            svg = (built / "assets" / "markers" / f"{name}.svg").read_text()
-            assert svg.startswith("<svg") and build_site.BASIS_GROUPS[group]["colour"] in svg
+    config = json.loads((built / "assets" / "config.json").read_text())
+    assert len(config["markers"]) == len(build_site.BASIS_GROUPS) * len(build_site.OWNER_GROUPS) * 2
+    for name in config["markers"]:
+        svg = (built / "assets" / "markers" / f"{name}.svg").read_text()
+        owner = name.split("-")[1]
+        group = build_site.OWNER_GROUPS[owner]
+        assert svg.startswith("<svg") and group["colour"] in svg
+        assert f">{group['letter']}</text>" in svg
+
+
+def test_every_ownership_type_has_a_group():
+    from schema.models import Ownership
+
+    types = Ownership.model_fields["type"].annotation.__args__
+    for ownership_type in types:
+        assert build_site.owner_group(ownership_type)
 
 
 def test_the_legend_names_every_symbol_in_words(built):
-    html = (built / "index.html").read_text(encoding="utf-8")
+    html = (built / "index.html").read_text(encoding="utf-8").replace("&#39;", "'")
     for group in build_site.BASIS_GROUPS.values():
-        assert f"{group['shape'].capitalize()}: {group['label']}" in html.replace("&#39;", "'")
-    assert "Hollow shape with a dashed edge" in html
+        assert f"{group['shape'].capitalize()}: {group['label']}" in html
+    for group in build_site.OWNER_GROUPS.values():
+        assert f"Letter {group['letter']}: {group['label']}" in html
+    assert "Hollow with a dashed edge" in html
 
 
 def test_the_list_carries_what_the_filters_need(built):
@@ -294,6 +315,9 @@ def test_the_list_carries_what_the_filters_need(built):
     assert terrace["data-basis"] == "customers_only"
     assert terrace["data-level"] == "raised"
     assert terrace["data-free"] == "no"
+    assert terrace["data-owner"] == "private"
+    assert by_id["sample/sample-yard"]["data-owner"] == "public"
+    assert by_id["example/example-walk"]["data-owner"] == "unknown"
     assert by_id["example/example-gardens"]["data-status"] == "not_yet"
     assert "Example Sky Park" in by_id["example/example-gardens"]["data-name"]
 

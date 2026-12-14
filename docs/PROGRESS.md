@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-13: map shows who owns each space (branch claude/project-thread-6oadqk)
+
+The owner asked for council-owned spaces to show with their own colour and for unknown
+ownership to show clearly. Done (ADR 0006, update): symbols keep their shape for what
+keeps a space open and add a colour and letter for the owner group (private, council or
+public body, partnership, charity or university, not yet confirmed); a "Who owns it"
+filter; owner shown in the list, pages, map summary and downloads. Data and search
+keywords stay with the research thread.
 ## 2026-12-13 (midnight): wider scope and keywords (branch claude/widen-scope)
 
 - The owner checked condition 3 against the council's copy; PR 22 (first space) merged.
