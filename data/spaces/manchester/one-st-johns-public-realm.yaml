@@ -1,0 +1,53 @@
+# Sources read on 14 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/one-st-johns-public-realm
+name: One St John's public realm
+other_names:
+  - Albert Shed, New Quay Street and Water Street
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  point: [-2.255988, 53.478799]
+  how_placed: >-
+    Placed at the centre of postcode M3 4JQ, the site address on the council's register
+    (postcodes.io, read 14 December 2026), not at the public realm itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: management_plan
+    title: One St John's operational management plan, submitted with application PLA-2026-002206
+    publisher: Manchester City Council planning register (document by the applicant)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000e7Z3lIAE
+    planning_reference: PLA-2026-002206
+    document_date: 2026-11-06
+    checked: 2026-12-14
+  s2:
+    kind: other
+    title: Register record for application PLA-2026-002206
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/s/detail/a1DSl00000AibSjMAJ?c__r=Arcus_BE_Public_Register
+    planning_reference: PLA-2026-002206
+    checked: 2026-12-14
+  s3:
+    kind: other
+    title: Postcode M3 4JQ, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M3%204JQ
+    checked: 2026-12-14
+verification:
+  level: unverified
+  last_reviewed: 2026-12-14
+summary: >-
+  Public realm proposed around a 31-storey residential building of 381 homes at the Albert
+  Shed site, New Quay Street and Water Street. The application was still under
+  consultation when read, so nothing is approved. The applicant's operational management
+  plan says the building's management company would keep the surrounding public realm in
+  good repair for residents and the general public, with CCTV, and expects the building to
+  open in 2030 or 2031. No document read sets a legal right of public access or says who
+  owns the land.

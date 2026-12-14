@@ -1,0 +1,51 @@
+# Sources read on 14 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/cathedral-gardens
+name: Cathedral Gardens
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  point: [-2.2425517, 53.4858312]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    park named Cathedral Gardens (way 135978254, read 14 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 143873/VO/2025 (temporary Christmas market)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKKobIAH
+    planning_reference: 143873/VO/2025
+    clause: Condition 1 (temporary use until 4 January 2026)
+    document_date: 2025-10-27
+    checked: 2026-12-14
+  s2:
+    kind: council_report
+    title: Officer report for application 143873/VO/2025
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKGL7IAP
+    planning_reference: 143873/VO/2025
+    checked: 2026-12-14
+  s3:
+    kind: openstreetmap
+    title: Cathedral Gardens (OpenStreetMap way 135978254)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/135978254
+    checked: 2026-12-14
+verification:
+  level: unverified
+  last_reviewed: 2026-12-14
+summary: >-
+  A landscaped green space in the city centre with stone paving, lawns and mature trees,
+  made in the 1990s after the 1996 bomb. The officer report describes it as bounded by
+  Long Millgate, Chetham's School of Music, the National Football Museum and Fennel
+  Street, and calls it public open space. The council has applied each winter to use it
+  for a Christmas market; the 2025 permission ran until 4 January 2026. The documents
+  read do not say who owns the land or state a legal right of public access.

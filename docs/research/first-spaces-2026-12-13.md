@@ -55,3 +55,28 @@ out.
   read them. Text clues can be read automatically.
 - Until outlines are supported by the map, spaces are points at a cited postcode or
   address.
+## 14 December 2026: more spaces added
+
+Read on 14 December 2026 from the Manchester register, in memory only. The register finder
+ran in the cloud environment with the three hand lookups and a short name search (Hardman
+Square, Sadlers Yard, Mayfield Park, Tony Wilson Place, Cathedral Gardens, MediaCityUK
+piazza, Greengate Square, Circle Square) on both registers.
+
+- Angel Square (135551/FO/2022, decision 26 January 2023; 145031/NMC/2026): existing
+  public realm, improvement scheme approved. No owner or access terms.
+- Exchange Square (138477/VO/2023): council Christmas market permission. No owner or
+  access terms.
+- One St John's (PLA-2026-002206): the site is the Albert Shed, New Quay Street and Water
+  Street (M3 4JQ). Still under consultation, so "proposed".
+- Hardman Square (142116/FO/2025, 8 July 2025): temporary pavilion on part of the square;
+  the officer report calls this a loss of public realm, to be reinstated later.
+- Mayfield Park (145636/JO/2026, 10 September 2026): the park is phases F, G and H of
+  Mayfield Phase 1; run under an estate management strategy (conditions 67 and 68).
+- Cathedral Gardens (143873/VO/2025, 27 October 2025): officer report calls it public
+  open space; council Christmas market permission.
+
+Not added: Sadlers Yard (only New Century Hall applications found), Tony Wilson Place and
+Circle Square (building, signage and condition applications only), Salford's Greengate
+Square (only a 2013 sign and a 2016 cafe pod; no documents on the 2016 record). Mayfield
+Park and Hardman Square may have section 106 agreements on older permissions
+(117430/FO/2017 for Hardman Square); not read yet.
