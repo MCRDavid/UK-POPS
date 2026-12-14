@@ -20,6 +20,7 @@ Overpass: they pass their own fetch function.
 """
 
 import argparse
+import itertools
 import json
 import sys
 import time
@@ -38,7 +39,7 @@ USER_AGENT = "UK-POPS outline fetcher (https://github.com/MCRDavid/UK-POPS)"
 PAUSE_SECONDS = 5
 # Coordinates keep 7 decimal places, as OpenStreetMap stores them (about 1 cm).
 DECIMALS = 7
-# The point must sit inside the outline, or within this many degrees of its edges (about
+# Every part of the outline must come within this many degrees of the point (about
 # 300 metres north to south in Manchester). A larger gap means the point or the outline
 # is for another place.
 NEAR = 0.003
@@ -58,14 +59,14 @@ def outline_path(data: Path, space_id: str) -> Path:
 
 
 def _signed_area(ring: list[list[float]]) -> float:
-    return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(ring, ring[1:], strict=False)) / 2
+    return sum(a[0] * b[1] - b[0] * a[1] for a, b in itertools.pairwise(ring)) / 2
 
 
 def _inside(point: list[float] | tuple[float, float], ring: list[list[float]]) -> bool:
     """Ray casting: is the point inside the ring?"""
     x, y = point
     inside = False
-    for (x1, y1), (x2, y2) in zip(ring, ring[1:], strict=False):
+    for (x1, y1), (x2, y2) in itertools.pairwise(ring):
         if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
             inside = not inside
     return inside
@@ -149,7 +150,7 @@ def fetch_overpass(elements: list[str]) -> dict:
     request = urllib.request.Request(
         OVERPASS_URL, data=body, headers={"User-Agent": USER_AGENT}, method="POST"
     )
-    with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310 (fixed https URL)
+    with urllib.request.urlopen(request, timeout=120) as response:
         return json.load(response)
 
 
@@ -228,14 +229,16 @@ def check_outline(feature: object, space: Space) -> list[str]:
     if space.location.outline.osm and properties.get("attribution") != CREDIT:
         problems.append(f"properties.attribution must be '{CREDIT}'")
     point = space.location.point
-    if not any(_inside(point, polygon[0]) for polygon in shapes):
-        xs = [p[0] for polygon in shapes for p in polygon[0]]
-        ys = [p[1] for polygon in shapes for p in polygon[0]]
-        if not (
+    for polygon in shapes:
+        xs = [p[0] for p in polygon[0]]
+        ys = [p[1] for p in polygon[0]]
+        near = (
             min(xs) - NEAR <= point[0] <= max(xs) + NEAR
             and min(ys) - NEAR <= point[1] <= max(ys) + NEAR
-        ):
+        )
+        if not near:
             problems.append("the space's point is far from its outline: is one of them wrong?")
+            break
     return problems
 
 

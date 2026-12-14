@@ -1,0 +1,60 @@
+name: Fetch outlines
+
+# Fetches the outline of each space whose file names OpenStreetMap ways or relations in
+# location.outline.osm, from the Overpass API (pipeline/outlines.py, ADR 0008). Run by hand
+# from the Actions tab after adding or changing an outline in a space file. The outline
+# files are kept as a workflow artifact for 7 days; check them and commit them to
+# data/outlines/ in a pull request. OpenStreetMap data is ODbL 1.0, the same licence as
+# this dataset, and is credited in DATA_LICENCES.md and on the site.
+#
+# Overpass's main instance allows light, occasional use only (docs/research/outlines-2026-12-14.md),
+# so this never runs on a schedule and waits between requests.
+
+on:
+  workflow_dispatch:
+    inputs:
+      space:
+        description: "Only this space id, such as manchester/exchange-square (blank for all)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fetch-outlines
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    name: Fetch outlines from OpenStreetMap
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock file
+        run: uv sync --locked
+
+      - name: Fetch outlines
+        env:
+          SPACE: ${{ inputs.space }}
+        run: |
+          if [ -n "$SPACE" ]; then
+            uv run python -m pipeline.outlines --out fetched --space "$SPACE"
+          else
+            uv run python -m pipeline.outlines --out fetched
+          fi
+
+      - name: Keep the outline files for 7 days
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: outlines
+          path: fetched/outlines/
+          retention-days: 7
+          if-no-files-found: warn

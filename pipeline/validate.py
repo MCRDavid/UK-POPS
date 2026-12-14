@@ -13,12 +13,11 @@ Exits with 0 when everything passes and 1 when anything fails, listing every pro
 """
 
 import argparse
+import json
 import sys
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
-
-import json
 
 import yaml
 from pydantic import ValidationError

@@ -368,3 +368,60 @@ def test_space_page_links_to_the_correction_form_for_that_space(built):
         build_site.SITE_URL + "spaces/example/example-square/", "Example Square"
     )
     assert f'href="{link.replace("&", "&amp;")}"' in html
+
+
+def test_outlines_geojson_has_each_known_outline_and_the_credit(built):
+    data = json.loads((built / "data" / "spaces-outlines.geojson").read_text(encoding="utf-8"))
+    assert data["licence_url"] == build_site.DATA_LICENCE_URL
+    assert "© OpenStreetMap contributors" in data["attribution"]
+    features = {feature["id"]: feature for feature in data["features"]}
+    assert set(features) == {"example/example-square", "example/example-walk"}
+    square = features["example/example-square"]
+    assert square["geometry"]["type"] == "MultiPolygon"
+    assert square["properties"]["owner_group"] == "private"
+    assert square["properties"]["outline_osm"] == ["way/1", "way/2"]
+    assert square["properties"]["outline_from"] == "OpenStreetMap"
+    walk = features["example/example-walk"]["properties"]
+    assert walk["outline_from"] == "Drawn by hand from a visit"
+    points = json.loads((built / "data" / "spaces.geojson").read_text(encoding="utf-8"))
+    has = {f["id"]: f["properties"]["has_outline"] for f in points["features"]}
+    assert has["example/example-square"] is True and has["example/example-gardens"] is False
+
+
+def test_csv_says_which_spaces_have_an_outline(built):
+    rows = list(csv.DictReader(io.StringIO((built / "data" / "spaces.csv").read_text())))
+    assert {row["id"]: row["has_outline"] for row in rows}["example/example-square"] == "yes"
+    assert {row["id"]: row["has_outline"] for row in rows}["sample/sample-yard"] == "no"
+
+
+def test_the_map_config_gives_outline_colours_and_the_key_has_an_area(built):
+    config = json.loads((built / "assets" / "config.json").read_text())
+    assert config["outlines"]["colours"] == {
+        key: group["colour"] for key, group in build_site.OWNER_GROUPS.items()
+    }
+    assert 0 < config["outlines"]["fillOpacity"] < 1
+    for name in ("area", "area-hollow"):
+        assert (built / "assets" / "markers" / f"{name}.svg").read_text().startswith("<svg")
+    html = (built / "index.html").read_text(encoding="utf-8")
+    assert 'data-outlines="./data/spaces-outlines.geojson"' in html
+    assert "A shaded area in the owner" in html
+
+
+def test_space_pages_say_how_the_outline_was_drawn(built):
+    square = (built / "spaces/example/example-square/index.html").read_text(encoding="utf-8")
+    assert 'href="https://www.openstreetmap.org/way/1"' in square
+    assert "© OpenStreetMap contributors" in square
+    walk = (built / "spaces/example/example-walk/index.html").read_text(encoding="utf-8")
+    assert "never traced from a council plan" in walk
+    yard = (built / "spaces/sample/sample-yard/index.html").read_text(encoding="utf-8")
+    assert "the map shows only the point" in yard
+
+
+def test_every_file_the_deploy_checks_is_built(live):
+    # A renamed file once broke the deploy (PR 28); this keeps the check in step.
+    workflow = (ROOT / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
+    block = workflow.split("for file in ", 1)[1].split("; do", 1)[0]
+    files = block.replace("\\", " ").split()
+    assert "data/spaces-outlines.geojson" in files
+    for name in files:
+        assert (live / name).is_file() and (live / name).stat().st_size, name

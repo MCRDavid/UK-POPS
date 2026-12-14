@@ -1,9 +1,10 @@
 {% extends "base.html.j2" %}
 {% block main %}
 <h1>Download the data</h1>
-<p>Every space listed on {{ site_name }}, in two formats. Both files are rebuilt each time the site is published and list {{ spaces | length }} space{{ "" if spaces | length == 1 else "s" }} today.</p>
+<p>Every space listed on {{ site_name }}, in three files. They are rebuilt each time the site is published and list {{ spaces | length }} space{{ "" if spaces | length == 1 else "s" }} today.</p>
 <ul>
   <li><a href="spaces.geojson">spaces.geojson</a>: one point for each space, for maps and mapping software.</li>
+  <li><a href="spaces-outlines.geojson">spaces-outlines.geojson</a>: the outline of each space where one is known, with the same details as the points. Outlines from OpenStreetMap are {{ osm_credit }}.</li>
   <li><a href="spaces.csv">spaces.csv</a>: one row for each space, for spreadsheets.</li>
 </ul>
 <p>Each row links to the space's page, which lists the documents behind every fact. The files hold facts in our own words, never copies of council documents.</p>

@@ -6,10 +6,10 @@
 checks data/ with pipeline.validate (a build with any data problem stops), renders the
 Jinja2 templates in site/templates (autoescaping on, so any text from data is shown as
 text, never as markup), writes a page for every space, the list of spaces on the home page
-and the downloads (spaces.geojson and spaces.csv), copies site/assets and site/.well-known,
-adds MapLibre GL JS from node_modules with its licence and the notices of the packages it
-bundles, and writes assets/config.json and sitemap.xml. The committed site/ folder is never
-written to.
+and the downloads (spaces.geojson, spaces-outlines.geojson and spaces.csv), copies
+site/assets and site/.well-known, adds MapLibre GL JS from node_modules with its licence
+and the notices of the packages it bundles, and writes assets/config.json and
+sitemap.xml. The committed site/ folder is never written to.
 
 --data builds from another data folder (the tests use the fictional fixtures).
 
@@ -30,6 +30,7 @@ from urllib.parse import quote, urlencode, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
+from pipeline.outlines import CREDIT as OSM_CREDIT
 from pipeline.validate import DATA, validate
 from schema.models import BASIS_LABELS, LEGAL_BASES, Space
 
@@ -322,6 +323,7 @@ CSV_FIELDS = (
     "manager",
     "verification_level",
     "last_reviewed",
+    "has_outline",
     "page",
 )
 
@@ -377,6 +379,26 @@ def marker_svg(group: str, owner: str | None = "unknown", hollow: bool = False) 
     )
 
 
+# How a space's outline is drawn on the map: a see-through fill in the owner's colour,
+# under its symbol, with a solid edge for open spaces and a dashed edge for the rest (as
+# the symbols). The symbol stays in the middle, so shape and letter still say everything
+# in more than colour.
+OUTLINE_FILL_OPACITY = 0.25
+OUTLINE_EDGE_WIDTH = 2
+
+
+def area_svg(hollow: bool = False) -> str:
+    """The key's sample of a shaded area, in the grey of an unknown owner."""
+    colour = OWNER_GROUPS["unknown"]["colour"]
+    dash = ' stroke-dasharray="3 2"' if hollow else ""
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24">'
+        f'<polygon points="3,5 19,3 21,18 6,21" fill="{colour}" '
+        f'fill-opacity="{OUTLINE_FILL_OPACITY}" stroke="{colour}" stroke-width="1.5"{dash}/>'
+        "</svg>\n"
+    )
+
+
 def marker_names() -> list[str]:
     return [
         f"{group}-{owner}{suffix}"
@@ -404,46 +426,86 @@ def council_path(council_id: str) -> str:
     return f"councils/{council_id}/"
 
 
-def spaces_geojson(spaces: list[Space]) -> dict:
-    """The map's data and the GeoJSON download: one point for each space."""
-    features = []
-    for space in spaces:
-        features.append(
-            {
-                "type": "Feature",
-                "id": space.id,
-                "geometry": {"type": "Point", "coordinates": list(space.location.point)},
-                "properties": {
-                    "id": space.id,
-                    "name": space.name,
-                    "council": space.council,
-                    "status": space.status,
-                    "status_label": STATUS_LABELS[space.status],
-                    "open": space.status in OPEN_STATUSES,
-                    "space_type": space.space_type,
-                    "level": space.level,
-                    "access_basis": space.access.basis,
-                    "access_basis_label": BASIS_LABELS[space.access.basis],
-                    "basis_group": basis_group(space.access.basis),
-                    "marker": marker_name(space),
-                    "ownership_type": space.ownership.type,
-                    "owner_group": owner_group(space.ownership.type),
-                    "owner_label": OWNER_GROUPS[owner_group(space.ownership.type)]["label"],
-                    "owner": space.ownership.owner,
-                    "free_to_enter": space.access.free_to_enter,
-                    "verification_level": space.verification.level,
-                    "last_reviewed": space.verification.last_reviewed.isoformat(),
-                    "page": space_path(space),
-                },
-            }
-        )
+def space_properties(space: Space) -> dict:
+    """What the map and the GeoJSON downloads say about a space."""
+    return {
+        "id": space.id,
+        "name": space.name,
+        "council": space.council,
+        "status": space.status,
+        "status_label": STATUS_LABELS[space.status],
+        "open": space.status in OPEN_STATUSES,
+        "space_type": space.space_type,
+        "level": space.level,
+        "access_basis": space.access.basis,
+        "access_basis_label": BASIS_LABELS[space.access.basis],
+        "basis_group": basis_group(space.access.basis),
+        "marker": marker_name(space),
+        "ownership_type": space.ownership.type,
+        "owner_group": owner_group(space.ownership.type),
+        "owner_label": OWNER_GROUPS[owner_group(space.ownership.type)]["label"],
+        "owner": space.ownership.owner,
+        "free_to_enter": space.access.free_to_enter,
+        "verification_level": space.verification.level,
+        "last_reviewed": space.verification.last_reviewed.isoformat(),
+        "has_outline": space.location.outline is not None,
+        "page": space_path(space),
+    }
+
+
+def _collection(features: list[dict], attribution: str) -> dict:
     return {
         "type": "FeatureCollection",
         "licence": "Open Database License (ODbL) 1.0",
         "licence_url": DATA_LICENCE_URL,
-        "attribution": f"{SITE_NAME}, {SITE_URL}",
+        "attribution": attribution,
         "features": features,
     }
+
+
+def spaces_geojson(spaces: list[Space]) -> dict:
+    """The map's symbols and the GeoJSON download: one point for each space."""
+    features = [
+        {
+            "type": "Feature",
+            "id": space.id,
+            "geometry": {"type": "Point", "coordinates": list(space.location.point)},
+            "properties": space_properties(space),
+        }
+        for space in spaces
+    ]
+    return _collection(features, f"{SITE_NAME}, {SITE_URL}")
+
+
+def outlines_geojson(spaces: list[Space], outlines: dict[str, dict]) -> dict:
+    """The map's shaded areas and their download: the outline of each space that has one.
+    Outlines from OpenStreetMap keep its credit (ODbL 1.0, the same licence)."""
+    features = []
+    for space in spaces:
+        if space.id not in outlines:
+            continue
+        outline = space.location.outline
+        properties = space_properties(space)
+        properties.update(
+            outline_osm=list(outline.osm),
+            outline_how_drawn=outline.how_drawn,
+            outline_from=OUTLINE_FROM[bool(outline.osm)],
+        )
+        features.append(
+            {
+                "type": "Feature",
+                "id": space.id,
+                "geometry": outlines[space.id]["geometry"],
+                "properties": properties,
+            }
+        )
+    credit = f"{SITE_NAME}, {SITE_URL}"
+    if any(space.location.outline.osm for space in spaces if space.id in outlines):
+        credit += f". Outlines from OpenStreetMap: {OSM_CREDIT}"
+    return _collection(features, credit)
+
+
+OUTLINE_FROM = {True: "OpenStreetMap", False: "Drawn by hand from a visit"}
 
 
 def spaces_csv(spaces: list[Space]) -> str:
@@ -470,6 +532,7 @@ def spaces_csv(spaces: list[Space]) -> str:
             "manager": space.ownership.manager or "",
             "verification_level": space.verification.level,
             "last_reviewed": space.verification.last_reviewed.isoformat(),
+            "has_outline": "yes" if space.location.outline else "no",
             "page": SITE_URL + space_path(space),
         }
         # Coordinates are numbers; only text can be mistaken for a formula.
@@ -588,6 +651,9 @@ def build(
             name = f"{group}-plain{'-hollow' if hollow else ''}"
             svg = marker_svg(group, None, hollow)
             (markers / f"{name}.svg").write_text(svg, encoding="utf-8")
+    for hollow in (False, True):
+        name = f"area{'-hollow' if hollow else ''}"
+        (markers / f"{name}.svg").write_text(area_svg(hollow), encoding="utf-8")
 
     vendor = out / "vendor" / "maplibre-gl"
     vendor.mkdir(parents=True, exist_ok=True)
@@ -606,6 +672,11 @@ def build(
         "maxBounds": MAX_BOUNDS,
         "maplibre": MAPLIBRE_VERSION,
         "markers": marker_names(),
+        "outlines": {
+            "colours": {key: group["colour"] for key, group in OWNER_GROUPS.items()},
+            "fillOpacity": OUTLINE_FILL_OPACITY,
+            "edgeWidth": OUTLINE_EDGE_WIDTH,
+        },
     }
     if offline_style:
         for name, style in [
@@ -654,6 +725,8 @@ def build(
         "privacy_form": PRIVACY_FORM,
         "other_form": OTHER_FORM,
         "correction_link": correction_link,
+        "outline_from": OUTLINE_FROM,
+        "osm_credit": OSM_CREDIT,
     }
     by_council = [
         (council, [space for space in spaces if space.council == council.id])
@@ -661,10 +734,15 @@ def build(
     ]
     data_files = {
         "geojson": json.dumps(spaces_geojson(spaces), indent=2, ensure_ascii=False) + "\n",
+        "outlines": json.dumps(
+            outlines_geojson(spaces, checked.outlines), indent=1, ensure_ascii=False
+        )
+        + "\n",
         "csv": spaces_csv(spaces),
     }
     (out / "data").mkdir(parents=True, exist_ok=True)
     (out / "data" / "spaces.geojson").write_text(data_files["geojson"], encoding="utf-8")
+    (out / "data" / "spaces-outlines.geojson").write_text(data_files["outlines"], encoding="utf-8")
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
 
     written = []

@@ -120,6 +120,17 @@
           "minLength": 1,
           "title": "How Placed",
           "type": "string"
+        },
+        "outline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Outline"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [
@@ -127,6 +138,38 @@
         "how_placed"
       ],
       "title": "Location",
+      "type": "object"
+    },
+    "Outline": {
+      "additionalProperties": false,
+      "description": "The area of a space. The shape itself is in data/outlines/<council>/<slug>.geojson,\nwritten by pipeline.outlines from OpenStreetMap, or drawn by hand on an open base map.",
+      "properties": {
+        "osm": {
+          "default": [],
+          "description": "OpenStreetMap ways or relations, such as way/123",
+          "items": {
+            "pattern": "^(way|relation)/[1-9][0-9]*$",
+            "type": "string"
+          },
+          "title": "Osm",
+          "type": "array"
+        },
+        "source": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Source",
+          "type": "string"
+        },
+        "how_drawn": {
+          "minLength": 1,
+          "title": "How Drawn",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "how_drawn"
+      ],
+      "title": "Outline",
       "type": "object"
     },
     "Ownership": {
