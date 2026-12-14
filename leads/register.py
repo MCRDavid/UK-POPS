@@ -260,6 +260,8 @@ class Settings:
     max_results_per_search: int = 20
     # PlanIt keywords too broad on their own to look up in the register.
     weak_keywords: list[str] = field(default_factory=list)
+    # References to look up once, added by hand (for example to find a space's address).
+    lookups: dict[str, list[str]] = field(default_factory=dict)
 
     @classmethod
     def load(cls, path: Path = CONFIG) -> "Settings":
@@ -277,22 +279,35 @@ class State:
 
     records: dict[str, dict] = field(default_factory=dict)
     pending: dict[str, list[str]] = field(default_factory=dict)
+    # Hand lookups (settings.lookups) already queued once, so they are not read every night.
+    looked_up: list[str] = field(default_factory=list)
 
     @classmethod
     def load(cls, path: Path) -> "State":
         if not path.exists():
             return cls()
         data = json.loads(path.read_text(encoding="utf-8"))
-        return cls(records=data.get("records", {}), pending=data.get("pending", {}))
+        return cls(
+            records=data.get("records", {}),
+            pending=data.get("pending", {}),
+            looked_up=data.get("looked_up", []),
+        )
 
     def save(self, path: Path) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
-        data = {"records": self.records, "pending": self.pending}
+        data = {"records": self.records, "pending": self.pending, "looked_up": self.looked_up}
         path.write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
 
     def add_pending(self, council: str, references: list[str]) -> None:
         queue = self.pending.setdefault(council, [])
         queue += [reference for reference in references if reference not in queue]
+
+    def add_lookups(self, lookups: dict[str, list[str]]) -> None:
+        """Queue each hand lookup once; it stays queued until a run reads it."""
+        for council, references in lookups.items():
+            new = [r for r in references if f"{council}/{r}" not in self.looked_up]
+            self.add_pending(council, new)
+            self.looked_up += [f"{council}/{r}" for r in new]
 
 
 @dataclass
@@ -529,7 +544,8 @@ def find(
                 minutes = math.ceil(pages_left * (settings.gap_seconds + 5) / 60)
                 log(
                     f"[page {result.pages}/{settings.max_pages}] {council} "
-                    f"{latest['reference']}: {latest['files']} file(s), "
+                    f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
+                    f"{latest['files']} file(s), "
                     f"{latest['flagged_files']} flagged. Read so far: "
                     f"{len(result.applications)}. Left: at least {pages_left} page(s), "
                     f"about {minutes} minute(s)."
@@ -570,6 +586,7 @@ def main(argv: list[str] | None = None) -> int:
     for path in args.references:
         for council, references in references_from(path, tuple(settings.weak_keywords)).items():
             state.add_pending(council, references)
+    state.add_lookups(settings.lookups)
     # References still to look up come first, then the keyword searches.
     terms: dict[str, list[str]] = {}
     always: set[str] = set()
