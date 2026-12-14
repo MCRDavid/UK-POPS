@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     park named Mayfield Park (way 918962739, read 14 December 2026)
+  outline:
+    osm: [way/918962739]
+    source: s3
+    how_drawn: >-
+      The park mapped in OpenStreetMap as Mayfield Park
 ownership:
   type: unknown
 access:

@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-14: first outlines (branch claude/project-thread-06hx22, after PR 29)
+
+- PR 29 (shaded outlines) merged with every check green.
+- Exchange Square, Angel Square, Cathedral Gardens, Mayfield Park and Piccadilly Gardens
+  now name their OpenStreetMap areas and have outlines, fetched with the "Fetch outlines"
+  workflow and committed from its artifact. Piccadilly Gardens is mapped in OpenStreetMap
+  as a construction site; its page says so.
+- The fetcher now tries again (up to three times, waiting longer each time) when Overpass
+  answers that it is busy.
+
+Next: Hardman Square is mapped only as lines in OpenStreetMap, so it keeps its point; it
+could be drawn on a visit or mapped in OpenStreetMap as an area first.
+
 ## 2026-12-14: shaded outlines on the map (branch claude/project-thread-06hx22)
 
 - The owner asked for a space's area to be shaded wherever it is known. Built (ADR 0008):

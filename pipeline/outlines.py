@@ -24,6 +24,7 @@ import itertools
 import json
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections.abc import Callable
@@ -37,6 +38,11 @@ DATA = ROOT / "data"
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 USER_AGENT = "UK-POPS outline fetcher (https://github.com/MCRDavid/UK-POPS)"
 PAUSE_SECONDS = 5
+# Overpass answers 429, 502, 503 or 504 when it is busy. Each request is tried this many
+# times, waiting longer each time.
+BUSY_CODES = frozenset({429, 502, 503, 504})
+TRIES = 3
+RETRY_SECONDS = 30
 # Coordinates keep 7 decimal places, as OpenStreetMap stores them (about 1 cm).
 DECIMALS = 7
 # Every part of the outline must come within this many degrees of the point (about
@@ -242,16 +248,35 @@ def check_outline(feature: object, space: Space) -> list[str]:
     return problems
 
 
+def patiently(
+    fetch: Callable[[list[str]], dict], tries: int = TRIES, wait: float = RETRY_SECONDS
+) -> Callable[[list[str]], dict]:
+    """Try a fetch again, after a longer wait each time, while Overpass says it is busy."""
+
+    def fetch_again(elements: list[str]) -> dict:
+        for attempt in range(1, tries + 1):
+            try:
+                return fetch(elements)
+            except urllib.error.HTTPError as exc:
+                if exc.code not in BUSY_CODES or attempt == tries:
+                    raise
+            time.sleep(wait * attempt)
+        raise AssertionError("unreachable")
+
+    return fetch_again
+
+
 def fetch_all(
     spaces: list[Space],
     out: Path,
-    fetch: Callable[[list[str]], dict] = fetch_overpass,
+    fetch: Callable[[list[str]], dict] | None = None,
     today: date | None = None,
     pause: float = PAUSE_SECONDS,
 ) -> tuple[list[str], list[str]]:
     """Write an outline file for every space whose outline comes from OpenStreetMap.
     Returns the lines written and the problems found."""
     today = today or date.today()
+    fetch = fetch or patiently(fetch_overpass)
     written, problems = [], []
     wanted = [s for s in spaces if s.location.outline and s.location.outline.osm]
     for number, space in enumerate(wanted):
