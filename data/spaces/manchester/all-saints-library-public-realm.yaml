@@ -1,0 +1,50 @@
+# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+id: manchester/all-saints-library-public-realm
+name: All Saints library public realm
+council: manchester
+status: approved
+space_type: route
+level: ground
+location:
+  point: [-2.239114, 53.470933]
+  how_placed: >-
+    Placed at the centre of postcode M15 6BH, the address on the decision notice
+    (postcodes.io, read 13 December 2026), not at the public realm itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 144697/FO/2025 (new library building)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000VSMYWIA5
+    planning_reference: 144697/FO/2025
+    clause: Conditions 8 (landscaping), 23 (public realm and footpaths) and 35 (disabled access)
+    document_date: 2026-05-08
+    checked: 2026-12-13
+  s2:
+    kind: council_report
+    title: Officer report for application 144697/FO/2025
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000WgMGFIA3
+    planning_reference: 144697/FO/2025
+    checked: 2026-12-13
+  s3:
+    kind: other
+    title: Postcode M15 6BH, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M15%206BH
+    checked: 2026-12-13
+verification:
+  level: unverified
+  last_reviewed: 2026-12-13
+summary: >-
+  New public realm planned around a new university library on the All Saints campus,
+  Oxford Road, approved on 8 May 2026 for Manchester Metropolitan University. The officer
+  report describes a pedestrian through route between the library and a neighbouring
+  university building, and more public realm than today. Condition 35 requires full
+  disabled access to all areas of public realm. The documents read do not say who owns
+  the land or set a legal right of public access.

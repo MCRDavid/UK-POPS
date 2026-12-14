@@ -12,6 +12,18 @@ keeps a space open and add a colour and letter for the owner group (private, cou
 public body, partnership, charity or university, not yet confirmed); a "Who owns it"
 filter; owner shown in the list, pages, map summary and downloads. Data and search
 keywords stay with the research thread.
+## 2026-12-13 (midnight): wider scope and keywords (branch claude/widen-scope)
+
+- The owner checked condition 3 against the council's copy; PR 22 (first space) merged.
+- Decision D9 (ADR 0007): list open spaces on public land too, with ownership shown or
+  "Not yet confirmed". The map side (different pins) is with the task 6 work.
+- Added Gorton public square, Piccadilly Gardens and All Saints library public realm, all
+  unverified, with ownership and access basis not yet confirmed.
+- Wider keywords for PlanIt, the registers and the document reader
+  (docs/research/council-registers.md, "Keyword review").
+
+Next: Angel Square and Exchange Square need a sourced location and the original
+permissions; Salford has not been searched yet.
 
 ## 2026-12-13 (late): first real space (branch claude/first-spaces)
 

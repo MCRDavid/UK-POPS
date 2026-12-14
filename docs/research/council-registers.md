@@ -78,3 +78,21 @@ layer are read with Tesseract OCR (5.3.4 when tested here), via a temporary imag
 deleted at once. Each passage records whether it came from OCR and the mean word
 confidence; under 80 per cent it is marked for word-by-word checking, and every OCR
 passage is checked against the council's own copy before anything is published.
+
+## Keyword review (13 December 2026)
+
+The owner asked whether the searches were too narrow. The first run found most spaces
+through "public realm", and missed ones described in other words. Added:
+
+- PlanIt: "public open space", plaza or piazza, "pocket park", pedestrian, public or
+  through route, permissive path or route, "open to the public". Repeat runs ask only for
+  changes, so the extra cost after each first search is about one request a night.
+- Registers: public open space, plaza, piazza, pedestrian route, open to the public. The
+  page cap (150 a night) is unchanged, so the backlog takes longer but nothing is skipped.
+- Document reader: plazas, piazzas, pocket parks, pedestrian and through routes, linear
+  parks, riverside walks, public parks, paths and footpaths; and a new topic for hours and
+  closures (24 hours, at all times, dawn to dusk, opening hours, closed to the public).
+  Up to 10 passages a file, strongest first.
+
+Still left out on purpose: "terrace" and "open space" alone (hundreds of houses and
+housing schemes) and "amenity space" (in almost every residential scheme).
