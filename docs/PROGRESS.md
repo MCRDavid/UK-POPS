@@ -4,6 +4,24 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-14: six more Manchester spaces (branch claude/project-thread-tujzvw, PR 28)
+
+- Added Angel Square, Exchange Square, One St John's public realm (proposed), Hardman
+  Square, Mayfield Park and Cathedral Gardens. Ten spaces in all. Every new one shows
+  ownership and access basis as not yet confirmed: no document read names an owner or
+  gives a legal right of access.
+- The new cloud environment reaches both registers, postcodes.io and Nominatim, so the
+  register finder ran here (references and a short name search) instead of waiting for
+  the nightly run. Documents were read in memory only. Overpass was not reachable, so no
+  outlines yet.
+- Points now come from OpenStreetMap through Nominatim where a space is mapped (new row
+  in DATA_LICENCES.md and on the data licences page). Notes in
+  docs/research/first-spaces-2026-12-13.md.
+
+Next: look for section 106 agreements or other documents naming owners and access terms
+for these spaces; outlines from OpenStreetMap once Overpass or a data extract is reachable;
+Salford spaces (the name search found none strong enough yet).
+
 ## 2026-12-13: map shows who owns each space (branch claude/project-thread-6oadqk)
 
 The owner asked for council-owned spaces to show with their own colour and for unknown
