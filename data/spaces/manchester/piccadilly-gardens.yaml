@@ -10,6 +10,12 @@ location:
   how_placed: >-
     Placed at the centre of postcode M1 1LS, the address on the decision notice
     (postcodes.io, read 13 December 2026)
+  outline:
+    osm: [relation/3485876]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as Piccadilly Gardens, which on 14 December 2026
+      was tagged as a construction site
 ownership:
   type: unknown
 access:
@@ -31,6 +37,12 @@ sources:
     publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
     url: https://api.postcodes.io/postcodes/M1%201LS
     checked: 2026-12-13
+  s3:
+    kind: openstreetmap
+    title: Piccadilly Gardens (OpenStreetMap relation 3485876)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/3485876
+    checked: 2026-12-14
 verification:
   level: unverified
   last_reviewed: 2026-12-13
