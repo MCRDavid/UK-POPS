@@ -208,3 +208,20 @@ def test_leads_found_only_by_a_weak_keyword_are_not_queued(tmp_path):
     )
     found = register.references_from(path, ('"management plan"',))
     assert found == {"manchester": ["EX/2"]}
+
+
+def test_hand_lookups_are_queued_once(tmp_path):
+    state = register.State()
+    state.add_lookups({"example": ["EX/1/2020", "EX/2/2020"]})
+    assert state.pending["example"] == ["EX/1/2020", "EX/2/2020"]
+    state.pending["example"].remove("EX/1/2020")  # read by a run
+    path = tmp_path / "state.json"
+    state.save(path)
+    again = register.State.load(path)
+    again.add_lookups({"example": ["EX/1/2020", "EX/2/2020", "EX/3/2020"]})
+    assert again.pending["example"] == ["EX/2/2020", "EX/3/2020"]
+
+
+def test_settings_read_lookups():
+    settings = register.Settings.load()
+    assert isinstance(settings.lookups, dict)

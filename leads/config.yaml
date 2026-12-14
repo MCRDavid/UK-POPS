@@ -59,6 +59,13 @@ register:
   # 2026, mostly construction and other management plans.
   weak_keywords:
     - '"management plan"'
+  # Looked up once by hand request, before the keyword searches. Added 13 December 2026 to
+  # find the site address and original permission of spaces the owner wants listed.
+  lookups:
+    manchester:
+      - 135551/FO/2022
+      - 138477/VO/2023
+      - PLA-2026-002206
 
 documents:
   # Files flagged by the register finder, read one at a time (decision D7: at least 5 s).
