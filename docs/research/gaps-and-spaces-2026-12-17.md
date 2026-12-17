@@ -88,3 +88,29 @@ end, so a long run that is stopped keeps nothing).
 Not added: Kampus (signs, louvres and a 2017 conversion; the main permission was not
 found by name), Cotton Field Park (one discharge of conditions record) and Spinningfields
 Square (a terrace application under consultation and unit records).
+
+## Late evening of 17 December: new Manchester searches
+
+References looked up: 124918/VO/2019 (Albert Square) and 120014/FO/2018 (Lincoln Square,
+only discharge of conditions records found). Name searches: St Michael's, Deansgate
+Square, Viadux, Tony Wilson Place, Piccadilly Basin, Leftbank, Ancoats Green, St John's
+Gardens; then 135827/JO/2022 (St Michael's) by reference.
+
+Added (owner and access basis not yet confirmed, outlines from OpenStreetMap):
+
+- **Albert Square** (124918/VO/2019; details approved under CDN/22/0718 on 30 April
+  2026). Refurbishment and expansion of the square, with continued use for events.
+  Servicing must follow a public realm management and maintenance strategy.
+- **Deansgate Square** (143404/FO/2025, 28 October 2025). The officer report calls it an
+  area of public realm; a temporary curling marquee was allowed on it.
+- **Ancoats Green** (136141/VO/2023, 27 March 2023; CDN/25/0118). City Council scheme to
+  improve the public open space, with a landscape management plan approved in 2025.
+
+Not added:
+
+| Lead | What was found | Why not |
+|---|---|---|
+| Viadux phase 2 (139715/FO/2024) | Section 106 agreement filed 9 December 2026, unsigned, Word file | Not decided; no public access terms in the agreement |
+| St Michael's (135827/JO/2022) | Discharge records, including a hardworks maintenance strategy for phase 2 (CDN/24/0942) | No document read describes a public space or its access |
+| Tony Wilson Place | Roof terrace and condition records for 1 Tony Wilson Place | Building records only |
+| Piccadilly Basin, Leftbank, St John's Gardens | Signs, shop changes, a 2017 pavilion, tree works | Nothing about a public space |

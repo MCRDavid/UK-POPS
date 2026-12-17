@@ -1,0 +1,58 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/deansgate-square
+name: Deansgate Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.251883, 53.4728391]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian area named Deansgate Square, postcode M15 4YA (way 1220977548, read 17
+    December 2026)
+  outline:
+    osm: [way/1220977548]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the pedestrian area named Deansgate Square
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Officer report for application 143404/FO/2025 (temporary marquee on the square)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKGT5IAP
+    planning_reference: 143404/FO/2025
+    document_date: 2025-10-27
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 143404/FO/2025
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKLvoIAH
+    planning_reference: 143404/FO/2025
+    document_date: 2025-10-28
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Deansgate Square (OpenStreetMap way 1220977548)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1220977548
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A square between residential towers next to the River Medlock, south of Deansgate
+  station and north of the Mancunian Way, with commercial units at the foot of the towers.
+  A 2025 officer report calls it an area of public realm, with vehicle access controlled
+  by bollards. On 28 October 2025 the council allowed a temporary marquee for indoor
+  curling on the square until 28 February 2026, and the report says public access around
+  the square would be kept during its construction. The documents read do not say who
+  owns the square, set opening hours or state a legal right of public access to it.

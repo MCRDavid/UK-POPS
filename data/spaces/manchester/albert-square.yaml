@@ -1,0 +1,64 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/albert-square
+name: Albert Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2449321, 53.4795101]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian area named Albert Square (relation 8119089, read 17 December 2026)
+  outline:
+    osm: [relation/8119089]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the pedestrian area named Albert Square
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for CDN/22/0718 (conditions 10, 13, 14 and 16 of 124918/VO/2019)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000VXgy5IAD
+    planning_reference: 124918/VO/2019
+    clause: Conditions 10 (disabled access) and 14 (servicing, under a public realm management and maintenance strategy)
+    document_date: 2026-04-30
+    checked: 2026-12-17
+  s2:
+    kind: council_report
+    title: Officer report for CDN/22/0718
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000W3GnOIAV
+    planning_reference: 124918/VO/2019
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Albert Square (OpenStreetMap relation 8119089)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/8119089
+    checked: 2026-12-17
+  s4:
+    kind: council_report
+    title: Officer report for application 141671/VO/2024 (St Peter's Square), which describes the Albert Square scheme
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL3gqIAD
+    planning_reference: 141671/VO/2024
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  The civic square in front of Manchester Town Hall. Permission 124918/VO/2019 allowed the
+  refurbishment and expansion of the square, including its continued use for temporary
+  events through the year, with new drainage, trees, lighting, signs, street furniture and
+  a line of security bollards. On 30 April 2026 the council approved the details for
+  disabled access, cycle parking, servicing and landscaping; servicing must follow a public
+  realm management and maintenance strategy received in July 2025. The documents read do
+  not say who owns the square, set opening hours or state a legal right of public access.
