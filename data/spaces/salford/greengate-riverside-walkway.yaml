@@ -16,8 +16,11 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_condition
+  hours: >-
+    At all times once open: condition 6 says the walkway is then kept as a continuous
+    public walkway at all times
+  sources: [s1]
 sources:
   s1:
     kind: decision_notice
@@ -44,7 +47,7 @@ sources:
     url: https://www.openstreetmap.org/way/675828808
     checked: 2026-12-17
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-17
 summary: >-
   A new public riverside walkway beside the River Irwell at Greengate, required by
@@ -53,5 +56,6 @@ summary: >-
   joins existing sections of the riverside walkway. As amended in January 2025, the
   walkway opens once the walkway to the south east is open, giving a through route to New
   Bridge Street. In August 2025 the council had not yet approved the details, and a new
-  request was under consultation when checked. The access basis is shown as not yet
-  confirmed until the condition has been checked by the project owner.
+  request was under consultation when checked, so the walkway may not be open yet. Once
+  open, the condition says it is kept as a continuous public walkway at all times
+  (wording checked by the project owner on 17 December 2026).
