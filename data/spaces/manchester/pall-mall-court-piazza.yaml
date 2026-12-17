@@ -12,6 +12,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Pall Mall Court (way 449252459, read 17 December 2026). The
     decision notices give the address Pall Mall Court, 67 King Street, Manchester, M2 4PD
+  outline:
+    osm: [way/449252459]
+    source: s5
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the pedestrian area named Pall Mall Court
 ownership:
   type: unknown
 access:
