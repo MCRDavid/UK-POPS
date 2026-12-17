@@ -100,3 +100,27 @@ one letter gives the condition wording. Some letters are RTF, not PDF.
   (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SPgmIAG).
   Condition 5 asks for the site's history to be marked in the new public realm. No owner
   or access terms. Candidate to add.
+- **Greengate riverside walkway (17/69573/FUL, Norton Court and Embankment Exchange,
+  Greengate).** Condition 6, as amended by non-material amendment OTH/2024/1872
+  (decision 15 January 2025,
+  https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000G3jSTIAZ):
+  a public riverside walkway across the site, linking existing sections into a continuous
+  route for walking and cycling, open to the public once the walkway to the south east is
+  open and there is a through route to New Bridge Street; "Thereafter it shall be retained
+  for its purpose as a continuous public walkway at all times." Letter OTH/2024/1449,
+  5 August 2025
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000S1bbiIAB),
+  did not discharge condition 6 (planting, ecology and a walkway management plan still
+  needed). A new request, OTH/2026/0731, was under consultation when read. Candidate; a
+  planning condition basis waits for the owner's check.
+- **Rolling Street, Middlewood Locks (21/77560/FUL, decision 21 February 2022).** Public
+  realm improvements along Rolling Street; condition 4 says the landscaping is managed under
+  a landscape management and maintenance plan
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NoHWIA0).
+  No owner or access terms. Candidate.
+- **Not added:** Bridge Street, New Bailey (20/75494/FULEIA): condition 15 asks for a
+  public realm management scheme; its section 106 agreements (2016, varied 2020) are about
+  money towards New Bailey public realm, not access to a space. MediaCityUK turning circle
+  (PA/2024/0864): landscaping and a ramp at the Michigan Avenue turning circle, not a
+  distinct space. Wilburn Basin: the walkway outcome (18/72083/DISCON) has no decision
+  file flagged; needs checking.
