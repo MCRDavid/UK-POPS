@@ -27,6 +27,23 @@ original permission); Viadux phase 2 once decided.
 Next: Kampus and the Lincoln Square permission 120014/FO/2018 by reference; Albert Square
 (124918/VO/2019, named in the St Peter's Square report).
 
+## 2026-12-17: three more Salford spaces from a wider search
+
+- Register search for new Salford leads. Added Greengate public realm (2007), West
+  Riverside public space, New Bailey Street (2011) and Chapman Square, Peel Park campus
+  (2011). Owner and basis unknown. Notes in docs/research/salford-spaces-2026-12-17.md.
+- Next: the searches the page limit cut off; 23/81788/FUL section 106 (March 2026).
+
+## 2026-12-17: Waterfront Quay promenade confirmed
+
+- Added the quayside promenade and ground-level routes at Waterfront Quay (PR 37). The
+  owner then checked Schedule 3, paragraph 9.2 of the 2021 section 106 agreement on a
+  decision card: access basis "planning obligation", open at all hours, temporary
+  closures under paragraph 9.3.
+- A register search for "Waterfront Quay" found no later agreement for Eastern Arrival
+  Square, so it stays not yet confirmed. Next: search "Cotton Quay" (the development's
+  name), or ask Salford's highways team about adoption (the owner's call).
+
 ## 2026-12-17: Waterfront Quay pocket park and play park confirmed (branch claude/waterfront-basis)
 
 - The owner checked Schedule 3 of the 2021 section 106 agreement for 19/74411/HYBEIA on a

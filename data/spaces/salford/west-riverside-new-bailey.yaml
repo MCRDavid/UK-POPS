@@ -1,0 +1,46 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The decision notice is a scanned image, read by OCR in memory.
+id: salford/west-riverside-new-bailey
+name: West Riverside public space, New Bailey Street
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2538214, 53.4823343]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Bailey
+    Street, postcode M3 5EU (way 354200309, read 17 December 2026). The decision notice
+    gives the site only as West Riverside, New Bailey Street, beside the River Irwell; its
+    exact position is not yet known
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 10/59710/FUL (new public space and riverside walkway)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QNu0IAG
+    planning_reference: 10/59710/FUL
+    clause: Condition 4 (landscape management and maintenance)
+    document_date: 2011-02-01
+    checked: 2026-12-17
+  s2:
+    kind: openstreetmap
+    title: New Bailey Street (OpenStreetMap way 354200309)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/354200309
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A new public space and riverside walkway on land beside the River Irwell at West
+  Riverside, New Bailey Street, approved on 1 February 2011 (planning permission
+  10/59710/FUL) together with a private car park. Condition 4 says the public realm and
+  landscaping are managed and maintained under an approved landscape management and
+  maintenance document. The documents read do not say who owns the land, whether it was
+  built, or set a legal right of public access.

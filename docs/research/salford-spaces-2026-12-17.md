@@ -141,3 +141,21 @@ one letter gives the condition wording. Some letters are RTF, not PDF.
   Salford's highways team whether the square will be adopted.
 - Added the quayside promenade and ground-level routes as their own space (paragraph
   9.2, areas shaded as accessible at all hours), basis waiting for the owner's check.
+
+## Wider Salford search (17 December 2026, evening)
+
+Register finder run with Cotton Quay, riverside walkway, public square, public open space,
+plaza, piazza and other phrases (110 pages; stopped at the page limit before the last
+searches). Older decision notices on Salford's register are scanned TIFF images, read by
+OCR in memory.
+
+- Added: Greengate public realm (06/53597/FUL, 21 June 2007), West Riverside public space
+  and riverside walkway, New Bailey Street (10/59710/FUL, 1 February 2011), Chapman Square
+  on the Peel Park campus (11/60336/FUL, 18 August 2011). Owner and basis unknown.
+- Wilburn Basin (18/72083/DISCON, determined 24 September 2018): the register lists
+  plans and reports but no decision letter, so the walkway outcome is still unknown.
+- Leads not followed yet: 05/51911/OUT (outline permission, 2006, Crescent and Hulme
+  Street, with a new public square; may not have been built), 23/81788/FUL (485 homes
+  south of Churchill Way, section 106 dated March 2026), housing schemes with public open
+  space (Fiddlers Lane, Irlam; Manchester Road West, Little Hulton; Boothstown), and the
+  searches the page limit cut off (pedestrian route, open to the public, public realm).
