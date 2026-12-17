@@ -36,7 +36,20 @@ left out. Salford is covered by another piece of work.
   public realm next to the piazza. The 2025 officer report calls the space Pollen Square.
   A 2009 listed building consent (090388/LO/2009/C1) covered security works to the piazza,
   including gates at its south east corner. No owner or access terms. Placed at the
-  OpenStreetMap pedestrian area named Pall Mall Court (way 449252459).
+  OpenStreetMap pedestrian area named Pall Mall Court (way 449252459). Overpass answered
+  502 twice for this way, so no outline yet.
+- **Great Northern Square** (135565/FO/2022, "Recommendation Made" on 17 December 2026).
+  The scheme for the Great Northern complex includes reconfiguring the square and adding
+  public realm. The draft section 106 agreement filed in February 2024 is unsigned and
+  deals with housing and viability; it has no public access terms. Its recitals describe
+  who owns the wider site, but not the square itself, and a draft is not evidence, so
+  ownership stays "Not yet confirmed". Outline from OpenStreetMap relation 8119112.
+
+## Name searches cut short
+
+A register name search for Great Northern Square, Lincoln Square, Cutting Room Square,
+Symphony Park, St Peter's Square and Kampus reached St Peter's Square before the session
+restarted, and the results were lost. It needs rerunning.
 
 ## Leads not added (and why)
 

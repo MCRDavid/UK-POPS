@@ -16,8 +16,9 @@ the owner. Keep entries short and factual.
 - Angel Square, Exchange Square, Piccadilly Gardens and Cathedral Gardens rechecked: no
   owner or access terms in the documents read.
 - Added Pall Mall Court piazza (133879/FO/2022, 143486/JO/2025) and Great Northern Square
-  (135565/FO/2022, undecided), both owner and basis not yet confirmed, with OpenStreetMap
-  outlines. Notes in docs/research/gaps-and-spaces-2026-12-17.md.
+  (135565/FO/2022, undecided), both owner and basis not yet confirmed. Great Northern Square has
+  its OpenStreetMap outline; for Pall Mall Court (way 449252459) Overpass answered 502
+  twice, so it keeps its point for now. Notes in docs/research/gaps-and-spaces-2026-12-17.md.
 
 Next: register name searches for Lincoln Square, Cutting Room Square, Symphony Park, St
 Peter's Square and Kampus were cut short (the session restarted) and need rerunning;
