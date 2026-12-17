@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17: Waterfront Quay pocket park and play park confirmed (branch claude/waterfront-basis)
+
+- The owner checked Schedule 3 of the 2021 section 106 agreement for 19/74411/HYBEIA on a
+  decision card. The pocket park and the Barbadense roof top play park now show access
+  basis "planning obligation", open in their management plan hours (paragraph 9.1), with
+  temporary closures (9.3).
+- Eastern Arrival Square stays "not yet confirmed": on the agreement's publicly
+  accessible locations plan (Schedule 2, drawing PLZ053) it is hatched as an area whose
+  delivery is subject to agreement with the council, not shaded as open at all hours.
+
+Next: look for that later agreement or the Uplands Quarter landscape approvals on the
+register; the quayside promenade, shaded as open at all hours on the same plan, could be
+its own space under paragraph 9.2.
+
 ## 2026-12-17: Greengate walkway basis confirmed (branch claude/project-thread-t8fq1o)
 
 - The owner checked condition 6 of 17/69573/FUL (as amended by OTH/2024/1872) on a

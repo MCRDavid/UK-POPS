@@ -1,6 +1,6 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied. The section 106 agreement is a scanned document, read by OCR in memory; its
-# wording is to be checked by eye against the council's copy (docs/research/salford-spaces-2026-12-17.md).
+# wording was checked by the project owner against the council's copy on 17 December 2026.
 id: salford/barbadense-roof-top-play-park
 name: Barbadense roof top play park, Waterfront Quay
 council: salford
@@ -16,8 +16,14 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    During the opening hours in its approved management plan (section 106 agreement,
+    Schedule 3, paragraph 9.1)
+  closures: >-
+    May be closed temporarily for emergencies, maintenance, repair or cleaning (Schedule 3,
+    paragraph 9.3)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -50,7 +56,7 @@ sources:
     url: https://www.openstreetmap.org/way/438309387
     checked: 2026-12-17
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-17
 summary: >-
   A planned playground on the roof of Barbadense Block 1, a multi-storey car park in the
@@ -60,5 +66,4 @@ summary: >-
   to the public during the hours in its management plan for the lifetime of the
   development, with temporary closures allowed for emergencies, maintenance, repair or
   cleaning. In 2024 the council certified that the permission had been lawfully started.
-  The access basis is shown as not yet confirmed until the clauses have been checked by
-  eye.
+  The project owner checked the clauses against the council's copy on 17 December 2026.
