@@ -1,0 +1,56 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/ancoats-green
+name: Ancoats Green
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  point: [-2.2239169, 53.4869889]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped park
+    named Ancoats Green (relation 19386704, read 17 December 2026)
+  outline:
+    osm: [relation/19386704]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the park named Ancoats Green
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Delegated report for application 136141/VO/2023 (Ancoats public realm improvements)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNL1eIAH
+    planning_reference: 136141/VO/2023
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 136141/VO/2023
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNLEYIA5
+    planning_reference: 136141/VO/2023
+    document_date: 2023-03-27
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Ancoats Green (OpenStreetMap relation 19386704)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/19386704
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A public open space in Ancoats, off Wadeford Close and Portugal Street. On 27 March 2023
+  the council approved its own scheme to improve Ancoats Green and two nearby areas, with
+  new planting, informal children's play equipment, boundaries, wayfinding and better
+  links to Jersey Street. The report says the whole park would close while the first phase
+  of works is built. Landscaping and landscape management details were approved in 2025.
+  The documents read do not say who owns the land, set opening hours or state a legal
+  right of public access to it.
