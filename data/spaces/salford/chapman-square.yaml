@@ -1,0 +1,43 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The decision notice is a scanned image, read by OCR in memory.
+id: salford/chapman-square
+name: Chapman Square, Peel Park campus
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2738156, 53.4865073]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Cockcroft Road mapped as a pedestrian street, postcode M5 4BR (way 100822207, read 17
+    December 2026), which the permission names with Chapman Square; the square itself is
+    not yet placed
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 11/60336/FUL (Arts Building and public realm, Peel Park campus)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Ptb8IAC
+    planning_reference: 11/60336/FUL
+    document_date: 2011-08-18
+    checked: 2026-12-17
+  s2:
+    kind: openstreetmap
+    title: Cockcroft Road (OpenStreetMap way 100822207)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/100822207
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  Public realm improvements to Chapman Square and Cockcroft Road on the University of
+  Salford's Peel Park campus, approved on 18 August 2011 (planning permission 11/60336/FUL)
+  with a new teaching building for the arts that includes a cafe, shops and a theatre. The
+  documents read do not say who owns the square or set a legal right of public access.

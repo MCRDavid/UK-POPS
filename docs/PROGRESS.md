@@ -15,6 +15,13 @@ the owner. Keep entries short and factual.
 Next: Kampus and the Lincoln Square permission 120014/FO/2018 by reference; Albert Square
 (124918/VO/2019, named in the St Peter's Square report).
 
+## 2026-12-17: three more Salford spaces from a wider search
+
+- Register search for new Salford leads. Added Greengate public realm (2007), West
+  Riverside public space, New Bailey Street (2011) and Chapman Square, Peel Park campus
+  (2011). Owner and basis unknown. Notes in docs/research/salford-spaces-2026-12-17.md.
+- Next: the searches the page limit cut off; 23/81788/FUL section 106 (March 2026).
+
 ## 2026-12-17: Waterfront Quay promenade confirmed
 
 - Added the quayside promenade and ground-level routes at Waterfront Quay (PR 37). The

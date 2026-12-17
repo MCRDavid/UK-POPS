@@ -1,0 +1,46 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The decision notice is a scanned image, read by OCR in memory.
+id: salford/greengate-public-realm
+name: Greengate public realm
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2474656, 53.4863818]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Greengate mapped as a living street, postcode M3 7GG (way 213931006, read 17 December
+    2026). The permission covers spaces along Greengate between the River Irwell and the
+    railway viaduct; their exact outlines are not yet known
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 06/53597/FUL (new public realm at Greengate)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QYykIAG
+    planning_reference: 06/53597/FUL
+    clause: Condition on a management plan for the maintenance of the public realm
+    document_date: 2007-06-21
+    checked: 2026-12-17
+  s2:
+    kind: openstreetmap
+    title: Greengate (OpenStreetMap way 213931006)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/213931006
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  New public realm at Greengate, approved on 21 June 2007 (planning permission
+  06/53597/FUL): a square by the water fronting the River Irwell, a wider pedestrian route
+  along Greengate, and a new city square north of the railway viaduct with a pedestrian
+  bridge over the Irwell to Victoria Street. A condition required a management plan for
+  maintaining the public realm before work began. The documents read do not say who owns
+  the land, whether every part was built, or set a legal right of public access.
