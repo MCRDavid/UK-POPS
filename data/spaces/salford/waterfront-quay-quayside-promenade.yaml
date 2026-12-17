@@ -1,0 +1,66 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The section 106 agreement is a scanned document, read by OCR in memory; its
+# wording was checked by the project owner against the council's copy on 17 December 2026.
+id: salford/waterfront-quay-quayside-promenade
+name: Quayside promenade and routes, Waterfront Quay
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2880332, 53.4698794]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026).
+    The promenade and routes run around the edges of the site beside Ontario Basin and the
+    smaller basins; their exact line is not yet mapped here
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for planning permission 19/74411/HYBEIA (Waterfront Quay), 2021
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NWw3IAG
+    planning_reference: 19/74411/HYBEIA
+    clause: Schedule 3, paragraphs 9.2 and 9.3; Schedule 2 plan PLZ053 (publicly accessible locations, ground level)
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74411/HYBEIA (Waterfront Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NZC3IAO
+    planning_reference: 19/74411/HYBEIA
+    document_date: 2021-05-14
+    checked: 2026-12-17
+  s3:
+    kind: decision_notice
+    title: Certificate of lawfulness PA/2024/0675 (permission 19/74411/HYBEIA lawfully implemented)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000007EKXfIAO
+    planning_reference: PA/2024/0675
+    document_date: 2024-06-24
+    checked: 2026-12-17
+  s4:
+    kind: openstreetmap
+    title: Waterfront Quay (OpenStreetMap way 438309387)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/438309387
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  The quayside promenade and the ground-level walking and cycling routes of the Waterfront
+  Quay redevelopment at Salford Quays (planning permission 19/74411/HYBEIA). The 2021
+  section 106 agreement (a legal agreement with the council) refers to a quayside
+  promenade, and its plan of publicly accessible places shades most of the ground-level
+  routes and quaysides as accessible by the public at all hours. Schedule 3, paragraph
+  9.2, says the public must have continuous unrestricted access to those areas, with
+  temporary closures allowed for emergencies, maintenance, repair or cleaning
+  (paragraph 9.3). In 2024 the council certified that the permission had been lawfully
+  started. The access basis is shown as not yet confirmed until the project owner has
+  checked paragraph 9.2 and the plan.
