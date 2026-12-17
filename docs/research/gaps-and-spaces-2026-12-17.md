@@ -1,0 +1,46 @@
+# Filling gaps and more Manchester spaces: 17 December 2026
+
+Leads came from the Find leads artifacts of the hand run on 15 December 2026 (run
+49424846001), the newest run with results: every automatic run since then stopped at its
+guard (reported separately). Documents were then read from the Manchester register on 17
+December 2026, in memory only, by the register finder run in the cloud environment with
+references and a short name search. Nothing was copied or committed. Names of people are
+left out. Salford is covered by another piece of work.
+
+## Gaps in existing spaces
+
+- **Hardman Square.** The register finder flagged no legal agreement among the 61 files on
+  117430/FO/2017 (approved 28 November 2017, redevelopment of the square with a pavilion,
+  two kiosks and new public realm). Condition 2 approves, among other documents, "The
+  Pavilion Management Strategy" received on 1 September 2017. That strategy says the
+  external areas will be managed by the Spinningfields Management Company, with public
+  seating for people to use. Added as the manager, described as of 2017. It is not a legal
+  right of access, so the basis stays "Not yet confirmed". Discharge of conditions records
+  (CDN/18/0070, CDN/18/0173, CDN/18/0581, CDN/18/0870, CDN/18/0960, CDN/19/0248) and a
+  non-material amendment (120064/NMC/2018) cover drainage, materials, landscaping, public
+  art and the pavilion; none read so far gives an owner or access terms.
+- **Angel Square.** Rechecked 135551/FO/2022 and its later records (139033/NMC/2024,
+  145031/NMC/2026, CDN/25/1104). The register finder flagged no legal agreement. No change.
+- **Exchange Square.** Rechecked 138477/VO/2023: the flagged files are the decision notice and
+  delegated report, already read. No change.
+- **Council-run squares (Piccadilly Gardens, Cathedral Gardens).** The Christmas market
+  officer reports of 2024 and 2025 were searched for "owned", "ownership", "landowner"
+  and "freehold": no match. A "City Council Development" application does not by itself
+  show who owns the land, so ownership stays "Not yet confirmed".
+
+## New spaces
+
+- **Pall Mall Court piazza, King Street** (133879/FO/2022, approved 24 October 2022;
+  conditions varied by 143486/JO/2025 on 24 November 2025). Condition 22 asks for disabled
+  access to all areas of public realm; condition 30 asks for a strategy to manage the
+  public realm next to the piazza. The 2025 officer report calls the space Pollen Square.
+  A 2009 listed building consent (090388/LO/2009/C1) covered security works to the piazza,
+  including gates at its south east corner. No owner or access terms. Placed at the
+  OpenStreetMap pedestrian area named Pall Mall Court (way 449252459).
+
+## Leads not added (and why)
+
+| Lead | What was found | Why not |
+|---|---|---|
+| The Towers piazza, Didsbury (105267/NMC/2014/S2) | Changes to landscaping, seating and balustrades in the central piazza of a business park | Nothing suggests the public may use it |
+| Piccadilly Plaza (many sign and shopfront records) | The name of a building complex | Not a space |
