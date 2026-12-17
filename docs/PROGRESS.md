@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17: nightly guard counted its own skipped runs (branch claude/project-thread-vn42zg)
+
+- Found: a run the guard stops still ends "success", because its finder jobs are only
+  skipped. The guard counted any successful run in the last 12 hours, so the GitHub
+  schedule run 49810988049 (16 December, 13:44 UTC, outside the window, finders skipped)
+  stopped the Cloudflare timer run 49906330208 that night. The newest real lead artifacts
+  were from hand run 49424846001 (15 December). Checked with the GitHub API today.
+- Fixed: the guard now asks GitHub for each recent run's jobs and counts the run only if
+  the PlanIt or council register finder job ran and succeeded. If GitHub cannot list the
+  jobs, the run does not count, so tonight's run goes ahead. Tests added; ADR 0005 updated.
+
+Next: check that tonight's timer run (21:13 UTC) runs the finders.
+
 ## 2026-12-14: first outlines (branch claude/project-thread-06hx22, after PR 29)
 
 - PR 29 (shaded outlines) merged with every check green.

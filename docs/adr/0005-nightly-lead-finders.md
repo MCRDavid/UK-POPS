@@ -18,8 +18,11 @@ and a Cloudflare Worker timer now starts them (OEVM ADR 0024, read 13 December 2
   in the repository.
 - GitHub's schedule is the backup, at 23:43 and 02:43 UTC.
 - The first job, `leads/nightly_guard.py`, lets an automatic run go ahead only inside
-  PlanIt's 18:00 to 06:00 window (UK time) and only if no run on main has finished
-  successfully in the last 12 hours. A run by hand always goes ahead. If GitHub cannot be
+  PlanIt's 18:00 to 06:00 window (UK time) and only if no run on main in the last 12
+  hours had a finder job (PlanIt or council register) that ran and succeeded. A run the
+  guard stopped also ends "success", so the guard checks each run's jobs; counting the
+  run alone let a daytime run of GitHub's schedule stop the timer run on 16 December
+  2026. A run by hand always goes ahead. If GitHub cannot be
   asked, the run goes ahead: the finders only ask for changes, so a repeat costs little.
 - The S106 schedule reader runs only by hand, because Manchester's site refuses automated
   clients and a nightly request would only repeat a refusal.
