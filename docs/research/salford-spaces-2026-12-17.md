@@ -34,3 +34,26 @@ never copied. Names of people are left out.
 - Searching a reference lists related applications too (one search for the Salford
   Central outline permission listed many condition discharges), so the page budget goes
   quickly.
+
+## Findings so far (17 December 2026)
+
+Salford's condition decision letters list every condition of the original permission, so
+one letter gives the condition wording. Some letters are RTF, not PDF.
+
+- **Chapel Street, M3 7NH (20/76134/FUL).** Condition 15 needs an interim public realm
+  scheme until a permanent one is provided; discharged by letter OTH/2024/0668 of
+  16 August 2024
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000009dYmIIAU).
+  An interim forecourt scheme for a hotel. Not added: no named space and no access terms.
+- **Erie Basin dockside walkway (16/69216/FUL).** Letter 18/72753/DISCON of 2 January 2019
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000a76RIAQ)
+  quotes condition 10(b): landscaping, including the dockside walkway, must be provided
+  before first occupation. Condition 6(xii) asks that the walkway stays passable during
+  building, for members of the public who use it. No condition read keeps it open to the
+  public after that, so the access basis stays unknown. Candidate to add.
+- **Wilburn Basin riverside walkway (14/64851/FUL).** Letter 16/68462/DISCON of
+  2 November 2016
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RNlwIAG)
+  quotes condition 16: no home occupied until a scheme for a new section of riverside
+  walkway next to the basin is approved, and the scheme must be carried out in full. The
+  letter says the scheme was still being discussed. Next: 18/72083/DISCON for the outcome.
