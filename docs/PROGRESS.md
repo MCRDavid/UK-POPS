@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17 (evening): four more Manchester spaces (branch claude/project-thread-jxa5k3, PR 33)
+
+- Added Lincoln Square, Cutting Room Square, St Peter's Square and Symphony Park, owner and
+  access basis not yet confirmed. A 2020 officer report says the City Council manages and
+  maintains Cutting Room Square, so it is shown as manager. Outlines from OpenStreetMap for
+  all four and for Pall Mall Court piazza. 16 spaces in all.
+- Name searches now run one name at a time, since a stopped run keeps nothing.
+
+Next: Kampus and the Lincoln Square permission 120014/FO/2018 by reference; Albert Square
+(124918/VO/2019, named in the St Peter's Square report).
+
 ## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
 
 - Newest leads were from the hand run of 15 December: every automatic Find leads run since

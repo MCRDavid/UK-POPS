@@ -74,5 +74,17 @@ end, so a long run that is stopped keeps nothing).
   Shown as the manager (as of 2020); managing is not owning, so ownership stays "Not yet
   confirmed". Several temporary outdoor seating permissions (119654/FO/2018,
   119939/FO/2018, 126860/FO/2020). Outline from OpenStreetMap way 198725251.
-- **Pall Mall Court piazza outline**: Overpass answered 502 a third time for way
-  449252459, while other ways fetched fine minutes apart. It keeps its point.
+- **St Peter's Square** (141671/VO/2024, approved 12 February 2025). City Council
+  application for security bollards and a wayfinding sign. The officer report calls it a
+  fully pedestrianised, open and accessible public square. No owner or access terms.
+  Outline from OpenStreetMap relation 8876397.
+- **Symphony Park, Circle Square** (PLA-2026-000946, refused 28 August 2026;
+  145602/FO/2026). An advertising totem was refused partly for harming the place-making of
+  the public realm; the officer report describes Circle Square's public realm works. No
+  owner or access terms. Outline from OpenStreetMap way 1242612627.
+- **Outlines**: Overpass answered 502 to several single-space requests this evening, then
+  recovered. Pall Mall Court's outline came through on the last try.
+
+Not added: Kampus (signs, louvres and a 2017 conversion; the main permission was not
+found by name), Cotton Field Park (one discharge of conditions record) and Spinningfields
+Square (a terrace application under consultation and unit records).
