@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17 (late): three more Manchester spaces (branch claude/project-thread-jxa5k3)
+
+- New register searches. Added Albert Square, Deansgate Square and Ancoats Green, with
+  OpenStreetMap outlines; owner and access basis not yet confirmed. 19 Manchester spaces.
+- Viadux phase 2 has a new, unsigned section 106 agreement with no public access terms;
+  worth checking once it is signed and the application is decided.
+- Fetch outlines: dispatch one space at a time, since GitHub cancels a queued run when
+  another is queued behind it.
+
+Next: more name searches (for example Spinningfields, NOMA, First Street, Kampus by its
+original permission); Viadux phase 2 once decided.
+
 ## 2026-12-17 (evening): four more Manchester spaces (branch claude/project-thread-jxa5k3, PR 33)
 
 - Added Lincoln Square, Cutting Room Square, St Peter's Square and Symphony Park, owner and
