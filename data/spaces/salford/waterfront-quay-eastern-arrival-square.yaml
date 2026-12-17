@@ -1,0 +1,65 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The section 106 agreement is a scanned document, read by OCR in memory; its
+# wording is to be checked by eye against the council's copy (docs/research/salford-spaces-2026-12-17.md).
+id: salford/waterfront-quay-eastern-arrival-square
+name: Eastern Arrival Square, Waterfront Quay
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2839647, 53.4705471]
+  how_placed: >-
+    Placed at the Salford Quays tram stop on Waterfront Quay, as mapped in OpenStreetMap
+    (node 5813636479, read 17 December 2026), because the section 106 agreement describes
+    the square as linking the tram stop with the quayside promenade. Its exact position is
+    not yet known
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for planning permission 19/74411/HYBEIA (Waterfront Quay), 2021
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NWw3IAG
+    planning_reference: 19/74411/HYBEIA
+    clause: Definition of Eastern Arrival Square; Schedule 3, paragraphs 8.1 and 8.2
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74411/HYBEIA (Waterfront Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NZC3IAO
+    planning_reference: 19/74411/HYBEIA
+    document_date: 2021-05-14
+    checked: 2026-12-17
+  s3:
+    kind: decision_notice
+    title: Certificate of lawfulness PA/2024/0675 (permission 19/74411/HYBEIA lawfully implemented)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000007EKXfIAO
+    planning_reference: PA/2024/0675
+    document_date: 2024-06-24
+    checked: 2026-12-17
+  s4:
+    kind: openstreetmap
+    title: Salford Quays tram stop (OpenStreetMap node 5813636479)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/5813636479
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A planned public square in the Waterfront Quay redevelopment at Salford Quays
+  (planning permission 19/74411/HYBEIA). The 2021 section 106 agreement (a legal
+  agreement with the council) describes it as a mostly hard-surfaced public square
+  linking the Salford Quays tram stop with the quayside promenade. Schedule 3 says homes
+  in the Uplands Quarter may not be occupied until the square is complete and open to the
+  public. In 2024 the council certified that the permission had been lawfully started.
+  The agreement records that the council owns the freehold of most of the site. On the
+  agreement's plan of publicly accessible places, the square is hatched as an area whose
+  delivery is subject to agreement with the council, not shaded as open at all hours.

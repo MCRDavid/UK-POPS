@@ -9,11 +9,54 @@ the owner. Keep entries short and factual.
 - Added Lincoln Square, Cutting Room Square, St Peter's Square and Symphony Park, owner and
   access basis not yet confirmed. A 2020 officer report says the City Council manages and
   maintains Cutting Room Square, so it is shown as manager. Outlines from OpenStreetMap for
-  all four and for Pall Mall Court piazza. 16 spaces in all.
+  all four and for Pall Mall Court piazza. 16 Manchester spaces in all.
 - Name searches now run one name at a time, since a stopped run keeps nothing.
 
 Next: Kampus and the Lincoln Square permission 120014/FO/2018 by reference; Albert Square
 (124918/VO/2019, named in the St Peter's Square report).
+
+## 2026-12-17: Waterfront Quay pocket park and play park confirmed (branch claude/waterfront-basis)
+
+- The owner checked Schedule 3 of the 2021 section 106 agreement for 19/74411/HYBEIA on a
+  decision card. The pocket park and the Barbadense roof top play park now show access
+  basis "planning obligation", open in their management plan hours (paragraph 9.1), with
+  temporary closures (9.3).
+- Eastern Arrival Square stays "not yet confirmed": on the agreement's publicly
+  accessible locations plan (Schedule 2, drawing PLZ053) it is hatched as an area whose
+  delivery is subject to agreement with the council, not shaded as open at all hours.
+
+Next: look for that later agreement or the Uplands Quarter landscape approvals on the
+register; the quayside promenade, shaded as open at all hours on the same plan, could be
+its own space under paragraph 9.2.
+
+## 2026-12-17: Greengate walkway basis confirmed (branch claude/project-thread-t8fq1o)
+
+- The owner checked condition 6 of 17/69573/FUL (as amended by OTH/2024/1872) on a
+  decision card and confirmed it. Greengate riverside walkway now shows access basis
+  "planning condition", open at all times once the walkway opens; status stays unknown.
+- Still waiting for the owner: Schedule 3 of the Waterfront Quay section 106 agreement.
+
+## 2026-12-17: first Salford spaces (branch claude/project-thread-t8fq1o)
+
+- Picked 14 Salford leads from the PlanIt results of 13 December and looked each up on
+  Salford's register, one at a time. Documents read in memory only; notes, links and
+  dates in docs/research/salford-spaces-2026-12-17.md.
+- Added eight Salford spaces: Greengate riverside walkway, Erie Basin dockside walkway,
+  Salford Rise, Stanley Street public realm (New Bailey), Rolling Street (Middlewood
+  Locks), and at Waterfront Quay (Salford Quays) Eastern Arrival Square, a pocket park
+  and the Barbadense roof top play park. Every new one shows ownership
+  and access basis as not yet confirmed.
+- Two have access wording in a primary document, waiting for the owner's check before a
+  basis goes live: condition 6 of 17/69573/FUL (Greengate walkway kept as a continuous
+  public walkway at all times) and Schedule 3, paragraphs 8 to 10 of the 2021 section 106
+  agreement for 19/74411/HYBEIA (Waterfront Quay; a scanned document read by OCR).
+- Lesson: the register finder writes its files only at the end, so a run stopped by a
+  time limit keeps nothing. Run one reference at a time for long lookups.
+
+Next: the owner's check of the two clauses above; the Waterfront Quay Publicly
+Accessible Locations Plan (a drawing in Schedule 2 of the agreement) to place its spaces;
+the Wilburn Basin walkway outcome (18/72083/DISCON); outlines for Salford Rise and the
+Greengate walkway once mapped in OpenStreetMap.
 
 ## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
 

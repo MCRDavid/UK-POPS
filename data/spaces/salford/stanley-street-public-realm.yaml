@@ -1,0 +1,45 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/stanley-street-public-realm
+name: Stanley Street public realm, New Bailey
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2553861, 53.4814212]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Stanley Street mapped as a living street, postcode M60 9LA (way 38144870, read 17
+    December 2026), between New Bailey Street and Irwell Street
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 20/75641/REM (public realm at Stanley Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SPgmIAG
+    planning_reference: 20/75641/REM
+    clause: Condition 5 (the site's history in the new public realm)
+    document_date: 2020-10-28
+    checked: 2026-12-17
+  s2:
+    kind: openstreetmap
+    title: Stanley Street (OpenStreetMap way 38144870)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/38144870
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  Public realm along Stanley Street, between New Bailey Street and Irwell Street, in the
+  New Bailey part of the Salford Central regeneration area. Approved on 28 October 2020 as
+  reserved matters (the detailed design) under outline planning permission
+  09/57950/EIAHYB. Condition 5 asks for the site's history and archaeology to be marked in
+  the new public realm. The documents read do not say who owns the land or set a legal
+  right of public access.
