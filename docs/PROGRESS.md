@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17: Greengate walkway basis confirmed (branch claude/project-thread-t8fq1o)
+
+- The owner checked condition 6 of 17/69573/FUL (as amended by OTH/2024/1872) on a
+  decision card and confirmed it. Greengate riverside walkway now shows access basis
+  "planning condition", open at all times once the walkway opens; status stays unknown.
+- Still waiting for the owner: Schedule 3 of the Waterfront Quay section 106 agreement.
+
 ## 2026-12-17: first Salford spaces (branch claude/project-thread-t8fq1o)
 
 - Picked 14 Salford leads from the PlanIt results of 13 December and looked each up on
