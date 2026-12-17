@@ -12,7 +12,7 @@ the owner. Keep entries short and factual.
 - Added eight Salford spaces: Greengate riverside walkway, Erie Basin dockside walkway,
   Salford Rise, Stanley Street public realm (New Bailey), Rolling Street (Middlewood
   Locks), and at Waterfront Quay (Salford Quays) Eastern Arrival Square, a pocket park
-  and the Barbadense roof top play park. 18 spaces in all. Every new one shows ownership
+  and the Barbadense roof top play park. Every new one shows ownership
   and access basis as not yet confirmed.
 - Two have access wording in a primary document, waiting for the owner's check before a
   basis goes live: condition 6 of 17/69573/FUL (Greengate walkway kept as a continuous
@@ -25,6 +25,7 @@ Next: the owner's check of the two clauses above; the Waterfront Quay Publicly
 Accessible Locations Plan (a drawing in Schedule 2 of the agreement) to place its spaces;
 the Wilburn Basin walkway outcome (18/72083/DISCON); outlines for Salford Rise and the
 Greengate walkway once mapped in OpenStreetMap.
+
 ## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
 
 - Newest leads were from the hand run of 15 December: every automatic Find leads run since
