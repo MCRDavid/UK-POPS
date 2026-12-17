@@ -25,6 +25,38 @@ Next: the owner's check of the two clauses above; the Waterfront Quay Publicly
 Accessible Locations Plan (a drawing in Schedule 2 of the agreement) to place its spaces;
 the Wilburn Basin walkway outcome (18/72083/DISCON); outlines for Salford Rise and the
 Greengate walkway once mapped in OpenStreetMap.
+## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
+
+- Newest leads were from the hand run of 15 December: every automatic Find leads run since
+  then stopped at its guard, because a run the guard skipped also counted as a success.
+  Fixed separately in PR 31.
+- Hardman Square: no legal agreement flagged on 117430/FO/2017. The management strategy
+  approved under its condition 2 names the Spinningfields Management Company as managing
+  the external areas, so it is shown as the manager (as of 2017). Access basis and owner
+  still not confirmed.
+- Angel Square, Exchange Square, Piccadilly Gardens and Cathedral Gardens rechecked: no
+  owner or access terms in the documents read.
+- Added Pall Mall Court piazza (133879/FO/2022, 143486/JO/2025) and Great Northern Square
+  (135565/FO/2022, undecided), both owner and basis not yet confirmed. Great Northern Square has
+  its OpenStreetMap outline; for Pall Mall Court (way 449252459) Overpass answered 502
+  twice, so it keeps its point for now. Notes in docs/research/gaps-and-spaces-2026-12-17.md.
+
+Next: register name searches for Lincoln Square, Cutting Room Square, Symphony Park, St
+Peter's Square and Kampus were cut short (the session restarted) and need rerunning;
+Hardman Square still has no area in OpenStreetMap.
+
+## 2026-12-17: nightly guard counted its own skipped runs (branch claude/project-thread-vn42zg)
+
+- Found: a run the guard stops still ends "success", because its finder jobs are only
+  skipped. The guard counted any successful run in the last 12 hours, so the GitHub
+  schedule run 49810988049 (16 December, 13:44 UTC, outside the window, finders skipped)
+  stopped the Cloudflare timer run 49906330208 that night. The newest real lead artifacts
+  were from hand run 49424846001 (15 December). Checked with the GitHub API today.
+- Fixed: the guard now asks GitHub for each recent run's jobs and counts the run only if
+  the PlanIt or council register finder job ran and succeeded. If GitHub cannot list the
+  jobs, the run does not count, so tonight's run goes ahead. Tests added; ADR 0005 updated.
+
+Next: check that tonight's timer run (21:13 UTC) runs the finders.
 
 ## 2026-12-14: first outlines (branch claude/project-thread-06hx22, after PR 29)
 

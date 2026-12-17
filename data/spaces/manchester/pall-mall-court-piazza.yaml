@@ -1,0 +1,71 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/pall-mall-court-piazza
+name: Pall Mall Court piazza
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2431835, 53.4812714]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian area named Pall Mall Court (way 449252459, read 17 December 2026). The
+    decision notices give the address Pall Mall Court, 67 King Street, Manchester, M2 4PD
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 133879/FO/2022 (refurbishment of Pall Mall Court)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNbn9IAD
+    planning_reference: 133879/FO/2022
+    clause: Conditions 22 (disabled access to all areas of public realm) and 30 (public realm next to the piazza)
+    document_date: 2022-10-24
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 143486/JO/2025 (changes to conditions of 133879/FO/2022)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxOf8IAF
+    planning_reference: 143486/JO/2025
+    clause: Conditions 25 (external areas of the ground floor commercial spaces), 26 (landscape management plan) and 30 (public realm next to the piazza)
+    document_date: 2025-11-24
+    checked: 2026-12-17
+  s3:
+    kind: council_report
+    title: Officer report for application 143486/JO/2025
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxSAPIA3
+    planning_reference: 143486/JO/2025
+    checked: 2026-12-17
+  s4:
+    kind: other
+    title: Planning register record for 090388/LO/2009/C1 (security works to the piazza)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/s/detail/a1DSl000007G1vKMAS?c__r=Arcus_BE_Public_Register
+    planning_reference: 090388/LO/2009/C1
+    document_date: 2009-09-01
+    checked: 2026-12-17
+  s5:
+    kind: openstreetmap
+    title: Pall Mall Court (OpenStreetMap way 449252459)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/449252459
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A paved piazza behind Pall Mall Court, a listed 1960s office building on King Street,
+  next to the pedestrianised Pall Mall. In 2009 the council gave listed building consent for
+  security works to the piazza, including gates at its south east corner and more CCTV. On
+  24 October 2022 the council approved a refurbishment with a new entrance from the piazza.
+  Its conditions ask for disabled access to all areas of public realm and for a strategy to
+  manage the public realm next to the piazza. A 2025 officer report calls the space Pollen
+  Square. The documents read do not say who owns the piazza, set its opening hours or state
+  a legal right of public access to it.
