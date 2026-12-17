@@ -4,6 +4,26 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
+
+- Newest leads were from the hand run of 15 December: every automatic Find leads run since
+  then stopped at its guard, because a run the guard skipped also counted as a success.
+  Fixed separately in PR 31.
+- Hardman Square: no legal agreement flagged on 117430/FO/2017. The management strategy
+  approved under its condition 2 names the Spinningfields Management Company as managing
+  the external areas, so it is shown as the manager (as of 2017). Access basis and owner
+  still not confirmed.
+- Angel Square, Exchange Square, Piccadilly Gardens and Cathedral Gardens rechecked: no
+  owner or access terms in the documents read.
+- Added Pall Mall Court piazza (133879/FO/2022, 143486/JO/2025) and Great Northern Square
+  (135565/FO/2022, undecided), both owner and basis not yet confirmed. Great Northern Square has
+  its OpenStreetMap outline; for Pall Mall Court (way 449252459) Overpass answered 502
+  twice, so it keeps its point for now. Notes in docs/research/gaps-and-spaces-2026-12-17.md.
+
+Next: register name searches for Lincoln Square, Cutting Room Square, Symphony Park, St
+Peter's Square and Kampus were cut short (the session restarted) and need rerunning;
+Hardman Square still has no area in OpenStreetMap.
+
 ## 2026-12-17: nightly guard counted its own skipped runs (branch claude/project-thread-vn42zg)
 
 - Found: a run the guard stops still ends "success", because its finder jobs are only

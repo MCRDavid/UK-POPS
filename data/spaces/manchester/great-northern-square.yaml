@@ -1,0 +1,57 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/great-northern-square
+name: Great Northern Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2492586, 53.4778441]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian area named Great Northern Square, postcode M3 3EP (relation 8119112, read 17
+    December 2026)
+  outline:
+    osm: [relation/8119112]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the pedestrian area named Great Northern Square
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Planning register record for application 135565/FO/2022 (Great Northern complex)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/s/detail/a1DSl000007GeX9MAK?c__r=Arcus_BE_Public_Register
+    planning_reference: 135565/FO/2022
+    checked: 2026-12-17
+  s2:
+    kind: s106_agreement
+    title: Draft section 106 agreement for application 135565/FO/2022 (not signed or dated)
+    publisher: Manchester City Council planning register
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMOnaIAH
+    planning_reference: 135565/FO/2022
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Great Northern Square (OpenStreetMap relation 8119112)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/8119112
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A square in front of the Great Northern Warehouse, between Deansgate and Peter Street.
+  Application 135565/FO/2022, for the wider Great Northern complex, includes public realm
+  works to reconfigure the square and add more public realm. On 17 December 2026 the
+  register showed it at "Recommendation Made", with no decision yet. A draft section 106
+  agreement (a legal agreement with the council) filed in February 2024 deals with
+  housing and viability; it has no public access terms and is not signed. The documents
+  read do not say who owns the square itself, set opening hours or state a legal right of
+  public access to it.
