@@ -17,8 +17,14 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all hours: continuous unrestricted public access to the areas the agreement's plan
+    marks as accessible at all hours (Schedule 3, paragraph 9.2)
+  closures: >-
+    May be closed temporarily for emergencies, maintenance, repair or cleaning (Schedule 3,
+    paragraph 9.3)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -51,7 +57,7 @@ sources:
     url: https://www.openstreetmap.org/way/438309387
     checked: 2026-12-17
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-17
 summary: >-
   The quayside promenade and the ground-level walking and cycling routes of the Waterfront
@@ -63,5 +69,5 @@ summary: >-
   9.2, says the public must have continuous unrestricted access to those areas, with
   temporary closures allowed for emergencies, maintenance, repair or cleaning
   (paragraph 9.3). In 2024 the council certified that the permission had been lawfully
-  started. The access basis is shown as not yet confirmed until the project owner has
-  checked paragraph 9.2 and the plan.
+  started. The project owner checked paragraph 9.2 against the council's copy on
+  17 December 2026.
