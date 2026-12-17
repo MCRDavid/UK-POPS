@@ -1,0 +1,39 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/symphony-park",
+  "osm": [
+   "way/1242612627"
+  ],
+  "fetched": "2026-12-17",
+  "osm_data_as_of": "2026-12-17T18:21:38Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.238905,
+     53.4732207
+    ],
+    [
+     -2.2382758,
+     53.4725053
+    ],
+    [
+     -2.2378682,
+     53.4726323
+    ],
+    [
+     -2.2384977,
+     53.4733477
+    ],
+    [
+     -2.238905,
+     53.4732207
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/lincoln-square
+name: Lincoln Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2471212, 53.4796266]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian way named Lincoln Square, postcode M2 5JJ (way 30095475, read 17 December
+    2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application PLA-2026-001695 (temporary Christmas market)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fQlYQIA0
+    planning_reference: PLA-2026-001695
+    document_date: 2026-12-02
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision letter for application 132591/NMC/2021 (more landscaping, Lincoln Square development)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNImWIAX
+    planning_reference: 132591/NMC/2021
+    document_date: 2022-12-30
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Lincoln Square (OpenStreetMap way 30095475)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30095475
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A square in the Civic Quarter of the city centre (as named in OpenStreetMap). On
+  2 December 2026 the council approved its own application to use the square, which the
+  application describes as public open space, for a Christmas market for 47 days. In 2022
+  it approved more hard and soft landscaping outside Centurion House as part of the Lincoln
+  Square development (permission 120014/FO/2018, not read yet). The documents read do not
+  say who owns the square, set opening hours or state a legal right of public access to it.

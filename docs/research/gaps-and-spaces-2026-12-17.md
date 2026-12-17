@@ -57,3 +57,34 @@ restarted, and the results were lost. It needs rerunning.
 |---|---|---|
 | The Towers piazza, Didsbury (105267/NMC/2014/S2) | Changes to landscaping, seating and balustrades in the central piazza of a business park | Nothing suggests the public may use it |
 | Piccadilly Plaza (many sign and shopfront records) | The name of a building complex | Not a space |
+
+## Evening of 17 December: more Manchester spaces
+
+The name searches were rerun one name at a time (each run writes its results only at the
+end, so a long run that is stopped keeps nothing).
+
+- **Lincoln Square** (PLA-2026-001695, approved 2 December 2026). City Council application
+  to use the square, described as public open space, for a Christmas market. 132591/NMC/2021
+  added landscaping outside Centurion House as part of the Lincoln Square development
+  (120014/FO/2018, not read yet). On 8 January 2026 the council refused to discharge
+  conditions of that permission, including its maintenance and management strategy,
+  because the information was not enough (CDN/21/0794). No owner or access terms.
+- **Cutting Room Square, Ancoats** (126860/FO/2020, approved 30 June 2020). The officer
+  report says the square is public realm that the City Council manages and maintains.
+  Shown as the manager (as of 2020); managing is not owning, so ownership stays "Not yet
+  confirmed". Several temporary outdoor seating permissions (119654/FO/2018,
+  119939/FO/2018, 126860/FO/2020). Outline from OpenStreetMap way 198725251.
+- **St Peter's Square** (141671/VO/2024, approved 12 February 2025). City Council
+  application for security bollards and a wayfinding sign. The officer report calls it a
+  fully pedestrianised, open and accessible public square. No owner or access terms.
+  Outline from OpenStreetMap relation 8876397.
+- **Symphony Park, Circle Square** (PLA-2026-000946, refused 28 August 2026;
+  145602/FO/2026). An advertising totem was refused partly for harming the place-making of
+  the public realm; the officer report describes Circle Square's public realm works. No
+  owner or access terms. Outline from OpenStreetMap way 1242612627.
+- **Outlines**: Overpass answered 502 to several single-space requests this evening, then
+  recovered. Pall Mall Court's outline came through on the last try.
+
+Not added: Kampus (signs, louvres and a 2017 conversion; the main permission was not
+found by name), Cotton Field Park (one discharge of conditions record) and Spinningfields
+Square (a terrace application under consultation and unit records).

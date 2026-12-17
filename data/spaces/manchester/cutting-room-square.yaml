@@ -1,0 +1,59 @@
+# Sources read on 17 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/cutting-room-square
+name: Cutting Room Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2289847, 53.484368]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    square named Cutting Room Square in Ancoats (way 198725251, read 17 December 2026)
+  outline:
+    osm: [way/198725251]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the square named Cutting Room Square
+ownership:
+  type: unknown
+  manager: Manchester City Council (as described in 2020)
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Delegated officer report for application 126860/FO/2020 (outdoor seating on part of the square)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pu33LIAR
+    planning_reference: 126860/FO/2020
+    document_date: 2020-06-30
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 126860/FO/2020
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuRybIAF
+    planning_reference: 126860/FO/2020
+    document_date: 2020-06-30
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Cutting Room Square (OpenStreetMap way 198725251)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/198725251
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  An area of landscaped public realm in Ancoats, south of Halle St Peter's, with shops,
+  restaurants and homes around it. A 2020 officer report says the square is part of the
+  public realm in Ancoats that the City Council manages and maintains, and that the council
+  wants enough space kept in it for visitors and residents. The council has let nearby
+  businesses put tables and chairs on small parts of the square for set periods. The
+  documents read do not say who owns the square or state a legal right of public access
+  to it.
