@@ -43,6 +43,15 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/19386704
     checked: 2026-12-17
+  s4:
+    kind: decision_notice
+    title: Decision notice for CDN/25/0118 (conditions 14 to 17 of 136141/VO/2023)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKk7nIAD
+    planning_reference: 136141/VO/2023
+    clause: Condition 16 (landscape management)
+    document_date: 2025-04-14
+    checked: 2026-12-17
 verification:
   level: unverified
   last_reviewed: 2026-12-17
@@ -51,6 +60,7 @@ summary: >-
   the council approved its own scheme to improve Ancoats Green and two nearby areas, with
   new planting, informal children's play equipment, boundaries, wayfinding and better
   links to Jersey Street. The report says the whole park would close while the first phase
-  of works is built. Landscaping and landscape management details were approved in 2025.
+  of works is built. Landscaping and landscape management details were approved on
+  14 April 2025.
   The documents read do not say who owns the land, set opening hours or state a legal
   right of public access to it.
