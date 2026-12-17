@@ -1,0 +1,57 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/greengate-riverside-walkway
+name: Greengate riverside walkway
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2488278, 53.4877955]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    site named Embankment Exchange, Greengate (way 675828808, read 17 December 2026). The
+    walkway runs beside the River Irwell on the edge of this site; its exact line is not
+    yet known
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision on non-material amendment OTH/2024/1872 (new wording of condition 6, riverside walkway)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000G3jSTIAZ
+    planning_reference: 17/69573/FUL
+    clause: Condition 6 (riverside walkway), as amended
+    document_date: 2025-01-15
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision letter OTH/2024/1449 (conditions 6 and 18 not yet discharged)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000S1bbiIAB
+    planning_reference: 17/69573/FUL
+    clause: Condition 6 (riverside walkway)
+    document_date: 2025-08-05
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Embankment Exchange (OpenStreetMap way 675828808)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/675828808
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A new public riverside walkway beside the River Irwell at Greengate, required by
+  condition 6 of planning permission 17/69573/FUL to replace a public walkway lost to the
+  development. The condition asks for a safe, direct route for walking and cycling that
+  joins existing sections of the riverside walkway. As amended in January 2025, the
+  walkway opens once the walkway to the south east is open, giving a through route to New
+  Bridge Street. In August 2025 the council had not yet approved the details, and a new
+  request was under consultation when checked. The access basis is shown as not yet
+  confirmed until the condition has been checked by the project owner.

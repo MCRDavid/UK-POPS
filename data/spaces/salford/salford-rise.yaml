@@ -1,0 +1,54 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/salford-rise
+name: Salford Rise
+council: salford
+status: unknown
+space_type: route
+level: elevated
+location:
+  point: [-2.2753718, 53.4920364]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    bridge named Salford Rise over Frederick Road (way 1425790137, read 17 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Decision on non-material amendment OTH/2024/0995, describing planning permission 22/79440/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000A7G0iIAF
+    planning_reference: 22/79440/FUL
+    clause: Section 1.3 (what the permission allows)
+    document_date: 2024-08-28
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision letter OTH/2026/0695 (conditions 13 and 14, phase 1)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000qW7q4IAC
+    planning_reference: 22/79440/FUL
+    clause: Condition 14 (landscape maintenance)
+    document_date: 2026-06-29
+    checked: 2026-12-17
+  s3:
+    kind: openstreetmap
+    title: Salford Rise bridge (OpenStreetMap way 1425790137)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1425790137
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A planted bridge for walking and cycling, about 90 metres long and 10 metres wide, over
+  Frederick Road, approved in May 2022 (planning permission 22/79440/FUL). The same
+  permission covers a terraced public realm to the north, called Salford Steps, with plazas
+  and open space that could host events, and a walking and cycling route along Wynne
+  Street. In June 2026 the council approved the landscape management and maintenance plan
+  for phase 1, for the lifetime of the development. The documents read do not say who owns
+  the land or set a legal right of public access.
