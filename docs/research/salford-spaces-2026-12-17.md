@@ -1,0 +1,36 @@
+# Salford spaces: leads checked on 17 December 2026
+
+Leads only until a council document is read. Documents are read from Salford City
+Council's own register (salfordcitycouncil.my.site.com), in memory only, and linked,
+never copied. Names of people are left out.
+
+## Where the leads came from
+
+- The PlanIt results of the Find leads run of 13 December 2026 (artifact 16701228206)
+  held 413 Salford applications. Leaving out those found only by "management plan", 172
+  were left. Earlier register runs had only reached Manchester, so no Salford record had
+  been opened before today.
+- Picked for a register lookup because the description names a public realm scheme, a
+  square, a riverside or dockside walkway, or a public realm condition:
+
+| Reference (Salford) | Place | Why it is a lead |
+|---|---|---|
+| 09/57950/EIAHYB, 15/65881/REM, 17/69792/REM, 20/75641/REM | Stanley Street, New Bailey (Salford Central masterplan) | Reserved matters for public realm at Stanley Street |
+| 20/75494/FULEIA | Bridge Street and New Bailey Street | Condition 15, public realm management |
+| 21/78473/HYBEIA (and 19/74465/HYBEIA) | Greengate, Collier Street, Queen and King Street | Hybrid permission with public realm and a public square; condition 33, landscape management plan |
+| 17/69573/FUL | Norton Court and Embankment Exchange, Greengate | Condition 6, riverside walkway (trigger for opening amended) |
+| 21/77560/FUL | Rolling Street, Middlewood Locks | Public realm improvements |
+| 15/66481/FUL, PA/2024/0864 | Michigan Avenue, MediaCityUK | Public realm at the turning circle; a later condition requires all the public realm works |
+| 20/76134/FUL | Chapel Street, M3 7NH | Condition 15, interim public realm scheme |
+| 16/69216/FUL | Erie Basin, Salford Quays | New public dockside walkway |
+| 14/64851/FUL | Wilburn Basin, Ordsall Lane | Condition 16, new section of riverside walkway |
+| 22/79440/FUL | Salford Rise, Frederick Road | Green bridge and public realm |
+| 19/74411/HYBEIA | Waterfront Quay, Salford Quays | Hybrid scheme with public realm |
+
+## Lessons
+
+- The register finder writes its CSV files only when it finishes. A run stopped by a time
+  limit (40 minutes here) keeps nothing. For long lookups, run one reference at a time.
+- Searching a reference lists related applications too (one search for the Salford
+  Central outline permission listed many condition discharges), so the page budget goes
+  quickly.
