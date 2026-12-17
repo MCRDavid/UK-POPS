@@ -1,0 +1,64 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied. The section 106 agreement is a scanned document, read by OCR in memory; its
+# wording is to be checked by eye against the council's copy (docs/research/salford-spaces-2026-12-17.md).
+id: salford/waterfront-quay-pocket-park
+name: Pocket park, Waterfront Quay
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  point: [-2.2880332, 53.4698794]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026),
+    not at the pocket park itself, whose position within the site is not yet known
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for planning permission 19/74411/HYBEIA (Waterfront Quay), 2021
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NWw3IAG
+    planning_reference: 19/74411/HYBEIA
+    clause: Definition of Pocket Park; Schedule 3, paragraphs 8.3, 8.4, 9.1, 9.3 and 10
+    checked: 2026-12-17
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74411/HYBEIA (Waterfront Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NZC3IAO
+    planning_reference: 19/74411/HYBEIA
+    document_date: 2021-05-14
+    checked: 2026-12-17
+  s3:
+    kind: decision_notice
+    title: Certificate of lawfulness PA/2024/0675 (permission 19/74411/HYBEIA lawfully implemented)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000007EKXfIAO
+    planning_reference: PA/2024/0675
+    document_date: 2024-06-24
+    checked: 2026-12-17
+  s4:
+    kind: openstreetmap
+    title: Waterfront Quay (OpenStreetMap way 438309387)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/438309387
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A planned public pocket park in the Waterfront Quay redevelopment at Salford Quays
+  (planning permission 19/74411/HYBEIA). The 2021 section 106 agreement (a legal
+  agreement with the council) describes a mostly soft-landscaped public park with an
+  educational garden. Schedule 3 says it must be complete and open to the public before
+  Acala Block 3 is occupied, and open to the public during the hours in an approved
+  management plan for the lifetime of the development, with temporary closures allowed
+  for emergencies, maintenance, repair or cleaning. In 2024 the council certified that the
+  permission had been lawfully started. The access basis is shown as not yet confirmed
+  until the clauses have been checked by eye.

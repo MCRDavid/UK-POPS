@@ -4,6 +4,28 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-17: first Salford spaces (branch claude/project-thread-t8fq1o)
+
+- Picked 14 Salford leads from the PlanIt results of 13 December and looked each up on
+  Salford's register, one at a time. Documents read in memory only; notes, links and
+  dates in docs/research/salford-spaces-2026-12-17.md.
+- Added eight Salford spaces: Greengate riverside walkway, Erie Basin dockside walkway,
+  Salford Rise, Stanley Street public realm (New Bailey), Rolling Street (Middlewood
+  Locks), and at Waterfront Quay (Salford Quays) Eastern Arrival Square, a pocket park
+  and the Barbadense roof top play park. Every new one shows ownership
+  and access basis as not yet confirmed.
+- Two have access wording in a primary document, waiting for the owner's check before a
+  basis goes live: condition 6 of 17/69573/FUL (Greengate walkway kept as a continuous
+  public walkway at all times) and Schedule 3, paragraphs 8 to 10 of the 2021 section 106
+  agreement for 19/74411/HYBEIA (Waterfront Quay; a scanned document read by OCR).
+- Lesson: the register finder writes its files only at the end, so a run stopped by a
+  time limit keeps nothing. Run one reference at a time for long lookups.
+
+Next: the owner's check of the two clauses above; the Waterfront Quay Publicly
+Accessible Locations Plan (a drawing in Schedule 2 of the agreement) to place its spaces;
+the Wilburn Basin walkway outcome (18/72083/DISCON); outlines for Salford Rise and the
+Greengate walkway once mapped in OpenStreetMap.
+
 ## 2026-12-17: filling gaps, two more Manchester spaces (branch claude/project-thread-jxa5k3)
 
 - Newest leads were from the hand run of 15 December: every automatic Find leads run since

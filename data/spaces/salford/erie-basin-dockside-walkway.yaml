@@ -1,0 +1,45 @@
+# Sources read on 17 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/erie-basin-dockside-walkway
+name: Erie Basin dockside walkway
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2891515, 53.4733366]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Erie Basin
+    (way 133217967, read 17 December 2026), the dock the walkway runs beside, not at the
+    walkway itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision letter 18/72753/DISCON (conditions 7, 8 and 9), listing all conditions of 16/69216/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000a76RIAQ
+    planning_reference: 16/69216/FUL
+    clause: Conditions 6(xii) (walkway during building) and 10(b) (dockside walkway before first occupation)
+    document_date: 2019-01-02
+    checked: 2026-12-17
+  s2:
+    kind: openstreetmap
+    title: Erie Basin (OpenStreetMap way 133217967)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/133217967
+    checked: 2026-12-17
+verification:
+  level: unverified
+  last_reviewed: 2026-12-17
+summary: >-
+  A dockside walkway at Erie Basin, Salford Quays, part of a scheme of 270 apartments
+  (planning permission 16/69216/FUL). Condition 10(b) says the landscaping, including the
+  dockside walkway, must be provided before the building is first occupied. Condition
+  6(xii) asks for the walkway to stay passable during building where practicable, for the
+  members of the public who use the route. The documents read do not say who owns the
+  walkway or set a lasting legal right of public access.
