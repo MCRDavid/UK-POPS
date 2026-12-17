@@ -57,3 +57,13 @@ one letter gives the condition wording. Some letters are RTF, not PDF.
   quotes condition 16: no home occupied until a scheme for a new section of riverside
   walkway next to the basin is approved, and the scheme must be carried out in full. The
   letter says the scheme was still being discussed. Next: 18/72083/DISCON for the outcome.
+- **Salford Rise and Salford Steps (22/79440/FUL, approved May 2022).** The council's
+  decision on non-material amendment OTH/2024/0995, 28 August 2024
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000A7G0iIAF),
+  section 1.3, describes the permission: a planted bridge about 90 m long and 10 m wide
+  for walking and cycling across Frederick Road ("Salford Rise"); a new terraced public
+  realm with plazas and open space that could host events ("Salford Steps"); and a cycle
+  and walking route along Wynne Street. Letter OTH/2026/0695, 29 June 2026
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000qW7q4IAC),
+  approves the phase 1 landscape management and maintenance plan under condition 14 and
+  asks for phase 2 later. No owner or access terms read. Candidate to add (two spaces).
