@@ -124,3 +124,20 @@ one letter gives the condition wording. Some letters are RTF, not PDF.
   (PA/2024/0864): landscaping and a ramp at the Michigan Avenue turning circle, not a
   distinct space. Wilburn Basin: the walkway outcome (18/72083/DISCON) has no decision
   file flagged; needs checking.
+
+## Waterfront Quay follow-up (17 December 2026, evening)
+
+- The owner confirmed the pocket park and roof top play park clauses (PR 36). On the
+  agreement's Schedule 2 plan of publicly accessible places (drawing PLZ053, looked at by
+  eye), Eastern Arrival Square is hatched as an area whose delivery is subject to
+  agreement with the council, so it stays not yet confirmed.
+- A register search for "Waterfront Quay" (20 records) found no later agreement with the
+  council and no landscape or reserved matters approvals for the Uplands Quarter yet; only
+  early condition discharges, the lawful implementation certificate and older
+  applications. The 2020 management principles plan
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SGmuIAG)
+  names the development Cotton Quay and says a management company will run the public
+  realm, paid for by a service charge. Next: search again for "Cotton Quay", and ask
+  Salford's highways team whether the square will be adopted.
+- Added the quayside promenade and ground-level routes as their own space (paragraph
+  9.2, areas shaded as accessible at all hours), basis waiting for the owner's check.
