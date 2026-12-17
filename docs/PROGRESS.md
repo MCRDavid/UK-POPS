@@ -15,6 +15,16 @@ the owner. Keep entries short and factual.
 Next: Kampus and the Lincoln Square permission 120014/FO/2018 by reference; Albert Square
 (124918/VO/2019, named in the St Peter's Square report).
 
+## 2026-12-17: Waterfront Quay promenade confirmed
+
+- Added the quayside promenade and ground-level routes at Waterfront Quay (PR 37). The
+  owner then checked Schedule 3, paragraph 9.2 of the 2021 section 106 agreement on a
+  decision card: access basis "planning obligation", open at all hours, temporary
+  closures under paragraph 9.3.
+- A register search for "Waterfront Quay" found no later agreement for Eastern Arrival
+  Square, so it stays not yet confirmed. Next: search "Cotton Quay" (the development's
+  name), or ask Salford's highways team about adoption (the owner's call).
+
 ## 2026-12-17: Waterfront Quay pocket park and play park confirmed (branch claude/waterfront-basis)
 
 - The owner checked Schedule 3 of the 2021 section 106 agreement for 19/74411/HYBEIA on a
