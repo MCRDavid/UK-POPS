@@ -67,3 +67,36 @@ one letter gives the condition wording. Some letters are RTF, not PDF.
   (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000qW7q4IAC),
   approves the phase 1 landscape management and maintenance plan under condition 14 and
   asks for phase 2 later. No owner or access terms read. Candidate to add (two spaces).
+- **Waterfront Quay, Salford Quays (19/74411/HYBEIA, decided 19 March 2020, issued
+  14 May 2021).** Hybrid permission for homes, a hotel, a multi-storey car park with a
+  play park, a harbour lido, public realm, floating gardens and two bridges. Certificate
+  PA/2024/0675 (24 June 2024) says the permission was lawfully implemented. The final
+  section 106 agreement (2021, between the council, the developer company holding a
+  leasehold interest and its lender;
+  https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NWw3IAG)
+  is a scanned PDF, read by OCR (Tesseract) in memory. What it appears to say, to be
+  checked by eye against the council's copy before any basis goes live:
+  - Recitals: the council owns the freehold of most of the site; the developer company
+    holds a leasehold interest in most of it.
+  - Definitions: "Eastern Arrival Square", a mostly hard-surfaced public square linking
+    the Salford Quays tram stop with the quayside promenade; "Pocket Park", a mostly
+    soft-landscaped public park with an educational garden; "Barbadense Roof Top Play
+    Park", a playground on the roof of Barbadense Block 1 reached by a lift and a
+    staircase; "Public Access" on foot, by wheelchair or mobility scooter, or by bicycle.
+  - Schedule 3, paragraphs 8.1 to 8.4: the square must be built and open to the public
+    before homes in the Uplands Quarter are occupied; the pocket park before Acala
+    Block 3 is occupied.
+  - Schedule 3, paragraph 9.1: the roof top play park and the pocket park open to the
+    public during the hours in their management plans, for the lifetime of the
+    development. Paragraph 9.2: continuous unrestricted access to all areas marked
+    "accessible by the public at all hours" on the Publicly Accessible Locations Plan
+    (a drawing in Schedule 2, not read). Paragraph 9.3: the owner may close parts
+    temporarily for emergencies, maintenance, repair or cleaning.
+  - Schedule 3, paragraph 10: a pocket park management plan (access arrangements,
+    opening hours) approved before Acala Block 3 is occupied.
+- **Stanley Street public realm, New Bailey (20/75641/REM, 28 October 2020).** Reserved
+  matters approval for public realm at Stanley Street, between New Bailey Street and
+  Irwell Street, under the Salford Central outline permission 09/57950/EIAHYB
+  (https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SPgmIAG).
+  Condition 5 asks for the site's history to be marked in the new public realm. No owner
+  or access terms. Candidate to add.
