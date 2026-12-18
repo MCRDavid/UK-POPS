@@ -1,0 +1,64 @@
+{# The filters, shared by the map page and the list of all spaces (filters.js). #}
+  <form class="filters" id="filters" hidden aria-labelledby="filters-heading"{% if filter_index %} data-index="{{ filter_index }}"{% endif %}>
+    <h2 id="filters-heading">{{ filters_heading }}</h2>
+    <div class="filter">
+      <label for="filter-search">Search by name</label>
+      <input type="search" id="filter-search" name="q" autocomplete="off">
+    </div>
+    <div class="filter">
+      <label for="filter-council">Council</label>
+      <select id="filter-council" name="council">
+        <option value="">All councils</option>
+        {% for council, council_spaces in by_council if council_spaces %}
+        <option value="{{ council.id }}">{{ council.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-basis">What keeps it open</label>
+      <select id="filter-basis" name="basis">
+        <option value="">Any</option>
+        {% for basis in bases_used %}
+        <option value="{{ basis }}">{{ labels.basis[basis] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-level">Level</label>
+      <select id="filter-level" name="level">
+        <option value="">Any level</option>
+        {% for key, (label, _) in level_groups.items() %}
+        <option value="{{ key }}">{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-status">Status</label>
+      <select id="filter-status" name="status">
+        <option value="">Any status</option>
+        {% for key, (label, _) in status_groups.items() %}
+        <option value="{{ key }}">{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-owner">Who owns it</label>
+      <select id="filter-owner" name="owner">
+        <option value="">Any owner</option>
+        {% for key, group in owner_groups.items() %}
+        <option value="{{ key }}">{{ group.label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter filter-check">
+      <input type="checkbox" id="filter-hide-customers" name="hide" value="customers_only">
+      <label for="filter-hide-customers">Hide "Customers only" places</label>
+    </div>
+    <div class="filter filter-check">
+      <input type="checkbox" id="filter-free" name="free" value="yes">
+      <label for="filter-free">Only places recorded as free to enter</label>
+    </div>
+    <p class="filter-actions"><button type="reset" class="button-secondary">Clear filters</button></p>
+    <p id="filter-count" class="filter-count" role="status" aria-live="polite"></p>
+    <p class="filter-switch"><a id="filter-switch" href="{{ switch_href }}" data-base="{{ switch_href }}">{{ switch_text }}</a></p>
+  </form>

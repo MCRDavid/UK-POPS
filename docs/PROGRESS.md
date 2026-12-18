@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-18: map first, key on the map, more colour, list on its own page (branch claude/project-thread-smhvln)
+
+- The owner asked for the map at the top, the key in a pop-out on the map, more colour
+  than grey, and the list of all spaces on its own page. Done as ADR 0009: home page is
+  now the map with filters under it; the list with the same filters is at `/spaces/`;
+  coloured labels for access basis, owner and status; "not yet confirmed" is pink, not
+  grey; hollow symbols tinted. Unit, browser, axe and Lighthouse tests pass.
+
+Next: the owner to look at the live site after merge and say if the colours suit.
+
 ## 2026-12-17 (late): three more Manchester spaces (branch claude/project-thread-jxa5k3)
 
 - New register searches. Added Albert Square, Deansgate Square and Ancoats Green, with

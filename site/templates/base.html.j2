@@ -24,13 +24,14 @@
   <p class="site-name"><a href="{{ root }}">{{ site_name }}</a></p>
   <nav aria-label="Main">
     <ul>
-      <li><a href="{{ root }}"{% if path == '' %} aria-current="page"{% endif %}>Home</a></li>
+      <li><a href="{{ root }}"{% if path == '' %} aria-current="page"{% endif %}>Map</a></li>
+      <li><a href="{{ root }}spaces/"{% if path == 'spaces/' %} aria-current="page"{% endif %}>All spaces</a></li>
       <li><a href="{{ root }}about/"{% if path == 'about/' %} aria-current="page"{% endif %}>About</a></li>
       <li><a href="{{ root }}data/"{% if path == 'data/' %} aria-current="page"{% endif %}>Data</a></li>
     </ul>
   </nav>
 </header>
-<main id="main" tabindex="-1">
+<main id="main" tabindex="-1"{% if path == "" %} class="wide"{% endif %}>
 {% block main %}{% endblock %}
 </main>
 <footer class="site-footer">
