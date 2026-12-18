@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-18: leads from the 17 December nightly run (branch claude/project-thread-19gs2s)
+
+- Confirmed the Cloudflare timer run of 17 December (run 50159073634) worked end to end:
+  PlanIt 30 changed applications, register finder 41 applications, document reader 40
+  PDFs. The 02:41 UTC backup run skipped, as it should. Notes in
+  docs/research/nightly-leads-2026-12-18.md. Run artifacts can now be downloaded with
+  `gh api repos/MCRDavid/UK-POPS/actions/artifacts/ID/zip`.
+- Added Kampus square and Little David Street (115570/FO/2017; public realm maintenance
+  strategy approved under condition 13) and Wilburn Basin riverside walkway (condition 16
+  of 14/64851/FUL). Owner and access basis not yet confirmed.
+- Not added: Hotspur Press square (2018 permission seems not built; a later scheme is
+  separate) and 20-36 High Street courtyard (only early works so far).
+
 ## 2026-12-17 (late): three more Manchester spaces (branch claude/project-thread-jxa5k3)
 
 - New register searches. Added Albert Square, Deansgate Square and Ancoats Green, with
