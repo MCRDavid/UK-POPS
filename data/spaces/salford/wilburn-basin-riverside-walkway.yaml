@@ -1,0 +1,55 @@
+# Sources read on 18 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/wilburn-basin-riverside-walkway
+name: Wilburn Basin riverside walkway
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.2625469, 53.4773253]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wilburn Basin
+    (way 122044888, read 18 December 2026), the basin the walkway runs beside, not at the
+    walkway itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Letter on 16/68462/DISCON (conditions 6 and 16), listing all conditions of 14/64851/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RNlwIAG
+    planning_reference: 14/64851/FUL
+    clause: Condition 16 (new section of riverside walkway next to the basin)
+    document_date: 2016-11-02
+    checked: 2026-12-18
+  s2:
+    kind: other
+    title: Register entry for 18/72083/DISCON (compliance with condition 16), determined 24 September 2018
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq0000000pqqIAA?c__r=Arcus_BE_Public_Register
+    planning_reference: 14/64851/FUL
+    clause: Condition 16
+    checked: 2026-12-18
+  s3:
+    kind: openstreetmap
+    title: Wilburn Basin (OpenStreetMap way 122044888)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/122044888
+    checked: 2026-12-18
+verification:
+  level: unverified
+  last_reviewed: 2026-12-18
+summary: >-
+  A new section of riverside walkway beside Wilburn Basin, off Ordsall Lane, part of a
+  housing scheme under planning permission 14/64851/FUL. Condition 16 says no home may be
+  occupied until a scheme for the walkway, with a timetable, is approved, and that the
+  approved scheme must be carried out in full. A request to confirm the condition was
+  met (18/72083/DISCON) was determined on 24 September 2018; its file list shows plans
+  and structural calculations for a steel towpath walkway but no decision letter. The
+  documents read do not say who owns the walkway or set a lasting legal right of public
+  access.
