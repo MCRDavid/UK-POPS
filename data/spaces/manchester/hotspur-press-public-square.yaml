@@ -1,0 +1,58 @@
+# Sources read on 18 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/hotspur-press-public-square
+name: Hotspur Press public square (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  point: [-2.2448973, 53.4734752]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for The Hotspur
+    Press, 2 Gloucester Street (way 114615385, read 18 December 2026), the site of the
+    scheme, not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 138805/FO/2023 (2 Gloucester Street, Hotspur Press)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000dXTjBIAW
+    planning_reference: 138805/FO/2023
+    clause: >-
+      Proposal (a new public square); condition 27 (disabled access to publicly accessible
+      public realm while open to the public); condition 57 (public realm details, including
+      a management and maintenance strategy)
+    document_date: 2026-10-29
+    checked: 2026-12-18
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for application 138805/FO/2023 (redacted copy on the register)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000dXXMxIAO
+    planning_reference: 138805/FO/2023
+    clause: Schedule 3 (owner's covenants), read for public access terms; none found
+    checked: 2026-12-18
+  s3:
+    kind: openstreetmap
+    title: The Hotspur Press (OpenStreetMap way 114615385)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/114615385
+    checked: 2026-12-18
+verification:
+  level: unverified
+  last_reviewed: 2026-12-18
+summary: >-
+  A new public square planned as part of the redevelopment of the former Hotspur Press
+  on Gloucester Street, by the River Medlock. Permission 138805/FO/2023, granted on 29
+  October 2026, allows student housing above ground-floor commercial or community uses,
+  with public realm including a new public square. Condition 27 asks for full disabled
+  access to the publicly accessible public realm during the hours it is open to the
+  public, and condition 57 asks for final public realm details, including a management
+  and maintenance strategy saying who is responsible. The section 106 agreement read
+  covers other matters and sets no public access terms.
