@@ -12,6 +12,8 @@
   --border: #6b7782;
   --button-text: #ffffff;
   --button: #1d4e89;
+  --accent: #00695c;
+  --heading: #1d4e89;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,6 +27,8 @@
     --border: #98a4af;
     --button-text: #121518;
     --button: #8cc4ff;
+    --accent: #4db6ac;
+    --heading: #a9d3ff;
   }
 }
 
@@ -80,7 +84,34 @@ main {
   padding: 1rem;
 }
 
+/* The map page is wider, so the map has room. */
+main.wide {
+  max-width: 64rem;
+}
+
+h1,
+h2 {
+  color: var(--heading);
+}
+
+h2 a {
+  color: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .site-header {
+  border-top: 6px solid var(--accent);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -194,11 +225,83 @@ td {
   color: var(--muted);
 }
 
+.map-help {
+  margin-top: 0;
+}
+
+/* The map, with its key in a panel that opens over its top left corner. */
+.map-frame {
+  position: relative;
+}
+
 .map {
   width: 100%;
-  height: 22rem;
+  height: clamp(22rem, 65vh, 40rem);
   border: 1px solid var(--border);
+  border-radius: 0.35rem;
   background: var(--surface);
+}
+
+.map-key {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 3;
+  max-width: calc(100% - 1rem);
+}
+
+.map-key summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  font-weight: 700;
+  color: var(--button-text);
+  background: var(--button);
+  border: 2px solid var(--background);
+  border-radius: 0.35rem;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
+  cursor: pointer;
+}
+
+.map-key summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.map-key-panel {
+  width: min(24rem, calc(100vw - 3rem));
+  max-height: calc(clamp(22rem, 65vh, 40rem) - 5rem);
+  overflow-y: auto;
+  margin-top: 0.4rem;
+  padding: 0.25rem 1rem 0.5rem;
+  color: var(--text);
+  background: var(--background);
+  border: 2px solid var(--button);
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 35%);
+  font-size: 0.95rem;
+}
+
+.map-key-panel:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.map-key-panel h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1rem;
+  color: var(--heading);
+}
+
+.map-key-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.map-key-panel li {
+  margin: 0.25rem 0;
 }
 
 .map[hidden] {
@@ -218,9 +321,15 @@ td {
   padding: 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 0.35rem;
 }
 
-.filters h3,
+.filters h2 {
+  font-size: 1.25rem;
+}
+
+.filters h2,
 .filter-count,
 .filter-actions {
   grid-column: 1 / -1;
@@ -296,7 +405,13 @@ td {
 .space-meta {
   display: block;
   color: var(--muted);
-  margin-left: 1.75rem;
+  font-size: 0.95rem;
+}
+
+.filter-switch {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-weight: 600;
 }
 
 .marker {
@@ -304,13 +419,84 @@ td {
   margin-right: 0.35rem;
 }
 
-.legend ul {
-  list-style: none;
-  padding: 0;
+.link-list li {
+  margin: 0.25rem 0;
 }
 
-.legend li {
-  margin: 0.25rem 0;
+/* Coloured labels: what keeps a space open, who owns it and its status. Each colour has a
+   contrast of at least 4.5:1 with its tinted background (light theme) and with white
+   text on it (dark theme). Every label says its meaning in words. */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.3rem 0 0.15rem;
+}
+
+.space-item .tags,
+.space-item .space-meta {
+  margin-left: 1.75rem;
+}
+
+.tag {
+  --tag: #1b1f23;
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tag);
+  background: color-mix(in srgb, var(--tag) 10%, #ffffff);
+  border: 1px solid var(--tag);
+  border-radius: 1rem;
+}
+
+.tag-secured,
+.tag-status-open {
+  --tag: #1b5e20;
+}
+
+.tag-open,
+.tag-owner-public {
+  --tag: #1d4e89;
+}
+
+.tag-customers,
+.tag-owner-nonprofit {
+  --tag: #8a4b00;
+}
+
+.tag-unknown,
+.tag-owner-unknown {
+  --tag: #c2185b;
+}
+
+.tag-status-unknown {
+  --tag: #3949ab;
+}
+
+.tag-owner-private {
+  --tag: #6a1b9a;
+}
+
+.tag-owner-mixed {
+  --tag: #00695c;
+}
+
+.tag-status-not_yet {
+  --tag: #a04000;
+}
+
+.tag-status-closed {
+  --tag: #b71c1c;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tag {
+    color: #ffffff;
+    background: var(--tag);
+    border-color: var(--tag);
+  }
 }
 
 .breadcrumb ol {
@@ -390,6 +576,9 @@ td {
 
 @media (forced-colors: active) {
   .map-controls button,
+  .map-key summary,
+  .map-key-panel,
+  .tag,
   .button-secondary,
   .space-details {
     border-color: ButtonText;

@@ -1,7 +1,7 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker %}
+{% from "macros.html.j2" import marker, tags with context %}
 {% block main %}
-<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}">All spaces</a></li></ol></nav>
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li></ol></nav>
 <h1>{{ council.name }}</h1>
 <p>{{ site_name }} lists {{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} in the area of {{ council.name }}. The list grows as documents are checked, so a space missing here may simply not have been researched yet.</p>
 
@@ -12,7 +12,7 @@
   <li class="space-item">
     {{ marker(root, marker_name(space)) }}
     <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
-    <span class="space-meta">{{ labels.basis[space.access.basis] }}. {{ owner_groups[owner_group(space.ownership.type)].label }}. {{ labels.status[space.status] }}.</span>
+    {{ tags(space) }}
   </li>
   {% endfor %}
 </ul>

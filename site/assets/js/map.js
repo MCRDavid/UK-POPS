@@ -1,11 +1,11 @@
 // The map on the home page (blueprint sections 6.2 and 7.2).
 //
-// The map is an extra: the page works without it, and the list of spaces above it holds
-// the same spaces. Each space is drawn as a symbol whose shape and colour show its access
+// The map is an extra: the page works without it, and the list of all spaces (its own
+// page) holds the same spaces. Each space is drawn as a symbol whose shape and colour show its access
 // basis group, its colour and letter the owner (the key on the page explains them in
 // words). Where a space's outline is known, its area is shaded in the owner's colour
 // under the symbol, with a dashed edge when it is not open. Selecting either opens a
-// dialog built with textContent, never HTML, and never a MapLibre popup. The list's
+// dialog built with textContent, never HTML, and never a MapLibre popup. The
 // filters decide which spaces the map shows (filters.js sends a "spaces-filtered" event).
 //
 // The map is an extra: the page works without it. MapLibre GL JS is served from this site
@@ -95,7 +95,7 @@ async function start() {
       fadeDuration: reducedMotion ? 0 : 300,
       locale: {
         "Map.Title":
-          "Map of the spaces. Its symbols cannot be reached by keyboard; the list of spaces above has the same information.",
+          "Map of the spaces. Its symbols cannot be reached by keyboard; the list of all spaces has the same information.",
       },
     });
   } catch {
@@ -117,7 +117,7 @@ async function start() {
     button.addEventListener("click", () => actions[button.dataset.map]?.());
   }
 
-  // The list's filters may finish before the map loads; keep the newest set of ids.
+  // The filters may finish before the map loads; keep the newest set of ids.
   let shown = null;
   document.addEventListener("spaces-filtered", (event) => {
     shown = event.detail.ids;
@@ -130,13 +130,13 @@ async function start() {
       await addSpaces(map, configBase, container.dataset.spaces, config.markers ?? []);
     } catch {
       setButtons(true);
-      say("The map loaded, but the spaces could not be drawn on it. Use the list instead.");
+      say("The map loaded, but the spaces could not be drawn on it. Use the list of all spaces instead.");
       return;
     }
     document.dispatchEvent(new CustomEvent("spaces-ask"));
     if (shown) showOnly(map, shown);
     setButtons(true);
-    say("Map loaded. Its symbols and shaded areas match the list of spaces above.");
+    say("Map loaded. Its symbols and shaded areas match the list of all spaces.");
   });
   map.on("error", () => {
     if (!map.isStyleLoaded()) say("The background map could not be loaded.");

@@ -1,0 +1,33 @@
+{% extends "base.html.j2" %}
+{% from "macros.html.j2" import marker, tags with context %}
+{% block head %}
+<script type="module" src="{{ root }}assets/js/filters.js"></script>
+{% endblock %}
+{% block main %}
+<h1>All spaces</h1>
+{% if spaces %}
+<p>{{ site_name }} lists {{ spaces | length }} spaces so far, grouped by council. Each one has its own page with who owns it, what keeps it open and the documents that say so. The labels say what keeps each space open, who owns it and whether it is open now.</p>
+{% set filters_heading = "Filter the list" %}
+{% set switch_href = root %}
+{% set switch_text = "Show these spaces on the map" %}
+{% set filter_index = None %}
+{% include "_filters.html.j2" %}
+{% for council, council_spaces in by_council if council_spaces %}
+<h2 id="council-{{ council.id }}"><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></h2>
+<ul class="space-list">
+  {% for space in council_spaces %}
+  <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}" data-owner="{{ owner_group(space.ownership.type) }}">
+    {{ marker(root, marker_name(space)) }}
+    <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
+    {{ tags(space) }}
+    <span class="space-meta">{{ labels.type[space.space_type] }}, {{ labels.level[space.level] | lower }}.</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+<p id="no-matches" class="no-matches" hidden>No spaces match these filters.</p>
+{% else %}
+<p>No spaces are listed yet. Each space is added only after its documents have been read, and each will have its own page here, so the map is never the only way to find one.</p>
+{% endif %}
+<p>Download every space as <a href="{{ root }}data/">GeoJSON or CSV</a>.</p>
+{% endblock %}
