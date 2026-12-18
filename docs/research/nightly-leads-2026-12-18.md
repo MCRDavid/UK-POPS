@@ -27,3 +27,27 @@ evidence until the council's own document has been read.
 | 124973/FO/2019, 111347/FO/2016/N1 | Angel Square / Angel Gardens | New pedestrian route between Angel Street and Miller Street |
 | 128191/FO/2020 | Land by Ashton Canal, Great Ancoats Street, Pollard Street | Five offices and new public realm; condition 48 disabled access to all public realm. Build status unknown |
 | 133406/VO/2022 | Jersey Street bridge | Council scheme, linear park between Ancoats Green and Rochdale Canal (public highway works) |
+
+## What was read and the outcome (18 December 2026)
+
+- **Kampus (115570/FO/2017).** Decision notice describes a new public square in front of
+  Minshull House and a route along Little David Street to the Kampus courtyard. CDN/21/0894
+  (7 January 2022) discharged condition 13 on the Kampus Public Realm Maintenance Strategy
+  (November 2021): Native manages Kampus for its owner and maintains the public realm;
+  adopted highway is kept by the City Council. Added as a space; basis unknown.
+- **Hotspur Press.** The 2018 permission (120635/FO/2018) shows no condition discharges.
+  A new scheme, 138805/FO/2023, was granted on 29 October 2026 with a new public square;
+  condition 27 (disabled access while open to the public) and 57 (public realm details
+  and management strategy). Its section 106 agreement covers other matters (Holcroft Moss
+  contribution, waste, architect) and has no access terms. Added as an approved space.
+- **20-36 High Street (121375/FO/2018).** Only early works so far (CDN/23/0433, phase 1
+  construction plan, 2023). Condition 7(e) will need a courtyard management strategy with
+  public opening hours. Not added; check again later.
+- **Wilburn Basin (14/64851/FUL).** 18/72083/DISCON (condition 16 walkway, determined
+  24 September 2018) lists plans and structural calculations for a steel towpath walkway
+  but no decision letter. Added as a space; basis unknown.
+- **Lincoln Square (120014/FO/2018, 19 September 2018).** Public realm works extending the
+  pedestrianised area. Condition 6 needs a maintenance strategy; CDN/21/0794 found the
+  submitted details insufficient on 8 January 2026. Added to the existing space.
+- **Cotton Quay.** The register search finds only the Waterfront Quay scoping opinion
+  (19/74078/SCO): Cotton Quay is the Waterfront Quay scheme already listed.
