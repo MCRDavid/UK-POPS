@@ -51,3 +51,8 @@ evidence until the council's own document has been read.
   submitted details insufficient on 8 January 2026. Added to the existing space.
 - **Cotton Quay.** The register search finds only the Waterfront Quay scoping opinion
   (19/74078/SCO): Cotton Quay is the Waterfront Quay scheme already listed.
+- **Land south of Churchill Way (23/81788/FUL, approved 14 January 2025).** A 2026
+  officer report (OTH/2026/0904) says the permission covers 485 homes with public open
+  space, allotments and the re-landscaping of Clarendon Park (an existing park), built in
+  phases, with phase 1a started. Not added: the new spaces are not built and the main
+  application and its section 106 were not among the ten register results opened.

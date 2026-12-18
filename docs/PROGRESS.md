@@ -14,8 +14,14 @@ the owner. Keep entries short and factual.
 - Added Kampus square and Little David Street (115570/FO/2017; public realm maintenance
   strategy approved under condition 13) and Wilburn Basin riverside walkway (condition 16
   of 14/64851/FUL). Owner and access basis not yet confirmed.
-- Not added: Hotspur Press square (2018 permission seems not built; a later scheme is
-  separate) and 20-36 High Street courtyard (only early works so far).
+- Added Hotspur Press public square as approved (138805/FO/2023, granted 29 October
+  2026; its section 106 has no access terms). Lincoln Square now cites its 2018 public
+  realm permission (120014/FO/2018) and the January 2026 decision on condition 6.
+- Not added: 20-36 High Street courtyard (only early works so far), Churchill Way (not
+  built; main application not reached), Cotton Quay (it is Waterfront Quay, listed).
+
+Next: Viadux phase 2 once decided; 20-36 High Street once its courtyard strategy (condition
+7(e)) is submitted; Churchill Way section 106 by opening the main application directly.
 
 ## 2026-12-17 (late): three more Manchester spaces (branch claude/project-thread-jxa5k3)
 
