@@ -4,6 +4,25 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-18: leads from the 17 December nightly run (branch claude/project-thread-19gs2s)
+
+- Confirmed the Cloudflare timer run of 17 December (run 50159073634) worked end to end:
+  PlanIt 30 changed applications, register finder 41 applications, document reader 40
+  PDFs. The 02:41 UTC backup run skipped, as it should. Notes in
+  docs/research/nightly-leads-2026-12-18.md. Run artifacts can now be downloaded with
+  `gh api repos/MCRDavid/UK-POPS/actions/artifacts/ID/zip`.
+- Added Kampus square and Little David Street (115570/FO/2017; public realm maintenance
+  strategy approved under condition 13) and Wilburn Basin riverside walkway (condition 16
+  of 14/64851/FUL). Owner and access basis not yet confirmed.
+- Added Hotspur Press public square as approved (138805/FO/2023, granted 29 October
+  2026; its section 106 has no access terms). Lincoln Square now cites its 2018 public
+  realm permission (120014/FO/2018) and the January 2026 decision on condition 6.
+- Not added: 20-36 High Street courtyard (only early works so far), Churchill Way (not
+  built; main application not reached), Cotton Quay (it is Waterfront Quay, listed).
+
+Next: Viadux phase 2 once decided; 20-36 High Street once its courtyard strategy (condition
+7(e)) is submitted; Churchill Way section 106 by opening the main application directly.
+
 ## 2026-12-18: map first, key on the map, more colour, list on its own page (branch claude/project-thread-smhvln)
 
 - The owner asked for the map at the top, the key in a pop-out on the map, more colour

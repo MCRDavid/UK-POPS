@@ -1,0 +1,65 @@
+# Sources read on 18 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/kampus-square-little-david-street
+name: Kampus square and Little David Street
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.235058, 53.477328]
+  how_placed: >-
+    Placed at the middle of the pedestrian area mapped in OpenStreetMap between Minshull
+    Warehouse (Minshull House) and Chorlton Street (way 1027198235, read 18 December
+    2026). The council documents name the square but its exact edges were not checked
+    against the approved plans.
+ownership:
+  type: unknown
+  manager: Native, appointed by the owner to manage Kampus (as described in 2021)
+  sources: [s2, s3]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 115570/FO/2017 (Minshull House and Minto and Turner Building)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Px6CuIAJ
+    planning_reference: 115570/FO/2017
+    clause: Part 1 (description of development) and condition 13 (public realm maintenance strategy)
+    checked: 2026-12-18
+  s2:
+    kind: decision_notice
+    title: Decision notice for CDN/21/0894 (conditions 13, 17 and 19 of 115570/FO/2017)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pr4blIAB
+    planning_reference: 115570/FO/2017
+    clause: Condition 13 (landscape management), discharged on the basis of the Kampus Public Realm Maintenance Strategy, November 2021
+    document_date: 2022-01-07
+    checked: 2026-12-18
+  s3:
+    kind: management_plan
+    title: Kampus Public Realm Maintenance Strategy, November 2021 (submitted for condition 13)
+    publisher: Manchester City Council (planning register, CDN/21/0894)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqjpuIAB
+    planning_reference: 115570/FO/2017
+    checked: 2026-12-18
+  s4:
+    kind: openstreetmap
+    title: Pedestrian area south of Minshull Warehouse (OpenStreetMap way 1027198235)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1027198235
+    checked: 2026-12-18
+verification:
+  level: unverified
+  last_reviewed: 2026-12-18
+summary: >-
+  A square in front of Minshull House on Chorlton Street and a pedestrian route along
+  Little David Street to the Kampus courtyard, part of the Kampus scheme on the former
+  Aytoun Street campus. Permission 115570/FO/2017 described both. Condition 13 asked for
+  a strategy saying who maintains the public realm, to stay in operation for good; the
+  council approved the Kampus Public Realm Maintenance Strategy on 7 January 2022. The
+  strategy says Native manages Kampus for its owner and maintains the public realm day to
+  day, while streets adopted as highway are kept by the City Council. The documents read
+  do not set opening hours or state a legal right of public access.
