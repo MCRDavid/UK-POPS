@@ -49,7 +49,7 @@ and for unknown ownership to show clearly. Each symbol now carries two things:
 - **Shape:** what keeps it open (the four access basis groups above), as before.
 - **Colour and a letter inside:** who owns it. P private owner (purple), C council or
   other public body (blue), M public and private partnership (teal), N charity or
-  university (brown), ? owner not yet confirmed (grey).
+  university (brown), ? owner not yet confirmed (grey; pink from 18 December 2026, see ADR 0009).
 
 The key lists shapes, owner letters and filled or hollow separately, in words. A "Who owns
 it" filter joins the others (`?owner=`), the list, council pages, space pages and the map's

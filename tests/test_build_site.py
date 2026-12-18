@@ -306,7 +306,7 @@ def test_the_legend_names_every_symbol_in_words(built):
 def test_the_list_carries_what_the_filters_need(built):
     items = [
         attrs
-        for tag, attrs in Page((built / "index.html").read_text()).tags
+        for tag, attrs in Page((built / "spaces" / "index.html").read_text()).tags
         if tag == "li" and "data-id" in attrs
     ]
     by_id = {item["data-id"]: item for item in items}
@@ -320,6 +320,38 @@ def test_the_list_carries_what_the_filters_need(built):
     assert by_id["example/example-walk"]["data-owner"] == "unknown"
     assert by_id["example/example-gardens"]["data-status"] == "not_yet"
     assert "Example Sky Park" in by_id["example/example-gardens"]["data-name"]
+
+
+def test_the_map_page_filters_read_the_same_facts_as_the_list(built):
+    index = json.loads((built / "assets" / "space-filters.json").read_text())
+    items = {
+        attrs["data-id"]: attrs
+        for tag, attrs in Page((built / "spaces" / "index.html").read_text()).tags
+        if tag == "li" and "data-id" in attrs
+    }
+    assert {entry["id"] for entry in index} == set(items)
+    for entry in index:
+        item = items[entry["id"]]
+        for key, value in entry.items():
+            assert item[f"data-{key}"] == value, (entry["id"], key)
+
+
+def test_the_map_comes_first_and_its_key_is_a_panel_on_it(built):
+    html = (built / "index.html").read_text(encoding="utf-8")
+    assert html.index('id="map"') < html.index('id="filters"') < html.index('id="about-heading"')
+    assert '<details class="map-key"' in html
+    assert html.index('<details class="map-key"') < html.index('id="map"')
+    assert 'data-index="./assets/space-filters.json"' in html
+    assert "data-id=" not in html  # the list is on its own page
+
+
+def test_every_label_colour_is_in_the_style_sheet(built):
+    css = (build_site.SITE / "assets" / "app.css").read_text()
+    for key, group in build_site.OWNER_GROUPS.items():
+        rule = css.split(f".tag-owner-{key}")[1].split("}")[0]
+        assert group["colour"] in rule, key
+    for name in [*build_site.BASIS_GROUPS, *(f"status-{k}" for k in build_site.STATUS_GROUPS)]:
+        assert f".tag-{name}" in css, name
 
 
 def test_space_page_shows_sources_dates_and_the_out_of_date_note(built):
@@ -343,7 +375,7 @@ def test_text_from_data_is_escaped_in_pages(tmp_path):
     )
     out = tmp_path / "out"
     build_site.build(out, offline_style=True, data=data)
-    assert 'data-name="Walk &#34;A&#34; &amp; B"' in (out / "index.html").read_text()
+    assert 'data-name="Walk &#34;A&#34; &amp; B"' in (out / "spaces" / "index.html").read_text()
     page = (out / "spaces" / "example" / "example-walk" / "index.html").read_text()
     assert "<h1>Walk &#34;A&#34; &amp; B</h1>" in page
 

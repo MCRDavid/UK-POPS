@@ -1,11 +1,11 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker %}
+{% from "macros.html.j2" import marker, tags with context %}
 {% block main %}
-<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></li></ol></nav>
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></li></ol></nav>
 <h1>{{ space.name }}</h1>
 {% if space.other_names %}<p>Also known as: {{ space.other_names | join(", ") }}.</p>{% endif %}
 
-<p class="basis">{{ marker(root, marker_name(space), 24) }} <strong>{{ labels.basis[space.access.basis] }}</strong>. {{ owner_groups[owner_group(space.ownership.type)].label }}. {{ labels.status[space.status] }}.</p>
+<p class="basis">{{ marker(root, marker_name(space), 24) }} {{ tags(space) }}</p>
 {% if out_of_date %}
 <p class="notice">This page was last reviewed on {{ space.verification.last_reviewed | long_date }}, more than 18 months ago, so it may be out of date.</p>
 {% endif %}

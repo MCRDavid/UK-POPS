@@ -68,7 +68,7 @@ DISCLAIMER = (
 PRIVACY_UPDATED = "13 December 2026"
 # Decision D1 (ADR 0003). Address from Open Data Commons' summary page, 13 December 2026.
 DATA_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
-ACCESSIBILITY_TESTED = "13 December 2026"
+ACCESSIBILITY_TESTED = "18 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 MAPLIBRE_VERSION = _PACKAGE_JSON["dependencies"]["maplibre-gl"]
@@ -121,6 +121,12 @@ def csp(outside_host: str | None) -> str:
 # links from the site's root path instead of relative to its own folder.
 PAGES = [
     ("index.html.j2", "", None, DESCRIPTION),
+    (
+        "pages/spaces.html.j2",
+        "spaces/",
+        "All spaces",
+        "Every privately owned public space listed so far, by council, with filters.",
+    ),
     ("pages/about.html.j2", "about/", "About", "What UK-POPS is and how it checks facts."),
     (
         "pages/privacy.html.j2",
@@ -210,7 +216,8 @@ OWNER_GROUPS = {
     "unknown": {
         "label": "Owner not yet confirmed",
         "letter": "?",
-        "colour": "#4d4d4d",
+        # Pink rather than grey (the owner asked on 18 December 2026 for more colour).
+        "colour": "#c2185b",
         "types": frozenset({"unknown"}),
     },
 }
@@ -346,6 +353,9 @@ def owner_group(ownership_type: str) -> str:
     return next(key for key, group in OWNER_GROUPS.items() if ownership_type in group["types"])
 
 
+# How strongly a hollow symbol is tinted with its owner's colour.
+HOLLOW_TINT = 0.15
+
 # Where the letter sits inside each shape (the triangle's centre is low).
 LETTER_Y = {"circle": 16, "square": 16, "triangle": 18.5, "diamond": 16}
 
@@ -353,15 +363,18 @@ LETTER_Y = {"circle": 16, "square": 16, "triangle": 18.5, "diamond": 16}
 def marker_svg(group: str, owner: str | None = "unknown", hollow: bool = False) -> str:
     """One map symbol as SVG: the shape for the access basis group, the colour and letter
     for the owner; filled for open spaces, hollow and dashed for the rest."""
-    # owner None draws the shape alone, in grey, for the key.
-    colour = OWNER_GROUPS[owner]["colour"] if owner else "#4d4d4d"
+    # owner None draws the shape alone, in the text colour, for the key.
+    colour = OWNER_GROUPS[owner]["colour"] if owner else "#1b1f23"
     letter = OWNER_GROUPS[owner]["letter"] if owner else ""
     shape_name = BASIS_GROUPS[group]["shape"]
     shape = MARKER_SHAPES[shape_name]
     ring = f'<g fill="#ffffff" stroke="#ffffff" stroke-width="4">{shape}</g>'
     if hollow:
+        # A light tint of the owner's colour inside a dashed edge, so a hollow symbol
+        # still shows its colour. The letter keeps a contrast of at least 4.5:1 on it.
         body = (
-            f'<g fill="#ffffff" stroke="{colour}" stroke-width="2" '
+            f'<g fill="{colour}" fill-opacity="{HOLLOW_TINT}">{shape}</g>'
+            f'<g fill="none" stroke="{colour}" stroke-width="2" '
             f'stroke-dasharray="3 2">{shape}</g>'
         )
         ink = colour
@@ -388,7 +401,7 @@ OUTLINE_EDGE_WIDTH = 2
 
 
 def area_svg(hollow: bool = False) -> str:
-    """The key's sample of a shaded area, in the grey of an unknown owner."""
+    """The key's sample of a shaded area, in the colour of an unknown owner."""
     colour = OWNER_GROUPS["unknown"]["colour"]
     dash = ' stroke-dasharray="3 2"' if hollow else ""
     return (
@@ -450,6 +463,21 @@ def space_properties(space: Space) -> dict:
         "last_reviewed": space.verification.last_reviewed.isoformat(),
         "has_outline": space.location.outline is not None,
         "page": space_path(space),
+    }
+
+
+def filter_entry(space: Space) -> dict:
+    """What the filters need to know about a space: the same values as the data-
+    attributes of its item in the list of all spaces (filters.js reads either)."""
+    return {
+        "id": space.id,
+        "name": " ".join([space.name, *space.other_names]),
+        "council": space.council,
+        "basis": space.access.basis,
+        "level": group_of(LEVEL_GROUPS, space.level),
+        "status": group_of(STATUS_GROUPS, space.status),
+        "free": space.access.free_to_enter,
+        "owner": owner_group(space.ownership.type),
     }
 
 
@@ -744,6 +772,11 @@ def build(
     (out / "data" / "spaces.geojson").write_text(data_files["geojson"], encoding="utf-8")
     (out / "data" / "spaces-outlines.geojson").write_text(data_files["outlines"], encoding="utf-8")
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
+    # The map page has no list, so its filters read the same facts from this file.
+    (out / "assets" / "space-filters.json").write_text(
+        json.dumps([filter_entry(space) for space in spaces], indent=1, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
 
     written = []
     for template, path, title, description in PAGES:
