@@ -68,7 +68,7 @@ DISCLAIMER = (
 PRIVACY_UPDATED = "13 December 2026"
 # Decision D1 (ADR 0003). Address from Open Data Commons' summary page, 13 December 2026.
 DATA_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
-ACCESSIBILITY_TESTED = "13 December 2026"
+ACCESSIBILITY_TESTED = "18 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 MAPLIBRE_VERSION = _PACKAGE_JSON["dependencies"]["maplibre-gl"]
@@ -774,8 +774,7 @@ def build(
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
     # The map page has no list, so its filters read the same facts from this file.
     (out / "assets" / "space-filters.json").write_text(
-        json.dumps([filter_entry(space) for space in spaces], indent=1, ensure_ascii=False)
-        + "\n",
+        json.dumps([filter_entry(space) for space in spaces], indent=1, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
 

@@ -142,7 +142,7 @@ def visit(browser, site):
 
 def _wait_for_map(page):
     expect(page.locator("#map-status")).to_have_text(
-        "Map loaded. Its symbols and shaded areas match the list of spaces above.", timeout=20_000
+        "Map loaded. Its symbols and shaded areas match the list of all spaces.", timeout=20_000
     )
 
 
@@ -318,13 +318,15 @@ def _shown(page) -> list[str]:
 
 def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
     v = visit()
-    v.page.goto(site)
-    _wait_for_map(v.page)
+    v.page.goto(site + "spaces/")
     assert len(_shown(v.page)) == 5
     v.page.get_by_label('Hide "Customers only" places').check()
     expect(v.page.locator("#filter-count")).to_have_text("Showing 4 of 5 spaces.")
     assert "example/example-cafe-terrace" not in _shown(v.page)
-    expect(v.page).to_have_url(re.compile(r"\?hide=customers_only#"))
+    expect(v.page).to_have_url(re.compile(r"spaces/\?hide=customers_only$"))
+    # The link to the map keeps the filters.
+    link = v.page.get_by_role("link", name="Show these spaces on the map")
+    assert link.get_attribute("href") == "../?hide=customers_only"
     # The address keeps the filter, so a shared link opens the same view.
     v.page.reload()
     expect(v.page.get_by_label('Hide "Customers only" places')).to_be_checked()
@@ -336,7 +338,7 @@ def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
 
 def test_search_and_select_filters(visit, site):
     v = visit()
-    v.page.goto(site)
+    v.page.goto(site + "spaces/")
     v.page.get_by_label("Search by name").fill("sky park")
     expect(v.page.locator("#filter-count")).to_have_text("Showing 1 of 5 spaces.")
     assert _shown(v.page) == ["example/example-gardens"]
@@ -362,6 +364,37 @@ def test_search_and_select_filters(visit, site):
     expect(v.page.get_by_text("No spaces match these filters.")).to_be_visible()
     expect(v.page).to_have_url(re.compile(r"basis=customers_only"))
     assert v.errors == []
+
+
+def test_the_map_page_filters_the_map_and_links_to_the_list(visit, site):
+    v = visit()
+    v.page.goto(site + "?owner=unknown")
+    _wait_for_map(v.page)
+    expect(v.page.locator("#filter-count")).to_have_text("Showing 1 of 5 spaces.")
+    v.page.get_by_label("Who owns it", exact=True).select_option("private")
+    expect(v.page.locator("#filter-count")).to_have_text("Showing 3 of 5 spaces.")
+    link = v.page.get_by_role("link", name="Show these spaces as a list")
+    link.click()
+    expect(v.page).to_have_url(re.compile(r"spaces/\?owner=private$"))
+    expect(v.page.locator("#filter-count")).to_have_text("Showing 3 of 5 spaces.")
+    assert v.errors == []
+
+
+def test_the_key_opens_over_the_map(visit, site):
+    v = visit()
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    key = v.page.get_by_role("region", name="Key to the map symbols")
+    expect(key).to_be_hidden()
+    v.page.get_by_text("Key to the map", exact=True).click()
+    expect(key).to_be_visible()
+    expect(key).to_contain_text("Letter ?: Owner not yet confirmed")
+    # The panel sits inside the map's frame.
+    frame = v.page.locator(".map-frame").bounding_box()
+    box = key.bounding_box()
+    assert frame["y"] <= box["y"] < frame["y"] + frame["height"]
+    v.page.get_by_text("Key to the map", exact=True).click()
+    expect(key).to_be_hidden()
 
 
 def test_selecting_a_symbol_opens_details_that_close_on_escape(visit, site):

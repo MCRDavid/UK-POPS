@@ -76,7 +76,7 @@ function apply({ write = true } = {}) {
   }
   if (none) none.hidden = shown.length > 0;
   if (shown.length === spaces.length) count.textContent = `Showing all ${spaces.length} spaces.`;
-  else if (shown.length === 0) count.textContent = "No spaces match these filters.";
+  else if (shown.length === 0 && !none) count.textContent = "No spaces match these filters.";
   else count.textContent = `Showing ${shown.length} of ${spaces.length} spaces.`;
   if (switcher) switcher.href = `${switcher.dataset.base}${query(filter)}`;
   if (write) writeAddress(filter);
