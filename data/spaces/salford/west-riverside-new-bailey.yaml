@@ -15,8 +15,10 @@ location:
     exact position is not yet known
 ownership:
   type: private
-  how_known: applicant
-  sources: [s3]
+  owner: >-
+    Dandara Ltd, named on the 2010 ownership certificate as an owner of part of the land
+    the application covered
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -43,13 +45,22 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq0000000j4HIAQ?c__r=Arcus_BE_Public_Register
     planning_reference: 10/59710/FUL
     checked: 2026-12-20
+  s4:
+    kind: planning_application
+    title: Application form for 10/59710/FUL (redacted copy on the register)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QL0CIAW
+    planning_reference: 10/59710/FUL
+    clause: Section 25, ownership certificate B, notice recipient
+    checked: 2026-12-20
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-20
 summary: >-
   A new public space and riverside walkway on land beside the River Irwell at West
   Riverside, New Bailey Street, approved on 1 February 2011 (planning permission
   10/59710/FUL) together with a private car park. Condition 4 says the public realm and
   landscaping are managed and maintained under an approved landscape management and
-  maintenance document. The documents read do not say who owns the land, whether it was
-  built, or set a legal right of public access.
+  maintenance document. The application's ownership certificate names a company as an
+  owner of part of the land. The documents read do not say whether it was built, or set a
+  legal right of public access.

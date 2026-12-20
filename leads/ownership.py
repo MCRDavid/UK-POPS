@@ -48,6 +48,7 @@ CERTIFICATE = re.compile(r"\bCertificate\s+([ABCD])\b", re.I)
 # agent's details elsewhere on the form are not taken for owners.
 OWNER_LABEL = re.compile(r"Name of Owner|Owner'?s name", re.I)
 OWNER_LINES = 3
+BARE_NAME = re.compile(r"^\s*Name\b:?")
 PARTIES_START = re.compile(r"\bBETWEEN\b|\bPARTIES\b|\bBY:", re.I)
 # Each party is numbered "(1)", "(2)" and so on, and usually ends with its role in the
 # agreement, such as (the "Owner").
@@ -99,13 +100,17 @@ def certificate(pages: list[str], description: str = "") -> str:
 
 
 def owners_on_certificate(pages: list[str]) -> list[str]:
-    """Organisations named just after an owner label on certificate B."""
+    """Organisations named just after an owner label on certificate B. Older forms label
+    each owner only "Name", so after the certificate's heading a bare "Name" counts too."""
     named: list[str] = []
+    seen_heading = False
     for text in pages:
         lines = text.splitlines()
         for index, line in enumerate(lines):
-            if OWNER_LABEL.search(line):
-                after = OWNER_LABEL.split(line, maxsplit=1)[1]
+            seen_heading = seen_heading or bool(CERTIFICATE_HEADING.search(line))
+            label = OWNER_LABEL.search(line) or (seen_heading and BARE_NAME.search(line))
+            if label:
+                after = line[label.end() :]
                 chunk = "\n".join([after, *lines[index + 1 : index + 1 + OWNER_LINES]])
                 named += [n for n in organisations(chunk) if n not in named]
     return named
