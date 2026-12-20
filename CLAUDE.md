@@ -87,7 +87,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 ## Hard rules: security
 - Never commit or print secrets. There are two Actions secrets: UKPOPS_CONTACT_EMAIL (the
   contact address PlanIt asks for in the User-Agent) and UKPOPS_LAND_REGISTRY_API_KEY (the
-  owner's key for HM Land Registry's free data service, ADR 0011).
+  owner's key for HM Land Registry's free data service).
 - Pin every action to a full commit SHA with its version in a comment on the same line,
   looked up with git ls-remote or the GitHub API on the day.
 - Workflows: contents read by default; only the deploy job gets pages write and id-token

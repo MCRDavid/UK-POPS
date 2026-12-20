@@ -2,14 +2,9 @@ name: Find owners
 
 # Lists likely company or council owners near each space from HM Land Registry's
 # "UK companies that own property in England and Wales" file (formerly CCOD). Needs the
-# Actions secret UKPOPS_LAND_REGISTRY_API_KEY: the API key that comes with a free account
-# on HM Land Registry's "Use land and property data" service, after agreeing to the
-# dataset licence (docs/research/land-registry-companies-data-2026-12-20.md). Run by hand
-# from the Actions tab. The file is downloaded, cut down to Manchester and Salford
-# postcodes and deleted inside the run. The results are leads, not evidence: they are kept
-# as a workflow artifact for 3 days and never committed. An owner goes on the site only
-# from a primary document we can cite (blueprint section 3.3); the dataset licence does not
-# allow republishing its owner names under ODbL.
+# Actions secret UKPOPS_LAND_REGISTRY_API_KEY. Run by hand from the Actions tab. The file
+# is downloaded, cut down to Manchester and Salford postcodes and deleted inside the run.
+# The results are leads: kept as a workflow artifact for 3 days and never committed.
 
 on:
   workflow_dispatch:

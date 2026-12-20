@@ -24,7 +24,7 @@ Each space lists its own sources, which keep their publishers' terms.
 
 | Source | Used for | Licence |
 |---|---|---|
-| HM Land Registry, "UK companies that own property in England and Wales" (formerly CCOD), downloaded with the owner's free account (API key or by hand) | `leads/ccod.py` lists titles near a space as leads; a person then confirms the owner from a primary document, which becomes the source. Rows are never committed or republished | HM Land Registry's own licence for the dataset (read 20 December 2026, summary in docs/research/land-registry-companies-data-2026-12-20.md). Not compatible with republishing under ODbL (clauses 4.1(e), 4.2(a)); publishing needs "Information produced by HM Land Registry. © Crown copyright" and the year (clause 5). Used for research only; each space page where it was used, and the data licences page, shows the clause 5 statement (source kind `land_registry`) |
+| HM Land Registry, "UK companies that own property in England and Wales" (formerly CCOD), downloaded with a free account | `leads/ccod.py` lists titles near a space as leads for research. Rows are never committed or republished | HM Land Registry's licence for the dataset. Where it was used, pages show "Information produced by HM Land Registry. © Crown copyright" and the year |
 
 ## The background map and software served with the site
 

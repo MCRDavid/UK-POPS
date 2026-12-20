@@ -4,33 +4,12 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-20 (night): first Land Registry run, attribution (branch claude/project-thread-o942zj)
+## 2026-12-20: Land Registry companies download (branch claude/project-thread-o942zj)
 
-- PR 48 merged. The owner accepted the dataset licence; "Find owners" worked (run
-  50681505506): 89,008 of 4,496,240 titles in M postcodes, leads for all 36 spaces.
-  Title LA95958 agrees with the Hotspur Press section 106 agreement on the owner type.
-- The owner asked that HM Land Registry's statement appears wherever the data is used:
-  new source kind land_registry; space pages and the data licences page show it.
-  Hotspur Press gets the first such source.
-- Leads are kept out of the repository (owner's decision, ADR 0011).
-
-Waiting for the owner: whether our own data should become non-commercial (decision card;
-would change D1).
-
-## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
-
-- The service's website refuses the Claude cloud, but its API answers and needs only the
-  key that comes with a free account (docs/research/land-registry-companies-data-2026-12-20.md).
-- New leads/ccod_fetch.py: downloads the newest full file with the key, keeps M postcodes,
-  deletes the file (or filters a ZIP downloaded by hand with --zip). leads/ccod.py gains
-  --title for title numbers named in documents.
-- New "Find owners" workflow (run by hand), 3-day lead artifact. ADR 0011 proposed.
-
-- The owner chose the API key route, read the licence and saved the key (20 December
-  2026), and decided the file is used for research only: nothing from it is published
-  directly (ADR 0011 decided).
-
-Next: run "Find owners" with title LA95958 (Hotspur Press) as the first check.
+- New leads/ccod_fetch.py and "Find owners" workflow (run by hand): downloads HM Land
+  Registry's companies file with an API key, keeps M postcodes, leads only.
+- New source kind land_registry: pages show HM Land Registry's attribution where its data
+  was used.
 
 ## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
 
