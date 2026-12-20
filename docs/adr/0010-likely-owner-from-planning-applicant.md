@@ -1,7 +1,7 @@
 # ADR 0010: Show a likely owner type from the planning applicant
 
-Date: 20 December 2026. Status: proposed (the owner asked for this on 20 December 2026;
-the key layout is waiting for the owner's choice).
+Date: 20 December 2026. Status: decided (the owner asked for this on 20 December 2026 and
+chose "confirmed and likely, kept apart" for the map key the same day).
 
 ## Context
 
