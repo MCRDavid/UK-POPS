@@ -30,6 +30,19 @@ def test_certificate_from_the_file_description_when_the_text_has_none():
     assert rows[0]["topic"] == "certificate B"
 
 
+def test_the_heading_wins_over_notes_that_mention_other_letters():
+    text = "Notes: use Certificate A if the applicant is the sole owner.\n" + CERT_B
+    assert ownership.certificate([text]) == "B"
+
+
+def test_forms_do_not_list_the_owner_definition_as_an_owner_sentence():
+    text = CERT_A + "\n'owner' means a person having a freehold interest in the land."
+    topics = [
+        r["topic"] for r in ownership.facts([text], "ownership certificate or application form")
+    ]
+    assert topics == ["certificate A"]
+
+
 def test_certificate_b_keeps_organisations_and_leaves_people_out():
     rows = ownership.facts([CERT_B], "ownership certificate or application form")
     owners = next(r for r in rows if r["topic"] == "owners given notice")

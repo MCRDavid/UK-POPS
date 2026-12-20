@@ -33,9 +33,13 @@ ORGANISATION = re.compile(
     rf"\b({WORD}(?:[ \t]+(?:{WORD}|and|of|the|for))*?[ \t]+{SUFFIX}(?:[ \t]+{SUFFIX})*)(?![\w])"
 )
 NOT_PARTIES = re.compile(r"^(?:The\s+)?(?:Planning Portal|Town and Country|Land Registry)", re.I)
-CERTIFICATE = re.compile(
-    r"Certificate\s+(?:of\s+Ownership\s*[-\u2013:]?\s*)?(?:Certificate\s+)?([ABCD])\b", re.I
+# Planning Portal forms print the chosen certificate as "Certificate Of Ownership -
+# Certificate B". Their notes also mention other letters, so that heading comes first,
+# then the file's description, and only then any "Certificate X" in the text.
+CERTIFICATE_HEADING = re.compile(
+    r"Certificate\s+of\s+Ownership\s*[-\u2013:]?\s*Certificate\s+([ABCD])\b", re.I
 )
+CERTIFICATE = re.compile(r"\bCertificate\s+([ABCD])\b", re.I)
 PARTIES_START = re.compile(r"\bBETWEEN\b|\bPARTIES\b", re.I)
 PARTIES_END = re.compile(
     r"\bWHEREAS\b|\bRECITALS\b|\bBACKGROUND\b|\bIT IS (?:HEREBY )?AGREED\b|\bNOW THIS DEED\b|"
@@ -68,11 +72,17 @@ def organisations(text: str) -> list[str]:
 
 
 def certificate(pages: list[str], description: str = "") -> str:
-    """The certificate letter, from the document or else the file's description."""
-    for text in [*pages, description]:
-        match = CERTIFICATE.search(text)
-        if match:
-            return match.group(1).upper()
+    """The certificate letter: the form's heading, else the file's description, else any
+    mention in the text."""
+    for pattern, texts in (
+        (CERTIFICATE_HEADING, pages),
+        (CERTIFICATE, [description]),
+        (CERTIFICATE, pages),
+    ):
+        for text in texts:
+            match = pattern.search(text)
+            if match:
+                return match.group(1).upper()
     return ""
 
 
@@ -136,7 +146,8 @@ def facts(pages: list[str], kind: str, description: str = "") -> list[dict]:
                     "organisations": "; ".join(named),
                 }
             )
-    if kind in ("legal agreement", "ownership certificate or application form"):
+    # Forms define "owner" in their notes, so owner sentences are read in agreements only.
+    if kind == "legal agreement":
         for number, sentence in owner_sentences(pages):
             rows.append(
                 {
