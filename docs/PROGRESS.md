@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
+
+- The service's website refuses the Claude cloud, but its API answers and needs only the
+  key that comes with a free account (docs/research/land-registry-companies-data-2026-12-20.md).
+- New leads/ccod_fetch.py: downloads the newest full file with the key, keeps M postcodes,
+  deletes the file (or filters a ZIP downloaded by hand with --zip). leads/ccod.py gains
+  --title for title numbers named in documents.
+- New "Find owners" workflow (run by hand), 3-day lead artifact. ADR 0011 proposed.
+
+Waiting for the owner:
+- Choice: allow the second Actions secret UKPOPS_LAND_REGISTRY_API_KEY (decision card).
+- Create the account, agree to the licence, read its terms on republishing owner names,
+  add the secret, run "Find owners" with title LA95958 as a first check.
+
 ## 2026-12-20 (later): likely owners filled in, Land Registry companies reader (branch claude/ownership-finders-179776317120622)
 
 - PR 45 merged (likely owner groups, ADR 0010 decided by the owner).
