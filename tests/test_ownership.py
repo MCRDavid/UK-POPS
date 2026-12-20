@@ -6,15 +6,17 @@ from leads.register import file_kind
 
 CERT_A = "Planning application form\nCertificate Of Ownership - Certificate A\nI certify that..."
 CERT_B = (
+    "Agent details\nCompany: Sample Agents Ltd\n"
     "Certificate Of Ownership - Certificate B\nOwnership Certificate details\n"
     "Name of Owner: Example Estates Limited\nAddress: 1 Sample Street\n"
     "Name of Owner: Jane Example\nAddress: 2 Sample Street\n"
     "Notice given to the Local Planning Authority\n"
 )
 AGREEMENT = (
-    "THIS DEED is dated\nBETWEEN\n(1) EXAMPLE CITY COUNCIL of Town Hall\n"
-    "(2) Example Developments Limited (company number 00000001)\n"
-    "(3) Sample Bank PLC\n(4) John Example of 3 Sample Road\nRECITALS\n"
+    'THIS DEED is dated\nBY:\n(1) EXAMPLE CITY COUNCIL of Town Hall (the "Council")\n'
+    "(2) EXAMPLE (NORTH) LIMITED (company number 00000001) whose registered office is at\n"
+    '1 Sample Street (the "Owner")\n'
+    '(3) Sample Bank PLC (the "Mortgagee")\n(4) John Example of 3 Sample Road\nRECITALS\n'
     "A. The Owner is the registered proprietor of the freehold of the Site under title "
     "number EX000. B. The Council is the local planning authority."
 )
@@ -55,8 +57,8 @@ def test_agreement_parties_are_organisations_only():
     rows = ownership.facts([AGREEMENT], "legal agreement")
     party_row = next(r for r in rows if r["topic"] == "parties to the agreement")
     named = party_row["organisations"].split("; ")
-    assert "Example Developments Limited" in named
-    assert "Sample Bank PLC" in named
+    assert "EXAMPLE (NORTH) LIMITED (Owner)" in named
+    assert "Sample Bank PLC (Mortgagee)" in named
     assert not any("John" in name for name in named)
 
 

@@ -28,7 +28,7 @@ SUFFIX = (
     r"Council|COUNCIL|University|UNIVERSITY|Trust|TRUST|Partnership|PARTNERSHIP|"
     r"Association|Corporation|Authority|Homes England|Bank|BANK)"
 )
-WORD = r"(?:[A-Z][\w&'.\-]*|[0-9][\w.\-]*|&)"
+WORD = r"(?:[A-Z][\w&'.\-]*|[0-9][\w.\-]*|&|\([A-Z0-9][\w ]*\))"
 ORGANISATION = re.compile(
     rf"\b({WORD}(?:[ \t]+(?:{WORD}|and|of|the|for))*?[ \t]+{SUFFIX}(?:[ \t]+{SUFFIX})*)(?![\w])"
 )
@@ -43,7 +43,16 @@ CERTIFICATE_HEADING = re.compile(
     r"Certificate\s+of\s+Ownership\s*[-\u2013:]?\s*Certificate\s+([ABCD])\b", re.I
 )
 CERTIFICATE = re.compile(r"\bCertificate\s+([ABCD])\b", re.I)
-PARTIES_START = re.compile(r"\bBETWEEN\b|\bPARTIES\b", re.I)
+# On certificate B, each owner's name follows a label such as "Name of Owner/Agricultural
+# Tenant:" or "Owner's name". Only the few lines after it are read, so the applicant's and
+# agent's details elsewhere on the form are not taken for owners.
+OWNER_LABEL = re.compile(r"Name of Owner|Owner'?s name", re.I)
+OWNER_LINES = 3
+PARTIES_START = re.compile(r"\bBETWEEN\b|\bPARTIES\b|\bBY:", re.I)
+# Each party is numbered "(1)", "(2)" and so on, and usually ends with its role in the
+# agreement, such as (the "Owner").
+PARTY_NUMBER = re.compile(r"\(\d{1,2}\)")
+ROLE = re.compile(r"\(the\s+[\"\u201c]([A-Z][\w ]{1,30})[\"\u201d]\)")
 PARTIES_END = re.compile(
     r"\bWHEREAS\b|\bRECITALS\b|\bBACKGROUND\b|\bIT IS (?:HEREBY )?AGREED\b|\bNOW THIS DEED\b|"
     r"\bOPERATIVE PROVISIONS\b",
@@ -66,7 +75,7 @@ PARTY_PAGES = 3
 def organisations(text: str) -> list[str]:
     found = []
     # One line at a time, so a name never runs on from the line before.
-    lines = re.split(r"[\n;]|\(\d+\)|\(company[^)]*\)", text)
+    lines = re.split(r"[\n;]|\(\d+\)|\((?:company|incorporated)[^)]*\)", text)
     for match in (m for line in lines for m in ORGANISATION.finditer(line)):
         name = re.sub(r"^(?:and|the|of|&)\s+", "", match.group(1).strip(" ,.;"), flags=re.I)
         if len(name) > 3 and not NOT_PARTIES.search(name) and name not in found:
@@ -89,14 +98,36 @@ def certificate(pages: list[str], description: str = "") -> str:
     return ""
 
 
+def owners_on_certificate(pages: list[str]) -> list[str]:
+    """Organisations named just after an owner label on certificate B."""
+    named: list[str] = []
+    for text in pages:
+        lines = text.splitlines()
+        for index, line in enumerate(lines):
+            if OWNER_LABEL.search(line):
+                after = OWNER_LABEL.split(line, maxsplit=1)[1]
+                chunk = "\n".join([after, *lines[index + 1 : index + 1 + OWNER_LINES]])
+                named += [n for n in organisations(chunk) if n not in named]
+    return named
+
+
 def parties(pages: list[str]) -> list[str]:
-    """Organisations named as parties near the start of an agreement."""
+    """Organisations named as parties near the start of an agreement, each with its role
+    in the agreement where one is given, such as "Example Limited (Owner)"."""
     text = "\n".join(pages[:PARTY_PAGES])
     start = PARTIES_START.search(text)
     if not start:
         return []
     end = PARTIES_END.search(text, start.end())
-    return organisations(text[start.end() : end.start() if end else start.end() + 3000])
+    segment = text[start.end() : end.start() if end else start.end() + 3000]
+    named: list[str] = []
+    for entry in PARTY_NUMBER.split(segment):
+        role = ROLE.search(entry)
+        for name in organisations(ROLE.sub("", entry))[:1]:
+            label = f"{name} ({role.group(1)})" if role else name
+            if label not in named:
+                named.append(label)
+    return named
 
 
 def owner_sentences(pages: list[str], limit: int = 5) -> list[tuple[int, str]]:
@@ -129,7 +160,7 @@ def facts(pages: list[str], kind: str, description: str = "") -> list[dict]:
                 }
             )
             if letter == "B":
-                named = [n for page in pages for n in organisations(page)]
+                named = owners_on_certificate(pages)
                 rows.append(
                     {
                         "topic": "owners given notice",
