@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (night): first Land Registry run, attribution (branch claude/project-thread-o942zj)
+
+- PR 48 merged. The owner accepted the dataset licence; "Find owners" worked (run
+  50681505506): 89,008 of 4,496,240 titles in M postcodes, leads for all 36 spaces.
+  Title LA95958 agrees with the Hotspur Press section 106 agreement on the owner type.
+- The owner asked that HM Land Registry's statement appears wherever the data is used:
+  new source kind land_registry; space pages and the data licences page show it.
+  Hotspur Press gets the first such source.
+- Leads are kept out of the repository (owner's decision, ADR 0011).
+
+Waiting for the owner: whether our own data should become non-commercial (decision card;
+would change D1).
+
 ## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
 
 - The service's website refuses the Claude cloud, but its API answers and needs only the
