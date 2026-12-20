@@ -102,3 +102,10 @@ What this means for UK-POPS:
   Registry's terms with the clause 5 attribution, no addresses) might fit. Whether site
   visitors count as "End-Users" under clause 4.1(e) is unclear. Suggested next step: ask
   HM Land Registry Data Services in writing before publishing anything from the file.
+- The owner (20 December 2026) favours the separate layer. It needs no cookies (static text
+  and a download file). GitHub Pages logs visitor IP addresses for security
+  (https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages,
+  via search summary 20 December 2026), but GitHub holds those logs, not the project, so
+  clause 4.1(e) End-User records could not be supplied if visitors count as End-Users.
+  A query to HM Land Registry was drafted for the owner to send through
+  https://use-land-property-data.service.gov.uk/contact.
