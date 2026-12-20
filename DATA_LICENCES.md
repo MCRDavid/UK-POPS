@@ -24,7 +24,7 @@ Each space lists its own sources, which keep their publishers' terms.
 
 | Source | Used for | Licence |
 |---|---|---|
-| HM Land Registry, "UK companies that own property in England and Wales" (formerly CCOD), downloaded by the owner with a free account | `leads/ccod.py` lists titles near a space as leads; a person then checks a document before any owner goes in a space file. Rows are never committed or republished | HM Land Registry's own licence for the dataset: terms not yet read (the service refused requests from the Claude cloud on 20 December 2026); needs checking before use |
+| HM Land Registry, "UK companies that own property in England and Wales" (formerly CCOD), downloaded with a free account | `leads/ccod.py` lists titles near a space as leads for research. Rows are never committed or republished | HM Land Registry's licence for the dataset. Where it was used, pages show "Information produced by HM Land Registry. © Crown copyright" and the year |
 
 ## The background map and software served with the site
 

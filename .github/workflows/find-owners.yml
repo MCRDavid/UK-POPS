@@ -1,0 +1,61 @@
+name: Find owners
+
+# Lists likely company or council owners near each space from HM Land Registry's
+# "UK companies that own property in England and Wales" file (formerly CCOD). Needs the
+# Actions secret UKPOPS_LAND_REGISTRY_API_KEY. Run by hand from the Actions tab. The file
+# is downloaded, cut down to Manchester and Salford postcodes and deleted inside the run.
+# The results are leads: kept as a workflow artifact for 3 days and never committed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      titles:
+        description: "Title numbers from documents to look up, separated by spaces (optional)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: find-owners
+  cancel-in-progress: false
+
+jobs:
+  owners:
+    name: Land Registry owner leads
+    runs-on: ubuntu-latest
+    # One download of about 1.6 GB, then one postcodes.io request per space, 5 s apart.
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Install dependencies from the lock file
+        run: uv sync --locked
+
+      - name: Download the file and keep Manchester and Salford postcodes
+        env:
+          UKPOPS_LAND_REGISTRY_API_KEY: ${{ secrets.UKPOPS_LAND_REGISTRY_API_KEY }}
+        run: uv run python -m leads.ccod_fetch --out leads/output
+
+      - name: List titles near each space
+        env:
+          TITLES: ${{ inputs.titles }}
+        run: |
+          args=()
+          for title in $TITLES; do args+=(--title "$title"); done
+          uv run python -m leads.ccod --file leads/output/ccod-area.csv --out leads/output "${args[@]}"
+
+      - name: Keep only the leads
+        run: rm leads/output/ccod-area.csv
+
+      - name: Keep the leads for 3 days
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: owner-leads
+          path: leads/output/
+          retention-days: 3

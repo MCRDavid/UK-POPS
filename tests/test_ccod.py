@@ -77,3 +77,12 @@ def test_spaces_waits_between_postcode_lookups_and_writes_leads(tmp_path):
 def test_common_words_do_not_count_as_a_match():
     assert ccod.words("The Square, Manchester") == set()
     assert ccod.words("Kampus Square") == {"kampus"}
+
+
+def test_title_numbers_from_documents_are_listed(tmp_path):
+    found = []
+    rows = list(ccod.watch_titles(ccod.read_rows(write_csv(tmp_path)), {"EX3"}, found))
+    assert len(rows) == 3
+    assert [row["title"] for row in found] == ["EX3"]
+    path = ccod.write_titles(found, tmp_path / "out")
+    assert "Elsewhere Limited" in path.read_text(encoding="utf-8")

@@ -4,6 +4,11 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20: Land Registry companies download (branch claude/project-thread-o942zj)
+
+- New leads/ccod_fetch.py and "Find owners" workflow (run by hand): downloads HM Land
+  Registry's companies file with an API key, keeps M postcodes, leads only.
+
 ## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
 
 - Ownership certificates read for the last Salford applications: Rolling Street

@@ -236,19 +236,50 @@ def write(leads: list[dict], out: Path) -> Path:
     return path
 
 
+def watch_titles(
+    rows: Iterable[dict[str, str]], titles: set[str], found: list[dict]
+) -> Iterable[dict[str, str]]:
+    """Pass the rows on, keeping a copy of any whose title number is in titles."""
+    for row in rows:
+        if row["title"].upper() in titles:
+            found.append(row)
+        yield row
+
+
+def write_titles(found: list[dict], out: Path) -> Path:
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / "ccod-titles.csv"
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(COLUMNS))
+        writer.writeheader()
+        writer.writerows(found)
+    return path
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m leads.ccod", description=__doc__)
     parser.add_argument("--file", type=Path, required=True, help="the CCOD CSV or ZIP")
     parser.add_argument("--out", type=Path, default=Path("leads/output"))
     parser.add_argument("--data", type=Path, default=DATA)
     parser.add_argument("--space", help="only this space id, such as manchester/angel-square")
+    parser.add_argument(
+        "--title",
+        action="append",
+        default=[],
+        help="also list this title number (from a document) in ccod-titles.csv; repeatable",
+    )
     args = parser.parse_args(argv)
     targets = [s for s in spaces(args.data) if not args.space or s["id"] == args.space]
     if not targets:
         print("No spaces to look for.", file=sys.stderr)
         return 1
-    leads = find(read_rows(args.file), targets)
+    titles = {t.strip().upper() for t in args.title if t.strip()}
+    found: list[dict] = []
+    leads = find(watch_titles(read_rows(args.file), titles, found), targets)
     path = write(leads, args.out)
+    if titles:
+        titles_path = write_titles(found, args.out)
+        print(f"{len(found)} of {len(titles)} title(s) found; written to {titles_path}")
     matched = len({lead["space"] for lead in leads})
     print(f"{len(leads)} title(s) near {matched} of {len(targets)} space(s); written to {path}")
     return 0
