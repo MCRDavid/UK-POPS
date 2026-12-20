@@ -32,7 +32,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoes
 
 from pipeline.outlines import CREDIT as OSM_CREDIT
 from pipeline.validate import DATA, validate
-from schema.models import BASIS_LABELS, LEGAL_BASES, Space
+from schema.models import BASIS_LABELS, LEGAL_BASES, Ownership, Space
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -184,22 +184,42 @@ BASIS_GROUPS = {
     },
     "open": {"label": "Owned by a public body, or open by the owner's choice", "shape": "square"},
     "customers": {"label": "Customers only", "shape": "triangle"},
-    "unknown": {"label": "Not yet confirmed", "shape": "diamond"},
+    "unknown": {
+        "label": "Described as public space in a document; what keeps it open not yet confirmed",
+        "shape": "diamond",
+    },
 }
 # Ownership groups. Each colour has a contrast of at least 4.5:1 with white (the letter
 # and the ring round each symbol) and at least 3:1 with the light map background.
 OWNER_GROUPS = {
     "private": {
-        "label": "Private owner",
+        "label": "Private owner, named in a document",
         "letter": "P",
         "colour": "#6a1b9a",
         "types": frozenset({"private"}),
     },
+    # "Likely" groups come from who applied for planning permission, not from a document
+    # naming the owner (the owner asked on 20 December 2026; ADR 0010). They have their
+    # own colour and a small letter, so a likely owner never reads as a confirmed one.
+    "likely_private": {
+        "label": "Likely private: the planning applicant is not a public body",
+        "letter": "p",
+        "colour": "#9c27b0",
+        "types": frozenset({"private"}),
+        "applicant": True,
+    },
     "public": {
-        "label": "Council or other public body",
+        "label": "Council or other public body, named in a document",
         "letter": "C",
         "colour": "#1d4e89",
         "types": frozenset({"public_body"}),
+    },
+    "likely_public": {
+        "label": "Likely council: the council applied for planning permission",
+        "letter": "c",
+        "colour": "#1565c0",
+        "types": frozenset({"public_body"}),
+        "applicant": True,
     },
     "mixed": {
         "label": "Public and private partnership",
@@ -214,7 +234,7 @@ OWNER_GROUPS = {
         "types": frozenset({"charity", "university"}),
     },
     "unknown": {
-        "label": "Owner not yet confirmed",
+        "label": "Owner not yet known",
         "letter": "?",
         # Pink rather than grey (the owner asked on 18 December 2026 for more colour).
         "colour": "#c2185b",
@@ -295,6 +315,7 @@ SOURCE_KIND_LABELS = {
     "unilateral_undertaking": "Unilateral undertaking",
     "decision_notice": "Decision notice",
     "committee_report": "Committee report",
+    "planning_application": "Planning application",
     "management_plan": "Management plan",
     "regeneration_framework": "Regeneration framework",
     "council_report": "Council report",
@@ -326,6 +347,7 @@ CSV_FIELDS = (
     "free_to_enter",
     "hours",
     "ownership_type",
+    "ownership_how_known",
     "owner",
     "manager",
     "verification_level",
@@ -349,8 +371,15 @@ def group_of(groups: dict, value: str) -> str:
     return next(key for key, (_, values) in groups.items() if value in values)
 
 
-def owner_group(ownership_type: str) -> str:
-    return next(key for key, group in OWNER_GROUPS.items() if ownership_type in group["types"])
+def owner_group(ownership: Ownership) -> str:
+    """The map's owner group: by type, and "likely" when the type comes only from who
+    applied for planning permission (ADR 0010)."""
+    from_applicant = ownership.how_known == "applicant"
+    return next(
+        key
+        for key, group in OWNER_GROUPS.items()
+        if ownership.type in group["types"] and group.get("applicant", False) == from_applicant
+    )
 
 
 # How strongly a hollow symbol is tinted with its owner's colour.
@@ -422,7 +451,7 @@ def marker_names() -> list[str]:
 
 
 def marker_name(space: Space) -> str:
-    name = f"{basis_group(space.access.basis)}-{owner_group(space.ownership.type)}"
+    name = f"{basis_group(space.access.basis)}-{owner_group(space.ownership)}"
     return name if space.status in OPEN_STATUSES else f"{name}-hollow"
 
 
@@ -455,8 +484,9 @@ def space_properties(space: Space) -> dict:
         "basis_group": basis_group(space.access.basis),
         "marker": marker_name(space),
         "ownership_type": space.ownership.type,
-        "owner_group": owner_group(space.ownership.type),
-        "owner_label": OWNER_GROUPS[owner_group(space.ownership.type)]["label"],
+        "ownership_how_known": space.ownership.how_known,
+        "owner_group": owner_group(space.ownership),
+        "owner_label": OWNER_GROUPS[owner_group(space.ownership)]["label"],
         "owner": space.ownership.owner,
         "free_to_enter": space.access.free_to_enter,
         "verification_level": space.verification.level,
@@ -477,7 +507,7 @@ def filter_entry(space: Space) -> dict:
         "level": group_of(LEVEL_GROUPS, space.level),
         "status": group_of(STATUS_GROUPS, space.status),
         "free": space.access.free_to_enter,
-        "owner": owner_group(space.ownership.type),
+        "owner": owner_group(space.ownership),
     }
 
 
@@ -556,6 +586,7 @@ def spaces_csv(spaces: list[Space]) -> str:
             "free_to_enter": space.access.free_to_enter,
             "hours": space.access.hours or "",
             "ownership_type": space.ownership.type,
+            "ownership_how_known": space.ownership.how_known,
             "owner": space.ownership.owner or "",
             "manager": space.ownership.manager or "",
             "verification_level": space.verification.level,

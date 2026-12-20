@@ -11,7 +11,7 @@ location:
   how_placed: Placed by hand at the centre of the gardens on the fictional approved plan
 ownership:
   type: private
-  owner: Example Developments Ltd
+  how_known: applicant
   sources: [d1]
 access:
   basis: planning_condition

@@ -241,16 +241,18 @@ def test_geojson_has_one_point_per_space_and_the_licence(built):
     square = features["example/example-square"]
     assert square["geometry"] == {"type": "Point", "coordinates": [-2.24, 53.48]}
     assert square["properties"]["marker"] == "secured-private"
-    assert square["properties"]["owner_label"] == "Private owner"
+    assert square["properties"]["owner_label"] == "Private owner, named in a document"
     gardens = features["example/example-gardens"]["properties"]
-    assert gardens["marker"] == "secured-private-hollow"
+    assert gardens["marker"] == "secured-likely_private-hollow"
+    assert gardens["owner_group"] == "likely_private"
+    assert gardens["ownership_how_known"] == "applicant"
     assert features["example/example-cafe-terrace"]["properties"]["marker"] == "customers-private"
     yard = features["sample/sample-yard"]["properties"]
     assert yard["basis_group"] == "open"
     assert yard["marker"] == "open-public"
     walk = features["example/example-walk"]["properties"]
     assert walk["marker"] == "unknown-unknown"
-    assert walk["owner_label"] == "Owner not yet confirmed"
+    assert walk["owner_label"] == "Owner not yet known"
     assert features["example/example-walk"]["properties"]["access_basis_label"] == (
         "Not yet confirmed"
     )
@@ -287,11 +289,21 @@ def test_every_marker_is_written(built):
 
 
 def test_every_ownership_type_has_a_group():
-    from schema.models import Ownership
+    from schema.models import APPLICANT_TYPES, Ownership
 
     types = Ownership.model_fields["type"].annotation.__args__
     for ownership_type in types:
-        assert build_site.owner_group(ownership_type)
+        sources = [] if ownership_type == "unknown" else ["s1"]
+        assert build_site.owner_group(Ownership(type=ownership_type, sources=sources))
+    for ownership_type in APPLICANT_TYPES:
+        ownership = Ownership(type=ownership_type, how_known="applicant", sources=["s1"])
+        assert build_site.owner_group(ownership).startswith("likely_")
+
+
+def test_a_likely_owner_is_explained_on_its_page(built):
+    html = (built / "spaces" / "example" / "example-gardens" / "index.html").read_text()
+    assert "Likely private: the planning applicant is not a public body" in html
+    assert "An applicant does not have to own the land" in html
 
 
 def test_the_legend_names_every_symbol_in_words(built):
@@ -299,7 +311,8 @@ def test_the_legend_names_every_symbol_in_words(built):
     for group in build_site.BASIS_GROUPS.values():
         assert f"{group['shape'].capitalize()}: {group['label']}" in html
     for group in build_site.OWNER_GROUPS.values():
-        assert f"Letter {group['letter']}: {group['label']}" in html
+        letter = "Small letter" if group.get("applicant") else "Letter"
+        assert f"{letter} {group['letter']}: {group['label']}" in html
     assert "Hollow with a dashed edge" in html
 
 

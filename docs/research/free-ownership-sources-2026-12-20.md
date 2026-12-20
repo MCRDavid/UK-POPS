@@ -65,6 +65,15 @@ on 20 December 2026. Items marked "needs checking" were not confirmed from the p
 - Organisations only: when the applicant is a private individual, we record only "the
   applicant is not a public body", never the name or address.
 
+## Section 106 agreements
+
+- A section 106 agreement can only be made by a person "interested in land" (section 106(1)
+  of the Town and Country Planning Act 1990; wording to be checked on legislation.gov.uk
+  before it is quoted on the site). So the parties to a signed agreement, other than the
+  council, hold an interest in the land when it was signed: the freeholder, a long
+  leaseholder or a lender. Where the agreement's recitals say which party owns the
+  freehold, that is a document naming the owner at that date.
+
 ## What this suggests
 
 1. Cheapest strong evidence: the ownership certificate on the application form.

@@ -44,6 +44,19 @@ PRIMARY_KINDS = {
     "public_highway": frozenset({"council_report", "other"}),
     "lease_or_licence": frozenset({"council_report", "committee_report", "other"}),
 }
+# Ownership taken from who applied for planning permission is only "likely" (ADR 0010):
+# a company or person applying suggests a private owner, the council applying suggests a
+# public one. It needs a planning source that names the applicant.
+APPLICANT_TYPES = frozenset({"private", "public_body"})
+APPLICANT_KINDS = frozenset(
+    {
+        "planning_application",
+        "decision_notice",
+        "committee_report",
+        "s106_agreement",
+        "unilateral_undertaking",
+    }
+)
 # Labels shown on the site for each basis (section 3.3). A legal basis without its
 # evidence never reaches the site, because the validator refuses it.
 BASIS_LABELS = {
@@ -125,6 +138,7 @@ SourceKind = Literal[
     "unilateral_undertaking",
     "decision_notice",
     "committee_report",
+    "planning_application",
     "management_plan",
     "regeneration_framework",
     "council_report",
@@ -211,6 +225,13 @@ class Ownership(Model):
         "university",
         "unknown",
     ]
+    how_known: Literal["document", "applicant"] = Field(
+        default="document",
+        description=(
+            "document: a source names the owner or its type. applicant: the type is only "
+            "likely, from who applied for planning permission (ADR 0010)"
+        ),
+    )
     owner: Text | None = None
     manager: Text | None = None
     sources: list[Annotated[str, Field(pattern=SOURCE_ID)]] = []
@@ -220,6 +241,16 @@ class Ownership(Model):
         claims = self.type != "unknown" or self.owner or self.manager
         if claims and not self.sources:
             raise ValueError("ownership claims need at least one source id in sources")
+        if self.how_known == "applicant":
+            if self.type not in APPLICANT_TYPES:
+                raise ValueError(
+                    "an owner type from the planning applicant must be private or public_body"
+                )
+            if self.owner:
+                raise ValueError(
+                    "an owner type from the planning applicant names no owner: the applicant "
+                    "may not own the land"
+                )
         return self
 
 
@@ -312,6 +343,17 @@ class Space(Model):
             for source_id in ids:
                 if source_id not in self.sources:
                     raise ValueError(f"{where} names source '{source_id}', which is not listed")
+
+        # ADR 0010: a likely owner type needs a planning source that names the applicant.
+        if self.ownership.how_known == "applicant" and not any(
+            self.sources[source_id].kind in APPLICANT_KINDS
+            and self.sources[source_id].planning_reference
+            for source_id in self.ownership.sources
+        ):
+            raise ValueError(
+                "an owner type from the planning applicant needs an ownership source of kind "
+                f"{' or '.join(sorted(APPLICANT_KINDS))} with a planning_reference"
+            )
 
         outline = self.location.outline
         if outline is not None:

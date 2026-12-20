@@ -49,7 +49,11 @@
 
 <h2>Ownership</h2>
 <dl class="facts">
+  {% if space.ownership.how_known == "applicant" %}
+  <dt>Type of owner</dt><dd>{{ owner_groups[owner_group(space.ownership)].label }}. This is a likely owner type, taken from who applied for planning permission. An applicant does not have to own the land, and no document seen names the owner.</dd>
+  {% else %}
   <dt>Type of owner</dt><dd>{{ labels.ownership[space.ownership.type] }}</dd>
+  {% endif %}
   {% if space.ownership.owner %}<dt>Owner</dt><dd>{{ space.ownership.owner }}</dd>{% endif %}
   {% if space.ownership.manager %}<dt>Manager</dt><dd>{{ space.ownership.manager }}</dd>{% endif %}
   {% if space.ownership.sources %}<dt>Sources</dt><dd>{% for id in space.ownership.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
