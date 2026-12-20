@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (night): Greengate Park from the 20 December nightly run
+
+- Tonight's timer run worked (run 50680720936); notes in
+  docs/research/nightly-leads-2026-12-20.md.
+- Added Greengate Park, Salford (19/74465/HYBEIA), with its OpenStreetMap outline. Its
+  section 106 agreements (2020, 2022) require the park to be finished and open to the
+  public under an approved management plan before the first tower is occupied (2022
+  agreement, Schedule 4 paragraph 1.2). Access basis shown as not yet confirmed until the
+  owner checks the clause.
+
+Next: find the approved Greengate Park management plan (opening hours); Collier Square once
+built; the next nightly run.
+
 ## 2026-12-20: Land Registry companies download (branch claude/project-thread-o942zj)
 
 - New leads/ccod_fetch.py and "Find owners" workflow (run by hand): downloads HM Land
