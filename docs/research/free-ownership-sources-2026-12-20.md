@@ -74,6 +74,19 @@ on 20 December 2026. Items marked "needs checking" were not confirmed from the p
   leaseholder or a lender. Where the agreement's recitals say which party owns the
   freehold, that is a document naming the owner at that date.
 
+## What the registers publish (checked 20 December 2026)
+
+- Manchester's register lists ownership certificates as files, for example a file named
+  "Certificate B ... _Redacted.pdf" on application 143404/FO/2025. The Planning Portal form
+  inside prints the chosen certificate as "Certificate Of Ownership - Certificate X".
+- Salford's register lists redacted application forms ("ApplicationFormRedacted.pdf", on
+  application 22/79440/FUL).
+- The registers' "Applicant" field is often a contact person, not the organisation, and
+  shows no address. So a residential or business address cannot be read from it.
+- Manchester's own website showed a bot check to automated access, and Salford's land and
+  property transparency dataset on data.gov.uk had no file to download, so council land
+  lists are not used for now.
+
 ## What this suggests
 
 1. Cheapest strong evidence: the ownership certificate on the application form.
