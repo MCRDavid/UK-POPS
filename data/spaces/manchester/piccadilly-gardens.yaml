@@ -17,7 +17,9 @@ location:
       The area mapped in OpenStreetMap as Piccadilly Gardens, which on 14 December 2026
       was tagged as a construction site
 ownership:
-  type: unknown
+  type: public_body
+  how_known: applicant
+  sources: [s1]
 access:
   basis: unknown
   sources: []

@@ -17,7 +17,9 @@ location:
     how_drawn: >-
       The area mapped in OpenStreetMap as the park named Ancoats Green
 ownership:
-  type: unknown
+  type: public_body
+  how_known: applicant
+  sources: [s1]
 access:
   basis: unknown
   sources: []

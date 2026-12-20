@@ -18,7 +18,9 @@ location:
     how_drawn: >-
       The area mapped in OpenStreetMap as the pedestrian area named Deansgate Square
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s1]
 access:
   basis: unknown
   sources: []

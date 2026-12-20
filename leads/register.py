@@ -81,6 +81,12 @@ FILE_KINDS = (
         ),
     ),
     (
+        # Who owns the site: the ownership certificate on the application form
+        # (docs/research/free-ownership-sources-2026-12-20.md).
+        "ownership certificate or application form",
+        re.compile(r"certificate\s*[abcd]\b|ownership certificate|application\s*form", re.I),
+    ),
+    (
         "management or public realm plan",
         re.compile(
             r"management plan|management strategy|public realm|public access|"

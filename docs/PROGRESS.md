@@ -4,6 +4,21 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (later): likely owners filled in, Land Registry companies reader (branch claude/ownership-finders-179776317120622)
+
+- PR 45 merged (likely owner groups, ADR 0010 decided by the owner).
+- Applicants read from the registers and cited documents for every space
+  (docs/research/applicants-2026-12-20.md): 7 likely council, 10 likely private, the
+  rest left not yet known with reasons. Officer reports (council_report) now count as a
+  planning source for a likely owner.
+- New leads/ccod.py: reads HM Land Registry's "UK companies that own property" file (the
+  owner downloads it with a free account) and lists titles at postcodes near each space.
+- Council land lists: Manchester's site shows a bot check to automated access, and
+  Salford's transparency dataset has no file to download now. Not worked round.
+
+Next: ownership certificates and section 106 parties in the document reader; run the
+companies reader once the owner has the file.
+
 ## 2026-12-20: likely owner from the planning applicant (branch claude/project-thread-01qhke)
 
 - The owner asked to rethink the map's owner colours, since owners are rarely confirmed

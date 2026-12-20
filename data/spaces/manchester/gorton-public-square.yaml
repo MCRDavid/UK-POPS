@@ -11,7 +11,9 @@ location:
     Placed at the centre of postcode M18 8LD, the address on the decision notice
     (postcodes.io, read 13 December 2026), not at the square itself
 ownership:
-  type: unknown
+  type: public_body
+  how_known: applicant
+  sources: [s2]
 access:
   basis: unknown
   sources: []

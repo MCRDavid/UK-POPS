@@ -18,7 +18,9 @@ location:
     how_drawn: >-
       The area mapped in OpenStreetMap as Angel Square (a park)
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -46,6 +48,13 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/232841959
     checked: 2026-12-14
+  s4:
+    kind: planning_application
+    title: Planning register record for application 135551/FO/2022 (names the applicant)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/s/detail/a1DSl000007GNa2MAG?c__r=Arcus_BE_Public_Register
+    planning_reference: 135551/FO/2022
+    checked: 2026-12-20
 verification:
   level: unverified
   last_reviewed: 2026-12-14

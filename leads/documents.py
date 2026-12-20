@@ -6,7 +6,9 @@ For each file flagged by leads.register (decision notices, legal agreements, man
 public realm plans), this downloads the PDF from the council's own register, one file at a
 time with a gap between files, reads its text in memory and lists the passages that talk
 about public access: the page, the nearest condition, clause, schedule or paragraph number,
-and the sentence itself. It writes leads/output/document-findings.csv and
+and the sentence itself. For ownership certificates and legal agreements it also lists
+who the documents say owns the land (leads.ownership) in leads/output/ownership-findings.csv.
+It writes leads/output/document-findings.csv and
 document-summary.txt (gitignored) and prints the same to the log, so a person can open the
 document on the council's site and check it.
 
@@ -46,6 +48,7 @@ from urllib.parse import urlsplit
 import yaml
 from pypdf import PdfReader
 
+from leads import ownership
 from leads.register import CONFIG, MIN_GAP_SECONDS, finder_user_agent, redact
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -147,6 +150,19 @@ FINDING_COLUMNS = (
     "passage",
 )
 
+OWNERSHIP_COLUMNS = (
+    "council",
+    "reference",
+    "file_date",
+    "file_description",
+    "file_kind",
+    "url",
+    "page",
+    "topic",
+    "organisations",
+    "detail",
+)
+
 
 class Stopped(Exception):
     """The council refused us or asked us to slow down."""
@@ -171,6 +187,7 @@ class Settings:
 @dataclass
 class Result:
     findings: list[dict] = field(default_factory=list)
+    ownership: list[dict] = field(default_factory=list)
     read: int = 0
     no_text: int = 0
     ocr_files: int = 0
@@ -363,7 +380,12 @@ def read_files_csv(path: Path) -> list[dict]:
     with path.open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     # Agreements first, then decision notices, then plans: the likeliest evidence first.
-    order = {"legal agreement": 0, "decision notice": 1, "decision notice (by date)": 1}
+    order = {
+        "legal agreement": 0,
+        "ownership certificate or application form": 1,
+        "decision notice": 1,
+        "decision notice (by date)": 1,
+    }
     return sorted(rows, key=lambda row: order.get(row.get("kind", ""), 2))
 
 
@@ -428,6 +450,22 @@ def read_all(
         if unread:
             result.no_text += 1
             note += f" {unread} page(s) without text could not be read; read them by eye."
+        for fact in ownership.facts(
+            [page.text for page in pages], row.get("kind", ""), row["description"]
+        ):
+            fact["detail"] = scrub(fact["detail"])
+            log(f"    ownership ({fact['topic']}): {fact['organisations'] or fact['detail']}")
+            result.ownership.append(
+                {
+                    "council": row["council"],
+                    "reference": row["reference"],
+                    "file_date": row.get("date", ""),
+                    "file_description": row["description"],
+                    "file_kind": row.get("kind", ""),
+                    "url": row["url"],
+                    **fact,
+                }
+            )
         found = passages(pages)
         log(f"{label}: {len(pages)} page(s), {len(found)} passage(s) about public access.{note}")
         for item in found:
@@ -460,6 +498,8 @@ def summary_text(result: Result) -> str:
         f"PDFs read: {result.read} ({result.ocr_files} with scanned pages read by OCR, "
         f"{result.no_text} with pages that could not be read)",
         f"Passages about public access: {len(result.findings)}",
+        f"Ownership facts (certificates, agreement parties, owner sentences): "
+        f"{len(result.ownership)}",
         f"Files not read: {result.failed} failed, {result.not_pdf} not PDFs, "
         f"{result.left} left for another run",
     ]
@@ -474,6 +514,10 @@ def write(result: Result, out: Path) -> None:
         writer = csv.DictWriter(handle, fieldnames=FINDING_COLUMNS)
         writer.writeheader()
         writer.writerows(result.findings)
+    with (out / "ownership-findings.csv").open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=OWNERSHIP_COLUMNS)
+        writer.writeheader()
+        writer.writerows(result.ownership)
     (out / "document-summary.txt").write_text(summary_text(result), encoding="utf-8")
 
 
