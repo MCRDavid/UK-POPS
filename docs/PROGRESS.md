@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20: leads from the 18 and 19 December nightly runs (branch claude/project-thread-dk2pe5)
+
+- Both timer runs worked. Notes in docs/research/nightly-leads-2026-12-19.md.
+- Added Sadler's Yard and the New Century Hall link (124348/FO/2019, condition 23, later
+  condition 22 of 132281/JO/2021), with its OpenStreetMap outline. Owner and access basis
+  not yet confirmed. 22 Manchester spaces.
+- Not added: Upper Wharf Street (street frontage only), Greengate phase 2 routes (highway
+  works), St John's Cathedral piazza gates.
+- The owner asked on 20 December that research carries on from lead to lead without
+  stopping to ask, reporting progress.
+
+Next: Red Bank public realm once decided; Michigan Avenue (15/66481/FUL, PA/2024/0864);
+Viadux phase 2 and 20-36 High Street as before.
+
 ## 2026-12-18: leads from the 17 December nightly run (branch claude/project-thread-19gs2s)
 
 - Confirmed the Cloudflare timer run of 17 December (run 50159073634) worked end to end:
