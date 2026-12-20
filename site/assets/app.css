@@ -483,6 +483,14 @@ td {
   --tag: #00695c;
 }
 
+.tag-owner-likely_private {
+  --tag: #9c27b0;
+}
+
+.tag-owner-likely_public {
+  --tag: #1565c0;
+}
+
 .tag-status-not_yet {
   --tag: #a04000;
 }

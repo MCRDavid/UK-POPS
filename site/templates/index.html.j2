@@ -25,7 +25,7 @@
         <h3 id="legend-owner">The colour and letter show who owns it</h3>
         <ul aria-labelledby="legend-owner">
           {% for key, group in owner_groups.items() %}
-          <li>{{ marker(root, "secured-" ~ key, 24) }} Letter {{ group.letter }}: {{ group.label }}</li>
+          <li>{{ marker(root, "secured-" ~ key, 24) }} {% if group.get("applicant") %}Small letter{% else %}Letter{% endif %} {{ group.letter }}: {{ group.label }}</li>
           {% endfor %}
         </ul>
         <h3 id="legend-open">Filled or hollow</h3>

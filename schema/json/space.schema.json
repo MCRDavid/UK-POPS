@@ -187,6 +187,16 @@
           "title": "Type",
           "type": "string"
         },
+        "how_known": {
+          "default": "document",
+          "description": "document: a source names the owner or its type. applicant: the type is only likely, from who applied for planning permission (ADR 0010)",
+          "enum": [
+            "document",
+            "applicant"
+          ],
+          "title": "How Known",
+          "type": "string"
+        },
         "owner": {
           "anyOf": [
             {
@@ -259,6 +269,7 @@
             "unilateral_undertaking",
             "decision_notice",
             "committee_report",
+            "planning_application",
             "management_plan",
             "regeneration_framework",
             "council_report",

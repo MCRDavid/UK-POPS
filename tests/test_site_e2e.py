@@ -372,11 +372,11 @@ def test_the_map_page_filters_the_map_and_links_to_the_list(visit, site):
     _wait_for_map(v.page)
     expect(v.page.locator("#filter-count")).to_have_text("Showing 1 of 5 spaces.")
     v.page.get_by_label("Who owns it", exact=True).select_option("private")
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 3 of 5 spaces.")
+    expect(v.page.locator("#filter-count")).to_have_text("Showing 2 of 5 spaces.")
     link = v.page.get_by_role("link", name="Show these spaces as a list")
     link.click()
     expect(v.page).to_have_url(re.compile(r"spaces/\?owner=private$"))
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 3 of 5 spaces.")
+    expect(v.page.locator("#filter-count")).to_have_text("Showing 2 of 5 spaces.")
     assert v.errors == []
 
 
@@ -388,7 +388,7 @@ def test_the_key_opens_over_the_map(visit, site):
     expect(key).to_be_hidden()
     v.page.get_by_text("Key to the map", exact=True).click()
     expect(key).to_be_visible()
-    expect(key).to_contain_text("Letter ?: Owner not yet confirmed")
+    expect(key).to_contain_text("Letter ?: Owner not yet known")
     # The panel sits inside the map's frame.
     frame = v.page.locator(".map-frame").bounding_box()
     box = key.bounding_box()
@@ -410,7 +410,7 @@ def test_selecting_a_symbol_opens_details_that_close_on_escape(visit, site):
     dialog = v.page.get_by_role("dialog", name="Example Square")
     expect(dialog).to_be_visible()
     expect(dialog).to_contain_text("Public access secured by a planning agreement")
-    expect(dialog).to_contain_text("Private owner: Example Estates Ltd")
+    expect(dialog).to_contain_text("Private owner, named in a document: Example Estates Ltd")
     link = dialog.get_by_role("link", name="Read the full page about Example Square")
     assert link.get_attribute("href").endswith(BASE + SPACE_PAGE)
     v.page.keyboard.press("Escape")

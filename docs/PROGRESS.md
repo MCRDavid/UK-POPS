@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20: likely owner from the planning applicant (branch claude/project-thread-01qhke)
+
+- The owner asked to rethink the map's owner colours, since owners are rarely confirmed
+  without paying HM Land Registry, and to treat a non-council applicant as private.
+- Free ownership sources checked: docs/research/free-ownership-sources-2026-12-20.md
+  (HM Land Registry UK companies data, INSPIRE polygons, council land registers,
+  ownership certificates, section 106 parties).
+- Built ADR 0010 (decided): `ownership.how_known: applicant` gives a likely owner type,
+  shown as "Likely private" (p) or "Likely council" (c) in their own colours; a document
+  naming the owner still wins. Schema, map key, space page, downloads and tests updated.
+
+The owner chose "confirmed and likely, kept apart" on 20 December 2026. Next: record
+the applicant for each existing space from its planning documents.
+
 ## 2026-12-20 (later): Michigan Avenue (branch from main)
 
 - Added Michigan Avenue turning circle and pedestrian link, Salford Quays (PA/2024/0864;

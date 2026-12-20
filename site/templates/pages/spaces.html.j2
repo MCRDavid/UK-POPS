@@ -16,7 +16,7 @@
 <h2 id="council-{{ council.id }}"><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></h2>
 <ul class="space-list">
   {% for space in council_spaces %}
-  <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}" data-owner="{{ owner_group(space.ownership.type) }}">
+  <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}" data-owner="{{ owner_group(space.ownership) }}">
     {{ marker(root, marker_name(space)) }}
     <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
     {{ tags(space) }}

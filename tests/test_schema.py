@@ -93,6 +93,41 @@ def test_ownership_claims_need_a_source():
     refused(data, "ownership claims need")
 
 
+# ADR 0010: an owner type taken from the planning applicant is only "likely".
+
+
+def likely_private() -> dict:
+    data = square()
+    data["ownership"] = {"type": "private", "how_known": "applicant", "sources": ["s1"]}
+    return data
+
+
+def test_a_likely_owner_from_the_applicant_is_accepted():
+    assert Space.model_validate(likely_private()).ownership.how_known == "applicant"
+
+
+def test_a_likely_owner_names_no_owner():
+    data = likely_private()
+    data["ownership"]["owner"] = "Example Estates Ltd"
+    refused(data, "names no owner")
+
+
+@pytest.mark.parametrize("ownership_type", ["charity", "public_private_partnership", "unknown"])
+def test_a_likely_owner_is_private_or_public(ownership_type):
+    data = likely_private()
+    data["ownership"]["type"] = ownership_type
+    refused(data, "must be private or public_body")
+
+
+def test_a_likely_owner_needs_a_planning_source_with_a_reference():
+    data = likely_private()
+    del data["sources"]["s1"]["planning_reference"]
+    refused(data, "needs an ownership source of kind")
+    data = likely_private()
+    data["ownership"]["sources"] = ["s2"]
+    refused(data, "needs an ownership source of kind")
+
+
 def test_hours_need_a_source():
     data = copy.deepcopy(WALK)
     data["access"]["hours"] = "Always open"

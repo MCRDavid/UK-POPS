@@ -3,4 +3,4 @@
 
 {# Coloured labels for a space: what keeps it open, who owns it and its status. Each is
    written in words, so colour is never the only cue. Import "with context". #}
-{% macro tags(space) %}<span class="tags"><span class="tag tag-{{ basis_group(space.access.basis) }}">{{ labels.basis[space.access.basis] }}</span> <span class="tag tag-owner-{{ owner_group(space.ownership.type) }}">{{ owner_groups[owner_group(space.ownership.type)].label }}</span> <span class="tag tag-status-{{ group_of(status_groups, space.status) }}">Status: {{ labels.status[space.status] }}</span></span>{% endmacro %}
+{% macro tags(space) %}<span class="tags"><span class="tag tag-{{ basis_group(space.access.basis) }}">{{ labels.basis[space.access.basis] }}</span> <span class="tag tag-owner-{{ owner_group(space.ownership) }}">{{ owner_groups[owner_group(space.ownership)].label }}</span> <span class="tag tag-status-{{ group_of(status_groups, space.status) }}">Status: {{ labels.status[space.status] }}</span></span>{% endmacro %}
