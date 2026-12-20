@@ -92,3 +92,13 @@ What this means for UK-POPS:
   3-day artifact. Artifacts of a public repository can be downloaded by any signed-in
   GitHub user, which is why the cut-down file is deleted before upload and only the short
   lead lists are kept.
+
+## Options discussed with the owner (20 December 2026)
+
+- The owner asked whether a non-commercial licence on our side would fix the conflict, and
+  read clause 4.1(e) as covering only our own access. The whole dataset cannot become
+  non-commercial, because outlines derived from OpenStreetMap must stay ODbL. A separate
+  layer (owner names from this file in their own field and download, under HM Land
+  Registry's terms with the clause 5 attribution, no addresses) might fit. Whether site
+  visitors count as "End-Users" under clause 4.1(e) is unclear. Suggested next step: ask
+  HM Land Registry Data Services in writing before publishing anything from the file.
