@@ -13,7 +13,11 @@ location:
     Press, 2 Gloucester Street (way 114615385, read 18 December 2026), the site of the
     scheme, not at the square itself
 ownership:
-  type: unknown
+  type: private
+  owner: >-
+    Elmloch Limited, named in the section 106 agreement of 29 October 2026 as the freehold
+    owner of part of the site; another company had agreed to buy it
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -44,9 +48,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/114615385
     checked: 2026-12-18
+  s4:
+    kind: s106_agreement
+    title: Section 106 agreement for application 138805/FO/2023, parties and background
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000dXXMxIAO
+    planning_reference: 138805/FO/2023
+    clause: Parties (2) and (4); background paragraphs B and D
+    document_date: 2026-10-29
+    checked: 2026-12-20
 verification:
   level: unverified
-  last_reviewed: 2026-12-18
+  last_reviewed: 2026-12-20
 summary: >-
   A new public square planned as part of the redevelopment of the former Hotspur Press
   on Gloucester Street, by the River Medlock. Permission 138805/FO/2023, granted on 29
@@ -55,4 +68,5 @@ summary: >-
   access to the publicly accessible public realm during the hours it is open to the
   public, and condition 57 asks for final public realm details, including a management
   and maintenance strategy saying who is responsible. The section 106 agreement read
-  covers other matters and sets no public access terms.
+  covers other matters and sets no public access terms; it names the freehold owner of
+  part of the site.

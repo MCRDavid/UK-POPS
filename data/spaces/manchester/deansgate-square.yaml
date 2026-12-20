@@ -19,8 +19,10 @@ location:
       The area mapped in OpenStreetMap as the pedestrian area named Deansgate Square
 ownership:
   type: private
-  how_known: applicant
-  sources: [s1]
+  owner: >-
+    FQ Commercial Investments Limited, named on the 2025 ownership certificate as an owner
+    of the land for the marquee on the square
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -47,14 +49,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1220977548
     checked: 2026-12-17
+  s4:
+    kind: planning_application
+    title: Ownership certificate (certificate B) for application 143404/FO/2025 (redacted copy on the register)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKJFQIA5
+    planning_reference: 143404/FO/2025
+    clause: Certificate B, owners given notice
+    checked: 2026-12-20
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-20
 summary: >-
   A square between residential towers next to the River Medlock, south of Deansgate
   station and north of the Mancunian Way, with commercial units at the foot of the towers.
   A 2025 officer report calls it an area of public realm, with vehicle access controlled
   by bollards. On 28 October 2025 the council allowed a temporary marquee for indoor
   curling on the square until 28 February 2026, and the report says public access around
-  the square would be kept during its construction. The documents read do not say who
-  owns the square, set opening hours or state a legal right of public access to it.
+  the square would be kept during its construction. The ownership certificate for that
+  application names a company as an owner of the marquee site. The documents read do not
+  set opening hours or state a legal right of public access to the square.

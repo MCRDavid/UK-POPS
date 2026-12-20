@@ -35,3 +35,15 @@ How each space was sorted:
 The owner's suggestion was that a residential address means private. The registers do not
 show addresses, and a person's name alone does not say who they act for, so those spaces
 wait for a stronger source (ownership certificate, section 106 parties, Land Registry).
+
+## Owners named in documents (read later on 20 December 2026)
+
+The new ownership reader was run on 18 applications for our spaces. Most older
+applications have no ownership certificate on the register. Two documents name an owner,
+checked by reading the documents themselves:
+
+- Deansgate Square: the certificate B for 143404/FO/2025 (a temporary marquee on the
+  square) names FQ Commercial Investments Limited as an owner given notice.
+- Hotspur Press: the section 106 agreement for 138805/FO/2023 (29 October 2026) names
+  Elmloch Limited as the freehold owner of part of the site (title LA95958), with another
+  company under an agreement to buy.

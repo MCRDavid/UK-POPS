@@ -18,6 +18,17 @@ Waiting for the owner:
 - Create the account, agree to the licence, read its terms on republishing owner names,
   add the secret, run "Find owners" with title LA95958 as a first check.
 
+## 2026-12-20 (evening): owners from certificates and agreements (branch claude/ownership-reader-fixes)
+
+- PR 46 merged. Ownership reader fixed: certificate B owners only from the owner labels
+  (the form's agent and applicant details were being picked up), agreement parties with
+  their roles, the local planning authority left out.
+- Ran it on 18 applications. Deansgate Square and Hotspur Press now show an owner named
+  in a document (docs/research/applicants-2026-12-20.md).
+
+Waiting for the owner: the Land Registry companies file (free account). Title LA95958
+(Hotspur Press) can be checked against it.
+
 ## 2026-12-20 (later): likely owners filled in, Land Registry companies reader (branch claude/ownership-finders-179776317120622)
 
 - PR 45 merged (likely owner groups, ADR 0010 decided by the owner).
