@@ -11,7 +11,7 @@ location:
 ownership:
   type: public_body
   owner: Sample Borough Council
-  sources: [c1]
+  sources: [c1, l1]
 access:
   basis: public_land
   free_to_enter: "yes"
@@ -22,6 +22,12 @@ sources:
     title: A fictional report naming the owner
     publisher: Sample Borough Council
     url: https://example.invalid/sample/report
+    checked: 2026-12-13
+  l1:
+    kind: land_registry
+    title: A fictional check against a Land Registry companies file
+    publisher: HM Land Registry
+    url: https://example.invalid/land-registry
     checked: 2026-12-13
 verification:
   level: document_checked

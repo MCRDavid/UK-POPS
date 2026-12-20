@@ -17,7 +17,7 @@ ownership:
   owner: >-
     Elmloch Limited, named in the section 106 agreement of 29 October 2026 as the freehold
     owner of part of the site; another company had agreed to buy it
-  sources: [s4]
+  sources: [s4, s5]
 access:
   basis: unknown
   sources: []
@@ -56,6 +56,14 @@ sources:
     planning_reference: 138805/FO/2023
     clause: Parties (2) and (4); background paragraphs B and D
     document_date: 2026-10-29
+    checked: 2026-12-20
+  s5:
+    kind: land_registry
+    title: >-
+      HM Land Registry, UK companies that own property in England and Wales (December 2026
+      file), checked for the freehold title named in the agreement; the owner type agrees
+    publisher: HM Land Registry
+    url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-20
 verification:
   level: unverified

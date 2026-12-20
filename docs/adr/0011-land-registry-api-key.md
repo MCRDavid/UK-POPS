@@ -35,3 +35,12 @@ secret.
 - The owner downloads the file and runs `leads.ccod_fetch --zip` on their own computer:
   no new secret, but a large download and a command each month.
 - Leave the data unused for now.
+
+## Attribution (owner's instruction, 20 December 2026)
+
+Wherever the file has been used, the site shows HM Land Registry's clause 5 statement. A
+space records the check as a source of kind `land_registry` (the dataset page as its
+address, the date checked), and its page then shows "Information produced by HM Land
+Registry. © Crown copyright" with the year checked. The data licences page carries the
+same statement. The owner also asked for the data we add to be licensed for
+non-commercial use only; that is a separate decision (it would change D1, ODbL).

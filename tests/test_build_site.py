@@ -306,6 +306,13 @@ def test_a_likely_owner_is_explained_on_its_page(built):
     assert "An applicant does not have to own the land" in html
 
 
+def test_land_registry_use_carries_its_attribution(built):
+    html = (built / "spaces" / "sample" / "sample-yard" / "index.html").read_text()
+    assert "Information produced by HM Land Registry. © Crown copyright 2026." in html
+    licences = (built / "data-licences" / "index.html").read_text(encoding="utf-8")
+    assert "Information produced by HM Land Registry" in licences
+
+
 def test_the_legend_names_every_symbol_in_words(built):
     html = (built / "index.html").read_text(encoding="utf-8").replace("&#39;", "'")
     for group in build_site.BASIS_GROUPS.values():
