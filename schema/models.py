@@ -149,6 +149,9 @@ SourceKind = Literal[
     "news",
     "site_visit",
     "openstreetmap",
+    # HM Land Registry's "UK companies that own property" file, used to check an owner type
+    # (ADR 0011). Nothing from it is shown; the page carries HM Land Registry's attribution.
+    "land_registry",
     "other",
 ]
 

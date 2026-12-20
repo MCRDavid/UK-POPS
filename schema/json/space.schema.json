@@ -278,6 +278,7 @@
             "news",
             "site_visit",
             "openstreetmap",
+            "land_registry",
             "other"
           ],
           "title": "Kind",

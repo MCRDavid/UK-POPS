@@ -8,6 +8,8 @@ the owner. Keep entries short and factual.
 
 - New leads/ccod_fetch.py and "Find owners" workflow (run by hand): downloads HM Land
   Registry's companies file with an API key, keeps M postcodes, leads only.
+- New source kind land_registry: pages show HM Land Registry's attribution where its data
+  was used.
 
 ## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
 

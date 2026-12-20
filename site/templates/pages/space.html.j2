@@ -71,6 +71,7 @@
       {% if source.clause %}<li>Clause or condition: {{ source.clause }}</li>{% endif %}
       {% if source.document_date %}<li>Document dated: {{ source.document_date | long_date }}</li>{% endif %}
       <li>Checked: {{ source.checked | long_date }}</li>
+      {% if source.kind == "land_registry" %}<li>Used to check the owner type only; nothing from it is shown here. Information produced by HM Land Registry. © Crown copyright {{ source.checked[:4] }}.</li>{% endif %}
       {% if source.url %}<li><a href="{{ source.url }}">Open the source on the publisher's site</a></li>{% endif %}
     </ul>
   </li>

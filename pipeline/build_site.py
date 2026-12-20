@@ -324,6 +324,7 @@ SOURCE_KIND_LABELS = {
     "news": "News",
     "site_visit": "Site visit",
     "openstreetmap": "OpenStreetMap",
+    "land_registry": "HM Land Registry data",
     "other": "Other",
 }
 ANSWER_LABELS = {"yes": "Yes", "no": "No", "partly": "Partly", "unknown": "Not known"}
