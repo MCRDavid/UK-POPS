@@ -4,7 +4,6 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-<<<<<<< HEAD
 ## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
 
 - The service's website refuses the Claude cloud, but its API answers and needs only the
@@ -19,14 +18,13 @@ the owner. Keep entries short and factual.
   directly (ADR 0011 decided).
 
 Next: run "Find owners" with title LA95958 (Hotspur Press) as the first check.
-=======
+
 ## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
 
 - Ownership certificates read for the last Salford applications: Rolling Street
   (certificate A, applicant company) and West Riverside (certificate B, owner given
   notice). Reader now also reads older forms that label each owner only "Name".
 - Land Registry companies data moved to its own thread at the owner's request.
->>>>>>> origin/main
 
 ## 2026-12-20 (evening): owners from certificates and agreements (branch claude/ownership-reader-fixes)
 
