@@ -1,0 +1,70 @@
+# Sources read on 20 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/sadlers-yard
+name: Sadler's Yard and the New Century Hall link
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.2397704, 53.4867818]
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    pedestrian area named Sadler's Yard (way 383129146, read 20 December 2026). The link
+    to Miller Street beside New Century Hall was not checked against the approved plans.
+  outline:
+    osm: [way/383129146]
+    source: s4
+    how_drawn: >-
+      The pedestrian area mapped in OpenStreetMap as Sadler's Yard. It may not include the
+      newer link to Miller Street beside New Century Hall
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 124348/FO/2019 (New Century Hall, Mayes Street)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuwQ1IAJ
+    planning_reference: 124348/FO/2019
+    clause: Part 1 (description of development) and condition 23 (public realm details, including a management and maintenance strategy)
+    document_date: 2019-11-19
+    checked: 2026-12-20
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 132281/JO/2021 (varying 124348/FO/2019)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqkqcIAB
+    planning_reference: 132281/JO/2021
+    clause: Condition 22 (landscaping scheme to be carried out to the approved drawings)
+    document_date: 2022-01-21
+    checked: 2026-12-20
+  s3:
+    kind: council_report
+    title: Delegated officer report for applications 132275/JO/2021 and 132281/JO/2021
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqsCkIAJ
+    planning_reference: 132281/JO/2021
+    checked: 2026-12-20
+  s4:
+    kind: openstreetmap
+    title: Sadler's Yard pedestrian area (OpenStreetMap way 383129146)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/383129146
+    checked: 2026-12-20
+verification:
+  level: unverified
+  last_reviewed: 2026-12-20
+summary: >-
+  A pedestrianised square in the NOMA area of Manchester city centre, with a newer
+  pedestrian link past New Century Hall to Miller Street. A 2021 council report describes
+  Sadler's Yard as a public square created in earlier phases of NOMA, used for events and
+  markets. Permission 124348/FO/2019 for New Century Hall included new public realm with
+  a pedestrian connection between Sadler's Yard and Miller Street; condition 23 asked for
+  details including a management and maintenance strategy for that public realm. A 2022
+  variation replaced this with a condition to carry out the landscaping to approved
+  drawings. The documents read do not say who owns the square, set opening hours or
+  state a legal right of public access.
