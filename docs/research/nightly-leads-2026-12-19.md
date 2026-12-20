@@ -66,3 +66,12 @@ evidence until the council's own document has been read.
 - **St John's Cathedral piazza gates (PA/2024/1638, 19 December run).** Relocating gates to a
   cathedral forecourt. Not followed up.
 - **Red Bank (PlanIt, 19 December).** Kept on the watch list until decided.
+- **Michigan Avenue (PA/2024/0864, 15/66481/FUL).** Six applications read. The 2025
+  permission covers landscaping at the turning circle and a pedestrian link; condition 7
+  (landscape management plan) was discharged on 20 October 2026. The plan says the builder
+  maintains the landscaping for two years after completion, then a private management
+  company is expected to take over. Added as an approved route, basis unknown.
+- **Land by Ashton Canal, Great Ancoats Street (128191/FO/2020, 133841/JO/2022).** Five
+  office buildings with new public realm, approved 18 December 2020. The 2022 delegated
+  report says the development had not yet commenced, and no later condition discharges
+  were found by reference. Not added; check again if new applications appear.

@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (later): Michigan Avenue (branch from main)
+
+- Added Michigan Avenue turning circle and pedestrian link, Salford Quays (PA/2024/0864;
+  condition 7 management plan discharged 20 October 2026), as an approved route. Owner and
+  access basis not yet confirmed.
+- Not added: land by Ashton Canal (128191/FO/2020), not started when last reported (2022).
+
+Next: Red Bank public realm once decided; Viadux phase 2; 20-36 High Street; the next
+nightly run.
+
 ## 2026-12-20: leads from the 18 and 19 December nightly runs (branch claude/project-thread-dk2pe5)
 
 - Both timer runs worked. Notes in docs/research/nightly-leads-2026-12-19.md.
