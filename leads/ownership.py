@@ -32,7 +32,10 @@ WORD = r"(?:[A-Z][\w&'.\-]*|[0-9][\w.\-]*|&)"
 ORGANISATION = re.compile(
     rf"\b({WORD}(?:[ \t]+(?:{WORD}|and|of|the|for))*?[ \t]+{SUFFIX}(?:[ \t]+{SUFFIX})*)(?![\w])"
 )
-NOT_PARTIES = re.compile(r"^(?:The\s+)?(?:Planning Portal|Town and Country|Land Registry)", re.I)
+NOT_PARTIES = re.compile(
+    r"^(?:The\s+)?(?:Planning Portal|Town and Country|Land Registry|Local Planning Authority)",
+    re.I,
+)
 # Planning Portal forms print the chosen certificate as "Certificate Of Ownership -
 # Certificate B". Their notes also mention other letters, so that heading comes first,
 # then the file's description, and only then any "Certificate X" in the text.

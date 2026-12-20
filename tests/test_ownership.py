@@ -9,6 +9,7 @@ CERT_B = (
     "Certificate Of Ownership - Certificate B\nOwnership Certificate details\n"
     "Name of Owner: Example Estates Limited\nAddress: 1 Sample Street\n"
     "Name of Owner: Jane Example\nAddress: 2 Sample Street\n"
+    "Notice given to the Local Planning Authority\n"
 )
 AGREEMENT = (
     "THIS DEED is dated\nBETWEEN\n(1) EXAMPLE CITY COUNCIL of Town Hall\n"
