@@ -15,8 +15,18 @@ the owner. Keep entries short and factual.
   shown as "Likely private" (p) or "Likely council" (c) in their own colours; a document
   naming the owner still wins. Schema, map key, space page, downloads and tests updated.
 
-The owner chose "confirmed and likely, kept apart" on 20 December 2026. Next: record the applicant for each existing space from its planning
-documents.
+The owner chose "confirmed and likely, kept apart" on 20 December 2026. Next: record
+the applicant for each existing space from its planning documents.
+
+## 2026-12-20 (later): Michigan Avenue (branch from main)
+
+- Added Michigan Avenue turning circle and pedestrian link, Salford Quays (PA/2024/0864;
+  condition 7 management plan discharged 20 October 2026), as an approved route. Owner and
+  access basis not yet confirmed.
+- Not added: land by Ashton Canal (128191/FO/2020), not started when last reported (2022).
+
+Next: Red Bank public realm once decided; Viadux phase 2; 20-36 High Street; the next
+nightly run.
 
 ## 2026-12-20: leads from the 18 and 19 December nightly runs (branch claude/project-thread-dk2pe5)
 
