@@ -13,9 +13,10 @@ location:
     pedestrian area named Hardman Square with postcode M3 3EB (way 353926368, read 14
     December 2026). The square is mapped in OpenStreetMap as several parts; this is one
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
   manager: Spinningfields Management Company (as described in 2017)
-  sources: [s4, s5]
+  sources: [s4, s5, s1, s2]
 access:
   basis: unknown
   sources: []

@@ -13,7 +13,9 @@ location:
     postcode the council gives for the site. The exact edges were not checked against the
     approved plans.
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s2]
 access:
   basis: unknown
   sources: []

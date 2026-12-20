@@ -20,6 +20,12 @@ Each space lists its own sources, which keep their publishers' terms.
 | postcodes.io (ONS Postcode Directory, OS Open Names) | The centre point of a postcode, where a space's documents give only an address (said in its `how_placed`) | postcodes.io code is MIT; Great Britain postcode data under the OS OpenData licence (postcodes.io about page, read 13 December 2026) | "Contains Ordnance Survey data © Crown copyright and database right 2024. Contains Royal Mail data © Royal Mail copyright and database right 2024. Contains National Statistics data © Crown copyright and database right 2024" (as postcodes.io states). |
 | OpenStreetMap, searched with Nominatim (nominatim.openstreetmap.org), and outlines fetched with the Overpass API (overpass-api.de) | A point for a space that is mapped in OpenStreetMap, where the council documents give no postcode or only a building address (said in its `how_placed`, with the OpenStreetMap object as a source). The outline of a space in `data/outlines/` and `spaces-outlines.geojson`, where its file names the OpenStreetMap ways or relations (ADR 0008). The main Overpass instance allows occasional, non-substantial use (wiki.openstreetmap.org/wiki/Overpass_API, read 14 December 2026) | Open Database License (ODbL) 1.0, the same licence as this dataset (openstreetmap.org/copyright, read 14 December 2026). Nominatim's usage policy allows light use: at most one request a second, an identifying User-Agent, and attribution (operations.osmfoundation.org/policies/nominatim, read 14 December 2026) | "© OpenStreetMap contributors", on the data licences page and linked from each space that uses it |
 
+## Lead sources (never published)
+
+| Source | Used for | Licence |
+|---|---|---|
+| HM Land Registry, "UK companies that own property in England and Wales" (formerly CCOD), downloaded by the owner with a free account | `leads/ccod.py` lists titles near a space as leads; a person then checks a document before any owner goes in a space file. Rows are never committed or republished | HM Land Registry's own licence for the dataset: terms not yet read (the service refused requests from the Claude cloud on 20 December 2026); needs checking before use |
+
 ## The background map and software served with the site
 
 | What | From | Licence | How it is credited |

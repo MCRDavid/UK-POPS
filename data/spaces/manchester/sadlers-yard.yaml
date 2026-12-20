@@ -19,7 +19,9 @@ location:
       The pedestrian area mapped in OpenStreetMap as Sadler's Yard. It may not include the
       newer link to Miller Street beside New Century Hall
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s2, s3]
 access:
   basis: unknown
   sources: []

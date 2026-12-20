@@ -46,13 +46,15 @@ PRIMARY_KINDS = {
 }
 # Ownership taken from who applied for planning permission is only "likely" (ADR 0010):
 # a company or person applying suggests a private owner, the council applying suggests a
-# public one. It needs a planning source that names the applicant.
+# public one. It needs a planning source that names the applicant: the register record,
+# the decision notice or an officer's report.
 APPLICANT_TYPES = frozenset({"private", "public_body"})
 APPLICANT_KINDS = frozenset(
     {
         "planning_application",
         "decision_notice",
         "committee_report",
+        "council_report",
         "s106_agreement",
         "unilateral_undertaking",
     }

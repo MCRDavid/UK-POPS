@@ -17,7 +17,9 @@ location:
     how_drawn: >-
       The park mapped in OpenStreetMap as Cathedral Gardens
 ownership:
-  type: unknown
+  type: public_body
+  how_known: applicant
+  sources: [s2]
 access:
   basis: unknown
   sources: []

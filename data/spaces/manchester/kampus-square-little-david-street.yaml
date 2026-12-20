@@ -14,9 +14,10 @@ location:
     2026). The council documents name the square but its exact edges were not checked
     against the approved plans.
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
   manager: Native, appointed by the owner to manage Kampus (as described in 2021)
-  sources: [s2, s3]
+  sources: [s2, s3, s1]
 access:
   basis: unknown
   sources: []

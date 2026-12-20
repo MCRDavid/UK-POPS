@@ -14,7 +14,9 @@ location:
     walkway runs beside the River Irwell on the edge of this site; its exact line is not
     yet known
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: planning_condition
   hours: >-
@@ -46,6 +48,13 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/675828808
     checked: 2026-12-17
+  s4:
+    kind: planning_application
+    title: Planning register record for application 17/69573/FUL (names the applicant)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq00000H65UfIAJ?c__r=Arcus_BE_Public_Register
+    planning_reference: 17/69573/FUL
+    checked: 2026-12-20
 verification:
   level: document_checked
   last_reviewed: 2026-12-17
