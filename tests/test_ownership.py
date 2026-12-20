@@ -53,6 +53,15 @@ def test_certificate_b_keeps_organisations_and_leaves_people_out():
     assert "Jane" not in str(rows)
 
 
+def test_older_forms_label_owners_only_name_after_the_heading():
+    text = (
+        "Applicant\nName Other Example Ltd\n"
+        "Certificate of Ownership - Certificate B\nNotice recipient\n"
+        "  Name          Example Homes Ltd c/o Someone\n"
+    )
+    assert ownership.owners_on_certificate([text]) == ["Example Homes Ltd"]
+
+
 def test_agreement_parties_are_organisations_only():
     rows = ownership.facts([AGREEMENT], "legal agreement")
     party_row = next(r for r in rows if r["topic"] == "parties to the agreement")

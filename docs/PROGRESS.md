@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
+
+- Ownership certificates read for the last Salford applications: Rolling Street
+  (certificate A, applicant company) and West Riverside (certificate B, owner given
+  notice). Reader now also reads older forms that label each owner only "Name".
+- Land Registry companies data moved to its own thread at the owner's request.
+
 ## 2026-12-20 (evening): owners from certificates and agreements (branch claude/ownership-reader-fixes)
 
 - PR 46 merged. Ownership reader fixed: certificate B owners only from the owner labels

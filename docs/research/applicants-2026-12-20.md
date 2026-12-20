@@ -50,3 +50,5 @@ checked by reading the documents themselves:
 - Rolling Street: the application form for 21/77560/FUL (public realm along Rolling
   Street) gives certificate A, with Get Living Group (Middlewood Locks) Phase 2 Co. Limited
   as the applicant company.
+- West Riverside (New Bailey): the application form for 10/59710/FUL gives certificate B,
+  with Dandara Ltd as the notice recipient (an owner of part of the land).
