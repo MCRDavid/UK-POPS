@@ -13,7 +13,11 @@ location:
     Rolling Street mapped as a pedestrian street at New Maker Yards (way 799717908, read 17
     December 2026)
 ownership:
-  type: unknown
+  type: private
+  owner: >-
+    Get Living Group (Middlewood Locks) Phase 2 Co. Limited, which certified on its 2021
+    application that it was the only owner of all the land the application covered
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -33,12 +37,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/799717908
     checked: 2026-12-17
+  s3:
+    kind: planning_application
+    title: Application form for 21/77560/FUL (redacted copy on the register)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NU9FIAW
+    planning_reference: 21/77560/FUL
+    clause: Section 25, ownership certificate A
+    checked: 2026-12-20
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-20
 summary: >-
   Public realm improvements along Rolling Street at Middlewood Locks, approved on
   21 February 2022 (planning permission 21/77560/FUL). Condition 4 says the landscaping is
   managed and maintained under an approved landscape management and maintenance plan.
-  OpenStreetMap maps part of the street as a pedestrian street. The documents read do not
-  say who owns the land or set a legal right of public access.
+  OpenStreetMap maps part of the street as a pedestrian street. On the application form
+  the applicant company certified that it was the only owner of the land. The documents
+  read do not set a legal right of public access.

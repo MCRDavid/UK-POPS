@@ -47,3 +47,6 @@ checked by reading the documents themselves:
 - Hotspur Press: the section 106 agreement for 138805/FO/2023 (29 October 2026) names
   Elmloch Limited as the freehold owner of part of the site (title LA95958), with another
   company under an agreement to buy.
+- Rolling Street: the application form for 21/77560/FUL (public realm along Rolling
+  Street) gives certificate A, with Get Living Group (Middlewood Locks) Phase 2 Co. Limited
+  as the applicant company.
