@@ -31,26 +31,52 @@ used. The full file is 1.59 GB (figure from the dataset page as the owner pasted
   this dataset" otherwise).
 - 404 with "API Key provided is incorrect or does not exist" means a wrong or expired key.
 
-## Licence (still needs checking)
+## Licence (read 20 December 2026)
 
-The licence page could not be read from the cloud. A search engine summary (20 December
-2026, not the primary page, so needs checking) says the licence:
-- requires the statement "Information produced by HM Land Registry" when the information is
-  used or published, with the source and dates;
-- does not allow sub-licensing except through an "End User Licence".
-Whether it allows publishing company owner names derived from the file under the
-project's ODbL dataset is not known. The owner must read the licence when agreeing to it
-(the service shows it before download) and the facts that matter go in DATA_LICENCES.md
-before any owner from this file is shown on the site. Until then, owners found this way
-stay leads and a space gets its owner from a primary document (for example a section 106
-agreement), as before.
+The owner pasted the licence text from
+https://use-land-property-data.service.gov.uk/datasets/ccod/licence/view on 20 December 2026
+(the page refuses the Claude cloud). Our summary, not legal advice:
 
-The gov.uk guidance page
-(https://www.gov.uk/guidance/hm-land-registry-commercial-and-corporate-ownership-data, read
-20 December 2026) gives no licence terms. HM Land Registry's "Public data" page
-(https://www.gov.uk/government/publications/hm-land-registry-data/public-data, read
-20 December 2026) lists this dataset as "available free under licence", not under the Open
-Government Licence.
+- Clause 1: the "Information" is the dataset, including property address, title number,
+  tenure, proprietor names, registration date, correspondence address and price paid.
+  Private individuals, overseas companies and charities are not in it.
+- Clause 2: a non-exclusive, non-transferable, revocable licence for the "Permitted Use".
+  Clause 2.3 keeps fair dealing and other copyright and database right exceptions.
+- Clause 3.2: the property addresses come from Ordnance Survey AddressBase Premium (with
+  Royal Mail PAF). Without a Public Sector Geospatial Agreement licence, address use must be
+  personal or non-commercial, land and property management, or crime prevention and court
+  proceedings. Other uses need Royal Mail's permission.
+- Clause 3.3: no publishing or selling the Information as a "Standalone Licensed Product Or
+  Service" (substantially the Information without added value); no direct marketing to
+  proprietors.
+- Clause 4.1(e): keep "End-User Records" (names, contact details, IP addresses) of the
+  users of any Product, for audit.
+- Clause 4.2(a): do not copy, distribute or use the Information other than for the
+  Permitted Use, and put that condition in any End-User Licence. Clause 4.2(c): do not
+  present out of date Information as current.
+- Clause 5: when using or publishing, add "Information produced by HM Land Registry.
+  © Crown copyright" with the year, and give the source and dates covered.
+- Clause 6: the licence ends automatically on use outside the Permitted Use; on ending,
+  all copies and references must be deleted within 48 hours.
+- Clause 12: no sub-licensing except through an End-User Licence, with no further
+  sub-licensing.
+
+What this means for UK-POPS:
+- Using the file privately to find leads fits the licence.
+- Republishing owner names taken from the file inside the ODbL dataset does not fit:
+  ODbL lets anyone reuse the data for any purpose, but clause 4.2(a) needs every End-User
+  bound to the Permitted Use, and clause 4.1(e) needs End-User records that the site's
+  no-tracking rules forbid. Clause 6 could also force every derived owner to be removed
+  within 48 hours.
+- So owners found in the file stay leads. A space's owner is published from a primary
+  document we can cite freely (for example a section 106 agreement or ownership
+  certificate on the council's register), as before. Showing an owner with HM Land
+  Registry as the source would be a separate decision for the owner, with clause 5
+  attribution and outside the ODbL dataset.
+- The 3-day lead artifact of a public repository can be downloaded by any signed-in GitHub
+  user. To keep within clause 4.2(a) and 4.1(f) (keeping the Information secure), the
+  workflow deletes the cut-down file before upload and the artifact holds only the short
+  lead lists. Whether even those should be in a public artifact is noted for the owner.
 
 ## Route built
 

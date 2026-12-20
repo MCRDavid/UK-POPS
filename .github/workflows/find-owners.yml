@@ -8,7 +8,8 @@ name: Find owners
 # from the Actions tab. The file is downloaded, cut down to Manchester and Salford
 # postcodes and deleted inside the run. The results are leads, not evidence: they are kept
 # as a workflow artifact for 3 days and never committed. An owner goes on the site only
-# after a person checks the title covers the space (blueprint section 3.3).
+# from a primary document we can cite (blueprint section 3.3); the dataset licence does not
+# allow republishing its owner names under ODbL.
 
 on:
   workflow_dispatch:

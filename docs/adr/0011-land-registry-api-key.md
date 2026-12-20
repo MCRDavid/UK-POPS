@@ -19,9 +19,9 @@ secret.
 - The "Find owners" workflow, run by hand, downloads the newest full file, keeps only M
   postcodes, lists titles near each space and any title numbers given, deletes the file
   and keeps the lead lists as a 3-day artifact.
-- Results stay leads. An owner goes on the site only with a primary document, or once the
-  licence terms are recorded in DATA_LICENCES.md and a person checks the title covers the
-  space.
+- Results stay leads. The licence (read 20 December 2026) does not fit republishing owner
+  names under ODbL, so an owner goes on the site only from a primary document we can cite,
+  such as a section 106 agreement or ownership certificate.
 
 ## Other options
 
