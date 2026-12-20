@@ -42,3 +42,27 @@ evidence until the council's own document has been read.
 - 23/81788/FUL (via OTH/2025/1562), land south of Churchill Way: already noted on
   18 December; not built.
 - 19/73709/FUL, Salford: a public realm contribution for Worsley Woods paths, money only.
+
+## What was read and the outcome (20 December 2026)
+
+- **Sadler's Yard (124348/FO/2019).** The decision notice (19 November 2019) describes new
+  public realm with a pedestrian connection between Sadler's Yard and Miller Street;
+  condition 23 asked for public realm details including (d) a management and maintenance
+  strategy. A register search on the reference found six later applications. 130703/JO/2021
+  and 132281/JO/2021 (decided 21 January 2022) replaced that condition with condition 22:
+  carry out the landscaping to approved drawings. The 2021 officer report calls Sadler's
+  Yard a public square created in earlier NOMA phases and used for events and markets.
+  No discharge of a public realm management strategy was found, and no document read
+  gives the owner or an access basis. Added as a space, basis unknown, with its
+  OpenStreetMap outline (way 383129146).
+- **Upper Wharf Street (18/71512/FUL, Outwood Wharf phase 2).** Ten condition applications
+  read (the main application was not among them). Condition 17 (landscape management plan)
+  was met by a maintenance strategy dated 30 April 2024. The landscape plans show street
+  frontage: paving tied into the pavement, planters and benches on Bailey Street and steps
+  to homes on Upper Wharf Street. That is not a separate public space, so not added.
+- **Greengate phase 2 (21/78473/HYBEIA, via OTH/2024/1838, 19 December run).** Condition 26
+  (pedestrian and cycle routes) was met with section 278 highway drawings: public highway
+  works, not a private space. Not added.
+- **St John's Cathedral piazza gates (PA/2024/1638, 19 December run).** Relocating gates to a
+  cathedral forecourt. Not followed up.
+- **Red Bank (PlanIt, 19 December).** Kept on the watch list until decided.
