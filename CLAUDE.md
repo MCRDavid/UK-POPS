@@ -22,7 +22,8 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
 - Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests, --data tests/fixtures/data for the fictional fixtures)
 - PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output (add --fresh to ignore earlier runs), or the "Find leads" workflow (run by hand)
-- Land Registry companies reader (leads only; the owner downloads the free "UK companies that own property" CSV or ZIP by hand): uv run python -m leads.ccod --file FILE --out leads/output (add --space ID for one space)
+- Land Registry companies download (leads only; needs UKPOPS_LAND_REGISTRY_API_KEY): uv run python -m leads.ccod_fetch --out leads/output (or --zip FILE for a file downloaded by hand), or the "Find owners" workflow (run by hand)
+- Land Registry companies reader (leads only): uv run python -m leads.ccod --file leads/output/ccod-area.csv --out leads/output (add --space ID for one space, --title NUMBER for a title named in a document)
 - Council register finder (leads only; headless browser, set CHROME_PATH): uv run python -m leads.register --out leads/output (add --references FILE for a lead CSV, --max-pages N for a short test, --fresh to ignore earlier runs). The "Find leads" workflow runs it after PlanIt
 - Nightly start: a Cloudflare Worker in timer/ (deployed from main by Cloudflare) starts "Find leads" at 21:13 UTC; GitHub's schedule is the backup; leads/nightly_guard.py stops automatic runs outside 18:00 to 06:00 UK time or after tonight's run worked (ADR 0005)
 - Document reader (leads only; reads the register finder's flagged PDFs in memory, never keeps them; scanned pages need tesseract and pdftoppm for OCR): uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output (add --max-files N for a short test). The "Find leads" workflow runs it after the register finder
@@ -84,8 +85,9 @@ Keep these accurate as tasks add commands. Run them from the repository root.
   statement, disclaimer, data licences and security policy.
 
 ## Hard rules: security
-- Never commit or print secrets. The only one is UKPOPS_CONTACT_EMAIL (an Actions secret:
-  the contact address PlanIt asks for in the User-Agent).
+- Never commit or print secrets. There are two Actions secrets: UKPOPS_CONTACT_EMAIL (the
+  contact address PlanIt asks for in the User-Agent) and UKPOPS_LAND_REGISTRY_API_KEY (the
+  owner's key for HM Land Registry's free data service, ADR 0011).
 - Pin every action to a full commit SHA with its version in a comment on the same line,
   looked up with git ls-remote or the GitHub API on the day.
 - Workflows: contents read by default; only the deploy job gets pages write and id-token

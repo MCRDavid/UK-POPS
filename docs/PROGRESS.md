@@ -4,6 +4,21 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
+
+- The service's website refuses the Claude cloud, but its API answers and needs only the
+  key that comes with a free account (docs/research/land-registry-companies-data-2026-12-20.md).
+- New leads/ccod_fetch.py: downloads the newest full file with the key, keeps M postcodes,
+  deletes the file (or filters a ZIP downloaded by hand with --zip). leads/ccod.py gains
+  --title for title numbers named in documents.
+- New "Find owners" workflow (run by hand), 3-day lead artifact. ADR 0011 proposed.
+
+- The owner chose the API key route, read the licence and saved the key (20 December
+  2026), and decided the file is used for research only: nothing from it is published
+  directly (ADR 0011 decided).
+
+Next: run "Find owners" with title LA95958 (Hotspur Press) as the first check.
+
 ## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
 
 - Ownership certificates read for the last Salford applications: Rolling Street
