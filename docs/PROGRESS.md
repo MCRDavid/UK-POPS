@@ -4,6 +4,7 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+<<<<<<< HEAD
 ## 2026-12-20 (afternoon): Land Registry companies data by API key (branch claude/project-thread-o942zj)
 
 - The service's website refuses the Claude cloud, but its API answers and needs only the
@@ -13,10 +14,19 @@ the owner. Keep entries short and factual.
   --title for title numbers named in documents.
 - New "Find owners" workflow (run by hand), 3-day lead artifact. ADR 0011 proposed.
 
-Waiting for the owner:
-- Choice: allow the second Actions secret UKPOPS_LAND_REGISTRY_API_KEY (decision card).
-- Create the account, agree to the licence, read its terms on republishing owner names,
-  add the secret, run "Find owners" with title LA95958 as a first check.
+- The owner chose the API key route, read the licence and saved the key (20 December
+  2026), and decided the file is used for research only: nothing from it is published
+  directly (ADR 0011 decided).
+
+Next: run "Find owners" with title LA95958 (Hotspur Press) as the first check.
+=======
+## 2026-12-20 (evening, later): Rolling Street and West Riverside owners (branch claude/rolling-street-owner)
+
+- Ownership certificates read for the last Salford applications: Rolling Street
+  (certificate A, applicant company) and West Riverside (certificate B, owner given
+  notice). Reader now also reads older forms that label each owner only "Name".
+- Land Registry companies data moved to its own thread at the owner's request.
+>>>>>>> origin/main
 
 ## 2026-12-20 (evening): owners from certificates and agreements (branch claude/ownership-reader-fixes)
 
