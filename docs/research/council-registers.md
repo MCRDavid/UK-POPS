@@ -62,7 +62,6 @@ leads, but never commits, uploads or republishes it, and links to the council's 
 ## Still to check
 
 - Each council's general website terms for automated use (needs checking).
-- How many results the quick search returns and how it pages.
 
 ## Reading the flagged documents (13 December 2026)
 
@@ -96,3 +95,13 @@ through "public realm", and missed ones described in other words. Added:
 
 Still left out on purpose: "terrace" and "open space" alone (hundreds of houses and
 housing schemes) and "amenity space" (in almost every residential scheme).
+
+## How quick search results page (checked 21 December 2026)
+
+- Manchester, "open to the public": "Showing 1 to 25 of 112 results", 25 to a page, with a
+  "Next" link that the finder can click ("Showing 26 to 50", then "51 to 75"). Before
+  21 December the finder read only the first page of each search, so later results were
+  never reached and each night repeated the same applications.
+- The finder now reads a few result pages per search and remembers the next page in its
+  state, so the next run carries on from there and starts again at page 1 after the last.
+  A live test started at page 4 of that search as expected.
