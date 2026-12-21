@@ -1,0 +1,61 @@
+# Sources read on 21 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/middlewood-locks-canalside
+name: Middlewood Locks canalside
+council: salford
+status: partly_open
+space_type: route
+level: ground
+location:
+  osm_point: way/688858165
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Lockside Lane mapped as a walking and cycling route beside the canal (way 688858165,
+    read 21 December 2026). The edges of the public areas were not checked
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Officer report for application 20/75275/REM (Middlewood Locks plots K, L and M)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SJNMIA4
+    planning_reference: 20/75275/REM
+    checked: 2026-12-21
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 20/75275/REM (Middlewood Locks plots K, L and M)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SPZoIAO
+    planning_reference: 20/75275/REM
+    clause: Applicant; condition 4 (furniture, signage and canal safety features)
+    document_date: 2020-09-09
+    checked: 2026-12-21
+  s3:
+    kind: openstreetmap
+    title: Lockside Lane (OpenStreetMap way 688858165)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/688858165
+    checked: 2026-12-21
+  s4:
+    kind: land_registry
+    title: >-
+      HM Land Registry, UK companies that own property in England and Wales (December 2026
+      file), checked for titles near the space
+    publisher: HM Land Registry
+    url: https://use-land-property-data.service.gov.uk/datasets/ccod
+    checked: 2026-12-21
+verification:
+  level: unverified
+  last_reviewed: 2026-12-21
+summary: >-
+  Paths and seating beside the restored Manchester, Bolton and Bury Canal at Middlewood
+  Locks. The council's 2020 report on the third phase (20/75275/REM) says the first phase
+  of the canalside public realm was complete, and describes a clear definition of publicly
+  accessible areas across the site. Rolling Street, in the same development, has its own
+  entry. The documents read do not set a legal right of public access.
