@@ -705,8 +705,7 @@ Decided on 13 December 2026; see docs/adr/0003-owner-decisions.md.
   candidates; each still needs primary sources before it is published (task 5).
 - **D5 Name:** "UK-POPS" for now (decided); Claude to suggest alternatives.
 - **D6 Custom domain:** later, optional (needed only for `security.txt` to count).
-- **D7 Request gap:** at least 5 seconds between requests to council sites (decided;
-  replaced on 21 December 2026 by ADR 0011: at least 1 second, one page at a time).
+- **D7 Request gap:** at least 5 seconds between requests to council sites (decided).
 - **D8 S106 tracker:** part of UK-POPS, as a later phase (decided; Phase 5, docs/adr/0004).
 - **D9 Public open spaces:** list open spaces on council land too, with a different pin, and
   show when ownership is unknown (decided 13 December 2026; docs/adr/0007).
