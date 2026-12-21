@@ -11,12 +11,14 @@ the owner. Keep entries short and factual.
   not yet confirmed for either.
 - Added James Grigor Square, First Street (136157/FO/2023, likely private, access basis
   not yet confirmed).
+- Added Tony Wilson Place, First Street (115937/FO/2017, private in 2017, access basis not
+  yet confirmed).
 - Derwent Street riverside walkway: added a 2021 report that names a section 106 agreement
   dated 16 August 2011 as the source of the public walkway. The agreement itself is not
   among the register files opened so far.
 - Lowry Plaza and Exchange Quay: register searches gave no document about the open space.
 
-Next: Tony Wilson Place, Catalan Square, Circle Square; the 2011 agreement.
+Next: Catalan Square, Circle Square; the 2011 agreement.
 
 ## 2026-12-21 (night, later): MediaCity Piazza, Great Jackson Street, Derwent Street
 
