@@ -193,7 +193,7 @@ BASIS_GROUPS = {
 # and the ring round each symbol) and at least 3:1 with the light map background.
 OWNER_GROUPS = {
     "private": {
-        "label": "Private owner, named in a document",
+        "label": "Private owner, confirmed by a document",
         "letter": "P",
         "colour": "#6a1b9a",
         "types": frozenset({"private"}),
@@ -209,7 +209,7 @@ OWNER_GROUPS = {
         "applicant": True,
     },
     "public": {
-        "label": "Council or other public body, named in a document",
+        "label": "Council or other public body, confirmed by a document",
         "letter": "C",
         "colour": "#1d4e89",
         "types": frozenset({"public_body"}),
@@ -349,7 +349,6 @@ CSV_FIELDS = (
     "hours",
     "ownership_type",
     "ownership_how_known",
-    "owner",
     "manager",
     "verification_level",
     "last_reviewed",
@@ -488,7 +487,6 @@ def space_properties(space: Space) -> dict:
         "ownership_how_known": space.ownership.how_known,
         "owner_group": owner_group(space.ownership),
         "owner_label": OWNER_GROUPS[owner_group(space.ownership)]["label"],
-        "owner": space.ownership.owner,
         "free_to_enter": space.access.free_to_enter,
         "verification_level": space.verification.level,
         "last_reviewed": space.verification.last_reviewed.isoformat(),
@@ -588,7 +586,6 @@ def spaces_csv(spaces: list[Space]) -> str:
             "hours": space.access.hours or "",
             "ownership_type": space.ownership.type,
             "ownership_how_known": space.ownership.how_known,
-            "owner": space.ownership.owner or "",
             "manager": space.ownership.manager or "",
             "verification_level": space.verification.level,
             "last_reviewed": space.verification.last_reviewed.isoformat(),

@@ -232,10 +232,7 @@ function openDetails(properties, base, map) {
   text("space-details-name", properties.name);
   text("space-details-basis", properties.access_basis_label);
   text("space-details-status", properties.status_label);
-  text(
-    "space-details-owner",
-    properties.owner ? `${properties.owner_label}: ${properties.owner}` : properties.owner_label,
-  );
+  text("space-details-owner", properties.owner_label);
   text("space-details-free", ANSWERS[properties.free_to_enter] ?? "Not known");
   const link = document.getElementById("space-details-link");
   link.href = new URL(`../${properties.page}`, base).href;

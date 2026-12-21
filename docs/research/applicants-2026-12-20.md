@@ -43,12 +43,11 @@ applications have no ownership certificate on the register. Two documents name a
 checked by reading the documents themselves:
 
 - Deansgate Square: the certificate B for 143404/FO/2025 (a temporary marquee on the
-  square) names FQ Commercial Investments Limited as an owner given notice.
+  square) names a company as an owner given notice.
 - Hotspur Press: the section 106 agreement for 138805/FO/2023 (29 October 2026) names
-  Elmloch Limited as the freehold owner of part of the site (title LA95958), with another
-  company under an agreement to buy.
+  a company as the freehold owner of part of the site, with another company under an
+  agreement to buy.
 - Rolling Street: the application form for 21/77560/FUL (public realm along Rolling
-  Street) gives certificate A, with Get Living Group (Middlewood Locks) Phase 2 Co. Limited
-  as the applicant company.
+  Street) gives certificate A, with the applicant company as sole owner.
 - West Riverside (New Bailey): the application form for 10/59710/FUL gives certificate B,
-  with Dandara Ltd as the notice recipient (an owner of part of the land).
+  with a company as the notice recipient (an owner of part of the land).

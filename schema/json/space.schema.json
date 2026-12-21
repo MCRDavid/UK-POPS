@@ -197,19 +197,6 @@
           "title": "How Known",
           "type": "string"
         },
-        "owner": {
-          "anyOf": [
-            {
-              "minLength": 1,
-              "type": "string"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Owner"
-        },
         "manager": {
           "anyOf": [
             {

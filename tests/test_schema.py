@@ -106,10 +106,11 @@ def test_a_likely_owner_from_the_applicant_is_accepted():
     assert Space.model_validate(likely_private()).ownership.how_known == "applicant"
 
 
-def test_a_likely_owner_names_no_owner():
-    data = likely_private()
+@pytest.mark.parametrize("make", [likely_private, square])
+def test_owner_names_are_never_recorded(make):
+    data = make()
     data["ownership"]["owner"] = "Example Estates Ltd"
-    refused(data, "names no owner")
+    refused(data, "Extra inputs are not permitted")
 
 
 @pytest.mark.parametrize("ownership_type", ["charity", "public_private_partnership", "unknown"])
@@ -202,7 +203,7 @@ def test_site_checked_needs_a_site_visit():
 @pytest.mark.parametrize("name", ["Mr Smith", "Dr. Jones", "Cllr Example", "Dame Example"])
 def test_names_with_personal_titles_are_refused(name):
     data = square()
-    data["ownership"]["owner"] = name
+    data["ownership"]["manager"] = name
     refused(data, "Name organisations only")
 
 

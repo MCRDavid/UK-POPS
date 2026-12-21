@@ -15,9 +15,6 @@ location:
     exact position is not yet known
 ownership:
   type: private
-  owner: >-
-    Dandara Ltd, named on the 2010 ownership certificate as an owner of part of the land
-    the application covered
   sources: [s4]
 access:
   basis: unknown
