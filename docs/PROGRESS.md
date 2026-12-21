@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (22:00): Great Jackson Street Plot F and the cathedral square
+
+- Added the approved square at Great Jackson Street Plot F (132199/FO/2021, private owner
+  in the section 106 agreement) and the council's public square by Manchester Cathedral
+  (121341/VO/2018, likely council). Access basis not yet confirmed for either.
+- Read, not added: Plot D, Great Jackson Street (137227/FO/2023, no distinct public square
+  in the officer's report) and Spinningfields Square (132373/FO/2021 and PLA-2026-001671,
+  which do not describe the square itself).
+
+Next: Wilburn Basin (18/72083/DISCON), Jacksons Wharf (092018/FO/2009/C1).
+
 ## 2026-12-21 (late night): Square Gardens at First Street, Clippers Quay
 
 - Added Square Gardens, First Street (125573/FO/2019 and 138831/FO/2023, likely private)
