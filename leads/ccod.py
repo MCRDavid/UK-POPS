@@ -34,6 +34,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from pipeline.points import point_path
 from pipeline.validate import DATA, load_yaml
 
 GAP_SECONDS = 5
@@ -178,6 +179,14 @@ def nearest_postcodes(point: tuple[float, float], fetch: Fetch) -> list[str]:
     return [normal_postcode(item["postcode"]) for item in answer.get("result") or []]
 
 
+def _point(data: Path, space: dict) -> tuple[float, float]:
+    """The space's point: in its file, or in data/points when placed from OpenStreetMap."""
+    if space["location"].get("point"):
+        return tuple(space["location"]["point"])
+    feature = json.loads(point_path(data, space["id"]).read_text(encoding="utf-8"))
+    return tuple(feature["geometry"]["coordinates"])
+
+
 def spaces(data: Path = DATA) -> list[dict]:
     found = []
     for path in sorted((data / "spaces").glob("*/*.yaml")):
@@ -187,7 +196,7 @@ def spaces(data: Path = DATA) -> list[dict]:
                 "id": space["id"],
                 "name": space["name"],
                 "other_names": space.get("other_names", []),
-                "point": tuple(space["location"]["point"]),
+                "point": _point(data, space),
             }
         )
     return found

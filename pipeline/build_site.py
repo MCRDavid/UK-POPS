@@ -6,7 +6,8 @@
 checks data/ with pipeline.validate (a build with any data problem stops), renders the
 Jinja2 templates in site/templates (autoescaping on, so any text from data is shown as
 text, never as markup), writes a page for every space, the list of spaces on the home page
-and the downloads (spaces.geojson, spaces-outlines.geojson and spaces.csv), copies
+and the downloads (spaces.geojson and spaces.csv, our facts; osm-geometry.geojson, the
+OpenStreetMap points and outlines), copies
 site/assets and site/.well-known, adds MapLibre GL JS from node_modules with its licence
 and the notices of the packages it bundles, and writes assets/config.json and
 sitemap.xml. The committed site/ folder is never written to.
@@ -66,8 +67,14 @@ DISCLAIMER = (
     "the signs and rules on site."
 )
 PRIVACY_UPDATED = "13 December 2026"
-# Decision D1 (ADR 0003). Address from Open Data Commons' summary page, 13 December 2026.
-DATA_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
+# Our own facts (the space and council files, spaces.geojson, spaces.csv) are under CC BY-NC
+# 4.0 (address and name read on creativecommons.org, 21 December 2026). Points and outlines
+# from OpenStreetMap are kept apart, in osm-geometry.geojson, under ODbL 1.0 (address from
+# Open Data Commons' summary page, 13 December 2026).
+DATA_LICENCE = "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)"
+DATA_LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+OSM_LICENCE = "Open Database License (ODbL) 1.0"
+OSM_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
 ACCESSIBILITY_TESTED = "18 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
@@ -343,6 +350,7 @@ CSV_FIELDS = (
     "level",
     "longitude",
     "latitude",
+    "osm_point",
     "access_basis",
     "access_basis_label",
     "free_to_enter",
@@ -510,56 +518,78 @@ def filter_entry(space: Space) -> dict:
     }
 
 
-def _collection(features: list[dict], attribution: str) -> dict:
+def _collection(
+    features: list[dict],
+    attribution: str,
+    licence: str = DATA_LICENCE,
+    licence_url: str = DATA_LICENCE_URL,
+) -> dict:
     return {
         "type": "FeatureCollection",
-        "licence": "Open Database License (ODbL) 1.0",
-        "licence_url": DATA_LICENCE_URL,
+        "licence": licence,
+        "licence_url": licence_url,
         "attribution": attribution,
         "features": features,
     }
 
 
 def spaces_geojson(spaces: list[Space]) -> dict:
-    """The map's symbols and the GeoJSON download: one point for each space."""
-    features = [
-        {
-            "type": "Feature",
-            "id": space.id,
-            "geometry": {"type": "Point", "coordinates": list(space.location.point)},
-            "properties": space_properties(space),
-        }
-        for space in spaces
-    ]
-    return _collection(features, f"{SITE_NAME}, {SITE_URL}")
-
-
-def outlines_geojson(spaces: list[Space], outlines: dict[str, dict]) -> dict:
-    """The map's shaded areas and their download: the outline of each space that has one.
-    Outlines from OpenStreetMap keep its credit (ODbL 1.0, the same licence)."""
+    """Our facts as GeoJSON: one feature for each space. A space placed from OpenStreetMap
+    has no geometry here, only the OpenStreetMap element in osm_point; its point is in
+    osm-geometry.geojson. The map joins the two files by space id."""
     features = []
     for space in spaces:
-        if space.id not in outlines:
-            continue
-        outline = space.location.outline
+        point = space.location.point
         properties = space_properties(space)
-        properties.update(
-            outline_osm=list(outline.osm),
-            outline_how_drawn=outline.how_drawn,
-            outline_from=OUTLINE_FROM[bool(outline.osm)],
-        )
+        properties["osm_point"] = space.location.osm_point or ""
         features.append(
             {
                 "type": "Feature",
                 "id": space.id,
-                "geometry": outlines[space.id]["geometry"],
+                "geometry": {"type": "Point", "coordinates": list(point)} if point else None,
                 "properties": properties,
             }
         )
-    credit = f"{SITE_NAME}, {SITE_URL}"
-    if any(space.location.outline.osm for space in spaces if space.id in outlines):
-        credit += f". Outlines from OpenStreetMap: {OSM_CREDIT}"
-    return _collection(features, credit)
+    return _collection(features, f"{SITE_NAME}, {SITE_URL}")
+
+
+def osm_geojson(
+    spaces: list[Space], points: dict[str, tuple[float, float]], outlines: dict[str, dict]
+) -> dict:
+    """OpenStreetMap data only: the points of spaces placed from OpenStreetMap and the
+    outlines, each with the space id it belongs to and nothing else of ours."""
+    features = []
+    for space in spaces:
+        if space.location.osm_point and space.id in points:
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"point:{space.id}",
+                    "geometry": {"type": "Point", "coordinates": list(points[space.id])},
+                    "properties": {
+                        "id": space.id,
+                        "kind": "point",
+                        "osm": [space.location.osm_point],
+                    },
+                }
+            )
+    for space in spaces:
+        if space.id in outlines:
+            outline = space.location.outline
+            features.append(
+                {
+                    "type": "Feature",
+                    "id": f"outline:{space.id}",
+                    "geometry": outlines[space.id]["geometry"],
+                    "properties": {
+                        "id": space.id,
+                        "kind": "outline",
+                        "osm": list(outline.osm),
+                        "from": OUTLINE_FROM[bool(outline.osm)],
+                    },
+                }
+            )
+    return _collection(features, OSM_CREDIT, OSM_LICENCE, OSM_LICENCE_URL)
 
 
 OUTLINE_FROM = {True: "OpenStreetMap", False: "Drawn by hand from a visit"}
@@ -570,7 +600,7 @@ def spaces_csv(spaces: list[Space]) -> str:
     writer = csv.DictWriter(buffer, fieldnames=CSV_FIELDS, lineterminator="\n")
     writer.writeheader()
     for space in spaces:
-        longitude, latitude = space.location.point
+        longitude, latitude = space.location.point or ("", "")
         row = {
             "id": space.id,
             "name": space.name,
@@ -580,6 +610,7 @@ def spaces_csv(spaces: list[Space]) -> str:
             "level": space.level,
             "longitude": longitude,
             "latitude": latitude,
+            "osm_point": space.location.osm_point or "",
             "access_basis": space.access.basis,
             "access_basis_label": BASIS_LABELS[space.access.basis],
             "free_to_enter": space.access.free_to_enter,
@@ -754,7 +785,9 @@ def build(
         "privacy_updated": PRIVACY_UPDATED,
         "accessibility_tested": ACCESSIBILITY_TESTED,
         "maplibre_version": MAPLIBRE_VERSION,
+        "data_licence": DATA_LICENCE,
         "data_licence_url": DATA_LICENCE_URL,
+        "osm_licence_url": OSM_LICENCE_URL,
         "labels": {
             "basis": BASIS_LABELS,
             "group": {key: value["label"] for key, value in BASIS_GROUPS.items()},
@@ -791,15 +824,15 @@ def build(
     ]
     data_files = {
         "geojson": json.dumps(spaces_geojson(spaces), indent=2, ensure_ascii=False) + "\n",
-        "outlines": json.dumps(
-            outlines_geojson(spaces, checked.outlines), indent=1, ensure_ascii=False
+        "osm": json.dumps(
+            osm_geojson(spaces, checked.points, checked.outlines), indent=1, ensure_ascii=False
         )
         + "\n",
         "csv": spaces_csv(spaces),
     }
     (out / "data").mkdir(parents=True, exist_ok=True)
     (out / "data" / "spaces.geojson").write_text(data_files["geojson"], encoding="utf-8")
-    (out / "data" / "spaces-outlines.geojson").write_text(data_files["outlines"], encoding="utf-8")
+    (out / "data" / "osm-geometry.geojson").write_text(data_files["osm"], encoding="utf-8")
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
     # The map page has no list, so its filters read the same facts from this file.
     (out / "assets" / "space-filters.json").write_text(
@@ -834,6 +867,7 @@ def build(
             description=f"{space.name}: {BASIS_LABELS[space.access.basis]}. "
             f"Who owns it, what keeps it open and the documents that say so.",
             space=space,
+            point=checked.points[space.id],
             council=councils[space.council],
             out_of_date=space.may_be_out_of_date(today),
         )

@@ -126,8 +126,9 @@ async function start() {
 
   map.on("load", async () => {
     try {
-      await addOutlines(map, container.dataset.outlines, config.outlines);
-      await addSpaces(map, configBase, container.dataset.spaces, config.markers ?? []);
+      const { points, outlines } = await loadData(container.dataset.spaces, container.dataset.osm);
+      await addOutlines(map, outlines, config.outlines);
+      await addSpaces(map, configBase, points, config.markers ?? []);
     } catch {
       setButtons(true);
       say("The map loaded, but the spaces could not be drawn on it. Use the list of all spaces instead.");
@@ -160,11 +161,48 @@ async function loadMarker(map, base, name) {
   map.addImage(name, image, { pixelRatio: 2 });
 }
 
-async function addSpaces(map, base, spacesUrl, names) {
+// Our facts (spaces.geojson) and the OpenStreetMap points and outlines
+// (osm-geometry.geojson) are separate downloads under separate licences. The map joins
+// them by space id in the browser: a space placed from OpenStreetMap takes its point from
+// the second file, and each outline takes the details of its space from the first.
+async function loadData(spacesUrl, osmUrl) {
+  const read = async (url) => {
+    const response = await fetch(new URL(url, window.location.href).href);
+    if (!response.ok) throw new Error(`${url}: ${response.status}`);
+    return response.json();
+  };
+  const [facts, osm] = await Promise.all([read(spacesUrl), read(osmUrl)]);
+  const byId = new Map(facts.features.map((feature) => [feature.properties.id, feature]));
+  const osmPoints = new Map();
+  const outlines = [];
+  for (const feature of osm.features) {
+    const space = byId.get(feature.properties.id);
+    if (!space) continue;
+    if (feature.properties.kind === "point") osmPoints.set(space.properties.id, feature.geometry);
+    if (feature.properties.kind === "outline") {
+      outlines.push({
+        type: "Feature",
+        geometry: feature.geometry,
+        properties: { ...space.properties, outline_from: feature.properties.from },
+      });
+    }
+  }
+  const points = [];
+  for (const feature of facts.features) {
+    const geometry = feature.geometry ?? osmPoints.get(feature.properties.id);
+    if (geometry) points.push({ type: "Feature", geometry, properties: feature.properties });
+  }
+  return {
+    points: { type: "FeatureCollection", features: points },
+    outlines: { type: "FeatureCollection", features: outlines },
+  };
+}
+
+async function addSpaces(map, base, points, names) {
   await Promise.all(names.map((name) => loadMarker(map, base, name)));
   map.addSource("spaces", {
     type: "geojson",
-    data: new URL(spacesUrl, window.location.href).href,
+    data: points,
     promoteId: "id",
   });
   map.addLayer({
@@ -181,14 +219,14 @@ async function addSpaces(map, base, spacesUrl, names) {
 
 // Outlines are drawn under the symbols: a see-through fill in the owner's colour and an
 // edge, solid for open spaces and dashed for the rest.
-async function addOutlines(map, outlinesUrl, style) {
-  if (!outlinesUrl || !style) return;
+async function addOutlines(map, outlines, style) {
+  if (!style) return;
   const colour = ["match", ["get", "owner_group"]];
   for (const [group, value] of Object.entries(style.colours)) colour.push(group, value);
   colour.push(style.colours.unknown);
   map.addSource("outlines", {
     type: "geojson",
-    data: new URL(outlinesUrl, window.location.href).href,
+    data: outlines,
     promoteId: "id",
   });
   map.addLayer({

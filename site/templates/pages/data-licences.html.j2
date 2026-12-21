@@ -4,14 +4,15 @@
 <p>Every source keeps its own licence. This page lists each one and how it is credited.</p>
 
 <h2>The {{ site_name }} dataset</h2>
-<p>The {{ site_name }} data about spaces and councils is available under the <a href="{{ data_licence_url }}">Open Data Commons Open Database License (ODbL) 1.0</a>. You may share, use and adapt it if you credit {{ site_name }}, keep the licence, and share any adapted database under the same licence. Read the licence for the full terms.</p>
+<p>The {{ site_name }} facts about spaces and councils (the space and council files, <code>spaces.geojson</code> and <code>spaces.csv</code>) are available under the <a href="{{ data_licence_url }}">{{ data_licence }}</a>. You may share and adapt them for non-commercial purposes if you credit {{ site_name }}. Read the licence for the full terms.</p>
+<p>Points and outlines from OpenStreetMap are kept apart from our facts, in <code>osm-geometry.geojson</code> (and in the repository's <code>data/points</code> and <code>data/outlines</code> folders). They stay under the <a href="{{ osm_licence_url }}">Open Data Commons Open Database License (ODbL) 1.0</a>, {{ osm_credit }}.</p>
 <p>Download the dataset from the <a href="{{ root }}data/">data page</a>. Each space lists its sources, linked on the publisher's own website. Those documents remain their publishers' work under their own terms.</p>
 
 <h2>Sources used in the data</h2>
 <ul>
   <li>Council planning documents (Manchester City Council, Salford City Council): facts read from decision notices and other documents on the councils' planning registers, written in our own words and linked on the council's site. The documents stay the councils' and applicants' work under their own terms.</li>
   <li>Postcode centre points from <a href="https://postcodes.io/about">postcodes.io</a>, used where a space's documents give only an address (each space page says so). Contains Ordnance Survey data © Crown copyright and database right 2024. Contains Royal Mail data © Royal Mail copyright and database right 2024. Contains National Statistics data © Crown copyright and database right 2024.</li>
-  <li>Some points and outlines come from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, where a space is mapped there (each space page says so). Points are found with its Nominatim search service and outlines are fetched with the Overpass API. © OpenStreetMap contributors, under the Open Database License (ODbL) 1.0.</li>
+  <li>Some points and outlines come from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, where a space is mapped there (each space page says so). Points are found with its Nominatim search service and outlines are fetched with the Overpass API. They are kept in their own file under the Open Database License (ODbL) 1.0, © OpenStreetMap contributors.</li>
   <li>HM Land Registry's "UK companies that own property in England and Wales" dataset, used under HM Land Registry's licence to check whether a space's owner is a company, a council or another organisation. Nothing from the dataset is shown or included in our downloads: no owner names, addresses or title records. Each space page where it was used says so. Information produced by HM Land Registry. © Crown copyright 2026.</li>
 </ul>
 
