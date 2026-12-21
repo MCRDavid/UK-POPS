@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/hotspur-press-public-square",
+  "osm": "way/114615385",
+  "read": "2026-12-18",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2448973,
+   53.4734752
+  ]
+ }
+}

@@ -50,7 +50,7 @@ jobs:
           for file in index.html 404.html about/index.html privacy/index.html \
             accessibility/index.html disclaimer/index.html data-licences/index.html \
             security/index.html spaces/index.html data/index.html data/spaces.geojson data/spaces.csv \
-            data/spaces-outlines.geojson assets/markers/area.svg \
+            data/osm-geometry.geojson assets/markers/area.svg \
             assets/markers/secured-unknown.svg assets/config.json assets/space-filters.json \
             vendor/maplibre-gl/maplibre-gl.mjs \
             .well-known/security.txt sitemap.xml robots.txt; do

@@ -217,12 +217,14 @@ def test_security_txt_has_more_than_30_days_left():
     assert expires - now < timedelta(days=366), "Expires must be less than a year away"
 
 
-def test_data_licence_is_odbl_everywhere(built):
-    page = (built / "data-licences" / "index.html").read_text(encoding="utf-8")
-    assert f'href="{build_site.DATA_LICENCE_URL}"' in page
-    assert "ODbL" in page
+def test_both_data_licences_are_named_everywhere(built):
+    for page in ("data-licences", "data"):
+        html = (built / page / "index.html").read_text(encoding="utf-8")
+        assert f'href="{build_site.DATA_LICENCE_URL}"' in html, page
+        assert f'href="{build_site.OSM_LICENCE_URL}"' in html, page
     for name in ("README.md", "DATA_LICENCES.md", "data/LICENCE.md"):
-        assert "ODbL" in (ROOT / name).read_text(encoding="utf-8"), name
+        text = (ROOT / name).read_text(encoding="utf-8")
+        assert "CC BY-NC 4.0" in text and "ODbL" in text, name
 
 
 def test_every_space_and_council_has_a_page(built):
@@ -242,7 +244,10 @@ def test_geojson_has_one_point_per_space_and_the_licence(built):
     assert square["geometry"] == {"type": "Point", "coordinates": [-2.24, 53.48]}
     assert square["properties"]["marker"] == "secured-private"
     assert square["properties"]["owner_label"] == "Private owner, confirmed by a document"
+    # Placed from OpenStreetMap: no point among our facts, only the element it came from.
+    assert features["example/example-gardens"]["geometry"] is None
     gardens = features["example/example-gardens"]["properties"]
+    assert gardens["osm_point"] == "node/1"
     assert gardens["marker"] == "secured-likely_private-hollow"
     assert gardens["owner_group"] == "likely_private"
     assert gardens["ownership_how_known"] == "applicant"
@@ -422,22 +427,51 @@ def test_space_page_links_to_the_correction_form_for_that_space(built):
     assert f'href="{link.replace("&", "&amp;")}"' in html
 
 
-def test_outlines_geojson_has_each_known_outline_and_the_credit(built):
-    data = json.loads((built / "data" / "spaces-outlines.geojson").read_text(encoding="utf-8"))
-    assert data["licence_url"] == build_site.DATA_LICENCE_URL
+def test_osm_geometry_holds_openstreetmap_points_and_outlines_only(built):
+    data = json.loads((built / "data" / "osm-geometry.geojson").read_text(encoding="utf-8"))
+    assert data["licence_url"] == build_site.OSM_LICENCE_URL
     assert "© OpenStreetMap contributors" in data["attribution"]
     features = {feature["id"]: feature for feature in data["features"]}
-    assert set(features) == {"example/example-square", "example/example-walk"}
-    square = features["example/example-square"]
+    assert set(features) == {
+        "point:example/example-gardens",
+        "outline:example/example-square",
+        "outline:example/example-walk",
+    }
+    point = features["point:example/example-gardens"]
+    assert point["geometry"] == {"type": "Point", "coordinates": [-2.242, 53.4815]}
+    assert point["properties"] == {
+        "id": "example/example-gardens",
+        "kind": "point",
+        "osm": ["node/1"],
+    }
+    square = features["outline:example/example-square"]
     assert square["geometry"]["type"] == "MultiPolygon"
-    assert square["properties"]["owner_group"] == "private"
-    assert square["properties"]["outline_osm"] == ["way/1", "way/2"]
-    assert square["properties"]["outline_from"] == "OpenStreetMap"
-    walk = features["example/example-walk"]["properties"]
-    assert walk["outline_from"] == "Drawn by hand from a visit"
+    assert square["properties"] == {
+        "id": "example/example-square",
+        "kind": "outline",
+        "osm": ["way/1", "way/2"],
+        "from": "OpenStreetMap",
+    }
+    walk = features["outline:example/example-walk"]["properties"]
+    assert walk["from"] == "Drawn by hand from a visit"
     points = json.loads((built / "data" / "spaces.geojson").read_text(encoding="utf-8"))
     has = {f["id"]: f["properties"]["has_outline"] for f in points["features"]}
     assert has["example/example-square"] is True and has["example/example-gardens"] is False
+
+
+def test_csv_leaves_openstreetmap_points_out(built):
+    rows = {
+        r["id"]: r for r in csv.DictReader(io.StringIO((built / "data" / "spaces.csv").read_text()))
+    }
+    assert rows["example/example-gardens"]["longitude"] == ""
+    assert rows["example/example-gardens"]["osm_point"] == "node/1"
+    assert rows["example/example-square"]["longitude"] == "-2.24"
+
+
+def test_space_page_credits_a_point_from_openstreetmap(built):
+    html = (built / "spaces/example/example-gardens/index.html").read_text(encoding="utf-8")
+    assert 'href="https://www.openstreetmap.org/node/1"' in html
+    assert "Latitude 53.48150, longitude -2.24200" in html
 
 
 def test_csv_says_which_spaces_have_an_outline(built):
@@ -455,7 +489,7 @@ def test_the_map_config_gives_outline_colours_and_the_key_has_an_area(built):
     for name in ("area", "area-hollow"):
         assert (built / "assets" / "markers" / f"{name}.svg").read_text().startswith("<svg")
     html = (built / "index.html").read_text(encoding="utf-8")
-    assert 'data-outlines="./data/spaces-outlines.geojson"' in html
+    assert 'data-osm="./data/osm-geometry.geojson"' in html
     assert "A shaded area in the owner" in html
 
 
@@ -474,6 +508,6 @@ def test_every_file_the_deploy_checks_is_built(live):
     workflow = (ROOT / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
     block = workflow.split("for file in ", 1)[1].split("; do", 1)[0]
     files = block.replace("\\", " ").split()
-    assert "data/spaces-outlines.geojson" in files
+    assert "data/osm-geometry.geojson" in files
     for name in files:
         assert (live / name).is_file() and (live / name).stat().st_size, name

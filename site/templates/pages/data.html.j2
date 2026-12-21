@@ -1,15 +1,20 @@
 {% extends "base.html.j2" %}
 {% block main %}
 <h1>Download the data</h1>
-<p>Every space listed on {{ site_name }}, in three files. They are rebuilt each time the site is published and list {{ spaces | length }} space{{ "" if spaces | length == 1 else "s" }} today.</p>
+<p>Every space listed on {{ site_name }}, in three files, under two licences. They are rebuilt each time the site is published and list {{ spaces | length }} space{{ "" if spaces | length == 1 else "s" }} today.</p>
+<h2>Our facts</h2>
 <ul>
-  <li><a href="spaces.geojson">spaces.geojson</a>: one point for each space, for maps and mapping software.</li>
-  <li><a href="spaces-outlines.geojson">spaces-outlines.geojson</a>: the outline of each space where one is known, with the same details as the points. Outlines from OpenStreetMap are {{ osm_credit }}.</li>
-  <li><a href="spaces.csv">spaces.csv</a>: one row for each space, for spreadsheets.</li>
+  <li><a href="spaces.geojson">spaces.geojson</a>: one feature for each space, for maps and mapping software. A space placed from OpenStreetMap has no point here, only the OpenStreetMap object (<code>osm_point</code>); its point is in the OpenStreetMap file below.</li>
+  <li><a href="spaces.csv">spaces.csv</a>: one row for each space, for spreadsheets, with the same gaps for points from OpenStreetMap.</li>
 </ul>
 <p>Each row links to the space's page, which lists the documents behind every fact. The files hold facts in our own words, never copies of council documents.</p>
+<p>Licence: <a href="{{ data_licence_url }}">{{ data_licence }}</a>. You may share and adapt the facts for non-commercial purposes if you credit "{{ site_name }}" with a link to this site. Read the licence for the full terms.</p>
 
-<h2>Licence</h2>
-<p>The data is available under the <a href="{{ data_licence_url }}">Open Database License (ODbL) 1.0</a>. You may share and adapt it if you credit "{{ site_name }}" with a link to this site, and share anything you make from it under the same licence. See <a href="{{ root }}data-licences/">data licences and credits</a> for the sources and their own licences.</p>
+<h2>Points and outlines from OpenStreetMap</h2>
+<ul>
+  <li><a href="osm-geometry.geojson">osm-geometry.geojson</a>: the points of spaces placed from OpenStreetMap and the outline of each space where one is known, each with the id of its space and the OpenStreetMap objects it came from.</li>
+</ul>
+<p>Licence: <a href="{{ osm_licence_url }}">Open Database License (ODbL) 1.0</a>, {{ osm_credit }}. This file holds OpenStreetMap data only. The two sets of files are kept apart so that each keeps its own licence; join them by space id.</p>
+<p>See <a href="{{ root }}data-licences/">data licences and credits</a> for every source and its licence.</p>
 <p>The data says what published documents say about public access. It is not legal advice.</p>
 {% endblock %}

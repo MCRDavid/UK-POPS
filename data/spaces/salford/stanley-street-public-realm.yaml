@@ -7,7 +7,7 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.2553861, 53.4814212]
+  osm_point: way/38144870
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Stanley Street mapped as a living street, postcode M60 9LA (way 38144870, read 17

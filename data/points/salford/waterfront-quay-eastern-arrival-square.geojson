@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/waterfront-quay-eastern-arrival-square",
+  "osm": "node/5813636479",
+  "read": "2026-12-17",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2839647,
+   53.4705471
+  ]
+ }
+}

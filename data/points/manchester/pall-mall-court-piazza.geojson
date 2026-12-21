@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/pall-mall-court-piazza",
+  "osm": "way/449252459",
+  "read": "2026-12-17",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2431835,
+   53.4812714
+  ]
+ }
+}

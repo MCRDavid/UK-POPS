@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2738156, 53.4865073]
+  osm_point: way/100822207
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Cockcroft Road mapped as a pedestrian street, postcode M5 4BR (way 100822207, read 17

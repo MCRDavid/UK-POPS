@@ -93,3 +93,39 @@ def test_future_council_source_dates_are_refused(data):
     assert any(
         "councils/example.yaml: sources.0.checked is in the future" in e for e in errors(data)
     )
+
+
+GARDENS_POINT = Path("points") / "example" / "example-gardens.geojson"
+
+
+def test_a_point_from_openstreetmap_is_read_from_data_points(data):
+    result = validate.validate(data, today=TODAY)
+    assert result.points["example/example-gardens"] == (-2.242, 53.4815)
+    assert result.points["example/example-square"] == (-2.24, 53.48)
+
+
+def test_a_missing_openstreetmap_point_file_is_reported(data):
+    (data / GARDENS_POINT).unlink()
+    assert any("example-gardens.geojson: missing" in e for e in errors(data))
+
+
+def test_a_point_file_without_a_space_is_reported(data):
+    extra = data / "points" / "example" / "nowhere.geojson"
+    extra.write_text((data / GARDENS_POINT).read_text(encoding="utf-8"), encoding="utf-8")
+    assert any("no space file gives location.osm_point" in e for e in errors(data))
+
+
+def test_a_point_file_must_match_its_space(data):
+    path = data / GARDENS_POINT
+    path.write_text(path.read_text(encoding="utf-8").replace("node/1", "node/2"), "utf-8")
+    assert any("properties.osm must match" in e for e in errors(data))
+
+
+def test_a_space_gives_one_kind_of_point(data):
+    path = data / "spaces" / "example" / "example-gardens.yaml"
+    text = path.read_text(encoding="utf-8")
+    path.write_text(
+        text.replace("  osm_point: node/1\n", "  osm_point: node/1\n  point: [-2.24, 53.48]\n"),
+        "utf-8",
+    )
+    assert any("give either point" in e for e in errors(data))

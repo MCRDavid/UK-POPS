@@ -7,8 +7,8 @@ status: approved
 space_type: park
 level: podium
 location:
-  point: [-2.2420, 53.4815]
-  how_placed: Placed by hand at the centre of the gardens on the fictional approved plan
+  osm_point: node/1
+  how_placed: Placed at a fictional OpenStreetMap node for the gardens
 ownership:
   type: private
   how_known: applicant

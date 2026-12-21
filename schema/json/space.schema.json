@@ -100,21 +100,44 @@
     },
     "Location": {
       "additionalProperties": false,
+      "description": "Where a space is. A point placed from OpenStreetMap is not kept in the space file:\nit lives in data/points/<council>/<slug>.geojson (ODbL 1.0), and the space file names\nthe OpenStreetMap element in osm_point. Every other point (a postcode centre, or placed\nby hand) is given here in point. So the space files hold no OpenStreetMap data and can\ncarry their own licence.",
       "properties": {
         "point": {
-          "description": "[longitude, latitude] in WGS84",
-          "maxItems": 2,
-          "minItems": 2,
-          "prefixItems": [
+          "anyOf": [
             {
-              "type": "number"
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
             },
             {
-              "type": "number"
+              "type": "null"
             }
           ],
-          "title": "Point",
-          "type": "array"
+          "default": null,
+          "description": "[longitude, latitude] in WGS84, when not from OpenStreetMap",
+          "title": "Point"
+        },
+        "osm_point": {
+          "anyOf": [
+            {
+              "pattern": "^(node|way|relation)/[1-9][0-9]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The OpenStreetMap element the point was placed from, such as way/123",
+          "title": "Osm Point"
         },
         "how_placed": {
           "minLength": 1,
@@ -134,7 +157,6 @@
         }
       },
       "required": [
-        "point",
         "how_placed"
       ],
       "title": "Location",

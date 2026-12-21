@@ -190,7 +190,7 @@ class Rule(Model):
 
 # Source kinds an outline may be drawn from. Council plans and drawings are their authors'
 # copyright, so an outline is never traced from them (ADR 0008): it comes from OpenStreetMap
-# (ODbL 1.0, the same licence as this dataset) or is drawn from a visit to the space.
+# (ODbL 1.0, kept apart from the space files) or is drawn from a visit to the space.
 OUTLINE_KINDS = frozenset({"openstreetmap", "site_visit"})
 OSM_ELEMENT = r"^(way|relation)/[1-9][0-9]*$"
 
@@ -206,19 +206,45 @@ class Outline(Model):
     how_drawn: Text
 
 
+OSM_POINT = r"^(node|way|relation)/[1-9][0-9]*$"
+
+
 class Location(Model):
-    point: tuple[float, float] = Field(description="[longitude, latitude] in WGS84")
+    """Where a space is. A point placed from OpenStreetMap is not kept in the space file:
+    it lives in data/points/<council>/<slug>.geojson (ODbL 1.0), and the space file names
+    the OpenStreetMap element in osm_point. Every other point (a postcode centre, or placed
+    by hand) is given here in point. So the space files hold no OpenStreetMap data and can
+    carry their own licence."""
+
+    point: tuple[float, float] | None = Field(
+        default=None, description="[longitude, latitude] in WGS84, when not from OpenStreetMap"
+    )
+    osm_point: str | None = Field(
+        default=None,
+        pattern=OSM_POINT,
+        description="The OpenStreetMap element the point was placed from, such as way/123",
+    )
     how_placed: Text
     outline: Outline | None = None
 
     @model_validator(mode="after")
-    def _in_the_uk(self):
-        longitude, latitude = self.point
-        if not (MIN_LONGITUDE <= longitude <= MAX_LONGITUDE) or not (
-            MIN_LATITUDE <= latitude <= MAX_LATITUDE
-        ):
-            raise ValueError("point must be [longitude, latitude] inside the UK; check the order")
+    def _one_point(self):
+        if (self.point is None) == (self.osm_point is None):
+            raise ValueError(
+                "give either point (not from OpenStreetMap) or osm_point (the point is then "
+                "in data/points), not both"
+            )
+        if self.point is not None:
+            check_in_uk(self.point)
         return self
+
+
+def check_in_uk(point) -> None:
+    longitude, latitude = point
+    if not (MIN_LONGITUDE <= longitude <= MAX_LONGITUDE) or not (
+        MIN_LATITUDE <= latitude <= MAX_LATITUDE
+    ):
+        raise ValueError("point must be [longitude, latitude] inside the UK; check the order")
 
 
 class Ownership(Model):

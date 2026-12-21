@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.235058, 53.477328]
+  osm_point: way/1027198235
   how_placed: >-
     Placed at the middle of the pedestrian area mapped in OpenStreetMap between Minshull
     Warehouse (Minshull House) and Chorlton Street (way 1027198235, read 18 December

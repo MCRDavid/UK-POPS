@@ -7,7 +7,7 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.2630352, 53.4795871]
+  osm_point: way/799717908
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Rolling Street mapped as a pedestrian street at New Maker Yards (way 799717908, read 17

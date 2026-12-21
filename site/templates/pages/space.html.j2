@@ -36,7 +36,7 @@
   <dt>Type</dt><dd>{{ labels.type[space.space_type] }}</dd>
   <dt>Level</dt><dd>{{ labels.level[space.level] }}</dd>
   <dt>Council</dt><dd><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></dd>
-  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(space.location.point[1]) }}, longitude {{ "%.5f" | format(space.location.point[0]) }}. <a href="{{ root }}#17/{{ "%.5f" | format(space.location.point[1]) }}/{{ "%.5f" | format(space.location.point[0]) }}">Show on the map</a>.</dd>
+  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(point[1]) }}, longitude {{ "%.5f" | format(point[0]) }}{% if space.location.osm_point %}, from OpenStreetMap (<a href="https://www.openstreetmap.org/{{ space.location.osm_point }}">{{ space.location.osm_point | replace("/", " ") }}</a>), {{ osm_credit }}{% endif %}. <a href="{{ root }}#17/{{ "%.5f" | format(point[1]) }}/{{ "%.5f" | format(point[0]) }}">Show on the map</a>.</dd>
   <dt>How the point was placed</dt><dd>{{ space.location.how_placed }}</dd>
   {% set outline = space.location.outline %}
   <dt>Outline</dt>

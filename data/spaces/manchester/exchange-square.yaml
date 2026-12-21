@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2427585, 53.4845465]
+  osm_point: relation/8119224
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Exchange Square (relation 8119224, read 14 December 2026). The

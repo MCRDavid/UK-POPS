@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.251883, 53.4728391]
+  osm_point: way/1220977548
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Deansgate Square, postcode M15 4YA (way 1220977548, read 17

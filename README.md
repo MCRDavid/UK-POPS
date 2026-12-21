@@ -29,6 +29,7 @@ Security problems, leaked keys and personal data: please report them privately, 
 
 ## Licence
 
-Code: Apache-2.0 (see [LICENSE](LICENSE)). Data: Open Database License (ODbL) 1.0 (see
+Code: Apache-2.0 (see [LICENSE](LICENSE)). Data: our facts under CC BY-NC 4.0, and points
+and outlines from OpenStreetMap under ODbL 1.0, kept apart (see
 [data/LICENCE.md](data/LICENCE.md)). Outside sources keep their own licences
 ([DATA_LICENCES.md](DATA_LICENCES.md)).

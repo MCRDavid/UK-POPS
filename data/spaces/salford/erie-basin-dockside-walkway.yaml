@@ -7,7 +7,7 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.2891515, 53.4733366]
+  osm_point: way/133217967
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Erie Basin
     (way 133217967, read 17 December 2026), the dock the walkway runs beside, not at the

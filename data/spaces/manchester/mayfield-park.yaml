@@ -7,7 +7,7 @@ status: unknown
 space_type: park
 level: ground
 location:
-  point: [-2.2254668, 53.4747928]
+  osm_point: way/918962739
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     park named Mayfield Park (way 918962739, read 14 December 2026)
