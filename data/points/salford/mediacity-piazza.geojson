@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/mediacity-piazza",
+  "osm": "relation/8412723",
+  "read": "2026-12-21",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2975646,
+   53.4722084
+  ]
+ }
+}

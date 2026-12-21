@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (night, later): MediaCity Piazza and Great Jackson Street
+
+- Added The Piazza at MediaCity (PA/2024/1662, owner type not yet known) and the approved
+  public square at Great Jackson Street (137226/FO/2023, private owners named in the
+  section 106 agreement). Access basis not yet confirmed for either.
+- Read, not added: 138273/FO/2023 (New Quay Street offices, no distinct public space) and
+  114723/FO/2016 (first phase of a riverside park at St John's; not known if it was built).
+
+Next: Derwent Street riverside walkway, Clippers Quay, Lowry Plaza, First Street.
+
 ## 2026-12-21 (night): Crown Square, Potato Wharf, Middlewood Locks canalside
 
 - Added three spaces from council documents: Crown Square (115836/FO/2017), Potato Wharf
