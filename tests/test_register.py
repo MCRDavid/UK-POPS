@@ -263,3 +263,12 @@ def test_stops_cleanly_at_the_time_limit():
     with pytest.raises(register.Stopped, match="time limit"):
         browser._before()
     assert result.capped
+
+
+def test_reads_planit_references_from_uid_when_reference_is_empty(tmp_path):
+    path = tmp_path / "planit-leads.csv"
+    path.write_text("reference,uid,area_name\n,EX/0001/2020,Manchester\nEX/2,EX/9,Salford\n")
+    assert register.references_from(path) == {
+        "manchester": ["EX/0001/2020"],
+        "salford": ["EX/2"],
+    }
