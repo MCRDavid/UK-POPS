@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (night): Crown Square, Potato Wharf, Middlewood Locks canalside
+
+- Added three spaces from council documents: Crown Square (115836/FO/2017), Potato Wharf
+  pocket park and riverside footpath (109335/FO/2015/C1, landscape plan approved under
+  condition 27) and Middlewood Locks canalside (20/75275/REM). Access basis not yet
+  confirmed for all three.
+
+Next: MediaCity, Lowry Wharf riverside walkway and Great Jackson Street documents.
+
 ## 2026-12-21 (evening): Land Registry companies reader widened (PR 57)
 
 - leads/ccod_fetch.py keeps every title in the Manchester and Salford districts, with or
