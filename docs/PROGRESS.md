@@ -9,12 +9,14 @@ the owner. Keep entries short and factual.
 - Added Square Gardens, First Street (125573/FO/2019 and 138831/FO/2023, likely private)
   and Clippers Quay public space and canalside (15/67396/REM, likely private). Access basis
   not yet confirmed for either.
+- Added James Grigor Square, First Street (136157/FO/2023, likely private, access basis
+  not yet confirmed).
 - Derwent Street riverside walkway: added a 2021 report that names a section 106 agreement
   dated 16 August 2011 as the source of the public walkway. The agreement itself is not
   among the register files opened so far.
 - Lowry Plaza and Exchange Quay: register searches gave no document about the open space.
 
-Next: James Grigor Square, Catalan Square, Circle Square; the 2011 agreement.
+Next: Tony Wilson Place, Catalan Square, Circle Square; the 2011 agreement.
 
 ## 2026-12-21 (night, later): MediaCity Piazza, Great Jackson Street, Derwent Street
 
