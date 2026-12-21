@@ -8,9 +8,13 @@ planit:
     - Salford
   # Search phrases from blueprint section 5.2. Quoted phrases match the words together.
   keywords:
+    # Access wording first, so it is searched before any limit is reached.
+    - '"open to the public"'
+    - '"public access"'
+    - '"publicly accessible"'
+    - '"permissive path" or "permissive route"'
     - '"public realm"'
     - '"public square"'
-    - '"public access"'
     - walkway
     # "terrace" alone matched 555 Manchester applications, mostly terraced houses (first
     # run, 13 December 2026), so only these narrower phrases are searched.
@@ -25,8 +29,6 @@ planit:
     - plaza or piazza
     - '"pocket park"'
     - '"pedestrian route" or "public route" or "through route"'
-    - '"permissive path" or "permissive route"'
-    - '"open to the public"'
   # Only applications made on or after this date.
   start_date: "2015-01-01"
   # PlanIt's FAQ (read 13 December 2026): at least 60 seconds between requests, no more
@@ -39,8 +41,12 @@ planit:
 register:
   # Typed into each register's quick search. Applications already read are skipped.
   keywords:
-    - public realm
+    # Access wording first, so it is searched before the page limit is reached.
+    - open to the public
     - public access
+    - publicly accessible
+    - permissive
+    - public realm
     - public square
     - management plan
     # Added 13 December 2026 (owner asked for wider searches).
@@ -48,7 +54,6 @@ register:
     - plaza
     - piazza
     - pedestrian route
-    - open to the public
   # At least 5 seconds between pages (decision D7); 10 to be gentle, as each page makes
   # about 25 to 30 requests to the council's site while it loads.
   gap_seconds: 10
