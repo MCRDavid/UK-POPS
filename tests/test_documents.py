@@ -115,9 +115,9 @@ def test_agreements_are_read_first(tmp_path):
     assert [r["reference"] for r in documents.read_files_csv(path)] == ["B", "C", "A"]
 
 
-def test_settings_refuse_a_gap_under_five_seconds(tmp_path):
+def test_settings_refuse_a_gap_under_the_minimum(tmp_path):
     path = tmp_path / "config.yaml"
-    path.write_text("documents:\n  gap_seconds: 2\n", encoding="utf-8")
+    path.write_text("documents:\n  gap_seconds: 0.5\n", encoding="utf-8")
     try:
         documents.Settings.load(path)
     except ValueError:

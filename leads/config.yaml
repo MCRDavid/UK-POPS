@@ -54,12 +54,14 @@ register:
     - plaza
     - piazza
     - pedestrian route
-  # At least 5 seconds between pages (decision D7). Neither register publishes a limit
-  # and both robots.txt files allowed all crawlers (read 13 December 2026).
-  gap_seconds: 5
-  # A page takes about 10 seconds with the gap, so 600 pages is about 100 minutes. The run
-  # stops itself at max_minutes, inside the workflow job's limit, and saves as it goes.
-  max_pages: 600
+  # At least 1 second between pages (ADR 0011). Neither register publishes a limit and
+  # both robots.txt files allowed all crawlers (read 13 December 2026). Pages are still
+  # opened one at a time, and the finder stops on HTTP 429 or 503.
+  gap_seconds: 1
+  # A page takes about 6 to 7 seconds to load and settle, so 1,200 pages is about 130
+  # minutes. The run stops itself at max_minutes, inside the workflow job's limit, and
+  # saves as it goes.
+  max_pages: 1200
   max_minutes: 150
   # Each keyword search reads this many pages of results (25 to a page), then the next
   # run carries on from the page after. Already-read applications cost no pages.
@@ -79,7 +81,7 @@ register:
       - PLA-2026-002206
 
 documents:
-  # Files flagged by the register finder, read one at a time (decision D7: at least 5 s).
-  gap_seconds: 5
-  max_files: 150
+  # Files flagged by the register finder, read one at a time (ADR 0011: at least 1 s).
+  gap_seconds: 1
+  max_files: 250
   max_megabytes: 30

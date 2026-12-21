@@ -151,7 +151,7 @@ jobs:
     if: ${{ !cancelled() && needs.check.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     # The finder stops itself after 150 minutes (leads/config.yaml) and saves as it goes;
-    # then up to 150 documents, 5 seconds apart.
+    # then up to 250 documents, 1 second apart.
     timeout-minutes: 240
     env:
       UKPOPS_CONTACT_EMAIL: ${{ secrets.UKPOPS_CONTACT_EMAIL }}
@@ -181,7 +181,7 @@ jobs:
           key: register-state-${{ github.run_id }}
           restore-keys: register-state-
 
-      - name: Search the councils' registers (one page at a time, 5 seconds apart)
+      - name: Search the councils' registers (one page at a time, 1 second apart)
         env:
           FRESH: ${{ inputs.fresh && '--fresh' || '' }}
         run: |
@@ -199,7 +199,7 @@ jobs:
 
       # Downloads each flagged PDF into memory only, lists one-sentence passages about
       # public access with their page and condition or clause, and keeps no copy.
-      - name: Read the flagged documents (one at a time, 5 seconds apart)
+      - name: Read the flagged documents (one at a time, 1 second apart)
         if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv') != '' }}
         run: |
           uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output
