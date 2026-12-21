@@ -54,7 +54,7 @@ register:
     - plaza
     - piazza
     - pedestrian route
-  # At least 1 second between pages (ADR 0011). Neither register publishes a limit and
+  # At least 1 second between pages. Neither register publishes a limit and
   # both robots.txt files allowed all crawlers (read 13 December 2026). Pages are still
   # opened one at a time, and the finder stops on HTTP 429 or 503.
   gap_seconds: 1
@@ -81,7 +81,7 @@ register:
       - PLA-2026-002206
 
 documents:
-  # Files flagged by the register finder, read one at a time (ADR 0011: at least 1 s).
+  # Files flagged by the register finder, read one at a time (at least 1 s).
   gap_seconds: 1
   max_files: 250
   max_megabytes: 30
