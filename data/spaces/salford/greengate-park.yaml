@@ -18,10 +18,13 @@ location:
       The area mapped in OpenStreetMap as the park named Greengate Park
 ownership:
   type: unknown
-  sources: [s3]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    During the opening hours agreed in its approved management plan (2022 section 106
+    agreement, definition of Greengate Park and Schedule 4, paragraph 1.2). The plan has
+    not been read, so the hours are not known
+  sources: [s3]
 sources:
   s1:
     kind: decision_notice
@@ -46,7 +49,7 @@ sources:
     publisher: Salford City Council (planning register)
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NkGXIA0
     planning_reference: 21/78473/HYBEIA
-    clause: Parties and recitals 1 to 4 (ownership); definition of Greengate Park; Schedule 4 paragraph 1.2 (complete the park and give the public access under the approved management plan before Building 1 is first occupied)
+    clause: Definition of Greengate Park; Schedule 4 paragraph 1.2 (complete the park and give the public access under the approved management plan before Building 1 is first occupied)
     checked: 2026-12-20
   s4:
     kind: decision_notice
@@ -72,8 +75,8 @@ sources:
     url: https://www.openstreetmap.org/way/1046362241
     checked: 2026-12-20
 verification:
-  level: unverified
-  last_reviewed: 2026-12-20
+  level: document_checked
+  last_reviewed: 2026-12-21
 summary: >-
   A new park in Greengate, Salford, built as Phase 1 of a scheme of residential towers.
   The 2020 permission (19/74465/HYBEIA) included a new public park, and Phases 2 and 3 a
@@ -83,4 +86,4 @@ summary: >-
   the park and give the public access, under that plan, before the first tower (Building 1)
   is occupied. A 2024 council letter records that Phase 1 verification reports, including
   the park, were approved. The approved management plan and its opening hours have not
-  been read yet. The access basis is shown as not yet confirmed until the clause is checked.
+  been read yet.
