@@ -7,12 +7,16 @@ import pytest
 
 from leads import ccod_fetch
 
-HEADER = "Title Number,Tenure,Property Address,Postcode,Proprietor Name (1)\n"
+HEADER = (
+    "Title Number,Tenure,Property Address,District,Postcode,Proprietor Name (1),"
+    "Proprietor (1) Address (1)\n"
+)
 ROWS = (
-    "EX1,Freehold,1 Example Square,M1 1AA,Example Estates Limited\n"
-    "EX2,Freehold,2 Example Road,MK1 1AA,Other Limited\n"
-    "EX3,Leasehold,3 Example Lane,M50 2ZZ,Sample Limited\n"
-    "EX4,Freehold,No postcode,,Blank Limited\n"
+    "EX1,Freehold,1 Example Square,MANCHESTER,M1 1AA,Example Estates Limited,Letter Box 1\n"
+    "EX2,Freehold,2 Example Road,MILTON KEYNES,MK1 1AA,Other Limited,Letter Box 2\n"
+    "EX3,Leasehold,3 Example Lane,TRAFFORD,M50 2ZZ,Sample Limited,Letter Box 3\n"
+    "EX4,Freehold,Land north of Example Road,SALFORD,,Blank Limited,Letter Box 4\n"
+    "EX5,Freehold,Land south of Example Road,LEEDS,,Blank Limited,Letter Box 5\n"
 )
 
 
@@ -63,13 +67,14 @@ def test_only_rows_in_our_areas_are_kept(tmp_path):
     with zipfile.ZipFile(archive, "w") as handle:
         handle.writestr("CCOD_FULL_TEST.csv", HEADER + ROWS)
     out = tmp_path / "out" / ccod_fetch.OUT_NAME
-    assert ccod_fetch.filter_zip(archive, out) == (4, 2)
+    assert ccod_fetch.filter_zip(archive, out) == (5, 3)
     text = out.read_text(encoding="utf-8")
     assert text.startswith("Title Number,")
-    assert "EX1" in text and "EX3" in text and "EX2" not in text
+    assert [n for n in range(1, 6) if f"EX{n}" in text] == [1, 3, 4]
+    assert "Letter Box" not in text and "Address (1)" not in text
 
 
-def test_file_without_postcode_column_is_refused():
+def test_file_without_a_needed_column_is_refused():
     with pytest.raises(ValueError):
         ccod_fetch.filter_rows(io.StringIO("Title Number,Tenure\nEX1,Freehold\n"), io.StringIO())
 
