@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (evening): Land Registry companies reader widened (PR 57)
+
+- leads/ccod_fetch.py keeps every title in the Manchester and Salford districts, with or
+  without a postcode, and leaves out owners' correspondence addresses.
+- The "Find owners" workflow encrypts its results to an age public key given at the start,
+  because artifacts of a public repository can be downloaded. Leads only.
+
+Next: check places from the wider list against council documents.
+
 ## 2026-12-21: Greengate Park access basis
 
 - Greengate Park now shows "planning obligation" (2022 section 106 agreement, Schedule 4,
