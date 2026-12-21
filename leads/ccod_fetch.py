@@ -10,8 +10,10 @@ read 20 December 2026). This program:
 1. asks the API for the dataset's metadata and picks the newest full file,
 2. asks for that file's download link (valid for 10 seconds) and downloads the ZIP to a
    temporary folder,
-3. keeps only the rows whose postcode is in the postcode areas we cover (M for
-   Manchester and Salford) and writes them to leads/output/ccod-area.csv (gitignored),
+3. keeps only the rows in the districts we cover (Manchester and Salford) or with an M
+   postcode, without the owners' correspondence addresses, and writes them to
+   leads/output/ccod-area.csv (gitignored). Many plots of open land have no postcode, so
+   the district matters: a postcode filter alone would drop them,
 4. deletes the ZIP.
 
 The key is read from the environment, sent only to HM Land Registry, and never printed.
@@ -36,6 +38,8 @@ KEY_VARIABLE = "UKPOPS_LAND_REGISTRY_API_KEY"
 DATASET = "ccod"
 # Postcode areas we cover: every Manchester and Salford postcode starts with M.
 AREAS = ("M",)
+# As the file writes them. A title with no postcode still has its district.
+DISTRICTS = ("MANCHESTER", "SALFORD")
 OUT_NAME = "ccod-area.csv"
 CHUNK = 1024 * 1024
 
@@ -101,20 +105,25 @@ def in_areas(postcode: str, areas: Iterable[str] = AREAS) -> bool:
 
 
 def filter_rows(source, target, areas: Iterable[str] = AREAS) -> tuple[int, int]:
-    """Copy the header and the rows in our postcode areas. Returns (rows read, rows kept)."""
+    """Copy the header and the rows in our districts or postcode areas, leaving out the
+    owners' correspondence addresses. Returns (rows read, rows kept)."""
     reader = csv.reader(source)
     writer = csv.writer(target)
     header = next(reader)
     keys = [re.sub(r"\s+", " ", h.strip().lower()) for h in header]
-    if "postcode" not in keys:
-        raise ValueError("the file has no Postcode column; check its header")
-    where = keys.index("postcode")
-    writer.writerow(header)
+    for column in ("postcode", "district"):
+        if column not in keys:
+            raise ValueError(f"the file has no {column} column; check its header")
+    postcode, district = keys.index("postcode"), keys.index("district")
+    wanted = [i for i, key in enumerate(keys) if not re.match(r"proprietor \(\d\) address", key)]
+    writer.writerow([header[i] for i in wanted])
     read = kept = 0
     for cells in reader:
         read += 1
-        if len(cells) > where and in_areas(cells[where], areas):
-            writer.writerow(cells)
+        if len(cells) < len(header):
+            continue
+        if cells[district].strip().upper() in DISTRICTS or in_areas(cells[postcode], areas):
+            writer.writerow([cells[i] for i in wanted])
             kept += 1
     return read, kept
 
@@ -138,7 +147,7 @@ def main(argv: list[str] | None = None) -> int:
     out = args.out / OUT_NAME
     if args.zip:
         read, kept = filter_zip(args.zip, out)
-        print(f"{kept} of {read} titles are in postcode areas {', '.join(AREAS)}; written to {out}")
+        print(f"{kept} of {read} titles are in the area we cover; written to {out}")
         return 0
     key = os.environ.get(KEY_VARIABLE, "").strip()
     if not key:
@@ -163,7 +172,7 @@ def main(argv: list[str] | None = None) -> int:
             file=sys.stderr,
         )
         return 1
-    print(f"{kept} of {read} titles are in postcode areas {', '.join(AREAS)}; written to {out}")
+    print(f"{kept} of {read} titles are in the area we cover; written to {out}")
     return 0
 
 
