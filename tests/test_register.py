@@ -102,7 +102,9 @@ def test_the_user_agent_names_the_project(monkeypatch):
 def test_the_config_is_polite():
     settings = register.Settings.load()
     assert settings.gap_seconds >= register.MIN_GAP_SECONDS
-    assert settings.keywords and settings.max_pages <= 300
+    assert settings.keywords and settings.max_pages <= 1000
+    # A time limit inside the workflow job's own limit, so a long run keeps its work.
+    assert 0 < settings.max_minutes <= 180
 
 
 def test_reads_references_from_lead_files(tmp_path):
@@ -225,3 +227,39 @@ def test_hand_lookups_are_queued_once(tmp_path):
 def test_settings_read_lookups():
     settings = register.Settings.load()
     assert isinstance(settings.lookups, dict)
+
+
+def test_references_come_first_and_keyword_searches_are_shuffled():
+    searches = [("a", "u", "EX/1"), ("a", "u", "one"), ("a", "u", "two"), ("a", "u", "three")]
+    orders = {
+        tuple(register.search_order(searches, {"EX/1"}, register.random.Random(seed)))
+        for seed in range(20)
+    }
+    assert all(order[0] == ("a", "u", "EX/1") for order in orders)
+    assert len(orders) > 1  # different nights, different orders
+    assert all(sorted(order) == sorted(searches) for order in orders)
+
+
+def test_knows_the_last_page_of_results():
+    assert not register._last_results_page({"text": "Showing 1 to 25 of 112 results"})
+    assert register._last_results_page({"text": "Showing 101 to 112 of 112 results"})
+    assert register._last_results_page({"text": "no count shown"})
+
+
+def test_where_each_search_stopped_is_remembered(tmp_path):
+    state = register.State(cursors={"manchester|public access": 5})
+    path = tmp_path / "state.json"
+    state.save(path)
+    assert register.State.load(path).cursors == {"manchester|public access": 5}
+
+
+def test_stops_cleanly_at_the_time_limit():
+    now = [0.0]
+    settings = register.Settings(keywords=[], max_pages=100, max_minutes=10)
+    result = register.Result()
+    browser = register.Browser(None, settings, result, print, lambda s: None, lambda: now[0])
+    browser._before()
+    now[0] = 601
+    with pytest.raises(register.Stopped, match="time limit"):
+        browser._before()
+    assert result.capped

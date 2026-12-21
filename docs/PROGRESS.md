@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21: register finder reaches further each night
+
+- Found that each register search read only its first page of results (25 of, for
+  example, 112), so nights repeated the same applications. The finder now pages through
+  results, remembers where each search stopped and carries on the next night, and shuffles
+  the order of keyword searches.
+- It saves its results and state after every application and stops itself on a time limit
+  (150 minutes) inside the job's limit (now 240 minutes), so a long run keeps its work.
+- Gap between pages 5 seconds (the D7 minimum), up to 600 pages a night, up to 150
+  documents read. Access wording is searched first.
+
+Next: check the first night's run with these settings.
+
 ## 2026-12-21 (22:00): Great Jackson Street Plot F and the cathedral square
 
 - Added the approved square at Great Jackson Street Plot F (132199/FO/2021, private owner

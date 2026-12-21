@@ -29,8 +29,8 @@ import argparse
 import contextlib
 import csv
 import json
-import math
 import os
+import random
 import re
 import sys
 import time
@@ -263,7 +263,13 @@ class Settings:
     keywords: list[str]
     gap_seconds: float = 10
     max_pages: int = 150
-    max_results_per_search: int = 20
+    max_results_per_search: int = 25
+    # Result pages read for each keyword search in one run. The next run carries on from
+    # the page after the last one read, so over several nights every result is reached.
+    results_pages_per_search: int = 4
+    # Stop cleanly after this many minutes (0: no limit), well inside the job's own limit,
+    # so the results are kept.
+    max_minutes: float = 0
     # PlanIt keywords too broad on their own to look up in the register.
     weak_keywords: list[str] = field(default_factory=list)
     # References to look up once, added by hand (for example to find a space's address).
@@ -287,6 +293,8 @@ class State:
     pending: dict[str, list[str]] = field(default_factory=dict)
     # Hand lookups (settings.lookups) already queued once, so they are not read every night.
     looked_up: list[str] = field(default_factory=list)
+    # "council|term" -> the result page the next run starts on (1 is the first).
+    cursors: dict[str, int] = field(default_factory=dict)
 
     @classmethod
     def load(cls, path: Path) -> "State":
@@ -297,11 +305,17 @@ class State:
             records=data.get("records", {}),
             pending=data.get("pending", {}),
             looked_up=data.get("looked_up", []),
+            cursors=data.get("cursors", {}),
         )
 
     def save(self, path: Path) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
-        data = {"records": self.records, "pending": self.pending, "looked_up": self.looked_up}
+        data = {
+            "records": self.records,
+            "pending": self.pending,
+            "looked_up": self.looked_up,
+            "cursors": self.cursors,
+        }
         path.write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
 
     def add_pending(self, council: str, references: list[str]) -> None:
@@ -378,7 +392,7 @@ def summary_text(result: Result) -> str:
         *result.notes,
     ]
     if result.capped:
-        lines.append("Stopped at the page limit for one run. The rest is read next time.")
+        lines.append("Stopped at the limit for one run. The rest is read next time.")
     if result.stopped:
         lines.append(f"Stopped early: {result.stopped}")
     return "\n".join(lines) + "\n"
@@ -405,17 +419,25 @@ DESCRIBE = """() => {
 class Browser:
     """One page at a time, with the gap before every page after the first."""
 
-    def __init__(self, page, settings: Settings, result: Result, log, sleep=time.sleep):
+    def __init__(
+        self, page, settings: Settings, result: Result, log, sleep=time.sleep, clock=time.monotonic
+    ):
         self.page = page
         self.settings = settings
         self.result = result
         self.log = log
         self.sleep = sleep
+        self.clock = clock
+        self.started = clock()
 
     def _before(self) -> None:
         if self.result.pages >= self.settings.max_pages:
             self.result.capped = True
             raise Stopped(f"the limit of {self.settings.max_pages} pages for one run")
+        minutes = (self.clock() - self.started) / 60
+        if self.settings.max_minutes and minutes >= self.settings.max_minutes:
+            self.result.capped = True
+            raise Stopped(f"the time limit of {self.settings.max_minutes:g} minutes for one run")
         if self.result.pages:
             self.sleep(self.settings.gap_seconds)
         self.result.pages += 1
@@ -507,6 +529,29 @@ def read_record(browser: Browser, council: str, url: str, found_by: str, state: 
     state.records[url] = {"status": details.get("Status", ""), "files": len(files)}
 
 
+SHOWING = re.compile(r"Showing \d+ to (\d+) of (\d+)")
+
+
+def _last_results_page(seen: dict) -> bool:
+    """True when a results page is the last (or the register does not say)."""
+    match = SHOWING.search(seen["text"])
+    if not match:
+        return True
+    shown, total = map(int, match.groups())
+    return shown >= total
+
+
+def search_order(
+    searches: list[tuple[str, str, str]], always: set[str], rng: random.Random
+) -> list[tuple[str, str, str]]:
+    """References to look up first, in order; then the keyword searches shuffled, so each
+    night starts somewhere different and a stopped run does not always miss the same ones."""
+    first = [item for item in searches if item[2] in always]
+    rest = [item for item in searches if item[2] not in always]
+    rng.shuffle(rest)
+    return first + rest
+
+
 def find(
     settings: Settings,
     page,
@@ -516,47 +561,74 @@ def find(
     always: set[str] = frozenset(),
     log: Callable[[str], None] = print,
     sleep: Callable[[float], None] = time.sleep,
+    rng: random.Random | None = None,
+    progress: Callable[[Result], None] | None = None,
+    clock: Callable[[], float] = time.monotonic,
 ) -> Result:
     result = Result()
-    browser = Browser(page, settings, result, log, sleep)
+    browser = Browser(page, settings, result, log, sleep, clock)
     searches = [(council, url, term) for council, url in targets for term in terms.get(council, [])]
+    searches = search_order(searches, set(always), rng or random.Random())
     log(
         f"Starting: {len(searches)} search(es) on {len(targets)} register(s), "
-        f"{settings.gap_seconds:g} seconds between pages, at most {settings.max_pages} pages."
+        f"{settings.gap_seconds:g} seconds between pages, at most {settings.max_pages} pages"
+        + (f" or {settings.max_minutes:g} minutes." if settings.max_minutes else ".")
     )
     try:
         for number, (council, url, term) in enumerate(searches, start=1):
             host = urlsplit(url).netloc
+            reference = term in always
+            cursor_key = f"{council}|{term}"
+            # A reference search reads its first page only. A keyword search carries on
+            # from where the last run stopped.
+            start = 1 if reference else max(1, state.cursors.get(cursor_key, 1))
             browser.open(url)
             seen = browser.search(term)
-            listed = parse_results(seen["text"])
-            records = _record_links(seen, host)[: settings.max_results_per_search]
-            log(
-                f"[page {result.pages}] search {number} of {len(searches)}: {council} | "
-                f"{term}: {len(listed)} planning application(s) listed, opening "
-                f"{len(records)}."
-            )
-            for index, link in enumerate(records):
+            results_page = 1
+            while results_page < start and not _last_results_page(seen):
+                seen = browser.click("Next")
+                results_page += 1
+            if results_page < start:  # fewer pages than last time: start again
+                state.cursors[cursor_key] = 1
+            # Collect the record links from this run's result pages first, then read the
+            # records: reading a record leaves the results, and going back costs pages.
+            pages_to_read = 1 if reference else max(1, settings.results_pages_per_search)
+            records: list[str] = []
+            for read in range(pages_to_read):
+                if read:
+                    seen = browser.click("Next")
+                    results_page += 1
+                listed = parse_results(seen["text"])
+                links = _record_links(seen, host)[: settings.max_results_per_search]
+                records += [link for link in links if link not in records]
+                log(
+                    f"[page {result.pages}] search {number} of {len(searches)}: {council} | "
+                    f"{term} | results page {results_page}: {len(listed)} planning "
+                    f"application(s) listed."
+                )
+                last = _last_results_page(seen)
+                if last:
+                    break
+            for link in records:
                 # Keyword searches skip records read before. A reference search is for a
                 # lead that is new or changed (for example new documents), so it is read.
-                if link in state.records and term not in always:
+                if link in state.records and not reference:
                     result.skipped += 1
                     continue
                 read_record(browser, council, link, term, state)
                 latest = result.applications[-1]
-                # Each search takes 2 pages and each record about 2 (details and files).
-                pages_left = (len(searches) - number) * 2 + (len(records) - index - 1) * 2
-                pages_left = min(pages_left, settings.max_pages - result.pages)
-                minutes = math.ceil(pages_left * (settings.gap_seconds + 5) / 60)
                 log(
                     f"[page {result.pages}/{settings.max_pages}] {council} "
                     f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
-                    f"{latest['files']} file(s), "
-                    f"{latest['flagged_files']} flagged. Read so far: "
-                    f"{len(result.applications)}. Left: at least {pages_left} page(s), "
-                    f"about {minutes} minute(s)."
+                    f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
+                    f"Read so far: {len(result.applications)}."
                 )
-            if term in always and term in state.pending.get(council, []):
+                if progress:
+                    progress(result)
+            # Only once its records are read, so a stopped run reads them next time.
+            if not reference:
+                state.cursors[cursor_key] = 1 if last else results_page + 1
+            if reference and term in state.pending.get(council, []):
                 state.pending[council].remove(term)
     except Stopped as exc:
         result.stopped = str(exc)
@@ -610,7 +682,22 @@ def main(argv: list[str] | None = None) -> int:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(executable_path=os.environ.get("CHROME_PATH"))
         context = browser.new_context(user_agent=finder_user_agent(), locale="en-GB")
-        result = find(settings, context.new_page(), targets, terms, state, always, log)
+
+        def save_as_we_go(result: Result) -> None:
+            # Written after every application, so a run that is stopped keeps its work.
+            state.save(args.state)
+            write(result, args.out)
+
+        result = find(
+            settings,
+            context.new_page(),
+            targets,
+            terms,
+            state,
+            always,
+            log,
+            progress=save_as_we_go,
+        )
         browser.close()
     state.save(args.state)
     write(result, args.out)
