@@ -1,0 +1,63 @@
+# Sources read on 21 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/clippers-quay-public-space
+name: Clippers Quay public space and canalside
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/796491377
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Clippers
+    Quay flats, Trafford Road (way 796491377, read 21 December 2026), not at the public
+    space itself
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 15/67396/REM (Blocks C, D and E, former cinema site)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000B87R6IAJ
+    planning_reference: 15/67396/REM
+    clause: Condition 2 (stairway to the subway under Trafford Road)
+    document_date: 2016-01-22
+    checked: 2026-12-21
+  s2:
+    kind: committee_report
+    title: Planning panel report on application 15/67396/REM (names the applicant)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RMGFIA4
+    planning_reference: 15/67396/REM
+    clause: Public realm and landscape
+    checked: 2026-12-21
+  s3:
+    kind: openstreetmap
+    title: Clippers Quay (OpenStreetMap way 796491377)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/796491377
+    checked: 2026-12-21
+  s4:
+    kind: land_registry
+    title: >-
+      HM Land Registry, UK companies that own property in England and Wales (December 2026
+      file), used to find the space
+    publisher: HM Land Registry
+    url: https://use-land-property-data.service.gov.uk/datasets/ccod
+    checked: 2026-12-21
+verification:
+  level: unverified
+  last_reviewed: 2026-12-21
+summary: >-
+  A landscaped public space through the middle of the Clippers Quay flats, with a footpath
+  to the canalside, and a paved public space by Trafford Road. The council approved the
+  layout on 22 January 2016 (15/67396/REM). The council's report describes a wide paved
+  walkway beside the Manchester Ship Canal and stairs to the subway under Trafford Road.
+  The courtyards between the other blocks are for residents. The documents read do not set
+  a legal right of public access, and do not say what was finally built.

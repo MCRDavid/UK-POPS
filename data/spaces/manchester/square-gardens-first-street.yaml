@@ -1,0 +1,103 @@
+# Sources read on 21 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/square-gardens-first-street
+name: Square Gardens, First Street
+other_names: [Plot 11 First Street, First Street South]
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.244902, 53.471443]
+  how_placed: >-
+    Placed at the centre of postcode M15 6AE, the address of a commercial unit in the
+    development (postcodes.io, read 21 December 2026), not at the square itself
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1, s2, s3]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 125573/FO/2019 (Plot 11, First Street)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrtNxIAJ
+    planning_reference: 125573/FO/2019
+    clause: Conditions 10 (public realm works, including part l on managing the publicly accessible areas) and 28 (full disabled access)
+    document_date: 2021-03-09
+    checked: 2026-12-21
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for application 125573/FO/2019
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsFWrIAN
+    planning_reference: 125573/FO/2019
+    clause: Background, paragraphs B to E (owners of the parts of the site)
+    checked: 2026-12-21
+  s3:
+    kind: decision_notice
+    title: Approval CDN/25/0352 of details under condition 10, parts i, j and l (Phase A)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKS5PIAX
+    planning_reference: CDN/25/0352
+    document_date: 2025-07-02
+    checked: 2026-12-21
+  s4:
+    kind: management_plan
+    title: Strategy for condition 10, parts i, j and l, of permission 125573/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKoTDIA1
+    planning_reference: CDN/25/0352
+    checked: 2026-12-21
+  s5:
+    kind: planning_application
+    title: Planning and tall building statement for application 125573/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuQDGIA3
+    planning_reference: 125573/FO/2019
+    clause: Paragraphs 4.70 to 4.77
+    checked: 2026-12-21
+  s6:
+    kind: decision_notice
+    title: Decision notice for application 138831/FO/2023 (Block C, Plot 11)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000gFOesIAG
+    planning_reference: 138831/FO/2023
+    clause: Conditions 6 (public realm works) and 24 (disabled access to publicly accessible areas)
+    document_date: 2026-12-18
+    checked: 2026-12-21
+  s7:
+    kind: council_report
+    title: Delegated officer report for application 138831/FO/2023
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000YsB9XIAV
+    planning_reference: 138831/FO/2023
+    checked: 2026-12-21
+  s8:
+    kind: other
+    title: Postcode M15 6AE, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M15%206AE
+    checked: 2026-12-21
+  s9:
+    kind: land_registry
+    title: >-
+      HM Land Registry, UK companies that own property in England and Wales (December 2026
+      file), used to find the space
+    publisher: HM Land Registry
+    url: https://use-land-property-data.service.gov.uk/datasets/ccod
+    checked: 2026-12-21
+verification:
+  level: unverified
+  last_reviewed: 2026-12-21
+summary: >-
+  A public square and a park planned among four residential buildings south of First
+  Street, approved on 9 March 2021 (125573/FO/2019). Condition 10 covers the public realm,
+  including how its publicly accessible areas are managed; the council approved those
+  details for the first phase on 2 July 2025. A new design for the last building, approved
+  on 18 December 2026 (138831/FO/2023), makes the park larger. The section 106 agreement
+  says companies own or lease parts of the site and the council owns the freehold of
+  another part. The documents read do not set a legal right of public access.

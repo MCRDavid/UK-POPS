@@ -45,6 +45,16 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s4:
+    kind: management_plan
+    title: >-
+      Landscape Plan and Management Report, Lowry Wharf Phase 2, sent to the council with
+      application 21/77784/DISCON
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NbDUIA0
+    planning_reference: 21/77784/DISCON
+    clause: Sections 1.1 (section 106 agreement of 16 August 2011) and 2.1 (walkway not gated)
+    checked: 2026-12-21
 verification:
   level: unverified
   last_reviewed: 2026-12-21
@@ -52,6 +62,8 @@ summary: >-
   A walkway beside the River Irwell at the flats between Derwent Street, Ordsall Lane and
   South Hall Street, with an area of public realm east of Derwent Street that leads to it.
   Condition 11 of planning permission 10/58558/FUL covers how both are landscaped and
-  managed; the council agreed the details for the second phase on 18 March 2026. Condition
-  13 refers to planning obligations on access to the riverside. That agreement has not been
-  found yet, so the legal basis for public access is not yet confirmed.
+  managed; the council agreed the details for the second phase on 18 March 2026. A report
+  sent to the council in 2021 says a section 106 agreement (a legal agreement tied to the
+  permission) dated 16 August 2011 required a public riverside walkway, and that the
+  walkway is not gated. That agreement has not been found on the register, so the legal
+  basis for public access is not yet confirmed.

@@ -4,6 +4,22 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (late night): Square Gardens at First Street, Clippers Quay
+
+- Added Square Gardens, First Street (125573/FO/2019 and 138831/FO/2023, likely private)
+  and Clippers Quay public space and canalside (15/67396/REM, likely private). Access basis
+  not yet confirmed for either.
+- Added James Grigor Square, First Street (136157/FO/2023, likely private, access basis
+  not yet confirmed).
+- Added Tony Wilson Place, First Street (115937/FO/2017, private in 2017, access basis not
+  yet confirmed).
+- Derwent Street riverside walkway: added a 2021 report that names a section 106 agreement
+  dated 16 August 2011 as the source of the public walkway. The agreement itself is not
+  among the register files opened so far.
+- Lowry Plaza and Exchange Quay: register searches gave no document about the open space.
+
+Next: Catalan Square, Circle Square; the 2011 agreement.
+
 ## 2026-12-21 (night, later): MediaCity Piazza, Great Jackson Street, Derwent Street
 
 - Added The Piazza at MediaCity (PA/2024/1662, owner type not yet known) and the approved
@@ -14,9 +30,6 @@ the owner. Keep entries short and factual.
 
 - Added Derwent Street riverside walkway, Salford (10/58558/FUL, likely private). Its
   decision letter refers to planning obligations on riverside access.
-
-Next: find the section 106 agreement for 10/58558/FUL; Clippers Quay, Lowry Plaza, First
-Street.
 
 ## 2026-12-21 (night): Crown Square, Potato Wharf, Middlewood Locks canalside
 
