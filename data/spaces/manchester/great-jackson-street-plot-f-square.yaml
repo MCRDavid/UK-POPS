@@ -1,0 +1,69 @@
+# Sources read on 21 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/great-jackson-street-plot-f-square
+name: Great Jackson Street Plot F square (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  point: [-2.254006, 53.47226]
+  how_placed: >-
+    Placed at the centre of postcode M15 4AX, the address of the scheme (postcodes.io,
+    read 21 December 2026), not at the square itself
+ownership:
+  type: private
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 132199/FO/2021 (Plot F, Great Jackson Street)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QO6Z2IAL
+    planning_reference: 132199/FO/2021
+    clause: Condition 11 (full disabled access to the public realm)
+    document_date: 2022-07-01
+    checked: 2026-12-21
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for Plot F, Great Jackson Street
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QO39XIAT
+    planning_reference: 132199/FO/2021
+    clause: Background, paragraph B (freehold owner of the site)
+    document_date: 2022-07-01
+    checked: 2026-12-21
+  s3:
+    kind: management_plan
+    title: Landscape management report for Plot F, Great Jackson Street
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pr51zIAB
+    planning_reference: 132199/FO/2021
+    checked: 2026-12-21
+  s4:
+    kind: other
+    title: Postcode M15 4AX, centre point
+    publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
+    url: https://api.postcodes.io/postcodes/M15%204AX
+    checked: 2026-12-21
+  s5:
+    kind: land_registry
+    title: >-
+      HM Land Registry, UK companies that own property in England and Wales (December 2026
+      file), used to find the space
+    publisher: HM Land Registry
+    url: https://use-land-property-data.service.gov.uk/datasets/ccod
+    checked: 2026-12-21
+verification:
+  level: unverified
+  last_reviewed: 2026-12-21
+summary: >-
+  A central square with seating and raised lawns, planned between two 51-storey
+  residential towers and approved on 1 July 2022 (132199/FO/2021). The landscape report
+  says the lawns are for residents, nearby communities and the general public, with
+  separate private gardens for residents. The section 106 agreement names a company as
+  freehold owner of the site. The documents read do not set a legal right of public
+  access, and whether the square has been built was not checked.
