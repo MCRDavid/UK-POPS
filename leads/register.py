@@ -362,7 +362,9 @@ def references_from(path: Path, weak: tuple[str, ...] = ()) -> dict[str, list[st
             if keywords and all(k in weak for k in keywords):
                 continue
             council = (row.get("council") or row.get("area_name") or "").strip().lower()
-            reference = (row.get("reference") or "").strip()
+            # PlanIt often leaves "reference" empty and gives the council's reference as
+            # "uid" (seen in the runs of 18 to 21 December 2026).
+            reference = (row.get("reference") or row.get("uid") or "").strip()
             if council and reference:
                 by_council.setdefault(council, []).append(reference)
     return by_council

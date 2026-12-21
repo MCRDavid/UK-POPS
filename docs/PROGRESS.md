@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (late): PlanIt leads now reach the register finder
+
+- PlanIt's lead file leaves "reference" empty and gives the council's reference as "uid",
+  so the register finder had not been looking up PlanIt's leads. It now falls back to
+  "uid". On the 21 December run that adds 8 references (weak "management plan" matches
+  still left out).
+
 ## 2026-12-21: register finder reaches further each night
 
 - Found that each register search read only its first page of results (25 of, for
