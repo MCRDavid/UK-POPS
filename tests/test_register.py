@@ -102,7 +102,7 @@ def test_the_user_agent_names_the_project(monkeypatch):
 def test_the_config_is_polite():
     settings = register.Settings.load()
     assert settings.gap_seconds >= register.MIN_GAP_SECONDS
-    assert settings.keywords and settings.max_pages <= 1000
+    assert settings.keywords and settings.max_pages <= 2000
     # A time limit inside the workflow job's own limit, so a long run keeps its work.
     assert 0 < settings.max_minutes <= 180
 

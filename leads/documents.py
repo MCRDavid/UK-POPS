@@ -26,7 +26,7 @@ word confidence; OCR text below LOW_CONFIDENCE percent is marked for extra check
 every OCR passage must be checked against the council's own copy before it is used.
 
 Polite access as leads.register: an honest User-Agent with the contact address, a gap
-between downloads (at least 5 seconds, decision D7), a cap on files per run, and a stop on
+between downloads (at least 1 second, ADR 0011), a cap on files per run, and a stop on
 HTTP 401, 403, 429 or 503.
 """
 

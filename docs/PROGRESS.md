@@ -4,6 +4,12 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (late): faster register requests (ADR 0011)
+
+- The gap between council register pages is now at least 1 second (was 5, D7), still one
+  page at a time with stops on HTTP 429 or 503 and bot checks. Up to 1,200 pages and 250
+  documents a night, inside the 150-minute time limit.
+
 ## 2026-12-21 (late): PlanIt leads now reach the register finder
 
 - PlanIt's lead file leaves "reference" empty and gives the council's reference as "uid",

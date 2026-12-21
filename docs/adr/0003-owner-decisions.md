@@ -38,7 +38,8 @@ project chat on 13 December 2026.
 - **D5 Name: "UK-POPS" for now.** Claude is to suggest alternatives for the owner to
   consider later.
 - **D6 Custom domain: later, optional.**
-- **D7 Request gap: at least 5 seconds** between requests to council sites.
+- **D7 Request gap: at least 5 seconds** between requests to council sites. Replaced on
+  21 December 2026 by ADR 0011 (at least 1 second, one page at a time).
 
 ## Consequences
 

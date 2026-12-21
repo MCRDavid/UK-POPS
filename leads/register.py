@@ -15,8 +15,8 @@ How the registers work is in docs/research/council-registers.md. Both are Salesf
 sites built by JavaScript, so a headless browser is used.
 
 Polite access (blueprint section 5.4): an honest User-Agent naming the project and its
-contact address; one page at a time with a gap between pages (at least 5 seconds, decision
-D7); a cap on pages per run; a stop on HTTP 429 or 503; and a stop, never a work-round, if
+contact address; one page at a time with a gap between pages (at least 1 second, ADR
+0011); a cap on pages per run; a stop on HTTP 429 or 503; and a stop, never a work-round, if
 a page refuses us or shows a bot check. robots.txt on both registers allowed all
 crawlers when read on 13 December 2026.
 
@@ -49,7 +49,7 @@ CONFIG = ROOT / "leads" / "config.yaml"
 COUNCILS = ROOT / "data" / "councils"
 STATE = ROOT / "cache" / "register-state.json"
 VERSION = "0.1.0"
-MIN_GAP_SECONDS = 5  # decision D7
+MIN_GAP_SECONDS = 1  # ADR 0011 (was 5, decision D7)
 SETTLE_MS = 4000
 
 # Fields on a register record that can hold a person's name. Their values are removed.
