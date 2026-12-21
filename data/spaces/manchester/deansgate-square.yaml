@@ -19,9 +19,6 @@ location:
       The area mapped in OpenStreetMap as the pedestrian area named Deansgate Square
 ownership:
   type: private
-  owner: >-
-    FQ Commercial Investments Limited, named on the 2025 ownership certificate as an owner
-    of the land for the marquee on the square
   sources: [s4]
 access:
   basis: unknown

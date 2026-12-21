@@ -10,7 +10,6 @@ location:
   how_placed: Placed by hand on the roof of the fictional building
 ownership:
   type: private
-  owner: Example Hospitality Ltd
   sources: [l1]
 access:
   basis: customers_only

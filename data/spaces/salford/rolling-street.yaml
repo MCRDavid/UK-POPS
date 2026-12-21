@@ -14,9 +14,6 @@ location:
     December 2026)
 ownership:
   type: private
-  owner: >-
-    Get Living Group (Middlewood Locks) Phase 2 Co. Limited, which certified on its 2021
-    application that it was the only owner of all the land the application covered
   sources: [s3]
 access:
   basis: unknown

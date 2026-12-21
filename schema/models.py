@@ -237,25 +237,19 @@ class Ownership(Model):
             "likely, from who applied for planning permission (ADR 0010)"
         ),
     )
-    owner: Text | None = None
+    # No owner names are recorded or shown: only the owner type.
     manager: Text | None = None
     sources: list[Annotated[str, Field(pattern=SOURCE_ID)]] = []
 
     @model_validator(mode="after")
     def _sourced(self):
-        claims = self.type != "unknown" or self.owner or self.manager
+        claims = self.type != "unknown" or self.manager
         if claims and not self.sources:
             raise ValueError("ownership claims need at least one source id in sources")
-        if self.how_known == "applicant":
-            if self.type not in APPLICANT_TYPES:
-                raise ValueError(
-                    "an owner type from the planning applicant must be private or public_body"
-                )
-            if self.owner:
-                raise ValueError(
-                    "an owner type from the planning applicant names no owner: the applicant "
-                    "may not own the land"
-                )
+        if self.how_known == "applicant" and self.type not in APPLICANT_TYPES:
+            raise ValueError(
+                "an owner type from the planning applicant must be private or public_body"
+            )
         return self
 
 

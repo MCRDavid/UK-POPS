@@ -410,7 +410,7 @@ def test_selecting_a_symbol_opens_details_that_close_on_escape(visit, site):
     dialog = v.page.get_by_role("dialog", name="Example Square")
     expect(dialog).to_be_visible()
     expect(dialog).to_contain_text("Public access secured by a planning agreement")
-    expect(dialog).to_contain_text("Private owner, named in a document: Example Estates Ltd")
+    expect(dialog).to_contain_text("Private owner, confirmed by a document")
     link = dialog.get_by_role("link", name="Read the full page about Example Square")
     assert link.get_attribute("href").endswith(BASE + SPACE_PAGE)
     v.page.keyboard.press("Escape")

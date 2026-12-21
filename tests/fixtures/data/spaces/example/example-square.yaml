@@ -15,7 +15,6 @@ location:
     how_drawn: The two fictional OpenStreetMap areas that make up the square
 ownership:
   type: private
-  owner: Example Estates Ltd
   manager: Example Estate Management Ltd
   sources: [s1]
 access:

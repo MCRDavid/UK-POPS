@@ -54,7 +54,6 @@
   {% else %}
   <dt>Type of owner</dt><dd>{{ labels.ownership[space.ownership.type] }}</dd>
   {% endif %}
-  {% if space.ownership.owner %}<dt>Owner</dt><dd>{{ space.ownership.owner }}</dd>{% endif %}
   {% if space.ownership.manager %}<dt>Manager</dt><dd>{{ space.ownership.manager }}</dd>{% endif %}
   {% if space.ownership.sources %}<dt>Sources</dt><dd>{% for id in space.ownership.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
 </dl>

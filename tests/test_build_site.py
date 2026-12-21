@@ -241,7 +241,7 @@ def test_geojson_has_one_point_per_space_and_the_licence(built):
     square = features["example/example-square"]
     assert square["geometry"] == {"type": "Point", "coordinates": [-2.24, 53.48]}
     assert square["properties"]["marker"] == "secured-private"
-    assert square["properties"]["owner_label"] == "Private owner, named in a document"
+    assert square["properties"]["owner_label"] == "Private owner, confirmed by a document"
     gardens = features["example/example-gardens"]["properties"]
     assert gardens["marker"] == "secured-likely_private-hollow"
     assert gardens["owner_group"] == "likely_private"

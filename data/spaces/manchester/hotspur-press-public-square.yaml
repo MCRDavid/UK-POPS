@@ -14,9 +14,6 @@ location:
     scheme, not at the square itself
 ownership:
   type: private
-  owner: >-
-    Elmloch Limited, named in the section 106 agreement of 29 October 2026 as the freehold
-    owner of part of the site; another company had agreed to buy it
   sources: [s4, s5]
 access:
   basis: unknown

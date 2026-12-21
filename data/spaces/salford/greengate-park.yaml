@@ -18,11 +18,6 @@ location:
       The area mapped in OpenStreetMap as the park named Greengate Park
 ownership:
   type: unknown
-  owner: >-
-    The 2022 section 106 agreement names AQ Investments Limited and GG Park Limited as
-    freehold owners of parts of the wider site, Greengate Investments 1 Limited as holder of
-    a 999-year lease of part, and Salford City Council as freehold owner of part. It does not
-    say which of them owns the park itself
   sources: [s3]
 access:
   basis: unknown
