@@ -4,6 +4,11 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21: Greengate Park access basis
+
+- Greengate Park now shows "planning obligation" (2022 section 106 agreement, Schedule 4,
+  paragraph 1.2). Opening hours are in the approved management plan, not yet found.
+
 ## 2026-12-20 (night): Greengate Park from the 20 December nightly run
 
 - Tonight's timer run worked (run 50680720936); notes in
