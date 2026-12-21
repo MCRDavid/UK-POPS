@@ -54,11 +54,17 @@ register:
     - plaza
     - piazza
     - pedestrian route
-  # At least 5 seconds between pages (decision D7); 10 to be gentle, as each page makes
-  # about 25 to 30 requests to the council's site while it loads.
-  gap_seconds: 10
-  max_pages: 150
-  max_results_per_search: 20
+  # At least 5 seconds between pages (decision D7). Neither register publishes a limit
+  # and both robots.txt files allowed all crawlers (read 13 December 2026).
+  gap_seconds: 5
+  # A page takes about 10 seconds with the gap, so 600 pages is about 100 minutes. The run
+  # stops itself at max_minutes, inside the workflow job's limit, and saves as it goes.
+  max_pages: 600
+  max_minutes: 150
+  # Each keyword search reads this many pages of results (25 to a page), then the next
+  # run carries on from the page after. Already-read applications cost no pages.
+  results_pages_per_search: 4
+  max_results_per_search: 25
   # PlanIt leads found only by these keywords are not looked up in the registers.
   # "management plan" matched 810 Manchester and 246 Salford applications on 13 December
   # 2026, mostly construction and other management plans.
@@ -74,6 +80,6 @@ register:
 
 documents:
   # Files flagged by the register finder, read one at a time (decision D7: at least 5 s).
-  gap_seconds: 10
-  max_files: 40
+  gap_seconds: 5
+  max_files: 150
   max_megabytes: 30
