@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-21 (night): leads from the 21 December run
+
+- Read Portugal Street East (121467/FO/2018) and Great Jackson Street Plot F
+  (132199/FO/2021); neither added. Notes in docs/research/nightly-leads-2026-12-21.md.
+
+Next: the first run with the new finder settings (22 December); Crown Street park.
+
 ## 2026-12-21 (late): faster register requests
 
 - The gap between council register pages is now at least 1 second (was 5), still one
