@@ -4,7 +4,7 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-21 (night, later): MediaCity Piazza and Great Jackson Street
+## 2026-12-21 (night, later): MediaCity Piazza, Great Jackson Street, Derwent Street
 
 - Added The Piazza at MediaCity (PA/2024/1662, owner type not yet known) and the approved
   public square at Great Jackson Street (137226/FO/2023, private owners named in the
@@ -12,7 +12,11 @@ the owner. Keep entries short and factual.
 - Read, not added: 138273/FO/2023 (New Quay Street offices, no distinct public space) and
   114723/FO/2016 (first phase of a riverside park at St John's; not known if it was built).
 
-Next: Derwent Street riverside walkway, Clippers Quay, Lowry Plaza, First Street.
+- Added Derwent Street riverside walkway, Salford (10/58558/FUL, likely private). Its
+  decision letter refers to planning obligations on riverside access.
+
+Next: find the section 106 agreement for 10/58558/FUL; Clippers Quay, Lowry Plaza, First
+Street.
 
 ## 2026-12-21 (night): Crown Square, Potato Wharf, Middlewood Locks canalside
 
