@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2289847, 53.484368]
+  osm_point: way/198725251
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     square named Cutting Room Square in Ancoats (way 198725251, read 17 December 2026)

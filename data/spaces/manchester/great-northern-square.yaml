@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2492586, 53.4778441]
+  osm_point: relation/8119112
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Great Northern Square, postcode M3 3EP (relation 8119112, read 17

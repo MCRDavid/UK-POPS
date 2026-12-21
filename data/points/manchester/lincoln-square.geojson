@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/lincoln-square",
+  "osm": "way/30095475",
+  "read": "2026-12-17",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2471212,
+   53.4796266
+  ]
+ }
+}

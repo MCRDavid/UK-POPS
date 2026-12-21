@@ -7,7 +7,7 @@ status: unknown
 space_type: route
 level: elevated
 location:
-  point: [-2.2753718, 53.4920364]
+  osm_point: way/1425790137
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     bridge named Salford Rise over Frederick Road (way 1425790137, read 17 December 2026)

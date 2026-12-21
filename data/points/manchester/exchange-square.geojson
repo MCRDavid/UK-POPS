@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/exchange-square",
+  "osm": "relation/8119224",
+  "read": "2026-12-14",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2427585,
+   53.4845465
+  ]
+ }
+}

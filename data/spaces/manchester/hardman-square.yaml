@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2524315, 53.4794695]
+  osm_point: way/353926368
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Hardman Square with postcode M3 3EB (way 353926368, read 14

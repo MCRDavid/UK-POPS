@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/waterfront-quay-quayside-promenade",
+  "osm": "way/438309387",
+  "read": "2026-12-17",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2880332,
+   53.4698794
+  ]
+ }
+}

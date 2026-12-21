@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2474656, 53.4863818]
+  osm_point: way/213931006
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Greengate mapped as a living street, postcode M3 7GG (way 213931006, read 17 December

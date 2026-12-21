@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2432268, 53.4781304]
+  osm_point: relation/8876397
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named St Peter's Square, postcode M2 3EY (relation 8876397, read 17

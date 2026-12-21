@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/hardman-square",
+  "osm": "way/353926368",
+  "read": "2026-12-14",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2524315,
+   53.4794695
+  ]
+ }
+}

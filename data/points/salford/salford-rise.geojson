@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/salford-rise",
+  "osm": "way/1425790137",
+  "read": "2026-12-17",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2753718,
+   53.4920364
+  ]
+ }
+}

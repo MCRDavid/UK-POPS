@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/greengate-park",
+  "osm": "way/1046362241",
+  "read": "2026-12-20",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2498776,
+   53.4864664
+  ]
+ }
+}

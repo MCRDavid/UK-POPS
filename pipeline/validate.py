@@ -23,6 +23,7 @@ import yaml
 from pydantic import ValidationError
 
 from pipeline.outlines import check_outline, outline_path
+from pipeline.points import check_point, point_path
 from schema.models import Council, Space
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -61,6 +62,8 @@ class Result:
     spaces: dict[str, Space]
     errors: list[str]
     outlines: dict[str, dict]
+    # The point of every space: from its file, or from data/points for OpenStreetMap ones.
+    points: dict[str, tuple[float, float]]
 
 
 def _describe(exc: ValidationError) -> list[str]:
@@ -89,7 +92,12 @@ def _load(path: Path, model, errors: list[str], root: Path):
         return None
 
 
-def _outlines(data: Path, spaces: dict[str, Space], errors: list[str]) -> dict[str, dict]:
+def _outlines(
+    data: Path,
+    spaces: dict[str, Space],
+    points: dict[str, tuple[float, float]],
+    errors: list[str],
+) -> dict[str, dict]:
     root = data.parent
     outlines = {}
     wanted = {
@@ -116,11 +124,47 @@ def _outlines(data: Path, spaces: dict[str, Space], errors: list[str]) -> dict[s
         except (json.JSONDecodeError, UnicodeDecodeError) as exc:
             errors.append(f"{relative}: not valid JSON: {exc}")
             continue
-        problems = check_outline(feature, space)
+        if space.id not in points:
+            continue  # its point is already reported
+        problems = check_outline(feature, space, points[space.id])
         errors.extend(f"{relative}: {problem}" for problem in problems)
         if not problems:
             outlines[space.id] = feature
     return outlines
+
+
+def _points(
+    data: Path, spaces: dict[str, Space], errors: list[str]
+) -> dict[str, tuple[float, float]]:
+    root = data.parent
+    points = {sid: s.location.point for sid, s in spaces.items() if s.location.point}
+    wanted = {
+        point_path(data, space.id): space for space in spaces.values() if space.location.osm_point
+    }
+    folder = data / "points"
+    found = sorted(folder.rglob("*")) if folder.exists() else []
+    for path in found:
+        if path.is_dir() or path.name.startswith(".") or path.name == "README.md":
+            continue
+        if path not in wanted:
+            errors.append(
+                f"{path.relative_to(root)}: no space file gives location.osm_point for this file"
+            )
+    for path, space in wanted.items():
+        relative = path.relative_to(root)
+        if not path.exists():
+            errors.append(f"{relative}: missing; location.osm_point needs this point file")
+            continue
+        try:
+            feature = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+            errors.append(f"{relative}: not valid JSON: {exc}")
+            continue
+        problems = check_point(feature, space)
+        errors.extend(f"{relative}: {problem}" for problem in problems)
+        if not problems:
+            points[space.id] = tuple(feature["geometry"]["coordinates"])
+    return points
 
 
 def validate(
@@ -175,8 +219,9 @@ def validate(
                 errors.append(f"{relative}: sources.{source_id}.checked is in the future")
         spaces[space.id] = space
 
-    outlines = _outlines(data, spaces, errors) if check_outlines else {}
-    return Result(councils=councils, spaces=spaces, errors=errors, outlines=outlines)
+    points = _points(data, spaces, errors)
+    outlines = _outlines(data, spaces, points, errors) if check_outlines else {}
+    return Result(councils=councils, spaces=spaces, errors=errors, outlines=outlines, points=points)
 
 
 def main(argv: list[str] | None = None) -> int:

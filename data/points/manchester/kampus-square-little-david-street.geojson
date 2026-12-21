@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/kampus-square-little-david-street",
+  "osm": "way/1027198235",
+  "read": "2026-12-18",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.235058,
+   53.477328
+  ]
+ }
+}

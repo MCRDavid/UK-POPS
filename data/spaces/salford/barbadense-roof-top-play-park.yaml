@@ -8,7 +8,7 @@ status: unknown
 space_type: other
 level: rooftop
 location:
-  point: [-2.2880332, 53.4698794]
+  osm_point: way/438309387
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026),

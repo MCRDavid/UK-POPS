@@ -7,7 +7,7 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.2471212, 53.4796266]
+  osm_point: way/30095475
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian way named Lincoln Square, postcode M2 5JJ (way 30095475, read 17 December

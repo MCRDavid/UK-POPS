@@ -160,7 +160,9 @@ def fetch_overpass(elements: list[str]) -> dict:
         return json.load(response)
 
 
-def outline_feature(space: Space, answer: dict, fetched: date) -> dict:
+def outline_feature(
+    space: Space, answer: dict, fetched: date, point: tuple[float, float] | None = None
+) -> dict:
     """The GeoJSON file for one space, from Overpass's answer."""
     outline = space.location.outline
     found = {f"{e['type']}/{e['id']}": e for e in answer.get("elements", [])}
@@ -185,7 +187,7 @@ def outline_feature(space: Space, answer: dict, fetched: date) -> dict:
         },
         "geometry": geometry,
     }
-    problems = check_outline(feature, space)
+    problems = check_outline(feature, space, point)
     if problems:
         raise OutlineError("; ".join(problems))
     return feature
@@ -199,7 +201,9 @@ def _rings(geometry: dict) -> list[list[list[list[float]]]]:
     return []
 
 
-def check_outline(feature: object, space: Space) -> list[str]:
+def check_outline(
+    feature: object, space: Space, point: tuple[float, float] | None = None
+) -> list[str]:
     """Problems with an outline file; an empty list when it is fine."""
     if not isinstance(feature, dict) or feature.get("type") != "Feature":
         return ["must be one GeoJSON Feature"]
@@ -210,6 +214,9 @@ def check_outline(feature: object, space: Space) -> list[str]:
     if not shapes or not all(isinstance(p, list) and p for p in shapes):
         return ["geometry has no rings"]
     problems = []
+    point = point or space.location.point
+    if point is None:
+        return problems
     for polygon in shapes:
         for ring in polygon:
             if not isinstance(ring, list) or len(ring) < 4 or ring[0] != ring[-1]:
@@ -234,7 +241,6 @@ def check_outline(feature: object, space: Space) -> list[str]:
         problems.append("properties.osm must match location.outline.osm in the space file")
     if space.location.outline.osm and properties.get("attribution") != CREDIT:
         problems.append(f"properties.attribution must be '{CREDIT}'")
-    point = space.location.point
     for polygon in shapes:
         xs = [p[0] for p in polygon[0]]
         ys = [p[1] for p in polygon[0]]
@@ -272,6 +278,7 @@ def fetch_all(
     fetch: Callable[[list[str]], dict] | None = None,
     today: date | None = None,
     pause: float = PAUSE_SECONDS,
+    points: dict[str, tuple[float, float]] | None = None,
 ) -> tuple[list[str], list[str]]:
     """Write an outline file for every space whose outline comes from OpenStreetMap.
     Returns the lines written and the problems found."""
@@ -283,7 +290,8 @@ def fetch_all(
         if number and pause:
             time.sleep(pause)
         try:
-            feature = outline_feature(space, fetch(list(space.location.outline.osm)), today)
+            answer = fetch(list(space.location.outline.osm))
+            feature = outline_feature(space, answer, today, (points or {}).get(space.id))
         except (OutlineError, OSError, ValueError, KeyError) as exc:
             problems.append(f"{space.id}: {exc}")
             continue
@@ -308,7 +316,7 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(f"Error: {e}" for e in result.errors), file=sys.stderr)
         return 1
     spaces = [s for s in result.spaces.values() if not args.space or s.id in args.space]
-    written, problems = fetch_all(spaces, args.out or args.data)
+    written, problems = fetch_all(spaces, args.out or args.data, points=result.points)
     for line in written:
         print(f"wrote {line}")
     for line in problems:

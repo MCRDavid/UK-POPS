@@ -7,7 +7,7 @@ status: unknown
 space_type: park
 level: ground
 location:
-  point: [-2.2498776, 53.4864664]
+  osm_point: way/1046362241
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     park named Greengate Park (way 1046362241, read 20 December 2026)

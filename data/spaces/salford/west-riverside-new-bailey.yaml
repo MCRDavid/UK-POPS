@@ -7,7 +7,7 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.2538214, 53.4823343]
+  osm_point: way/354200309
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for New Bailey
     Street, postcode M3 5EU (way 354200309, read 17 December 2026). The decision notice
