@@ -10,11 +10,17 @@ the owner. Keep entries short and factual.
   the Aviva Studios squares, St Catherine's Wood, Castlefield Viaduct (closed for
   maintenance), the Runway Visitor Park and the planned Village Green at North Manchester
   General Hospital.
-- Removed the Piccadilly Place entry added in the first batch: the plaza was already
-  listed as piccadilly-place-plaza, which has planning documents behind it.
 - Access basis not yet confirmed for all of them.
 
 Next: more web searches; planning documents for these spaces.
+
+## 2026-12-22 (night): Manchester register search, first batch
+
+- Added Barbirolli Square (108136/FO/2015/C1). Joined the two entries for Piccadilly Place
+  into one, with the planning statement and design statement for 116842/FO/2017. Access
+  basis not yet confirmed for either.
+
+Next: Spinningfields Square, First Street and more leads from the register.
 
 ## 2026-12-22 (night): spaces found on the web, first batch
 
