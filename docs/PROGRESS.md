@@ -15,6 +15,16 @@ the owner. Keep entries short and factual.
 
 Next: more web searches; planning documents for these spaces.
 
+## 2026-12-22 (night): Manchester register search, second batch
+
+- Added Spinningfields Square (080138/FO/2006/C1), the approved canal plaza at Manchester
+  Digital Campus (141607/FO/2024) and the approved city park on Great Ancoats Street
+  (141625/VO/2024). Access basis not yet confirmed for all three.
+- Hardman Square: owner type now from an ownership certificate. Cotton Field Park: opening
+  hours from a 2025 committee report. Barbirolli Square: 2022 documents added.
+
+Next: First Street, Birley Fields and searches by phrase.
+
 ## 2026-12-22 (night): spaces found on the web, second batch
 
 - Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,

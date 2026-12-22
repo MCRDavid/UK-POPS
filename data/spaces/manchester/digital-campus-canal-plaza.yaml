@@ -1,0 +1,74 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/digital-campus-canal-plaza
+name: Manchester Digital Campus canal plaza and boulevard (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/1341944715
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    Manchester Digital Campus site (way 1341944715, read 22 December 2026), not at the
+    plaza itself
+ownership:
+  type: public_body
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 141607/FO/2024 (Manchester Digital Campus)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKk5VIAT
+    planning_reference: 141607/FO/2024
+    clause: >-
+      Part 1 (proposal) and conditions 21 (landscape management plan) and 48 (accessible
+      routes in the public realm)
+    document_date: 2025-02-21
+    checked: 2026-12-22
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 141607/FO/2024
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKlxJIAT
+    planning_reference: 141607/FO/2024
+    clause: Background, paragraphs A and B (freehold owner, and the contract to buy)
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Planning and Tall Building Statement for Manchester Digital Campus
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QLJNPIA5
+    planning_reference: 141607/FO/2024
+    clause: Paragraphs 4.36 to 4.44 and 5.34 (canal plaza and boulevard)
+    checked: 2026-12-22
+  s4:
+    kind: committee_report
+    title: Committee report for application 141607/FO/2024
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL1geIAD
+    planning_reference: 141607/FO/2024
+    checked: 2026-12-22
+  s5:
+    kind: openstreetmap
+    title: Manchester Digital Campus (OpenStreetMap way 1341944715)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1341944715
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Two public spaces planned with a government office campus on the former Central Retail
+  Park, Great Ancoats Street: a plaza beside the Rochdale Canal, and a boulevard between
+  the two office buildings that the planning statement calls publicly accessible. The
+  council approved the scheme on 21 February 2025 (141607/FO/2024). The section 106
+  agreement (a legal agreement tied to the permission) says the council owned the site
+  and that a government department had a contract to buy it. Ownership may have changed
+  since then. A planting area next to the north building is for building users only. A
+  new public park next door is a separate application. The documents read do not set a
+  legal right of public access, and whether building has started was not checked.
