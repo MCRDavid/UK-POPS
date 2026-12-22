@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): Manchester register search, second batch
+
+- Added Spinningfields Square (080138/FO/2006/C1), the approved canal plaza at Manchester
+  Digital Campus (141607/FO/2024) and the approved city park on Great Ancoats Street
+  (141625/VO/2024). Access basis not yet confirmed for all three.
+- Hardman Square: owner type now from an ownership certificate. Cotton Field Park: opening
+  hours from a 2025 committee report. Barbirolli Square: 2022 documents added.
+
+Next: First Street, Birley Fields and searches by phrase.
+
 ## 2026-12-22 (night): Manchester register search, first batch
 
 - Added Barbirolli Square (108136/FO/2015/C1). Joined the two entries for Piccadilly Place
