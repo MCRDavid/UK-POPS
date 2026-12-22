@@ -17,8 +17,12 @@ ownership:
   how_known: document
   sources: [s2]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    Open to people on foot and on bikes once the link is substantially complete, except
+    in emergencies or for maintenance the council has approved (2022 section 106
+    agreement, Schedule 3, paragraph 8.2). Whether the link is complete was not checked
+  sources: [s2]
 sources:
   s1:
     kind: decision_notice
@@ -55,7 +59,7 @@ sources:
     planning_reference: 20/76684/FUL
     checked: 2026-12-22
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-22
 summary: >-
   A public realm route through a scheme of two seven-storey blocks of flats on Worrall
@@ -66,4 +70,5 @@ summary: >-
   the landscaping details and a landscape management plan on 4 April 2025; the plan
   expects a management company to look after the landscaping. Other conditions were
   signed off up to March 2026. Whether the link is finished and open was not checked, and
-  the legal basis for public access is not yet confirmed.
+  the agreement (Schedule 3, paragraph 8.2) requires permissive rights of access for
+  people on foot and on bikes once the link is substantially complete.

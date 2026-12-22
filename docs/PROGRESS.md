@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (morning): Dyer Street link access basis
+
+- The Dyer Street link now shows "planning obligation" from Schedule 3, paragraph 8.2 of
+  the 2022 section 106 agreement for 20/76684/FUL, checked against the document.
+
+Next: the 22 December timer run.
+
 ## 2026-12-22: leads from the 22 December run
 
 - Added the Dyer Street link at Worrall Street, Salford (20/76684/FUL). Access basis not
