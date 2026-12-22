@@ -13,6 +13,15 @@ the owner. Keep entries short and factual.
   hours from a 2025 committee report. Barbirolli Square: 2022 documents added.
 
 Next: First Street, Birley Fields and searches by phrase.
+## 2026-12-22 (night): spaces found on the web, second batch
+
+- Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,
+  the Aviva Studios squares, St Catherine's Wood, Castlefield Viaduct (closed for
+  maintenance), the Runway Visitor Park and the planned Village Green at North Manchester
+  General Hospital.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
 
 ## 2026-12-22 (night): Manchester register search, first batch
 
