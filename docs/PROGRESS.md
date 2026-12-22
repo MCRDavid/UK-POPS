@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22: leads from the 22 December run
+
+- Added the Dyer Street link at Worrall Street, Salford (20/76684/FUL). Access basis not
+  yet confirmed. Derwent Street (17/70156/FUL) and First Street Plot 10B on the watch
+  list. Notes in docs/research/nightly-leads-2026-12-22.md.
+
+Next: the 22 December timer run; the Dyer Street link's access clause.
+
 ## 2026-12-22: document reader skips stock wording
 
 - The 22 December run (run by hand) read 1,200 register pages, 403 applications and 245
