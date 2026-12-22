@@ -1,0 +1,49 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/regent-park-ordsall
+name: Regent Park public park, Ordsall (approved)
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/438307773
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent Retail
+    Park (way 438307773, read 22 December 2026), the site of the scheme, not at the park
+    itself
+ownership:
+  type: public_body
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Regent Road planning application approved
+    publisher: Salford City Council
+    url: https://news.salford.gov.uk/news/regent-road-planning-application-approved
+    document_date: 2025-11-06
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Henley secures approval for Regent Park development in Salford
+    publisher: Henley Investment Management
+    url: https://www.henleygp.com/insights/henley-secures-approval-for-1-3bn-regent-park-development-in-salford
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Regent Retail Park (OpenStreetMap way 438307773)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/438307773
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A new public park planned at Regent Retail Park in Ordsall, as part of a scheme of about
+  3,300 homes. The council's planning panel approved the application in November 2025. The
+  council says the park would cover two and a half acres and that the council owns the
+  freehold of the site. The developer gives a larger figure and calls it West Union Park,
+  with play areas and a village square. The pages read do not set opening hours or state a
+  legal right of public access.

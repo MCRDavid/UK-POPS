@@ -1,0 +1,38 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/piccadilly-place
+name: Piccadilly Place
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/450777090
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Piccadilly
+    Place (way 450777090, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Piccadilly Place (paving supplier's project page)
+    publisher: Wienerberger
+    url: https://wienerberger.co.uk/reference-projects/piccadilly-place.html
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Piccadilly Place (OpenStreetMap way 450777090)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/450777090
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  The central plaza of a development of offices, homes, shops and a hotel near Piccadilly
+  station. The paving supplier's project page describes high quality public realm around the
+  buildings, laid out for a property developer. The page read does not say who owns the
+  plaza now, set opening hours or state a legal right of public access.

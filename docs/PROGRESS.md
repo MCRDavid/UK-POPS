@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, first batch
+
+- Added ten spaces described as public space on pages published outside the planning
+  registers (universities, estate managers, landscape architects, council news). In
+  Manchester: All Saints Park, Mulberry Square, Brunswick Park, the Station Sanctuary
+  garden, Cotton Field Park, New Islington Marina, Piccadilly Place, the Birley campus
+  gardens and Abercrombie Square. In Salford: the approved Regent Park public park.
+- Access basis not yet confirmed for all of them. The data licences page now covers this
+  kind of source.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (morning): Dyer Street link access basis
 
 - The Dyer Street link now shows "planning obligation" from Schedule 3, paragraph 8.2 of
