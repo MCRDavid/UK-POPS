@@ -29,6 +29,15 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/2286547171
     checked: 2026-12-22
+  s3:
+    kind: decision_notice
+    title: Register record with the decision on application 075470/FO/2005/N1 (water park)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0WQuIAN
+    planning_reference: 075470/FO/2005/N1
+    clause: Proposal and condition 18 (access for disabled people to all areas)
+    document_date: 2005-09-02
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
@@ -38,3 +47,5 @@ summary: >-
   which is open to the public, and that residents of about 1,000 nearby homes pay for its
   upkeep, with other income. The moorings are managed separately. The page read does not say
   who owns the waterside, set opening hours or state a legal right of public access.
+  The council approved a water park here on 2 September
+  2005, with new canal arms and public open space (075470/FO/2005/N1).
