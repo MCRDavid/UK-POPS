@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/salford-cathedral-gardens",
+  "osm": "way/263690203",
+  "read": "2026-12-22",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2610889,
+   53.4836965
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/hulme-community-garden-centre
+name: Hulme Community Garden Centre
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/655740107
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hulme Community
+    Garden Centre (way 655740107, read 22 December 2026)
+ownership:
+  type: public_body
+  sources: [s1]
+access:
+  basis: unknown
+  hours: Monday to Saturday 10am to 5pm, Sunday 10.30am to 4.30pm
+  sources: [s2]
+sources:
+  s1:
+    kind: other
+    title: Hulme Community Garden Centre
+    publisher: Permaculture Association
+    url: https://www.permaculture.org.uk/hulme-community-garden-centre
+    checked: 2026-12-22
+  s2:
+    kind: listing
+    title: Hulme Community Garden Centre
+    publisher: Social Farms & Gardens
+    url: https://farmgarden.org.uk/org/public-profile/43985
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Hulme Community Garden Centre (OpenStreetMap way 655740107)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/655740107
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A community garden and plant nursery on about two acres in Hulme, run as a community
+  benefit society. A profile of the project says the council owns the site and leases it to
+  the garden for a very low rent. A membership directory says it is open to the public
+  during opening times. The lease has not been read, and the pages do not state a legal
+  right of public access.

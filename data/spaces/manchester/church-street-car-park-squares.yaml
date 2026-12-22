@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/church-street-car-park-squares
+name: Church Street car park squares, Northern Quarter (planned)
+council: manchester
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/450777081
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Red Lion Street
+    (way 450777081, read 22 December 2026), a street near the site, not at the planned
+    squares themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Northern Quarter car park to be transformed into city centre neighbourhood
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/northern-quarter-car-park-to-be-transformed-into-city-centre-neighbourhood/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: New plans revealed for Church Street car park redevelopment in the Northern Quarter
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/city-region/new-plans-church-street-car-park-redevelopment-northern-quarter/
+    document_date: 2026-06-02
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Red Lion Street (OpenStreetMap way 450777081)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/450777081
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Public squares and green spaces planned as part of about 300 homes on the site of the
+  Church Street multi-storey car park. The first announcement described four squares. A June
+  2026 report said the council owned the car park and that updated proposals were out for
+  comment. Whether a planning application has been made or decided was not checked, and the
+  plans may change.

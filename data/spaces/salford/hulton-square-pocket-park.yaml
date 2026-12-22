@@ -1,0 +1,39 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/hulton-square-pocket-park
+name: Pocket park at Hulton Square, Ordsall
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/252932847
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
+    called Hulton Square (way 252932847, read 22 December 2026), not at the park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Developer LPC Living delivers 99 new homes in Ordsall
+    publisher: Bdaily
+    url: https://www.bdaily.co.uk/articles/2017/02/09/developer-lpc-living-delivers-99-new-homes-in-ordsall
+    document_date: 2017-02-09
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Hulton Square (OpenStreetMap way 252932847)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/252932847
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park made as part of new homes at Hulton Square in Ordsall. A February 2017 report
+  on the finished homes said the project included new public space known as the Pocket Park.
+  Its state today was not checked. The page read does not say who owns it or state a legal
+  right of public access.

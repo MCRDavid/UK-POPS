@@ -1,0 +1,50 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/phoenix-house-square-spinners-way
+name: Phoenix House square, Spinner's Way
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  point: [-2.264077, 53.471025]
+  how_placed: >-
+    Placed at the centre of postcode M15 4JY (postcodes.io, read 22 December 2026), the
+    postcode the council gives for the site. The square is at the corner of Spinner's
+    Way and Bentinck Street and was not placed exactly
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 129127/FO/2021 (Phoenix House, 17 Ellesmere Street)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMgbjIAD
+    planning_reference: 129127/FO/2021
+    clause: Part 1 (proposal, new public realm and landscaping), condition 11 (landscaping details) and condition 19 (days and hours of use of the site outside the building)
+    checked: 2026-12-22
+  s2:
+    kind: committee_report
+    title: Planning committee report for application 129127/FO/2021
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMuLLIA1
+    planning_reference: 129127/FO/2021
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A new public square planned at the corner of Spinner's Way and Bentinck Street in
+  Castlefield, beside a residential building replacing Phoenix House on Ellesmere Street.
+  The committee report describes a square with dense planting, steel water rills and
+  stepped seating, next to cafe spaces, and framing views of St George's Church. Planning
+  permission 129127/FO/2021 was decided on 24 August 2023.
+  Condition 19 says the site outside the building may only be used in line with days and
+  hours the council approves. The applicant was a company, so the owner is likely
+  private. Whether the square is built was not checked, and the legal basis for public
+  access is not yet confirmed.

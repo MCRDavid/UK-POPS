@@ -15,6 +15,21 @@ the owner. Keep entries short and factual.
 
 Next: more register leads and searches by phrase.
 
+## 2026-12-22 (night): spaces found on the web, third batch
+
+- Added in Manchester: University Green, Alan Gilbert Square, Whitworth Park, the Royal
+  Exchange rooftop garden, the Civic square in Wythenshawe (under construction) and three
+  planned spaces (Church Street car park, Moston Lane, Water Street).
+- Added in Salford: Blue Peter Garden, Embankment West Square, New Bailey Square, the
+  University of Salford growing space and the planned Riverside Place in Ordsall.
+- Also added in Manchester: Pigeon Triangle, the square by Crusader Mill, the planned
+  pocket parks at Ferrous, West Gorton Community Park, Hulme Community Garden Centre and
+  The Garden at Leftbank. In Salford: the Hulton Square pocket park, Cathedral Gardens and
+  Timekeepers Square.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (night): Manchester register search, second batch
 
 - Added Spinningfields Square (080138/FO/2006/C1), the approved canal plaza at Manchester
