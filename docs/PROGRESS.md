@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): Manchester register search, first batch
+
+- Added Barbirolli Square (108136/FO/2015/C1). Joined the two entries for Piccadilly Place
+  into one, with the planning statement and design statement for 116842/FO/2017. Access
+  basis not yet confirmed for either.
+
+Next: Spinningfields Square, First Street and more leads from the register.
+
 ## 2026-12-22 (night): spaces found on the web, first batch
 
 - Added ten spaces described as public space on pages published outside the planning
