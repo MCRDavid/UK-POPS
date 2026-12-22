@@ -12,10 +12,12 @@ location:
     Street (way 682060085, read 22 December 2026), the street the park is next to, not at
     the park itself
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s5, s7]
 access:
   basis: unknown
-  sources: []
+  sources: [s1, s6]
 sources:
   s1:
     kind: news
@@ -42,13 +44,49 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/682060085
     checked: 2026-12-22
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 126668/FO/2020 (Crown Street Phase 2)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PtGXmIAN
+    planning_reference: 126668/FO/2020
+    clause: Description of the development (a public park)
+    document_date: 2020-08-03
+    checked: 2026-12-22
+  s6:
+    kind: management_plan
+    title: Development management strategy for application 126668/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuToGIAV
+    planning_reference: 126668/FO/2020
+    clause: Section 6.2.7 (Public Park)
+    checked: 2026-12-22
+  s7:
+    kind: planning_application
+    title: Application form for 126668/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuMrXIAV
+    planning_reference: 126668/FO/2020
+    clause: Applicant (a company) and ownership certificate B
+    checked: 2026-12-22
+  s8:
+    kind: committee_report
+    title: Committee report for application 126668/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PtGWAIA3
+    planning_reference: 126668/FO/2020
+    clause: Sections on the proposal and the public park
+    document_date: 2020-07-30
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
   A park of just over an acre between the residential towers at Crown Street, with lawns,
-  paths, a children's play area and a dog park. The developer announced in August 2023 that
-  it was open to the public, for residents and the wider city, and asks visitors not to
-  smoke. A news report on the council's agreement with the developer said a public park had
-  to be provided as the site was built. That agreement has not been read. The pages read do
-  not say who owns the park or set opening hours.
+  paths, a children's play area and a dog park. The council approved the towers, a school
+  and a public park on 3 August 2020 (126668/FO/2020). The management strategy sent with the
+  application says the park would be fully public, with its upkeep staying with the estate's
+  owner. The developer announced in August 2023 that it was open to residents and the wider
+  city, and asks visitors not to smoke. A news report says the council's agreement with the
+  developer required a public park. That agreement has not been read. The documents read do
+  not set opening hours or a legal right of public access.
