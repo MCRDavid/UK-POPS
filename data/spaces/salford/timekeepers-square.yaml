@@ -1,0 +1,39 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/timekeepers-square
+name: Timekeepers Square
+council: salford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/136318485
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for St Philip's
+    Church (way 136318485, read 22 December 2026), which the development is next to, not at
+    the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Timekeeper’s Square & Carpino Place, Salford
+    publisher: RIBA Journal
+    url: https://ribaj.com/buildings/streets-ahead-buildings-housing-salford-north-west-manchester-buttress-architects
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: St Philip's Church (OpenStreetMap way 136318485)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/136318485
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A square with artworks at the centre of 36 houses near St Philip's Church, off Chapel
+  Street. An architecture magazine calls it a new public square and says the car park
+  courtyards behind the houses are private. The page read does not say who owns the square,
+  set opening hours or state a legal right of public access.

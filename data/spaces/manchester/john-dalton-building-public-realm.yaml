@@ -1,0 +1,68 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/john-dalton-building-public-realm
+name: John Dalton Building public realm
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: relation/1846107
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for John Dalton
+    Building (relation 1846107, read 22 December 2026)
+ownership:
+  type: university
+  manager: The university, using its own staff
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 125799/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PujdqIAB
+    planning_reference: 125799/FO/2019
+    clause: Condition 26 (public realm maintenance strategy) and condition 30 (events)
+    document_date: 2020-03-12
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Approval of details CDN/23/0351 (public realm maintenance and events)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMfhbIAD
+    planning_reference: CDN/23/0351
+    clause: Condition 26
+    document_date: 2023-11-01
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Covering letter for CDN/23/0351
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMlBvIAL
+    planning_reference: CDN/23/0351
+    clause: >-
+      Opening section (building within the university campus) and condition 26 (who
+      looks after the public realm)
+    document_date: 2023-05-31
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: John Dalton Building (OpenStreetMap relation 1846107)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/1846107
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Paving, seating and planting around the university's John Dalton Building on Chester
+  Street, next to the Mancunian Way. The planning permission of 12 March 2020
+  (125799/FO/2019) calls this area public realm. Condition 26 asks for a maintenance
+  strategy that stays in force for good, and the council approved the details on 1
+  November 2023 (CDN/23/0351). The university says it looks after the area itself. The
+  documents read do not say when the public may use it or set a legal right of access.
+  In May 2023 the building was expected to be finished that September, and this was not
+  checked further.

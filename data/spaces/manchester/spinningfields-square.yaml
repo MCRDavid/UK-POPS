@@ -1,0 +1,70 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/spinningfields-square
+name: Spinningfields Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/30095759
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for
+    Spinningfields Square (way 30095759, read 22 December 2026)
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: Application form for 080138/FO/2006/C1 (Plot 106, beside the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pzqs4IAB
+    planning_reference: 080138/FO/2006/C1
+    clause: Ownership certificate B (owners given notice)
+    checked: 2026-12-22
+  s2:
+    kind: planning_application
+    title: Supporting planning statement for Plot 106, July 2006
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2T5UIAV
+    planning_reference: 080138/FO/2006/C1
+    clause: Description of the site and of the proposed development
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Application form for 123016/FO/2019 (outdoor dining area beside the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvECHIA3
+    planning_reference: 123016/FO/2019
+    clause: Ownership certificate B (owner given notice)
+    checked: 2026-12-22
+  s4:
+    kind: planning_application
+    title: Heritage statement for 123016/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvTteIAF
+    planning_reference: 123016/FO/2019
+    clause: Paragraph 2.4 (the public realm of Spinningfields)
+    checked: 2026-12-22
+  s5:
+    kind: openstreetmap
+    title: Spinningfields Square (OpenStreetMap way 30095759)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30095759
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  The square between Deansgate, the John Rylands Library and the Spinningfields offices.
+  A 2006 planning statement for the building beside it (080138/FO/2006/C1) calls it the
+  new public space at Spinningfields Square. A 2019 statement for a dining area next to
+  it says Spinningfields is set in a network of public open spaces and routes. The 2006
+  application form gave notice to several owners of land in that site, among them
+  companies, a university and Manchester City Council. The 2019 form gave notice to one
+  company as owner of the dining area. Neither form says who owns each part of the
+  square. The documents read do not set a legal right of public access.

@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/salford-quays-community-garden
+name: Community garden, Salford Quays
+council: salford
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/877685214
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Salford
+    Watersports Centre (way 877685214, read 22 December 2026), which the garden was to be
+    south of, not at the garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New community garden for Salford Quays as green corridors set for revamp
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2022/01/17/new-community-garden-for-salford-quays-as-green-corridors-set-for-revamp/
+    document_date: 2022-01-17
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Salford Watersports Centre (OpenStreetMap way 877685214)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/877685214
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A garden of four planting beds planned by the City Council on unused land south of Salford
+  Watersports Centre, to be looked after by council rangers and volunteers. A January 2022
+  report said work would start that month and take about eight weeks. Whether it was
+  finished was not confirmed. The page read does not say who owns it or state a legal right
+  of public access.

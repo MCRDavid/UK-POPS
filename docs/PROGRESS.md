@@ -4,14 +4,63 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-22 (evening): PlanIt search for the other eight councils
+## 2026-12-22 (night): spaces found on the web, fifth batch
 
-- "Find leads" has a new area input. Choosing Greater Manchester searches PlanIt for the
-  eight councils other than Manchester and Salford (leads/config-greater-manchester.yaml).
-  It runs only by hand, and reads no council register. The nightly run is unchanged.
-- Leads only: no council or space has been added to the data or the site.
+Done:
+- Eleven more spaces, mostly planned squares and parks. Manchester: Albert Bridge House,
+  the Sister square, Vimto Park, Upper Brook Street, Red Bank, the Marble Arch and Electric
+  Park. Salford: Gore Street, Oldfield Basin, Peru Street and Middlewood Locks.
+- Access basis is "Not yet confirmed" for all of them.
 
-Next: read the results.
+Next: read the planning documents for these schemes, then more estates and places outside
+the centre.
+
+## 2026-12-22 (night): spaces found on the web, fourth batch
+
+Done:
+- Eight more spaces from news pages. Manchester: Kampus Garden, the Derek Jarman pocket
+  park at the art gallery, Back Turner Street and a canal garden in Newton Heath. Salford:
+  Mona Street, Bridgewater Community Garden, Springfield Lane and Salford Quays.
+- One more source for Deansgate Square.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more estates, places outside the centre and planned schemes.
+
+## 2026-12-22 (night): Manchester register search, third batch
+
+- Added Manchester New Square (114585/FO/2016), the approved riverside terrace by the
+  Renaissance Hotel (132088/FO/2021) and the John Dalton Building public realm
+  (125799/FO/2019). Added the approved Symphony Gardens at Circle Square
+  (134288/FO/2022). Added the Gorton Curve path, part of
+  the Fallowfield Loop (048674/FO/CENTL2/95). Access basis not yet confirmed for all
+  five.
+
+Next: more register leads and searches by phrase.
+
+## 2026-12-22 (night): spaces found on the web, third batch
+
+- Added in Manchester: University Green, Alan Gilbert Square, Whitworth Park, the Royal
+  Exchange rooftop garden, the Civic square in Wythenshawe (under construction) and three
+  planned spaces (Church Street car park, Moston Lane, Water Street).
+- Added in Salford: Blue Peter Garden, Embankment West Square, New Bailey Square, the
+  University of Salford growing space and the planned Riverside Place in Ordsall.
+- Also added in Manchester: Pigeon Triangle, the square by Crusader Mill, the planned
+  pocket parks at Ferrous, West Gorton Community Park, Hulme Community Garden Centre and
+  The Garden at Leftbank. In Salford: the Hulton Square pocket park, Cathedral Gardens and
+  Timekeepers Square.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
+## 2026-12-22 (night): Manchester register search, second batch
+
+- Added Spinningfields Square (080138/FO/2006/C1), the approved canal plaza at Manchester
+  Digital Campus (141607/FO/2024) and the approved city park on Great Ancoats Street
+  (141625/VO/2024). Access basis not yet confirmed for all three.
+- Hardman Square: owner type now from an ownership certificate. Cotton Field Park: opening
+  hours from a 2025 committee report. Barbirolli Square: 2022 documents added.
+
+Next: First Street, Birley Fields and searches by phrase.
 
 ## 2026-12-22 (night): spaces found on the web, second batch
 
@@ -42,6 +91,15 @@ Next: Spinningfields Square, First Street and more leads from the register.
   kind of source.
 
 Next: more web searches; planning documents for these spaces.
+
+## 2026-12-22 (evening): PlanIt search for the other eight councils
+
+- "Find leads" has a new area input. Choosing Greater Manchester searches PlanIt for the
+  eight councils other than Manchester and Salford (leads/config-greater-manchester.yaml).
+  It runs only by hand, and reads no council register. The nightly run is unchanged.
+- Leads only: no council or space has been added to the data or the site.
+
+Next: read the results.
 
 ## 2026-12-22 (morning): Dyer Street link access basis
 

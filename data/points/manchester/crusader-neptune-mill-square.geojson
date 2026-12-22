@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/crusader-neptune-mill-square",
+  "osm": "relation/14311254",
+  "read": "2026-12-22",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2257742,
+   53.4786704
+  ]
+ }
+}

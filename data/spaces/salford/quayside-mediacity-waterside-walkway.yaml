@@ -1,0 +1,44 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/quayside-mediacity-waterside-walkway
+name: Quayside MediaCity waterside walkway
+other_names: [Lowry Outlet walkway]
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.294542, 53.471322]
+  how_placed: >-
+    Placed at the centre of postcode M50 3UB (postcodes.io, read 22 December 2026), the
+    postcode the council gives for the site. The line of the walkway was not checked
+    against the approved plans
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 22/79657/FUL (Quayside MediaCity, The Quays)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NpKoIAK
+    planning_reference: 22/79657/FUL
+    clause: Part 1 (particulars of development), condition 5 (landscaping and landscape management plan) and condition 8 (opening hours of the container units and their seating)
+    document_date: 2022-05-26
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  The outdoor walkway around the Quayside MediaCity shopping centre beside the water at
+  Salford Quays. Planning permission 22/79657/FUL (26 May 2022) allowed the walkway to be
+  altered and extended, with outdoor seating, food, drink and shop units in shipping
+  containers at waterside level, and landscaping and public realm improvements.
+  Condition 8 limits when the units trade and says their seating is not to be used after
+  21:00; it does not set hours for the walkway itself. The applicant was a company, so
+  the owner is likely private. The documents read do not state a legal right of public
+  access.

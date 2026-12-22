@@ -1,0 +1,38 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/university-green
+name: University Green
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/1069063535
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for University
+    Green (way 1069063535, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Outdoor spaces (open to the public pages)
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/open-public/outdoor-spaces/
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: University Green (OpenStreetMap way 1069063535)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1069063535
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A green on Oxford Road, on the site of the old precinct, lined with cafes, bars and shops.
+  The University of Manchester lists it among the campus outdoor spaces that it says are
+  open to the general public as well as staff and students. The page read does not say who
+  owns it, set opening hours or state a legal right of public access.

@@ -1,0 +1,42 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/embankment-west-square
+name: Embankment West Square
+council: salford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: node/9705806078
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the shop at 101
+    Embankment, Cathedral Approach (node 9705806078, read 22 December 2026), next to the
+    square, not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Eight and a half new public spaces for Manchester city centre
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/eight-new-public-spaces-for-manchester-city-centre-theyre-already-here
+    document_date: 2022-01-12
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: the shop at 101 Embankment (OpenStreetMap node 9705806078)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/9705806078
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A square on three levels between Greengate and Blackfriars Street, with seating and trees.
+  A January 2022 article described it as part of a walking route away from traffic, from
+  Manchester Cathedral over the river footbridge and on to Blackfriars Street. The article
+  says most of the spaces it lists are privately owned and open to all, but does not say
+  which. The article does not say who owns this square, set opening hours or state a legal
+  right of public access.

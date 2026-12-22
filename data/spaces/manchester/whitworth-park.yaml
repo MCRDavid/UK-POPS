@@ -1,0 +1,45 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/whitworth-park
+name: Whitworth Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/4705157
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth Park
+    (way 4705157, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Outdoor spaces (open to the public pages)
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/open-public/outdoor-spaces/
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Whitworth Park (encyclopaedia article)
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Whitworth_Park
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Whitworth Park (OpenStreetMap way 4705157)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4705157
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public park of about 18 acres beside the Whitworth gallery on Oxford Road, with trees,
+  lawns and play areas. An encyclopaedia article says it is run by Manchester City Council,
+  which has held it since 1904 on a lease of 1,000 years. The University of Manchester lists
+  it among outdoor spaces open to the general public. The lease has not been read, so the
+  owner and the legal basis for access are not yet confirmed.

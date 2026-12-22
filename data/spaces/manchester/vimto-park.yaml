@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/vimto-park
+name: Vimto Park
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/137908529
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Vimto Park (way
+    137908529, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Sister Manchester Masterplan (developer's page)
+    publisher: Sister
+    url: https://sistermanchester.com/masterplan
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: >-
+      Spotlight on Statues: The Vimto Monument, Granby Row
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/uncategorized/spotlight-statues-vimto-monument-granby-row/
+    document_date: 2018-06-07
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Vimto Park (OpenStreetMap way 137908529)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/137908529
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small green space off Granby Row on the former university campus, with a wooden
+  sculpture of a Vimto bottle close to where the drink was first made in 1908. The Sister
+  development plans to enhance and extend it, with a clear route from Altrincham Street. A
+  2018 article suggested sitting out there in the sun. Its opening today was not checked.
+  The pages read do not say who owns it or state a legal right of public access.

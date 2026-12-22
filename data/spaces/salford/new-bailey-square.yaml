@@ -1,0 +1,49 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/new-bailey-square
+name: New Bailey Square
+council: salford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/893908557
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the office
+    building Two New Bailey (way 893908557, read 22 December 2026), next to the square, not
+    at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Eight and a half new public spaces for Manchester city centre
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/eight-new-public-spaces-for-manchester-city-centre-theyre-already-here
+    document_date: 2022-01-12
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Two New Bailey Square information pack
+    publisher: AHMM
+    url: https://www.ahmm.co.uk/assets/pdf/Two%20New%20Bailey%20Square_Info%20Pack_SML.pdf
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Two New Bailey (OpenStreetMap way 893908557)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/893908557
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A square between the offices of the New Bailey development, across the river from
+  Spinningfields, with planting, a small lawn and timber seats. It leads to a walking route
+  under a railway arch to Gore Street and Chapel Street. A January 2022 article names New
+  Bailey among privately owned spaces that are open to all without having to spend money.
+  The public realm along Stanley Street, beside it, has its own entry. No planning document
+  for the square has been read, so the owner and the legal basis for access are not yet
+  confirmed.

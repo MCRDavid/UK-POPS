@@ -1,0 +1,45 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/moston-lane-square
+name: Moston Lane public square (planned)
+council: manchester
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/4956657
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pym Street (way
+    4956657, read 22 December 2026), beside the site, not at the planned square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Three tipped for Manchester approval
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/three-tipped-for-manchester-approval/
+    document_date: 2026-03-31
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Hunt on for Moston Lane development partner
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/hunt-on-for-moston-lane-development-partner/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Pym Street (OpenStreetMap way 4956657)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4956657
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square planned between Pym Street and Hartley Street, facing Moston Lane, on the
+  site of a supermarket that is due to move. A March 2026 report said Manchester City
+  Council had acquired the sites and that the square would have seating, lighting, trees and
+  room for markets. Whether the square itself has planning permission was not checked.

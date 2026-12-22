@@ -1,0 +1,63 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/blackfriars-riverside-terrace
+name: Riverside terrace and walkway by the Renaissance Hotel site (approved)
+council: manchester
+status: approved
+space_type: terrace
+level: ground
+location:
+  point: [-2.2463, 53.484077]
+  how_placed: >-
+    Centre of postcode M3 2EQ (postcodes.io, read 22 December 2026), the address of the
+    application site, not the exact position of the terrace
+ownership:
+  type: private
+  sources: [s3]
+access:
+  basis: unknown
+  hours: >-
+    Hours not published yet. Condition 8(h) asks for a strategy that sets when the
+    walkway and public realm would be open to people who do not live there. The
+    committee report expects lockable gates to close the walkway at night
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 132088/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNIFZIA5
+    planning_reference: 132088/FO/2021
+    clause: >-
+      Condition 8(h) (management and maintenance strategy for the riverside walkway and
+      public realm)
+    document_date: 2023-02-28
+    checked: 2026-12-22
+  s2:
+    kind: committee_report
+    title: Committee report for application 132088/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNNcxIAH
+    planning_reference: 132088/FO/2021
+    clause: Sections on the proposal and on public realm
+    checked: 2026-12-22
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for application 132088/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNHTQIA5
+    planning_reference: 132088/FO/2021
+    clause: Recital 2 (who holds the land)
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A river terrace and walkway approved on 28 February 2023 with 300 flats north of the
+  Renaissance Hotel on Blackfriars Street (132088/FO/2021). The committee report
+  describes a publicly accessible terrace beside the River Irwell and a walkway to
+  Victoria Bridge Street, with steps, lifts and gates that can be locked at night. The
+  homes may not be occupied until the walkway and public realm are finished. The section
+  106 agreement says a company holds the site on a long underlease and the council owns
+  the freehold. That agreement covers affordable housing, not access. Whether building
+  has started was not checked.
