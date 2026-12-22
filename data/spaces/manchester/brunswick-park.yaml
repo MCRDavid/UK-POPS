@@ -34,6 +34,12 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1064716303
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Outdoor spaces (open to the public pages)
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/open-public/outdoor-spaces/
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
@@ -42,5 +48,6 @@ summary: >-
   Brunswick Street after it closed to through traffic. The university's plans said the
   street would stay a public route for walking and cycling between Oxford Road and Upper
   Brook Street, and that the park was for staff, students, visitors and the local community.
-  The pages read do not say who owns the land, set opening hours or state a legal right of
-  public access.
+  A university page says its campus outdoor spaces, this one among them, are open to the
+  general public. The pages read do not say who owns the land, set opening hours or state a
+  legal right of public access.

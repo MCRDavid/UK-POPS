@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/royal-exchange-rooftop-garden
+name: Royal Exchange rooftop garden
+council: manchester
+status: unknown
+space_type: roof_garden
+level: elevated
+location:
+  osm_point: way/136038229
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Royal
+    Exchange (way 136038229, read 22 December 2026), the building the garden is on
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Monday to Friday, 9am to 5pm, as reported in November 2016
+  sources: [s1]
+sources:
+  s1:
+    kind: news
+    title: Royal Exchange opens stylish rooftop garden as part of a multi-million pound refurb
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/?p=12947
+    document_date: 2016-11-11
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Royal Exchange (OpenStreetMap way 136038229)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/136038229
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small roof garden on the Royal Exchange, facing St Ann's Square, with a lawn and views
+  of the city. A news report in November 2016 said it welcomed visitors on weekdays. The
+  report does not make clear whether that meant everyone or only people using the building,
+  and whether it is open now was not checked. It does not state a legal right of public
+  access.
