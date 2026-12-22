@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (evening): PlanIt search for the other eight councils
+
+- "Find leads" has a new area input. Choosing Greater Manchester searches PlanIt for the
+  eight councils other than Manchester and Salford (leads/config-greater-manchester.yaml).
+  It runs only by hand, and reads no council register. The nightly run is unchanged.
+- Leads only: no council or space has been added to the data or the site.
+
+Next: read the results.
+
 ## 2026-12-22 (morning): Dyer Street link access basis
 
 - The Dyer Street link now shows "planning obligation" from Schedule 3, paragraph 8.2 of
