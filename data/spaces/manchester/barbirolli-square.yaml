@@ -1,0 +1,61 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/barbirolli-square
+name: Barbirolli Square
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/1001644830
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Barbirolli
+    Square (way 1001644830, read 22 December 2026)
+ownership:
+  type: private
+  sources: [s1, s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: Application form for 108136/FO/2015/C1 (new landscaping for the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3x6UIAR
+    planning_reference: 108136/FO/2015/C1
+    clause: Sections 14 (existing use) and 25 (ownership certificate B, owners given notice)
+    checked: 2026-12-22
+  s2:
+    kind: planning_application
+    title: Landscape Design and Access Statement, February 2015
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3ktCIAR
+    planning_reference: 108136/FO/2015/C1
+    clause: Section on existing planning permission and consultation (which part the council owns)
+    checked: 2026-12-22
+  s3:
+    kind: management_plan
+    title: Landscape Management Report for Barbirolli Square
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3hACIAZ
+    planning_reference: 108136/FO/2015/C1
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Barbirolli Square (OpenStreetMap way 1001644830)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1001644830
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A paved square between office buildings and the canal basin, next to the Bridgewater
+  Hall. New landscaping was approved on 16 April 2015 (108136/FO/2015/C1). The design
+  statement for it describes public realm and aims for an "inviting public open space".
+  The land had more than one owner in 2015: the application form says notice was given to
+  a company and to Manchester City Council. The design statement says the council's part
+  is within the public realm but is not adopted highway (a road or path the council must
+  maintain). Who owns each part may have changed since then. The documents read do not
+  set a legal right of public access.
