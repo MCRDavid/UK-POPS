@@ -30,6 +30,13 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/263690203
     checked: 2026-12-22
+  s3:
+    kind: committee_report
+    title: Report to the planning panel on application 09/57950/EIAHYB (Salford Central)
+    publisher: Salford City Council
+    url: https://services.salford.gov.uk/solar_documents/PTRP21011005III.DOC
+    planning_reference: 09/57950/EIAHYB
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
@@ -37,5 +44,7 @@ summary: >-
   Gardens to the west of Salford Cathedral, finished in 2010 as the first phase of public
   space improvements along Chapel Street. A report at the time called them the new grounds
   of the cathedral, and those behind the project described them as public space made for
-  residents. The page read does not say who owns them, set opening hours or state a legal
-  right of public access.
+  residents. The council's planning report for the wider area, application 09/57950/EIAHYB,
+  said the gardens had been private until then and that the grounds would be publicly
+  accessible during the day. The documents read do not say who owns them, set opening times
+  or state a legal right of public access.

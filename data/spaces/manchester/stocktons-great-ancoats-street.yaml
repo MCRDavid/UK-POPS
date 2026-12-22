@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/stocktons-great-ancoats-street
+name: Public realm at the former Stocktons site, Great Ancoats Street (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: node/11090435163
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Stocktons
+    shop (node 11090435163, read 22 December 2026), on the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Two huge new towers to be built in Ancoats, with 723 apartments
+    publisher: The Manc
+    url: https://themanc.com/property/stocktons-towers-ancoats-gary-neville/
+    document_date: 2026-12-18
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Redevelopment of Stocktons, Chorlton precinct return for approval
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/redevelopment-of-stocktons-chorlton-precinct-return-for-approval/
+    document_date: 2025-12-10
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Stocktons (OpenStreetMap node 11090435163)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/11090435163
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  New outdoor space planned with two towers on the former Stocktons furniture site. A
+  December 2026 report said plans for 723 flats with new public realm had been approved. An
+  earlier version, application 142535/FO/2025, set aside about 55 per cent of the four-acre
+  site for public realm. That version was refused, and the share in the approved plans was
+  not checked. The pages read do not say who owns it or state a legal right of public
+  access.

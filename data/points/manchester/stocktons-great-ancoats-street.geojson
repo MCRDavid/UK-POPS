@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/stocktons-great-ancoats-street",
+  "osm": "node/11090435163",
+  "read": "2026-12-22",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2255783,
+   53.480744
+  ]
+ }
+}

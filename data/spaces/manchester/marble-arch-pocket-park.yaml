@@ -30,11 +30,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/307642219
     checked: 2026-12-22
+  s3:
+    kind: news
+    title: Permission granted to keep Ryebank Fields green
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/permission-granted-to-keep-ryebank-fields-green/
+    document_date: 2026-09-24
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
   A small park planned in a 13-metre gap between the Marble Arch pub and a proposed block of
   153 flats off Rochdale Road, application 145583/FO/2026. A May 2026 report called it an
-  area of public realm and said the application had been submitted. The decision was not
-  checked. The page read does not say who owns it or state a legal right of public access.
+  area of public realm and said the application had been submitted. In September 2026 the
+  planning committee put off its decision until after a site visit. No later decision was
+  found. The page read does not say who owns it or state a legal right of public access.

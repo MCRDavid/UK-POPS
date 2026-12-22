@@ -1,0 +1,53 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/lowry-plaza
+name: The Lowry Plaza, Salford Quays
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/151075201
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Lowry Plaza
+    (way 151075201, read 22 December 2026)
+ownership:
+  type: public_body
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Deed of Covenant with the Millennium Commission, report to the Lowry Sub Committee
+    publisher: Salford City Council
+    url: https://services.salford.gov.uk/solar_documents/lccritem3.090903.doc
+    clause: Paragraphs 11.1 to 11.4
+    document_date: 2003-09-09
+    checked: 2026-12-22
+  s2:
+    kind: council_report
+    title: Lowry Committee, minutes of 9 September 2003
+    publisher: Salford City Council
+    url: https://services.salford.gov.uk/solar_documents/lccm090903.doc
+    clause: Minute 4
+    document_date: 2003-09-09
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Lowry Plaza (OpenStreetMap way 151075201)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/151075201
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  The open square beside The Lowry arts centre at Salford Quays. A September 2003 council
+  report asked for authority to sign a deed of covenant (a binding promise) with the
+  Millennium Commission, which helped pay for the project. The proposed terms were to keep
+  the plaza and footbridge in the same use and allow public access at all times for up to
+  125 years, with closures allowed for events, maintenance and other reasonable purposes.
+  The committee gave that authority the same day. The report says the council could not
+  transfer the land without agreement, and names a development company as head lessee. The
+  signed deed has not been found, so the legal basis is not confirmed.

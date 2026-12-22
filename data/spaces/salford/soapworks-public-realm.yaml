@@ -1,0 +1,54 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/soapworks-public-realm
+name: Soapworks public realm and Green Link, Ordsall
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/147864101
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Soapworks
+    building (way 147864101, read 22 December 2026), not at the route itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Soapworks, Manchester (developer's project page)
+    publisher: Abstract Securities
+    url: https://www.abstract.myzen.co.uk/projects/soapworks
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: GMPF's £200m Soapworks given go-ahead
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gmpfs-200m-soapworks-given-go-ahead/
+    document_date: 2025-05-16
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: GMPF plans £200m expansion of Salford’s Soapworks
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gmpf-plans-200m-expansion-of-salfords-soapworks/
+    document_date: 2023-09-08
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Soapworks (OpenStreetMap way 147864101)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/147864101
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Outdoor space around the former Colgate factory off Ordsall Lane. An earlier developer's
+  page says its first phase made a new public route through the site, the Green Link,
+  between the Ordsall estate and the Manchester Ship Canal. A May 2025 report said plans for
+  a larger scheme had been approved, with new public space in place of a car park and more
+  by the water later. The state of the route today was not checked. The pages read do not
+  say who owns it or state a legal right of public access.
