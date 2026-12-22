@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22: document reader skips stock wording
+
+- The 22 December run (run by hand) read 1,200 register pages, 403 applications and 245
+  documents in 3 hours 20 minutes. 40 of its 73 "public access" passages were stock
+  wording, such as a contractor's phone number "in a publicly accessible location" or
+  heritage records made "publicly accessible". They used up the 10 passages a file may
+  list. The reader now leaves out sentences with such wording (leads/documents.py).
+
+Next: the 22 December timer run.
+
 ## 2026-12-21 (night): leads from the 21 December run
 
 - Read Portugal Street East (121467/FO/2018) and Great Jackson Street Plot F
