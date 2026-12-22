@@ -1,0 +1,27 @@
+# PlanIt settings for the eight Greater Manchester councils other than Manchester and
+# Salford. Leads are never evidence. Used only when chosen by hand in the "Find leads"
+# workflow; the nightly run keeps to leads/config.yaml.
+planit:
+  areas:
+    - Trafford
+    - Stockport
+    - Tameside
+    - Oldham
+    - Rochdale
+    - Bury
+    - Bolton
+    - Wigan
+  # The same phrases as leads/config.yaml, joined with "or" so that eight councils cost
+  # about three requests each. "management plan" is left out: it mostly finds construction
+  # plans.
+  keywords:
+    - '"open to the public" or "public access" or "publicly accessible" or "permissive path" or "permissive route"'
+    - '"public realm" or "public square" or plaza or piazza or "pocket park" or "roof garden" or "viewing gallery"'
+    - '"public open space" or walkway or "pedestrian route" or "public route" or "through route"'
+  # Only applications made on or after this date.
+  start_date: "2015-01-01"
+  # PlanIt's FAQ (read 22 December 2026): at least 60 seconds between requests, no more
+  # than 300 requests a day, run between 18:00 and 06:00.
+  page_size: 500
+  gap_seconds: 60
+  max_requests: 50

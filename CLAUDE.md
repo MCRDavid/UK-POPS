@@ -21,7 +21,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Validate data: uv run python -m pipeline.validate (add --data tests/fixtures/data for the fictional fixtures)
 - Export JSON Schema after changing schema/models.py: uv run python -m schema.export (CI runs it with --check)
 - Build the site: npm ci, then uv run python -m pipeline.build_site --out build (add --offline-style for tests, --data tests/fixtures/data for the fictional fixtures)
-- PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output (add --fresh to ignore earlier runs), or the "Find leads" workflow (run by hand)
+- PlanIt lead finder (leads only, never committed): uv run python -m leads.planit --out leads/output (add --fresh to ignore earlier runs), or the "Find leads" workflow (run by hand; its area input searches the other eight Greater Manchester councils, PlanIt only, with leads/config-greater-manchester.yaml)
 - Land Registry companies download (leads only; needs UKPOPS_LAND_REGISTRY_API_KEY): uv run python -m leads.ccod_fetch --out leads/output (or --zip FILE for a file downloaded by hand), or the "Find owners" workflow (run by hand with an age public key; its results are encrypted to it because artifacts here are public)
 - Land Registry companies reader (leads only): uv run python -m leads.ccod --file leads/output/ccod-area.csv --out leads/output (add --space ID for one space, --title NUMBER for a title named in a document)
 - Council register finder (leads only; headless browser, set CHROME_PATH): uv run python -m leads.register --out leads/output (add --references FILE for a lead CSV, --max-pages N for a short test, --fresh to ignore earlier runs). The "Find leads" workflow runs it after PlanIt
