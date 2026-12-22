@@ -1,0 +1,51 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/birley-campus-gardens
+name: Birley campus plaza and gardens, Hulme
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/200510781
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester
+    Metropolitan University's Birley Fields campus (way 200510781, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Birley Fields Campus (landscape architect's project page)
+    publisher: Gillespies
+    url: https://www.gillespies.co.uk/projects/mmu-birley-fields-campus
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Campus opens for Manchester Metropolitan University
+    publisher: Gillespies
+    url: https://www.gillespies.co.uk/stories/campus-opens-for-manchester-metropolitan-university
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: MMU Birley teaching block completes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/mmu-birley-teaching-block-completes/
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Manchester Metropolitan University's Birley Fields campus (OpenStreetMap way 200510781)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/200510781
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Outdoor spaces on Manchester Metropolitan University's campus in Hulme: a plaza, lawns, an
+  eco garden with wetland, a herb garden and a community orchard. The landscape architect
+  describes an open public realm that keeps the walking routes people already used, with
+  public gardens and space for community events. The pages read do not say who owns the
+  land, set opening hours or state a legal right of public access.

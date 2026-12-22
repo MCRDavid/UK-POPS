@@ -13,6 +13,36 @@ the owner. Keep entries short and factual.
 
 Next: read the results.
 
+## 2026-12-22 (night): spaces found on the web, second batch
+
+- Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,
+  the Aviva Studios squares, St Catherine's Wood, Castlefield Viaduct (closed for
+  maintenance), the Runway Visitor Park and the planned Village Green at North Manchester
+  General Hospital.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
+## 2026-12-22 (night): Manchester register search, first batch
+
+- Added Barbirolli Square (108136/FO/2015/C1). Joined the two entries for Piccadilly Place
+  into one, with the planning statement and design statement for 116842/FO/2017. Access
+  basis not yet confirmed for either.
+
+Next: Spinningfields Square, First Street and more leads from the register.
+
+## 2026-12-22 (night): spaces found on the web, first batch
+
+- Added ten spaces described as public space on pages published outside the planning
+  registers (universities, estate managers, landscape architects, council news). In
+  Manchester: All Saints Park, Mulberry Square, Brunswick Park, the Station Sanctuary
+  garden, Cotton Field Park, New Islington Marina, Piccadilly Place, the Birley campus
+  gardens and Abercrombie Square. In Salford: the approved Regent Park public park.
+- Access basis not yet confirmed for all of them. The data licences page now covers this
+  kind of source.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (morning): Dyer Street link access basis
 
 - The Dyer Street link now shows "planning obligation" from Schedule 3, paragraph 8.2 of
