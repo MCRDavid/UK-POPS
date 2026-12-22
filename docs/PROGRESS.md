@@ -13,6 +13,7 @@ the owner. Keep entries short and factual.
   hours from a 2025 committee report. Barbirolli Square: 2022 documents added.
 
 Next: First Street, Birley Fields and searches by phrase.
+
 ## 2026-12-22 (night): spaces found on the web, second batch
 
 - Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,
