@@ -12,8 +12,8 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for
     Spinningfields Square (way 30095759, read 22 December 2026)
 ownership:
-  type: private
-  sources: [s1, s3]
+  type: unknown
+  sources: []
 access:
   basis: unknown
   sources: []

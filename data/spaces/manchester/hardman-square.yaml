@@ -14,9 +14,8 @@ location:
     December 2026). The square is mapped in OpenStreetMap as several parts; this is one
 ownership:
   type: private
-  how_known: applicant
   manager: Spinningfields Management Company (as described in 2017)
-  sources: [s4, s5, s1, s2]
+  sources: [s6, s4, s5]
 access:
   basis: unknown
   sources: []
@@ -60,9 +59,17 @@ sources:
     planning_reference: 117430/FO/2017
     clause: Sections 1.0 (General) and 2.0 (Outside Seating)
     checked: 2026-12-17
+  s6:
+    kind: planning_application
+    title: Application form for 142116/FO/2025 (temporary pavilion and outdoor seating)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL32fIAD
+    planning_reference: 142116/FO/2025
+    clause: Ownership certificate A (the applicant, a company, is the only owner of the site)
+    checked: 2026-12-22
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-22
 summary: >-
   A paved and planted square in Spinningfields, surrounded by offices, shops, restaurants
   and bars. On 28 November 2017 the council approved a redevelopment of the square with a
@@ -71,5 +78,7 @@ summary: >-
   Company, with public seating for people to use. On 8 July 2025 the council let a
   temporary pavilion bar, toilets and outdoor seating stay on part of the square for three
   years. The officer report says this means a loss of public realm, and that the public
-  realm must be put back when the temporary permission ends. The documents read do not say
-  who owns the square or state a legal right of public access to it.
+  realm must be put back when the temporary permission ends. The 2025 application form
+  says the applicant, a company, is the only owner of the pavilion site. The documents
+  read do not say who owns the rest of the square or state a legal right of public access
+  to it.
