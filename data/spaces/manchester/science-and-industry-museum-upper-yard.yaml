@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/science-and-industry-museum-upper-yard
+name: Science and Industry Museum Upper Yard and Station Approach
+council: manchester
+status: unknown
+space_type: courtyard
+level: ground
+location:
+  point: [-2.254759, 53.477247]
+  how_placed: >-
+    Placed at the centre of postcode M3 4JP (postcodes.io, read 22 December 2026), the
+    museum's postcode. The edges of the yard were not checked against the approved plans
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 140203/FO/2024 (Museum of Science and Industry, Liverpool Road)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QM8RgIAL
+    planning_reference: 140203/FO/2024
+    clause: Part 1 (proposal) and condition 11 (landscape management plan for each phase)
+    checked: 2026-12-22
+  s2:
+    kind: council_report
+    title: Delegated officer report for application 140203/FO/2024
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QM7QjIAL
+    planning_reference: 140203/FO/2024
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  The outdoor yards of the Science and Industry Museum on Liverpool Road, Castlefield,
+  on the site of the former Liverpool Road railway station. Planning permission
+  140203/FO/2024 (decided on 31 July 2024) covers a phased refurbishment of the Upper Yard
+  and the Station Approach: new step-free routes, planters, fixed seating and resurfacing.
+  The officer report describes outdoor spaces and walkways that let visitors explore the
+  historic buildings, and new seating on the viaduct in an area long closed to visitors.
+  Condition 11 asks for a landscape management plan before each phase is used. Who owns
+  the land and when the yards are open were not checked, and the legal basis for public
+  access is not yet confirmed.

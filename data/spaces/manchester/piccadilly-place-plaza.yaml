@@ -7,10 +7,10 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/450777093
+  osm_point: way/450777090
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Piccadilly
-    Place (way 450777093, read 22 December 2026)
+    Place (way 450777090, read 22 December 2026)
 ownership:
   type: private
   how_known: applicant
@@ -46,10 +46,16 @@ sources:
     planning_reference: 116842/FO/2017
     checked: 2026-12-22
   s4:
+    kind: other
+    title: Piccadilly Place (paving supplier's project page)
+    publisher: Wienerberger
+    url: https://wienerberger.co.uk/reference-projects/piccadilly-place.html
+    checked: 2026-12-22
+  s5:
     kind: openstreetmap
-    title: Piccadilly Place (OpenStreetMap way 450777093)
+    title: Piccadilly Place (OpenStreetMap way 450777090)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/450777093
+    url: https://www.openstreetmap.org/way/450777090
     checked: 2026-12-22
 verification:
   level: unverified

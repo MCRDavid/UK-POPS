@@ -1,0 +1,46 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/brunswick-park
+name: Brunswick Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/1064716303
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Brunswick Park
+    (way 1064716303, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Manchester's newest park opens with celebratory event
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/news/manchesters-newest-park-opens-with-celebratory-event/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: University unveils plans for parkland
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/news/university-unveils-plans-for-parkland/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Brunswick Park (OpenStreetMap way 1064716303)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1064716303
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A green space on the University of Manchester campus, made from the western end of
+  Brunswick Street after it closed to through traffic. The university's plans said the
+  street would stay a public route for walking and cycling between Oxford Road and Upper
+  Brook Street, and that the park was for staff, students, visitors and the local community.
+  The pages read do not say who owns the land, set opening hours or state a legal right of
+  public access.

@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/all-saints-park
+name: All Saints Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/4819651
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for All Saints Park
+    (way 4819651, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Dawn to dusk every day, as given by Manchester Metropolitan University
+  closures: The university says it may close the park without notice
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: All Saints Park (visitor page, with opening times)
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/public-realm
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Report on the All Saints Park improvement works
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=342016
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: All Saints Park (OpenStreetMap way 4819651)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4819651
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park at the centre of Manchester Metropolitan University's All Saints campus, with
+  university buildings on three sides. The university's page says the park was improved over
+  18 months and is meant for students, staff and the local community. It gives opening times
+  of dawn to dusk each day and says the university may close the park without notice. The
+  pages read do not say who owns the land or state a legal right of public access.
