@@ -14,7 +14,8 @@ ownership:
   type: unknown
 access:
   basis: unknown
-  sources: []
+  hours: Daylight hours, as described in a council report of early 2025
+  sources: [s3]
 sources:
   s1:
     kind: other
@@ -29,6 +30,14 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/487170355
     checked: 2026-12-22
+  s3:
+    kind: committee_report
+    title: Committee report for application 141625/VO/2024 (the new park next door)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL1DeIAL
+    planning_reference: 141625/VO/2024
+    clause: Section on the Cotton Field Park connection
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
@@ -37,4 +46,5 @@ summary: >-
   agent says the park and the marina make up the New Islington Estate, that the estate is
   open to the public, and that residents of about 1,000 nearby homes pay for its upkeep,
   with other income. Its management contract runs until 2030. The page read does not say who
-  owns the park, set opening hours or state a legal right of public access.
+  owns the park or state a legal right of public access. A council report on the new park
+  approved next door says Cotton Field Park is open to the public during daylight hours.

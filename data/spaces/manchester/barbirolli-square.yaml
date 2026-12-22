@@ -13,35 +13,55 @@ location:
     Square (way 1001644830, read 22 December 2026)
 ownership:
   type: private
-  sources: [s1, s2]
+  sources: [s1, s2, s4]
 access:
   basis: unknown
   sources: []
 sources:
   s1:
     kind: planning_application
+    title: Application form for 132627/FO/2022 (landscaping for the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqkKHIAZ
+    planning_reference: 132627/FO/2022
+    clause: Section 6 (existing use) and ownership certificate B (owners given notice)
+    checked: 2026-12-22
+  s2:
+    kind: planning_application
     title: Application form for 108136/FO/2015/C1 (new landscaping for the square)
     publisher: Manchester City Council (planning register)
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3x6UIAR
     planning_reference: 108136/FO/2015/C1
-    clause: Sections 14 (existing use) and 25 (ownership certificate B, owners given notice)
+    clause: >-
+      Sections 14 (existing use) and 25 (ownership certificate B, owners given notice)
     checked: 2026-12-22
-  s2:
+  s3:
+    kind: decision_notice
+    title: Decision notice for application 132627/FO/2022 (landscaping for the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PpgAHIAZ
+    planning_reference: 132627/FO/2022
+    clause: Part 1 (proposal)
+    document_date: 2022-04-14
+    checked: 2026-12-22
+  s4:
     kind: planning_application
     title: Landscape Design and Access Statement, February 2015
     publisher: Manchester City Council (planning register)
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3ktCIAR
     planning_reference: 108136/FO/2015/C1
-    clause: Section on existing planning permission and consultation (which part the council owns)
+    clause: >-
+      Section on existing planning permission and consultation (which part the council
+      owns)
     checked: 2026-12-22
-  s3:
+  s5:
     kind: management_plan
-    title: Landscape Management Report for Barbirolli Square
+    title: Landscape Management Report for Barbirolli Square, 2015
     publisher: Manchester City Council (planning register)
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3hACIAZ
     planning_reference: 108136/FO/2015/C1
     checked: 2026-12-22
-  s4:
+  s6:
     kind: openstreetmap
     title: Barbirolli Square (OpenStreetMap way 1001644830)
     publisher: OpenStreetMap contributors (ODbL 1.0)
@@ -52,10 +72,11 @@ verification:
   last_reviewed: 2026-12-22
 summary: >-
   A paved square between office buildings and the canal basin, next to the Bridgewater
-  Hall. New landscaping was approved on 16 April 2015 (108136/FO/2015/C1). The design
-  statement for it describes public realm and aims for an "inviting public open space".
-  The land had more than one owner in 2015: the application form says notice was given to
-  a company and to Manchester City Council. The design statement says the council's part
-  is within the public realm but is not adopted highway (a road or path the council must
-  maintain). Who owns each part may have changed since then. The documents read do not
-  set a legal right of public access.
+  Hall. New landscaping was approved on 16 April 2015 (108136/FO/2015/C1) and again on
+  14 April 2022 (132627/FO/2022). The 2015 design statement describes public realm and
+  aims for an "inviting public open space". The land has more than one owner: the 2015
+  application form says notice was given to a company and to Manchester City Council,
+  and the 2022 form, from a company, says notice was given to the council. The 2015
+  design statement says the council's part is within the public realm but is not adopted
+  highway (a road or path the council must maintain). The documents read do not set a
+  legal right of public access.
