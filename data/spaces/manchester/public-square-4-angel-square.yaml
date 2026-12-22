@@ -1,0 +1,67 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/public-square-4-angel-square
+name: Public square, 4 Angel Square
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1212464629
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    building 4 Angel Square (way 1212464629, read 22 December 2026), not at the square
+    itself
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 123437/FO/2019 (4 Angel Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvGBaIAN
+    planning_reference: 123437/FO/2019
+    clause: >-
+      Description (creation of a new public square) and the condition on disabled access
+    document_date: 2019-07-26
+    checked: 2026-12-22
+  s2:
+    kind: planning_application
+    title: Covering letter for application 123437/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvDhKIAV
+    planning_reference: 123437/FO/2019
+    clause: Opening pages (new public square and site boundary)
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Application form for application 123437/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvAwYIAV
+    planning_reference: 123437/FO/2019
+    clause: Applicant details and Certificate B
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: 4 Angel Square (OpenStreetMap way 1212464629)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1212464629
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square beside the office building at 4 Angel Square, in the NOMA area. The
+  permission of 26 July 2019 (123437/FO/2019) describes the creation of a new public
+  square and landscaping, on a site bounded by Miller Street, the ring road, Munster
+  Street and Beswick Row. A condition says disabled people must have full access to all
+  areas of public realm. It is a different place from the park called Angel Square,
+  which has its own page. The application was made by a company, and the form lists the
+  council's highways service as owner of part of the land. The documents read do not set
+  opening hours or a legal right of public access, and whether the square is finished
+  and open was not checked.
