@@ -12,6 +12,17 @@ the owner. Keep entries short and factual.
 
 Next: more register leads and searches by phrase.
 
+## 2026-12-22 (night): spaces found on the web, fourth batch
+
+Done:
+- Eight more spaces from news pages. Manchester: Kampus Garden, the Derek Jarman pocket
+  park at the art gallery, Back Turner Street and a canal garden in Newton Heath. Salford:
+  Mona Street, Bridgewater Community Garden, Springfield Lane and Salford Quays.
+- One more source for Deansgate Square.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more estates, places outside the centre and planned schemes.
+
 ## 2026-12-22 (night): Manchester register search, third batch
 
 - Added Manchester New Square (114585/FO/2016), the approved riverside terrace by the

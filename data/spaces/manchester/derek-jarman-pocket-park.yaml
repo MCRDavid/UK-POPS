@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/derek-jarman-pocket-park
+name: Derek Jarman Pocket Park, Manchester Art Gallery
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/30957808
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester Art
+    Gallery (way 30957808, read 22 December 2026), which the garden is in front of, not at
+    the garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New urban garden ‘pocket park’ launched at Manchester Art Gallery
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/urban-garden-manchester-art-gallery
+    document_date: 2022-06-23
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Manchester Art Gallery's Derek Jarman inspired City Centre 'Pocket Park'
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/arts-and-culture/manchester-art-gallerys-pride-in-ageing-derek-jarman-inspired-pocket-park/
+    document_date: 2022-03-21
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Manchester Art Gallery (OpenStreetMap way 30957808)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30957808
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small garden in front of the main entrance of Manchester Art Gallery, officially opened
+  in June 2022. Volunteers from a programme for older LGBTQ+ people designed and planted it
+  with the gallery, inspired by the garden of the artist and film-maker Derek Jarman. A
+  report described it as a space for visitors to enjoy. Its state today was not checked. The
+  pages read do not say who owns it or state a legal right of public access.

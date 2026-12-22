@@ -54,9 +54,16 @@ sources:
     planning_reference: 143404/FO/2025
     clause: Certificate B, owners given notice
     checked: 2026-12-20
+  s5:
+    kind: news
+    title: "'The city wanted us to embrace the riverside' - Deansgate Square, revealed"
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/deansgate-square-gets-the-public-realm-right
+    document_date: 2021-06-02
+    checked: 2026-12-22
 verification:
   level: unverified
-  last_reviewed: 2026-12-20
+  last_reviewed: 2026-12-22
 summary: >-
   A square between residential towers next to the River Medlock, south of Deansgate
   station and north of the Mancunian Way, with commercial units at the foot of the towers.
@@ -64,5 +71,7 @@ summary: >-
   by bollards. On 28 October 2025 the council allowed a temporary marquee for indoor
   curling on the square until 28 February 2026, and the report says public access around
   the square would be kept during its construction. The ownership certificate for that
-  application names a company as an owner of the marquee site. The documents read do not
-  set opening hours or state a legal right of public access to the square.
+  application names a company as an owner of the marquee site. In a June 2021 article the
+  developer said the square might be privately managed but was definitely public realm, and
+  very much open to the public. The documents read do not set opening hours or state a
+  legal right of public access to the square.

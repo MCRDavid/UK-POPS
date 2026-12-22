@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/rochdale-canal-garden-newton-heath
+name: Rochdale Canal garden, Newton Heath
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: node/431208270
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Newton Heath
+    Library (node 431208270, read 22 December 2026), whose staff helped with the garden. The
+    garden is by the canal between locks 69 and 70, so this point is only a rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New community garden created on the Rochdale Canal
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/new-community-garden-created-on-the-rochdale-canal/
+    document_date: 2019-04-10
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Newton Heath Library (OpenStreetMap node 431208270)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/431208270
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A community garden beside the Rochdale Canal between locks 69 and 70, with fruit trees,
+  herbs, wildflowers and a path. The Canal & River Trust, a residents' association and a
+  housing association made it on former scrubland. An April 2019 report said the path lets
+  local residents reach the garden. Its state today was not checked. The page read does not
+  say who owns it or state a legal right of public access.
