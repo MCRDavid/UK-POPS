@@ -1,0 +1,50 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/swinton-square
+name: Swinton Square shopping precinct
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: node/533846072
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Swinton
+    Civic Centre bus stop on Chorley Road (node 533846072, read 22 December 2026), the
+    nearest mapped point found, not at the precinct itself
+ownership:
+  type: private
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Swinton (council regeneration page)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/salfords-towns/swinton/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: >-
+      “Making anywhere greener is a better thing” - Salfordians react to ‘Greening Swinton
+      Square’ plan
+    publisher: Salford Now
+    url: http://www.salfordnow.co.uk/2021/12/14/making-anywhere-greener-is-a-better-thing-salfordians-react-to-greening-swinton-square-plan/
+    document_date: 2021-12-14
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Chorley Road/Swinton Civic Centre bus stop (OpenStreetMap node 533846072)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/533846072
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  An outdoor shopping precinct and square in the centre of Swinton. The council's page says
+  it is in private ownership, so the council has no direct control over it, and that a
+  theatre event was held there in July 2024. A December 2021 report described a project
+  asking residents about adding more greenery. The pages read do not set opening hours or
+  state a legal right of public access.

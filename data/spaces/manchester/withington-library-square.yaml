@@ -1,0 +1,46 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/withington-library-square
+name: Square outside Withington Library, Rutherford Place
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/319634782
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Withington
+    Library (way 319634782, read 22 December 2026), which the square is outside
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Withington redesign to enhance community life
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/residents-behind-withingtons-redesign
+    document_date: 2026-04-20
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: New images of plans for two new public spaces in Withington
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/new-images-of-plans-for-two-new-public-spaces-in-withington/
+    document_date: 2024-01-24
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Withington Library (OpenStreetMap way 319634782)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/319634782
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square with seating and planting at the edge of Withington village centre, made
+  by the City Council in 2025 with government funding. An April 2026 article described
+  people using it. The pages read do not say who owns it or state a legal right of public
+  access.

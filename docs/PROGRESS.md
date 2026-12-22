@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, sixth batch
+
+Done:
+- Seven more spaces. Salford: The Lowry Plaza, the Soapworks Green Link and Swinton Square.
+  Manchester: Chorlton Square, the square outside Withington Library, Ryebank Fields
+  (closed) and the former Stocktons site.
+- The Lowry Plaza rests on a 2003 council report and minutes about a promise of public
+  access. The signed deed was not found, so its access basis stays "Not yet confirmed".
+- New sources for Cathedral Gardens and the pocket park beside the Marble Arch.
+- Salford's older council papers (services.salford.gov.uk) can be read, and are a good
+  source for more.
+
+Next: search more of the older council papers, then estates and planned schemes.
+
 ## 2026-12-22 (night): spaces found on the web, fifth batch
 
 Done:

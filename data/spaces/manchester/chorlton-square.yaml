@@ -1,0 +1,57 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/chorlton-square
+name: Chorlton Square, Chorlton precinct (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: node/4950567193
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the jobcentre
+    on Wilbraham Road (node 4950567193, read 22 December 2026), a mapped point by the former
+    shopping centre, not at the planned square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Regeneration plans for Chorlton’s former shopping centre given green light
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/regeneration-plans-for-chorltons-former-shopping-centre-given-green-light/
+    document_date: 2025-12-18
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Chorlton shopping centre regen approved
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/chorlton-shopping-centre-regen-approved/
+    document_date: 2025-12-19
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: >-
+      Demolition and regeneration plans for former Manchester shopping centre to begin next
+      month
+    publisher: The Manc
+    url: https://themanc.com/news/demolition-and-regeneration-plans-for-former-manchester-shopping-centre-to-begin-next-month/
+    document_date: 2026-05-28
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Jobcentre Plus, Wilbraham Road (OpenStreetMap node 4950567193)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/4950567193
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  About 3,500 square metres of public open space planned with 262 homes on the site of
+  Chorlton Cross shopping centre, with outdoor seating and a walking route through to
+  Manchester Road. The council approved it in December 2025, and a May 2026 report said
+  demolition would start the next month. Whether building work has begun was not checked.
+  The pages read do not say who owns it or state a legal right of public access.
