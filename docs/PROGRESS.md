@@ -6,7 +6,8 @@ the owner. Keep entries short and factual.
 
 ## 2026-12-22 (night): Manchester register search, fourth batch
 
-- Added the square at First Street South, Plot 8 (111170/FO/2016/C1). Cotton Field Park and
+- Added the square at First Street South, Plot 8 (111170/FO/2016/C1) and the arrival square
+  at Regent Road and Water Street (105611/FO/2014/C1). Cotton Field Park and
   New Islington Marina: 2005 water park permission added (075470/FO/2005/N1).
 
 Next: more register leads and searches by phrase.
