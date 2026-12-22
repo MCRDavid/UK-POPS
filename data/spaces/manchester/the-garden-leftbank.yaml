@@ -1,0 +1,45 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/the-garden-leftbank
+name: The Garden, Leftbank, Spinningfields
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/30342931
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
+    route called Leftbank (way 30342931, read 22 December 2026), not at the garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: The Garden opens at Leftbank, Spinningfields
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/the-garden-opens-at-leftbank-spinningfields
+    document_date: 2015-12-18
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Future looks rosy for the garden – Spinningfields’ new green space
+    publisher: Taste of Manchester
+    url: https://tasteofmanchester.com/news/future-looks-rosy-for-the-garden-spinningfields-new-green-space/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Leftbank (OpenStreetMap way 30342931)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30342931
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A garden by the river at Leftbank, on the edge of Spinningfields. Reports when it opened
+  in December 2015 called it a new public area, open all year. No recent page about it was
+  found, so whether it still exists was not confirmed. The pages read do not say who owns it
+  or state a legal right of public access.

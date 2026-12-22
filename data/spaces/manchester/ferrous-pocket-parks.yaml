@@ -1,0 +1,49 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/ferrous-pocket-parks
+name: Pocket parks at Ferrous, Chapeltown Street (planned)
+council: manchester
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/341760642
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chapeltown
+    Street (way 341760642, read 22 December 2026), the street the site is on, not at the
+    planned parks themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Ferrous (developer's project page)
+    publisher: Capital&Centric
+    url: https://capitalandcentric.com/ferrous
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: >-
+      £1.6m of brownfield housing funding from the GMCA unlocking a new community of homes
+      in Manchester city centre
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/1-6m-of-brownfield-housing-funding-from-the-gmca-unlocking-a-new-community-of-homes-in-manchester-city-centre/
+    document_date: 2026-03-10
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Chapeltown Street (OpenStreetMap way 341760642)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/341760642
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Two small parks with planting and seats, planned beside 107 flats on Chapeltown Street.
+  The developer calls them an improvement on the current public spaces there, and a March
+  2026 report described pockets of public space with a kiosk. That report said work would
+  start later in the year. Whether it has started, and the planning decision, were not
+  checked. The pages read do not say who owns them or state a legal right of public access.

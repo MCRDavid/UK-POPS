@@ -1,0 +1,40 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/crusader-neptune-mill-square
+name: Square between Crusader Mill and Neptune Mill
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: relation/14311254
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Crusader Mill
+    (relation 14311254, read 22 December 2026), the building beside the square, not at the
+    square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Work starts on Manchester’s newest (and smallest) public square
+    publisher: Capital&Centric
+    url: https://capitalandcentric.com/journal/work-starts-on-manchesters-newest-and-smallest-public-square
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Crusader Mill (OpenStreetMap relation 14311254)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/14311254
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small planted square under the bridge that joins two converted mills on Chapeltown
+  Street. When work began in 2024 the developer said it had been closed to the public for
+  decades and would be open to the public, so that anyone could enjoy it. Whether it has
+  been finished and opened was not confirmed. The page read does not say who owns it or
+  state a legal right of public access.

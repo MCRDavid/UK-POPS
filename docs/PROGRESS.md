@@ -11,6 +11,10 @@ the owner. Keep entries short and factual.
   planned spaces (Church Street car park, Moston Lane, Water Street).
 - Added in Salford: Blue Peter Garden, Embankment West Square, New Bailey Square, the
   University of Salford growing space and the planned Riverside Place in Ordsall.
+- Also added in Manchester: Pigeon Triangle, the square by Crusader Mill, the planned
+  pocket parks at Ferrous, West Gorton Community Park, Hulme Community Garden Centre and
+  The Garden at Leftbank. In Salford: the Hulton Square pocket park, Cathedral Gardens and
+  Timekeepers Square.
 - Access basis not yet confirmed for all of them.
 
 Next: more web searches; planning documents for these spaces.

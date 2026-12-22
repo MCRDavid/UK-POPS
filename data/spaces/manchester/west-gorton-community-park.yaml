@@ -1,0 +1,46 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/west-gorton-community-park
+name: West Gorton Community Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/1293459224
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for West Gorton
+    Community Park (way 1293459224, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: research
+    title: Manchester's 'sponge park' (case study)
+    publisher: UK100
+    url: https://www.uk100.org/knowledge-hub/manchesters-sponge-park
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: GALLERY | Carbon ‘sponge park’ opens in West Gorton
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gallery-carbon-sponge-park-opens-in-west-gorton-2/
+    document_date: 2020-08-04
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: West Gorton Community Park (OpenStreetMap way 1293459224)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1293459224
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park designed to soak up rainwater, with woodland, meadow and garden areas, play
+  features and a growing space. It opened in 2020 as part of the rebuilding of the West
+  Gorton estate. Manchester City Council, a housing association and the University of
+  Manchester were among the partners. The pages read do not say who owns it or state a legal
+  right of public access.

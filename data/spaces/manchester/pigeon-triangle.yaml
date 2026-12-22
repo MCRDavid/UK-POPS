@@ -1,0 +1,55 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/pigeon-triangle
+name: Pigeon Triangle, Mayfield
+council: manchester
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/155732601
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pigeon Triangle
+    (way 155732601, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Revised plans for Mayfield car park and second office
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/revised-plans-for-mayfield-car-park-and-second-office/
+    document_date: 2026-05-13
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Mayfield eyes tiny patch of land for Manchester’s smallest park
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/mayfield-eyes-tiny-patch-of-land-for-manchesters-smallest-park/
+    document_date: 2025-12-17
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: >-
+      Small Space, Big Intent: The Intricate Design of Manchester’s ‘Tiny Park’
+    publisher: World Landscape Architecture
+    url: https://worldlandscapearchitect.com/small-space-big-intent-the-intricate-design-of-manchesters-tiny-park/
+    document_date: 2026-02-18
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Pigeon Triangle (OpenStreetMap way 155732601)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/155732601
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small garden on a triangle of land between Piccadilly Station and Mayfield Park, with 19
+  trees and seating, partly made from a 2025 Chelsea Flower Show garden. A May 2026 report
+  said it had recently been approved. The earlier application was made by the partnership
+  behind the Mayfield development. Whether it has opened was not confirmed. The pages read
+  do not say who owns it or state a legal right of public access.
