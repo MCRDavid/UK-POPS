@@ -1,0 +1,45 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/mulberry-square
+name: Mulberry Square
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/1247011208
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Mulberry Square
+    (way 1247011208, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Mulberry Square (landscape architect's project page)
+    publisher: Layer.studio
+    url: https://www.layer.studio/projects/mulberry-square
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Planning applications in as Lincoln Square masterplan emerges
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/planning-applications-in-as-lincoln-square-masterplan-emerges/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Mulberry Square (OpenStreetMap way 1247011208)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1247011208
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small square behind John Dalton Street, near Lincoln Square. Its landscape architect
+  describes it as a public space that people walk through, rebuilt with round planters,
+  built-in seats and a mature plane tree. A news report on the plans for John Dalton House
+  said the work on the square was part of that planning application. The pages read do not
+  say who owns the square, set opening hours or state a legal right of public access.

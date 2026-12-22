@@ -1,0 +1,40 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/cotton-field-park
+name: Cotton Field Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/487170355
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cotton Field
+    Park (way 487170355, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: New operational management contract at the New Islington Estate
+    publisher: Plumlife
+    url: https://www.plumlife.co.uk/?p=15112
+    document_date: 2025-08-21
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Cotton Field Park (OpenStreetMap way 487170355)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/487170355
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park beside New Islington Marina, between the Rochdale and Ashton canals. The managing
+  agent says the park and the marina make up the New Islington Estate, that the estate is
+  open to the public, and that residents of about 1,000 nearby homes pay for its upkeep,
+  with other income. Its management contract runs until 2030. The page read does not say who
+  owns the park, set opening hours or state a legal right of public access.

@@ -1,0 +1,33 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/the-green-st-johns
+name: The Green, St John's
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  point: [-2.25642, 53.477953]
+  how_placed: >-
+    Placed at the centre of postcode M3 4AP (postcodes.io, read 22 December 2026), the
+    postcode the square's own website gives
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Noon to 10pm daily, as given on its website for the summer season
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: The Green (the square's own website)
+    publisher: The Green, St John's
+    url: https://www.thegreenstjohns.com/
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  An outdoor square on Grape Street in St John's, next to Aviva Studios, with a bar, a big
+  screen and events. Its website says it is open to everyone and that people can drop in.
+  The hours given are for the summer; whether it stays open in winter was not checked. The
+  page read does not say who owns the square or state a legal right of public access.

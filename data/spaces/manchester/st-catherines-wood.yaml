@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/st-catherines-wood
+name: St Catherine's Wood
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/159202154
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for St Catherine's
+    Wood (way 159202154, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      Victoria North: Manchester's new city centre park officially opens
+    publisher: Manchester Wire
+    url: https://manchesterwire.co.uk/victoria-north-manchesters-new-city-centre-park-officially-opens/
+    document_date: 2026-07-24
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Victoria North and Red Bank (engineer's project page)
+    publisher: Arup
+    url: https://www.arup.com/en-us/projects/victoria-north-red-bank/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: St Catherine's Wood (OpenStreetMap way 159202154)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/159202154
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A woodland park beside the River Irk, reached by a bridge from Collyhurst Road. It opened
+  to the public in July 2026 as the first green space of the Victoria North regeneration,
+  which the City Council is carrying out in a joint venture with a developer. Paths lead up
+  to a flat area for resting and small events. The pages read do not say who owns the park,
+  set opening hours or state a legal right of public access.
