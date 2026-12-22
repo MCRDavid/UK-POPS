@@ -1,0 +1,40 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/marble-arch-pocket-park
+name: Pocket park beside the Marble Arch, Rochdale Road (planned)
+council: manchester
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: node/307642219
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Marble Arch
+    Inn (node 307642219, read 22 December 2026), the pub beside the site, not at the park
+    itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: McGoff tables plans for 17-storey scheme next to Manchester’s Marble Arch
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/mcgoff-tables-plans-for-17-storey-scheme-next-to-manchesters-marble-arch/
+    document_date: 2026-05-11
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: The Marble Arch Inn (OpenStreetMap node 307642219)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/307642219
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park planned in a 13-metre gap between the Marble Arch pub and a proposed block of
+  153 flats off Rochdale Road, application 145583/FO/2026. A May 2026 report called it an
+  area of public realm and said the application had been submitted. The decision was not
+  checked. The page read does not say who owns it or state a legal right of public access.

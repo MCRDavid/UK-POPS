@@ -12,6 +12,17 @@ the owner. Keep entries short and factual.
 
 Next: more register leads and searches by phrase.
 
+## 2026-12-22 (night): spaces found on the web, fifth batch
+
+Done:
+- Eleven more spaces, mostly planned squares and parks. Manchester: Albert Bridge House,
+  the Sister square, Vimto Park, Upper Brook Street, Red Bank, the Marble Arch and Electric
+  Park. Salford: Gore Street, Oldfield Basin, Peru Street and Middlewood Locks.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: read the planning documents for these schemes, then more estates and places outside
+the centre.
+
 ## 2026-12-22 (night): spaces found on the web, fourth batch
 
 Done:

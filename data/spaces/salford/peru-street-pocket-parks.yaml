@@ -1,0 +1,42 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/peru-street-pocket-parks
+name: Pocket parks at Peru Street (approved)
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/171932877
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Peru Street
+    (way 171932877, read 22 December 2026), the street the site is on, not at the parks
+    themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Plans for 263 homes on former Salford university site move a step closer
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/12/21/hundreds-of-homes-approved-on-former-university-site-in-blackfriars-and-trinity/
+    document_date: 2026-12-21
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Peru Street (OpenStreetMap way 171932877)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/171932877
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Small parks and shared green spaces planned with 263 homes on the site of two demolished
+  university buildings, between Peru Street, Adelphi Street and Cannon Street. A December
+  2026 report said the scheme had been approved and that details required by its planning
+  conditions were with the council. It does not say which of the green spaces the public
+  could use. The page read does not say who owns them or state a legal right of public
+  access.

@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/middlewood-locks-square-and-park
+name: Public square and canalside park, Middlewood Locks (planned)
+council: salford
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/252746702
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the undeveloped
+    land mapped as Middlewood Locks (way 252746702, read 22 December 2026), not at the
+    planned square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: £1bn Salford development reaches halfway point after decade
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/04/27/1bn-salford-development-reaches-halfway-point-after-decade/
+    document_date: 2026-04-27
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Middlewood Locks (OpenStreetMap way 252746702)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/252746702
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square and a canalside park that the developers say will be part of the next
+  phase of Middlewood Locks, with offices, a hotel and a car park. An April 2026 report
+  confirmed the plan. The canalside paths already finished have their own entry. The
+  planning decision for the next phase was not checked. The page read does not say who owns
+  it or state a legal right of public access.
