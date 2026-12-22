@@ -30,12 +30,18 @@ on:
         description: "Ignore earlier runs and search everything again"
         type: boolean
         default: false
+      area:
+        description: "Where to search (Greater Manchester: the other eight councils, PlanIt only)"
+        type: choice
+        options: [Manchester and Salford, Greater Manchester]
+        default: Manchester and Salford
 
 permissions:
   contents: read
 
 concurrency:
-  group: find-leads
+  # A Greater Manchester run has its own group, so it never displaces a nightly run.
+  group: find-leads${{ inputs.area == 'Greater Manchester' && '-wider' || '' }}
   cancel-in-progress: false
 
 jobs:
@@ -92,8 +98,9 @@ jobs:
       - name: Search PlanIt (one request at a time, 60 seconds apart)
         env:
           FRESH: ${{ inputs.fresh && '--fresh' || '' }}
+          CONFIG: ${{ inputs.area == 'Greater Manchester' && 'leads/config-greater-manchester.yaml' || 'leads/config.yaml' }}
         run: |
-          uv run python -m leads.planit --out leads/output $FRESH
+          uv run python -m leads.planit --config "$CONFIG" --out leads/output $FRESH
           cat leads/output/planit-summary.txt >> "$GITHUB_STEP_SUMMARY"
 
       - name: Remember what this run saw
@@ -116,7 +123,7 @@ jobs:
     needs: check
     # By hand only: Manchester's committee papers site refuses automated clients (HTTP
     # 403), so asking every night would only repeat a refusal.
-    if: ${{ needs.check.outputs.run == 'true' && github.event_name == 'workflow_dispatch' && inputs.started_by != 'timer' }}
+    if: ${{ needs.check.outputs.run == 'true' && github.event_name == 'workflow_dispatch' && inputs.started_by != 'timer' && inputs.area != 'Greater Manchester' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -147,8 +154,9 @@ jobs:
   register:
     name: Council register finder
     # Runs after PlanIt so it can look up PlanIt's new and changed applications too.
+    # Not for Greater Manchester: those councils' registers are not read automatically.
     needs: [check, planit]
-    if: ${{ !cancelled() && needs.check.outputs.run == 'true' }}
+    if: ${{ !cancelled() && needs.check.outputs.run == 'true' && inputs.area != 'Greater Manchester' }}
     runs-on: ubuntu-latest
     # The finder stops itself after 150 minutes (leads/config.yaml) and saves as it goes;
     # then up to 250 documents, 1 second apart.

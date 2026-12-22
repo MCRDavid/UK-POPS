@@ -92,6 +92,15 @@ Next: Spinningfields Square, First Street and more leads from the register.
 
 Next: more web searches; planning documents for these spaces.
 
+## 2026-12-22 (evening): PlanIt search for the other eight councils
+
+- "Find leads" has a new area input. Choosing Greater Manchester searches PlanIt for the
+  eight councils other than Manchester and Salford (leads/config-greater-manchester.yaml).
+  It runs only by hand, and reads no council register. The nightly run is unchanged.
+- Leads only: no council or space has been added to the data or the site.
+
+Next: read the results.
+
 ## 2026-12-22 (morning): Dyer Street link access basis
 
 - The Dyer Street link now shows "planning obligation" from Schedule 3, paragraph 8.2 of
