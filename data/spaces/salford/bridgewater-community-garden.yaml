@@ -1,0 +1,42 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/bridgewater-community-garden
+name: Bridgewater Community Garden
+council: salford
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/165515233
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for East Philip
+    Street (way 165515233, read 22 December 2026), where the garden has an entrance, not at
+    the garden itself
+ownership:
+  type: public_body
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Community garden with free produce looks for more volunteers
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2023/08/23/there-are-still-a-lot-of-people-that-dont-know-the-garden-is-here-community-garden-looks-to-get-more-people-involved/
+    document_date: 2023-08-23
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: East Philip Street (OpenStreetMap way 165515233)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/165515233
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A garden with fruit trees, herbs, seating and raised beds, with entrances on Bridgewater
+  Street and East Philip Street. An August 2023 report said the council had agreed to lease
+  the site as a community garden, that volunteers from a residents' association look after
+  it, and that they are happy for everyone to use it. The lease has not been read, and the
+  report does not state a legal right of public access.

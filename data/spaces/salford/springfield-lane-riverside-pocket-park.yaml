@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/springfield-lane-riverside-pocket-park
+name: Riverside pocket park, Springfield Lane (approved)
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/47441314
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Springfield
+    Lane (way 47441314, read 22 December 2026), the street the development is off, not at
+    the park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Consent secured for 18-storey Salford resi
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/consent-secured-for-18-storey-salford-resi/
+    document_date: 2024-04-04
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Springfield Lane (OpenStreetMap way 47441314)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/47441314
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park by the River Irwell, planned as an improvement outside the site of 183 new
+  homes at Springfield Business Centre. An April 2024 report said the council had approved
+  the scheme, application 22/80643/FULEIA. Whether the park has been started, and its exact
+  place, were not confirmed. The page read does not say who owns it or state a legal right
+  of public access.
