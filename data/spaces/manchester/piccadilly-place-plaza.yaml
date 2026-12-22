@@ -1,0 +1,64 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/piccadilly-place-plaza
+name: Piccadilly Place plaza
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/450777093
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Piccadilly
+    Place (way 450777093, read 22 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  manager: A property company (as of 2017)
+  sources: [s1, s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 116842/FO/2017 (new landscaping for the plaza)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Px5i4IAB
+    planning_reference: 116842/FO/2017
+    clause: Part 1 (proposal) and condition 3(b) (maintenance strategy for the area)
+    document_date: 2017-09-08
+    checked: 2026-12-22
+  s2:
+    kind: planning_application
+    title: Supporting planning statement for 116842/FO/2017
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxJGLIA3
+    planning_reference: 116842/FO/2017
+    clause: Section 5 (management and maintenance)
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Design and access statement for 116842/FO/2017, June 2017
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Px5YPIAZ
+    planning_reference: 116842/FO/2017
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Piccadilly Place (OpenStreetMap way 450777093)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/450777093
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A paved square between the office blocks of Piccadilly Place, crossed by tram tracks.
+  A footbridge over London Road links it to Piccadilly station. The council approved new
+  seating, planters and steps on 8 September 2017 (116842/FO/2017), on condition that a
+  maintenance strategy for the area was agreed. The applicant was a company, and its
+  planning statement calls the plaza a key area of public realm and says the company
+  manages it. The statement also says no public rights of way affect the site. The
+  documents read do not set a legal right of public access.
