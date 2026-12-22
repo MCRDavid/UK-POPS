@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/piccadilly-place-plaza
+name: Piccadilly Place plaza
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/450777090
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the footway
+    named Piccadilly Place (way 450777090, read 22 December 2026). The edges of the plaza
+    were not checked against the approved plans
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 116842/FO/2017 (Piccadilly Place Plaza)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Px5i4IAB
+    planning_reference: 116842/FO/2017
+    clause: Part 1 (proposal) and condition 3(b) (maintenance strategy for the area)
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Piccadilly Place footway (OpenStreetMap way 450777090)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/450777090
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A landscaped plaza at Piccadilly Place, between the offices and flats beside Manchester
+  Piccadilly station, reached by stairs from the station's bridge concourse. Planning
+  permission 116842/FO/2017 (decided in September 2017) allowed changes to the existing
+  landscaping: new seating with built-in lights, raised planters with benches in place of
+  a low water feature, realigned footpaths and new stairs down from the bridge concourse.
+  Condition 3 asked for a maintenance strategy covering lighting, litter and planting.
+  The applicant was a company, so the owner is likely private. The documents read do
+  not set opening hours or state a legal right of public access.
