@@ -1,0 +1,40 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/red-bank-pocket-park
+name: Pocket park at Red Bank, Cheetham Hill (planned)
+council: manchester
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/156338946
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
+    called Red Bank (way 156338946, read 22 December 2026), which the site is off, not at
+    the park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Progress for 43-storey Cheetham Hill tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/progress-for-43-storey-cheetham-hill-tower/
+    document_date: 2026-11-20
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Red Bank (OpenStreetMap way 156338946)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/156338946
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park in a planning application for public space beside 509 planned flats off Red
+  Bank, in the Victoria North area. A November 2026 report said the application,
+  PLA-2026-002004, had been submitted. No decision was found. The page read does not say who
+  owns it or state a legal right of public access.

@@ -1,0 +1,54 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/gore-street-public-square
+name: Public square at Gore Street, Chapel Street
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/30076065
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gore Street
+    (way 30076065, read 22 December 2026), the street beside the development, not at the
+    square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Salford gateway scheme approved
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salford-gateway-scheme-approved/
+    document_date: 2017-07-21
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Practical completion Gore Street, Salford (builder's page)
+    publisher: Sir Robert McAlpine
+    url: https://www.srm.com/news-and-comment/practical-completion-gore-street-salford
+    document_date: 2021-05-17
+    checked: 2026-12-22
+  s3:
+    kind: other
+    title: Gore Street is complete (scheme page)
+    publisher: Gore Street Improvement Works, Commonplace
+    url: https://gorestreetimprovementworks.commonplace.is/en-GB/news/gore-street-is-complete
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Gore Street (OpenStreetMap way 30076065)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30076065
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A square planned between apartment blocks bounded by Trinity Way and Chapel Street, with a
+  route through a railway arch towards New Bailey. A July 2017 report said the plans were
+  approved, and the builder said in May 2021 that the development was finished. Gardens on
+  the raised podiums are private. The state of the square today was not checked. The pages
+  read do not say who owns it or state a legal right of public access.

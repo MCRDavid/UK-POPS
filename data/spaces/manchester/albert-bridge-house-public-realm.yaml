@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/albert-bridge-house-public-realm
+name: Public square and river walk, Albert Bridge House (approved)
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/30333756
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Albert Bridge
+    House (way 30333756, read 22 December 2026), the building on the site today
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Albert Bridge House’s fate sealed for second time
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/albert-bridge-houses-fate-sealed-for-second-time/
+    document_date: 2025-10-24
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: GALLERY | Oval lodges plans for Albert Bridge House redevelopment
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gallery-oval-lodges-plans-for-albert-bridge-house-revamp/
+    document_date: 2023-01-18
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Albert Bridge House (OpenStreetMap way 30333756)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30333756
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Public space planned with new towers and offices beside the River Irwell on Bridge Street.
+  An October 2025 report said the council had approved updated plans, application
+  143164/FO/2025, and that the developer told the committee they would open the gated site
+  to the public and keep half of it as public open space. The first version of the plans, in
+  2023, had a public square and a river walk. Whether work has started was not checked. The
+  pages read do not say who owns it or state a legal right of public access.
