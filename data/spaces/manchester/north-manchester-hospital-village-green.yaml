@@ -1,0 +1,42 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/north-manchester-hospital-village-green
+name: Village Green, North Manchester General Hospital (planned)
+council: manchester
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/138016620
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for North
+    Manchester General Hospital (way 138016620, read 22 December 2026), not at the planned
+    green itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      Landscape architect's announcement on the North Manchester General Hospital
+      redevelopment
+    publisher: Gillespies
+    url: https://www.gillespies.co.uk/stories/gillespies-part-of-team-delivering-ambitious-north-manchester-general-hospital-vision
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: North Manchester General Hospital (OpenStreetMap way 138016620)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/138016620
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A green planned at the centre of the redeveloped North Manchester General Hospital. The
+  landscape architect describes a large civic space, publicly accessible, for patients,
+  staff, visitors and the local community, with sensory gardens, lawns, play areas and room
+  for events. Whether it has planning permission or has been started was not checked. The
+  page read does not set opening hours or state a legal right of public access.

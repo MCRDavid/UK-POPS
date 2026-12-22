@@ -1,0 +1,54 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/new-jackson-park
+name: New Jackson Park
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/682060085
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Silvercroft
+    Street (way 682060085, read 22 December 2026), the street the park is next to, not at
+    the park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New Jackson smoke-free park now open to the public
+    publisher: Renaker
+    url: https://renaker.com/new-jackson-smoke-free-park-now-open-to-the-public/
+    document_date: 2023-08-30
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: New Jackson neighbourhood website (public spaces)
+    publisher: New Jackson
+    url: https://newjacksonmanchester.com/
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: Renaker to deliver medical and educational space at Crown Street
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/renaker-to-deliver-medical-and-educational-space-at-crown-street/
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Silvercroft Street (OpenStreetMap way 682060085)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/682060085
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park of just over an acre between the residential towers at Crown Street, with lawns,
+  paths, a children's play area and a dog park. The developer announced in August 2023 that
+  it was open to the public, for residents and the wider city, and asks visitors not to
+  smoke. A news report on the council's agreement with the developer said a public park had
+  to be provided as the site was built. That agreement has not been read. The pages read do
+  not say who owns the park or set opening hours.

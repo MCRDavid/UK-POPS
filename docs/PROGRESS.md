@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, second batch
+
+- Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,
+  the Aviva Studios squares, St Catherine's Wood, Castlefield Viaduct (closed for
+  maintenance), the Runway Visitor Park and the planned Village Green at North Manchester
+  General Hospital.
+- Removed the Piccadilly Place entry added in the first batch: the plaza was already
+  listed as piccadilly-place-plaza, which has planning documents behind it.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (night): spaces found on the web, first batch
 
 - Added ten spaces described as public space on pages published outside the planning

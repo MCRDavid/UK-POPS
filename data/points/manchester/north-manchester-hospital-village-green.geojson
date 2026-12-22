@@ -1,16 +1,16 @@
 {
  "type": "Feature",
  "properties": {
-  "id": "manchester/piccadilly-place",
-  "osm": "way/450777090",
+  "id": "manchester/north-manchester-hospital-village-green",
+  "osm": "way/138016620",
   "read": "2026-12-22",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.233126,
-   53.477752
+   -2.2287489,
+   53.5174601
   ]
  }
 }

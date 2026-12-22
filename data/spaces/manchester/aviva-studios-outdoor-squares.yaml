@@ -1,0 +1,46 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/aviva-studios-outdoor-squares
+name: River Square and City Square, Aviva Studios
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/1089886229
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Aviva Studios
+    (way 1089886229, read 22 December 2026), the building the squares belong to, not at the
+    squares themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Our spaces (venue hire page)
+    publisher: Factory International
+    url: https://factoryinternational.org/aviva-studios/hire/our-spaces/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Guide to Aviva Studios
+    publisher: Manchester Independent
+    url: https://manchesterindependent.co.uk/aviva-studios-2026/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Aviva Studios (OpenStreetMap way 1089886229)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1089886229
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Outdoor spaces around the Aviva Studios arts venue: River Square, City Square and a
+  covered area below the building called the Undercroft. The venue calls them its public
+  realm and hires them out for events, filming and pop-up shops. A local guide says the
+  squares are often open to the public for free. The pages read do not say who owns them,
+  set opening hours or state a legal right of public access.
