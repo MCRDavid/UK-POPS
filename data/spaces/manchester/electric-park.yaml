@@ -1,0 +1,56 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/electric-park
+name: Electric Park, Pollard Street
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/1457211229
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pollard Street
+    (way 1457211229, read 22 December 2026), the street the site is on, not at the park
+    itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: General Projects kicks off 325,000 sq ft Eastlands campus
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/general-projects-kicks-off-325000-sq-ft-eastlands-campus/
+    document_date: 2020-10-07
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: >-
+      NEW DEVELOPMENT: New Islington's £57m Green Space Transformation
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/articles/new-development-new-islingtons-57m-green-space-transformation/
+    document_date: 2022-09-13
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: Green space dug up in New Islington
+    publisher: Mancunian Matters
+    url: https://www.mancunianmatters.co.uk/?p=122574
+    document_date: 2022-10-13
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Pollard Street (OpenStreetMap way 1457211229)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1457211229
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Public space planned around five office buildings by the Ashton Canal, on the grassland
+  known as New Islington Green. The developer promised between two and two and a half acres
+  of public green space. Reports in autumn 2022 said ground works had begun. Whether the
+  buildings or the green space have been finished was not confirmed. The pages read do not
+  say who owns it or state a legal right of public access.

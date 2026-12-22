@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/upper-brook-street-squares",
+  "osm": "way/154979768",
+  "read": "2026-12-22",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2327142,
+   53.4699056
+  ]
+ }
+}

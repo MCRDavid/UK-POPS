@@ -1,0 +1,53 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/sister-civic-square
+name: Public square at Sister, Altrincham Street (planned)
+council: manchester
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/187813142
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Altrincham
+    Street (way 187813142, read 22 December 2026), a street through the site, not at the
+    square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Latest plans (developer's page)
+    publisher: Sister
+    url: https://sistermanchester.com/the-place/latest-plans
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Sister Manchester Masterplan (developer's page)
+    publisher: Sister
+    url: https://sistermanchester.com/masterplan
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: Plans unveiled for 500,000 sq ft of offices at Sister
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/plans-unveiled-for-500000-sq-ft-of-offices-at-sister/
+    document_date: 2025-02-17
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Altrincham Street (OpenStreetMap way 187813142)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/187813142
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A new square planned at Sister, the redevelopment of the former university campus south of
+  Piccadilly Station. The developer's pages describe a civic square for large outdoor events
+  and say a planning application for this part of the site has been submitted. The wider
+  plan has nine acres of public space. The decision on the application was not checked. The
+  pages read do not say who owns it or state a legal right of public access.
