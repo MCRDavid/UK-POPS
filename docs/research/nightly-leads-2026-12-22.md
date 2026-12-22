@@ -37,3 +37,38 @@ the council documents named, read on 22 December 2026 from each council's own re
 - First Street Plot 10B (136170/FO/2023). Condition 30 refers to "publicly accessible
   areas of public realm during the hours that it is open to the general public". Next to
   James Grigor Square, which is listed. Check whether the plot's squares are separate.
+
+## Second pass (22 December, evening)
+
+All 148 applications from the run with public space wording were sorted. Added after
+reading the decision notice and, where there was one, the officer report, management plan
+or agreement:
+
+- Trinity Islands public realm (132429/FO/2021). No access terms in the agreement.
+- Former Boddingtons Brewery courtyard pocket park (137941/FO/2023). Condition 20: the
+  public realm and gates are not to be open outside 07:00 to 20:00 until the council
+  agrees otherwise.
+- Ralli Quays river terrace and riverside path (21/78277/FUL). The applicant's public
+  access statement (revision P04, 9 September 2022) says the riverside path stays open at
+  all hours.
+- Piccadilly Place plaza (116842/FO/2017).
+- Science and Industry Museum Upper Yard and Station Approach (140203/FO/2024).
+- Phoenix House square at Spinner's Way and Bentinck Street (129127/FO/2021).
+- Quayside MediaCity waterside walkway (22/79657/FUL).
+- 70 Great Bridgewater Street canalside public realm (137638/FO/2023).
+- Open space in front of St Peter's House, Oxford Road (103902/FO/2013/C1).
+
+Read and not added, with the reason:
+
+- No 1 St Michael's (135827/JO/2022): already listed from another source (Abercrombie
+  Square). Condition 31 asks for approved days and hours for all public realm.
+- Derwent Street 20/76384/FUL: the decision notice mentions only a "private public realm
+  area" by the entrance.
+- Trinity Riverside, Worsley Street (16/67780/FULEIA): condition 20 asks for a public
+  realm management scheme; still outstanding in January 2021.
+- Gallery Gardens 124302/FO/2019, Upper Brook Street 137399/FO/2023, Rodney Street
+  134154/VO/2022, Plot B7 New Bailey 20/75571/FUL, 55 Queen Street 20/74637/FUL, 311 to
+  313 Chapel Street 21/78164/FUL: public realm around buildings, with no square, route or
+  park described in what was read.
+- Christmas market permissions, shop signs and seating licences at City Tower and
+  Piccadilly Plaza, and changes of use: not about a space.
