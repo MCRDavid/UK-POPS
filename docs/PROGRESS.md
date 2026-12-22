@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): Manchester register search, third batch
+
+- Added Manchester New Square (114585/FO/2016), the approved riverside terrace by the
+  Renaissance Hotel (132088/FO/2021) and the John Dalton Building public realm
+  (125799/FO/2019). Access basis not yet confirmed for all three.
+
+Next: more register leads and searches by phrase.
+
 ## 2026-12-22 (night): Manchester register search, second batch
 
 - Added Spinningfields Square (080138/FO/2006/C1), the approved canal plaza at Manchester
