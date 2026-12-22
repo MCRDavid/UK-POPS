@@ -10,6 +10,16 @@ the owner. Keep entries short and factual.
   yet confirmed. Derwent Street (17/70156/FUL) and First Street Plot 10B on the watch
   list. Notes in docs/research/nightly-leads-2026-12-22.md.
 
+Next: the 22 December timer run; the Dyer Street link's access clause.
+
+## 2026-12-22: document reader skips stock wording
+
+- The 22 December run (run by hand) read 1,200 register pages, 403 applications and 245
+  documents in 3 hours 20 minutes. 40 of its 73 "public access" passages were stock
+  wording, such as a contractor's phone number "in a publicly accessible location" or
+  heritage records made "publicly accessible". They used up the 10 passages a file may
+  list. The reader now leaves out sentences with such wording (leads/documents.py).
+
 Next: the 22 December timer run.
 
 ## 2026-12-21 (night): leads from the 21 December run

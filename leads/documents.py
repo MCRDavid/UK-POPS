@@ -119,6 +119,25 @@ NOT_ABOUT_ACCESS = re.compile(
     r"dust management|noise management",
     re.IGNORECASE,
 )
+# Stock wording that uses the same words but says nothing about a space: the contractor's
+# phone number "in a publicly accessible location", making heritage records "publicly
+# accessible", access to public transport, the council's "Public Access" website, report
+# headers ("Part 1: Open to the Public") and application form questions about rights of way.
+# Each is checked against the sentence a match is in. Without this, such lines filled the
+# passages a file is allowed and pushed out the ones that matter.
+STOCK_WORDING = re.compile(
+    r"publicly\s+accessible\s+location|"
+    r"(?:evidence|information|archive|interest|findings|records?)\b[^.]{0,80}?"
+    r"publicly\s+accessible|"
+    r"access(?:ible)?\s+(?:to|by|for)\s+public\s+transport|"
+    r"(?:uploaded|available|published|viewed|submitted)\s+(?:to|on|via|through)\s+(?:the\s+)?"
+    r"(?:council'?s\s+)?public\s+access|public\s+access\s+(?:system|website|portal|site)\b|"
+    r"part\s+[1i]\s*:?\s*open\s+to\s+the\s+public|"
+    r"(?:alter|divert)\s+a\s+public\s+right\s+of\s+way|"
+    r"adjacent\s+to\s+a\s+public\s+right\s+of\s+way|"
+    r"genuine\s+public\s+benefits?",
+    re.IGNORECASE,
+)
 
 
 def scrub(passage: str) -> str:
@@ -265,6 +284,8 @@ def passages(pages: list[Page | str]) -> list[dict]:
             for match in pattern.finditer(text):
                 sentence = scrub(sentence_around(text, match.start(), match.end()))
                 if topic == "management plan" and NOT_ABOUT_ACCESS.search(sentence):
+                    continue
+                if STOCK_WORDING.search(sentence):
                     continue
                 if sentence in seen:
                     continue

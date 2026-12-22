@@ -217,3 +217,18 @@ def test_wider_words_find_plazas_routes_and_hours():
     )
     topics = {item["topic"] for item in documents.passages([text])}
     assert {"public space", "hours or closures"} <= topics
+
+
+def test_stock_wording_is_not_listed():
+    text = (
+        "4) The contact number shall be displayed in a publicly accessible location.\n\n"
+        "5) The report shall make information about the heritage interest publicly "
+        "accessible.\n\n"
+        "6) The site has good access to public transport.\n\n"
+        "7) The viability report was uploaded to Public Access.\n\n"
+        "8) The walkway shall be open to the public at all times."
+    )
+    found = documents.passages([text])
+    assert [item["near"] for item in found if item["topic"] == "public access"] == [
+        "numbered item 8"
+    ]
