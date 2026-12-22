@@ -19,13 +19,13 @@ access:
 sources:
   s1:
     kind: news
-    title: New era for Wythenshawe as 32 million works begin at Civic
+    title: New era for Wythenshawe as £32 million works begin at civic
     publisher: Muse
     url: https://museplaces.com/stories/new-era-for-wythenshawe-as-32-million-works-begin-at-civic/
     checked: 2026-12-22
   s2:
     kind: news
-    title: Demo kicks off 500m Wythenshawe regen
+    title: Demo kicks off £500m Wythenshawe regen
     publisher: Place North West
     url: https://www.placenorthwest.co.uk/demo-kicks-off-500m-wythenshawe-regen/
     document_date: 2025-12-16
