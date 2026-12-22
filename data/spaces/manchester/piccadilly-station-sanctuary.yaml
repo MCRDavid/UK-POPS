@@ -1,0 +1,46 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/piccadilly-station-sanctuary
+name: Station Sanctuary garden, Piccadilly station
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: node/5064005964
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester
+    Piccadilly station (node 5064005964, read 22 December 2026). The garden is outside the
+    station entrance; its exact position was not checked
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Manchester Piccadilly's first community garden opens to the public
+    publisher: Network Rail
+    url: https://www.networkrailmediacentre.co.uk/news/manchester-piccadillys-first-community-garden-opens-to-the-public
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Work begins on Manchester Piccadilly's first community garden
+    publisher: Network Rail
+    url: https://www.networkrailmediacentre.co.uk/news/work-begins-on-manchester-piccadillys-first-community-garden
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Manchester Piccadilly station (OpenStreetMap node 5064005964)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/5064005964
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A community garden just outside Manchester Piccadilly station, opened to the public in
+  2026 on a space that had been little used. Network Rail's announcement says it is for
+  passengers, visitors and city residents, and that local groups, volunteers and schools
+  will garden there. The pages read do not say who owns the land, set opening hours or state
+  a legal right of public access.

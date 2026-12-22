@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/mulberry-square",
+  "osm": "way/1247011208",
+  "read": "2026-12-22",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2475264,
+   53.4802719
+  ]
+ }
+}
