@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, second batch
+
+- Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,
+  the Aviva Studios squares, St Catherine's Wood, Castlefield Viaduct (closed for
+  maintenance), the Runway Visitor Park and the planned Village Green at North Manchester
+  General Hospital.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (night): Manchester register search, first batch
 
 - Added Barbirolli Square (108136/FO/2015/C1). Joined the two entries for Piccadilly Place

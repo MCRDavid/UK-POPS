@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/castlefield-viaduct
+name: Castlefield Viaduct sky park
+council: manchester
+status: closed
+space_type: park
+level: elevated
+location:
+  osm_point: relation/18881992
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
+    Viaduct (relation 18881992, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  closures: >-
+    Closed for maintenance works when the National Trust's page was read on 22 December 2026
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: Castlefield Viaduct (visitor page)
+    publisher: National Trust
+    url: https://www.nationaltrust.org.uk/visit/cheshire-greater-manchester/castlefield-viaduct
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Castlefield Viaduct (OpenStreetMap relation 18881992)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/18881992
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A garden on a disused railway viaduct in Castlefield, run by the National Trust. Its
+  visitor page says people can walk up without booking when it is open, but that it is
+  closed for maintenance works. The entrance is near Deansgate-Castlefield tram stop, which
+  has stairs and a lift. The page read does not say who owns the viaduct or state a legal
+  right of public access.
