@@ -1,0 +1,50 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/kampus-garden
+name: Kampus Garden
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: node/11414713484
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for KAMPUS (node
+    11414713484, read 22 December 2026), the development the garden is in, not at the garden
+    itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      FIRST LOOK: The New South Block & Neighbourhood Rooftop Gardens at KAMPUS
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/shopping-in-manchester/first-look-the-new-south-block-neighbourhood-rooftop-gardens-at-kampus/
+    document_date: 2020-11-09
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Manchester development wins national award for "creating a neighbourhood"
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/shopping-in-manchester/city-living/manchester-development-wins-national-award-for-creating-a-neighbourhood/
+    document_date: 2020-11-30
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: KAMPUS (OpenStreetMap node 11414713484)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/11414713484
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A planted garden beside the canal at the centre of the Kampus development off Aytoun
+  Street, with a raised former security cabin called the Bungalow. Two reports from November
+  2020 said the garden was permanently open to the public and open to everyone. The roof
+  terraces above are for residents. The garden is listed apart from the Kampus square and
+  Little David Street. Its opening today was not checked. The pages read do not say who owns
+  it or state a legal right of public access.

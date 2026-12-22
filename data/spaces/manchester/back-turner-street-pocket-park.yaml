@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/back-turner-street-pocket-park
+name: Pocket park at Back Turner Street, Shudehill
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/198647720
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Back Turner
+    Street (way 198647720, read 22 December 2026), the street the site is on, not at the
+    park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: PLANNING | Arundel Street and Back Turner Street approved
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/planning-arundel-street-and-back-turner-street-approved/
+    document_date: 2019-06-28
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Back Turner Street (OpenStreetMap way 198647720)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/198647720
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park that was part of plans for a 17-storey building and a restored warehouse
+  between Back Turner Street, High Street and Shudehill. A June 2019 report said the
+  council's planning committee had approved the plans, which also had a walkway through the
+  centre. Whether the park was built was not confirmed. The page read does not say who owns
+  it or state a legal right of public access.

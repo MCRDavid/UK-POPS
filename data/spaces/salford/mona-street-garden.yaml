@@ -1,0 +1,41 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/mona-street-garden
+name: Mona Street Garden
+council: salford
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/173180766
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Mona Street
+    (way 173180766, read 22 December 2026), the street the garden is on, not at the garden
+    itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Tuesdays 1pm to 3pm, as reported in August 2021
+  sources: [s1]
+sources:
+  s1:
+    kind: news
+    title: Derelict car park in Salford transformed into MUD's newest community garden
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2021/08/11/derelict-car-park-in-salford-transformed-into-muds-newest-community-garden/
+    document_date: 2021-08-11
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Mona Street (OpenStreetMap way 173180766)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/173180766
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A community garden on a former car park, set up by the social enterprise Manchester Urban
+  Diggers with other groups. An August 2021 report said it was open to the public every
+  Tuesday afternoon and that the City Council was involved. Its opening today was not
+  checked. The page read does not say who owns it or state a legal right of public access.

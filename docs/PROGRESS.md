@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, fourth batch
+
+Done:
+- Eight more spaces from news pages. Manchester: Kampus Garden, the Derek Jarman pocket
+  park at the art gallery, Back Turner Street and a canal garden in Newton Heath. Salford:
+  Mona Street, Bridgewater Community Garden, Springfield Lane and Salford Quays.
+- One more source for Deansgate Square.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more estates, places outside the centre and planned schemes.
+
 ## 2026-12-22 (night): spaces found on the web, third batch
 
 - Added in Manchester: University Green, Alan Gilbert Square, Whitworth Park, the Royal
