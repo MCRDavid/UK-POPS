@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-22 (night): spaces found on the web, third batch
+
+- Added in Manchester: University Green, Alan Gilbert Square, Whitworth Park, the Royal
+  Exchange rooftop garden, the Civic square in Wythenshawe (under construction) and three
+  planned spaces (Church Street car park, Moston Lane, Water Street).
+- Added in Salford: Blue Peter Garden, Embankment West Square, New Bailey Square, the
+  University of Salford growing space and the planned Riverside Place in Ordsall.
+- Access basis not yet confirmed for all of them.
+
+Next: more web searches; planning documents for these spaces.
+
 ## 2026-12-22 (night): spaces found on the web, second batch
 
 - Added seven more in Manchester from web pages: New Jackson Park, The Green at St John's,

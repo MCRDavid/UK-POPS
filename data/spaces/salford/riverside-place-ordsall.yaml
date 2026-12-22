@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/riverside-place-ordsall
+name: Riverside Place, Ordsall Lane (planned)
+council: salford
+status: proposed
+space_type: route
+level: ground
+location:
+  osm_point: way/438307977
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Riverside
+    Retail Park (way 438307977, read 22 December 2026), the site of the planned scheme
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New plans revealed for Salford's Riverside Place
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/new-plans-revealed-for-salfords-riverside-place
+    document_date: 2025-04-30
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Updated plans submitted for 800 homes in Salford riverside neighbourhood
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/04/08/updated-plans-submitted-for-800-homes-in-67m-salford-riverside-neighbourhood/
+    document_date: 2026-04-08
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Riverside Retail Park (OpenStreetMap way 438307977)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/438307977
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Public realm planned beside the River Irwell and along Regent Road, as part of 814 homes
+  on the site of Riverside Retail Park. A landscaped ramp and stepped seating would link the
+  site to the riverside path. The developer consulted people in May 2025 and had submitted
+  revised plans to Salford City Council by April 2026. Whether they have been decided was
+  not checked.

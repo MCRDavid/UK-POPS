@@ -1,0 +1,40 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/blue-peter-garden
+name: Blue Peter Garden, MediaCity
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/151594725
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Blue Peter
+    Garden (way 151594725, read 22 December 2026)
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Blue Peter Garden Opens To The Public
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/blue-peter-garden-opens-to-the-public
+    document_date: 2012-02-22
+    checked: 2026-12-22
+  s2:
+    kind: openstreetmap
+    title: Blue Peter Garden (OpenStreetMap way 151594725)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/151594725
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small garden outside Dock House at MediaCity, made for the BBC children's programme Blue
+  Peter, with a pond and prints left by presenters and pets. A news report in February 2012
+  said it would be open to the public after its official opening. Whether it is open now was
+  not checked. The page read does not say who owns the land or state a legal right of public
+  access.

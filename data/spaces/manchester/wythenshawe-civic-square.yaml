@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/wythenshawe-civic-square
+name: Civic public square, Wythenshawe town centre
+council: manchester
+status: under_construction
+space_type: square
+level: ground
+location:
+  osm_point: node/6524144472
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wythenshawe
+    Town Centre tram stop (node 6524144472, read 22 December 2026), next to the town centre,
+    not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: New era for Wythenshawe as 32 million works begin at Civic
+    publisher: Muse
+    url: https://museplaces.com/stories/new-era-for-wythenshawe-as-32-million-works-begin-at-civic/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: Demo kicks off 500m Wythenshawe regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/demo-kicks-off-500m-wythenshawe-regen/
+    document_date: 2025-12-16
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Wythenshawe Town Centre tram stop (OpenStreetMap node 6524144472)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/6524144472
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A new and improved public square in Wythenshawe town centre, now called Civic, with
+  planting, seating and room for events. The developer said in December 2025 that work on
+  the square would start in early 2026 and that the new spaces should open in 2027. The UK
+  Government and Manchester City Council are paying for the works. The pages read do not say
+  who owns the square or state a legal right of public access.
