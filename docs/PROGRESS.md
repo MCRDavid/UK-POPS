@@ -8,7 +8,8 @@ the owner. Keep entries short and factual.
 
 - Added Manchester New Square (114585/FO/2016), the approved riverside terrace by the
   Renaissance Hotel (132088/FO/2021) and the John Dalton Building public realm
-  (125799/FO/2019). Access basis not yet confirmed for all three.
+  (125799/FO/2019). Added the approved Symphony Gardens at Circle Square
+  (134288/FO/2022). Access basis not yet confirmed for all four.
 
 Next: more register leads and searches by phrase.
 
