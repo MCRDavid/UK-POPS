@@ -1,0 +1,61 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/high-street-church-street-courtyard
+name: Courtyard and routes, 20 to 36 High Street (approved)
+council: manchester
+status: approved
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/268589349
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Birchin
+    Lane (way 268589349, read 23 December 2026), the street on one side of the site, not
+    at the planned courtyard itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  hours: >-
+    Not known yet. The permission asks for a plan that sets the hours when the courtyard
+    and the routes through it would be open to the public
+  sources: [s1]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 121375/FO/2018 (20 to 36 High Street)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsVCyIAN
+    planning_reference: 121375/FO/2018
+    clause: >-
+      Description (new public realm and pedestrian route) and the landscape condition,
+      item (e) (hours for the courtyard and routes)
+    document_date: 2020-10-02
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for application 121375/FO/2018
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PswPAIAZ
+    planning_reference: 121375/FO/2018
+    clause: Background, paragraphs B and C (who owns parts of the site)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Birchin Lane (OpenStreetMap way 268589349)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/268589349
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A courtyard with walking routes through it, approved on 2 October 2020 as part of a 22
+  storey block of 361 flats on High Street, Church Street and Birchin Lane in the
+  Northern Quarter (121375/FO/2018). The permission says a management plan must set the
+  hours when the courtyard and the routes through it would be open to the public. The
+  section 106 agreement (a legal agreement made with a planning permission) says a
+  company and the council each own parts of the site. It does not say who would own the
+  courtyard. The documents read do not give the hours or state a legal right of public
+  access. Whether building work has started was not checked.
