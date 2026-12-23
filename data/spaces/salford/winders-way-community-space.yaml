@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/winders-way-community-space
+name: Winders Way community space (temporary)
+council: salford
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/27930114
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Winders Way
+    (way 27930114, read 23 December 2026), the street beside the site
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning officer's report on application PA/2026/0783 (Winders Way)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000tDzScIAK
+    planning_reference: PA/2026/0783
+    clause: Description of the site and of the proposal
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application PA/2026/0783
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000tG9nkIAC
+    planning_reference: PA/2026/0783
+    clause: Conditions 5 (time limit on the use) and 7 (hours for music)
+    document_date: 2026-08-05
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Winders Way (OpenStreetMap way 27930114)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/27930114
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A temporary community space approved in August 2026 at the northern end of Salford Rise,
+  the planted bridge over Frederick Road. The planning report (PA/2026/0783) describes two
+  converted shipping containers, raised planters for community growing and a path from
+  Winders Way, with events for local people, students and workers. The use may last three
+  years, until the larger Crescent Innovation scheme is built there. The developer is a
+  company, so the owner is likely private. The documents read do not say when the space is
+  open between events, and whether it has opened was not checked. The legal basis for
+  public access is not yet confirmed.

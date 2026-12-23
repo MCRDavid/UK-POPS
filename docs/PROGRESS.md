@@ -4,6 +4,34 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): Salford spaces from the council's register, fifth batch
+
+- Added Theatre Square (Pendleton), LIVIA community woodland (Pendlebury and Clifton) and
+  the temporary Winders Way community space. Access basis not yet confirmed for them.
+- Salford Rise: progress noted from a 2026 council report.
+
+Next: the signed agreements of large schemes since 2004, for public access terms.
+
+## 2026-12-23 (morning): spaces found on the web, fourteenth batch
+
+Done:
+- Seven more spaces, mostly nature reserves and woods run by charities or Forestry England.
+  Salford: Cadishead and Little Woolden Moss, New Moss Wood, Silverdale and Clifton Hill, and
+  Forest Bank. Manchester: Moston Vale, Moston Fairway and Platt Fields Market Garden.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: larger housing estates and developer pages in west Salford.
+
+## 2026-12-23 (morning): spaces found on the web, thirteenth batch
+
+Done:
+- Six more Manchester spaces. Three are in Castlefield: Castlefield Bowl, Catalan Square
+  and planned public space at Castlefield House. The others are the Tootal
+  Buildings courtyard, and plans at Charles Street and Ellesmere Street.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: health and district centre sites.
+
 ## 2026-12-23 (morning): Salford spaces from the council's register, fourth batch
 
 - Ten Salford spaces now show a planning agreement as the access basis, each with its
