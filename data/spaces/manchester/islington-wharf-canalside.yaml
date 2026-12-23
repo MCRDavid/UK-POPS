@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/islington-wharf-canalside
+name: Islington Wharf canalside, Ancoats
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/1135485499
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Islington Wharf
+    (way 1135485499, read 23 December 2026), one of the buildings beside the canal
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Partners come together to celebrate progress at Islington Wharf
+    publisher: Muse
+    url: http://museplaces.com/stories/partners-come-together-to-celebrate-progress-at-islington-wharf/
+    document_date: 2022-10-26
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Latimer's £34m Islington Wharf resi completes in Manchester
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/34m-islington-wharf-completes-in-manchester
+    document_date: 2023-09-07
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Islington Wharf (OpenStreetMap way 1135485499)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1135485499
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public space along the Ashton Canal, made with 454 homes near Great Ancoats Street. The
+  developer is a joint venture between a property company and the canal charity. In 2022 it
+  said the spaces by the canal were for everyone to enjoy. The last homes were finished in
+  2023. The state of the space today was not checked. The pages read do not say who owns it
+  or state a legal right of public access.

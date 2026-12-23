@@ -1,0 +1,55 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/riverbank-view-green-space
+name: Play park and green space, Riverbank View, Charlestown
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/83808974
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Balfour Street
+    (way 83808974, read 23 December 2026), the street at the western end of the estate. The
+    exact position of the play park was not found
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Keepmoat Wins 'Regeneration Project Of The Year' At Northern Housing Awards
+    publisher: Business Manchester
+    url: https://www.businessmanchester.co.uk/2024/05/24/keepmoat-wins-regeneration-project-of-the-year-at-northern-housing-awards/
+    document_date: 2024-05-24
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Plans in for Charlestown housing
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/plans-in-for-charlestown-housing
+    document_date: 2015-11-19
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Approval locked in for Salford riverside homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/approval-locked-in-for-salford-riverside-homes
+    document_date: 2025-06-02
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Balfour Street (OpenStreetMap way 83808974)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/83808974
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A play park, outdoor gym equipment and green areas beside the River Irwell, made with an
+  estate of 430 homes between Littleton Road and Balfour Street. The 2015 plans included 8.5
+  acres of open space, infrastructure and public realm. A 2024 report said the play park had
+  been made. Who may use it, and what state it is in today, were not checked. The pages read
+  do not say who owns it or state a legal right of public access.

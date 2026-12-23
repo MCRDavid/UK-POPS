@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, fifteenth batch
+
+Done:
+- Six more spaces, found on architects' and developers' project pages. Salford: a planned
+  promenade at Cotton Quay, and the play park and green space at Riverbank View. Manchester:
+  Islington Wharf canalside, New Victoria, the public route at Viadux, and the space by
+  Ancoats Mobility Hub.
+- Two entries covered the same LIVIA woodland. They are now one, with both sets of sources.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: larger housing estates in both cities.
+
 ## 2026-12-23 (morning): Manchester spaces from the council's register
 
 Done:
