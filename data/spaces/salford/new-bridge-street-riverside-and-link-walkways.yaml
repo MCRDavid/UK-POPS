@@ -1,0 +1,58 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. Agreements are scans, read by OCR and checked by
+# eye where relied on.
+id: salford/new-bridge-street-riverside-and-link-walkways
+name: Riverside and link walkways, New Bridge Street and Greengate (approved)
+council: salford
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/400043027
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Bridge
+    Street (way 400043027, read 23 December 2026), the street beside the site. The exact
+    line of the walkways is not yet mapped here
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for 19/74205/FULEIA (New Bridge Street and Greengate), December 2023
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000001PJGbIAO
+    planning_reference: 19/74205/FULEIA
+    clause: Schedule 5 (permissive shared route), paragraphs 1 to 3; definition and plan of the permissive shared route
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74205/FULEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000001LzfsIAC
+    planning_reference: 19/74205/FULEIA
+    clause: Condition 12 (replacement riverside walkway)
+    document_date: 2023-12-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: New Bridge Street (OpenStreetMap way 400043027)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/400043027
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Two routes for walking and cycling approved in December 2023 with a building of 542
+  flats, up to 55 storeys, at the corner of New Bridge Street and Greengate
+  (19/74205/FULEIA). The link walkway crosses the site between its two blocks. The
+  riverside walkway replaces a stretch of the path beside the River Irwell, and condition
+  12 of the permission says no flat can be lived in until it is finished and open to the
+  public. The section 106 agreement (a legal agreement tied to the permission) says the
+  public must be able to use the permissive shared route freely at all times for as long as
+  the buildings stand, apart from short closures for emergencies, repairs, cleaning or
+  public safety. The plan shows the riverside part on council land. Whether building has
+  started was not checked.
