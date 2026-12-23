@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/albion-works-square-pollard-street
+name: Albion Works square, Pollard Street
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1136435586
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Albion
+    Works (way 1136435586, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 066727/FO/NORTH2/02
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2i4xIAB
+    planning_reference: 066727/FO/NORTH2/02
+    clause: Description of the development and condition 4 (landscaping)
+    document_date: 2003-02-20
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Albion Works (OpenStreetMap way 1136435586)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1136435586
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A square approved as part of the Albion Works flats on Pollard Street, Ancoats. The
+  permission of 20 February 2003 (066727/FO/NORTH2/02) describes 181 flats and 24 live
+  and work units, together with a public square, a footbridge over a water feature and a
+  clock tower. The notice does not set opening hours or state a legal right of public
+  access. A company made the application, so the owner is likely private. Whether the square was built as approved, and whether it is open
+  to everyone, was not checked. The legal basis for public access is not yet confirmed.
