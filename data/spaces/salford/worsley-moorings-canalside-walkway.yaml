@@ -1,0 +1,57 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. Both are scans, read by OCR.
+id: salford/worsley-moorings-canalside-walkway
+name: Canalside walkway and open space, The Moorings, Worsley
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/85070673
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
+    named The Moorings (way 85070673, read 23 December 2026), one of the two streets into
+    the site. The walkway itself is not mapped yet
+ownership:
+  type: private
+  how_known: document
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 07/55738/FUL (land east of the boat yard, Worsley)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QTq8IAG
+    planning_reference: 07/55738/FUL
+    clause: Condition 22 (management and maintenance plan)
+    document_date: 2008-02-22
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 07/55738/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PjJ1IAK
+    planning_reference: 07/55738/FUL
+    clause: Parties and recitals (freeholder); definition of the Development
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: The Moorings (OpenStreetMap way 85070673)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/85070673
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space beside the Bridgewater Canal, approved in February 2008 as part of 71
+  homes east of the boat yard in Worsley (07/55738/FUL). The council's decision describes
+  "public canal side open space" and asks for a plan for looking after the open space and
+  the canalside walkway in the long term (condition 22). That plan was not found, so it is
+  not known who manages the space or when it is open. A 2012 legal agreement for the site
+  names a private company as the freeholder at that time; who owns the open space now was not
+  checked. Whether it was built as planned was not checked either. The legal basis for
+  public access is not yet confirmed.

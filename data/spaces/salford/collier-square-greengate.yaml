@@ -17,8 +17,12 @@ ownership:
   how_known: document
   sources: [s1]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    Every day, without restriction, once the square is in use. Short closures are
+    allowed for emergencies, repairs, cleaning, safety or antisocial behaviour (2022
+    section 106 agreement, Schedule 4, paragraphs 2.1(b) and 2.2)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -52,16 +56,16 @@ sources:
     url: https://www.openstreetmap.org/node/2207129152
     checked: 2026-12-22
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-23
 summary: >-
-  A public square in Greengate, Salford, between Collier Street and a new street called The
-  Boulevard, part of Phases 2 and 3 of a scheme of residential towers. The 2022 section 106
-  agreement (a legal agreement tied to the planning permission) describes it as a flexible
-  open space for events and for tables outside shops and cafes. The agreement lists the
-  square among areas to be made available for public access on foot, by wheelchair or by
-  pedal cycle, and its plan is described as showing public access over privately owned
-  land. The relevant parts are to be finished before the second and third towers are
-  occupied, with temporary landscaping if the third phase starts late. The council approved
-  the Phase 2 public realm plans in February 2025. Whether all of the square has been laid
-  out was not checked.
+  A public square in Greengate, Salford, between Collier Street and a new street called
+  The Boulevard, part of Phases 2 and 3 of a scheme of residential towers. The 2022
+  section 106 agreement (a legal agreement tied to the planning permission) describes it
+  as a flexible open space for events and for tables outside shops and cafes. The
+  agreement lists the square among areas to be made available for public access on foot,
+  by wheelchair or by pedal cycle, and its plan is described as showing public access
+  over privately owned land. The relevant parts are to be finished before the second and
+  third towers are occupied, with temporary landscaping if the third phase starts late.
+  The council approved the Phase 2 public realm plans in February 2025. Whether all of
+  the square has been laid out was not checked.

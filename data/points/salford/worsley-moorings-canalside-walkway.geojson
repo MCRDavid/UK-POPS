@@ -1,16 +1,16 @@
 {
  "type": "Feature",
  "properties": {
-  "id": "salford/riverside-walk-new-bailey-street",
-  "osm": "way/256472973",
+  "id": "salford/worsley-moorings-canalside-walkway",
+  "osm": "way/85070673",
   "read": "2026-12-23",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2506165,
-   53.4832283
+   -2.3753569,
+   53.4986166
   ]
  }
 }

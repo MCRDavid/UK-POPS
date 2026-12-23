@@ -16,8 +16,12 @@ ownership:
   type: private
   sources: [s1]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times once the route is finished. Short closures are allowed for emergencies,
+    repairs, cleaning or public safety (2022 section 106 agreement, Schedule 6,
+    paragraph 4)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -50,15 +54,15 @@ sources:
     url: https://www.openstreetmap.org/way/781570844
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  A route from Derwent Street down to the path beside the River Irwell, with a new public
-  square and wider steps, approved in June 2022 with a 17-storey building (20/76384/FUL). The
-  planning report calls it an established walking route that the scheme would improve. The
-  way down to the river is by steps; an existing ramp to the north would stay. The section
-  106 agreement of 21 June 2022 (a legal agreement tied to the permission) says that, once
-  the route is finished, the owner must allow the public to use it freely at all times and
-  for good. It may be closed for a time for emergencies, repairs, cleaning or public safety.
-  Signs must say that it is privately owned and used by permission. Whether building has
-  started was not checked. The legal basis for public access is not yet confirmed here.
+  A route from Derwent Street down to the path beside the River Irwell, with a new
+  public square and wider steps, approved in June 2022 with a 17-storey building
+  (20/76384/FUL). The planning report calls it an established walking route that the
+  scheme would improve. The way down to the river is by steps; an existing ramp to the
+  north would stay. The section 106 agreement of 21 June 2022 (a legal agreement tied to
+  the permission) says that, once the route is finished, the owner must allow the public
+  to use it freely at all times and for good. It may be closed for a time for
+  emergencies, repairs, cleaning or public safety. Signs must say that it is privately
+  owned and used by permission. Whether building has started was not checked.
