@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/viadux-public-route",
+  "osm": "way/1301001892",
+  "read": "2026-12-23",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2494008,
+   53.4752075
+  ]
+ }
+}

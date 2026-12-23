@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/sampson-square-moss-side
+name: Sampson Square, Moss Side
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1229989808
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Sampson
+    Square footpath (way 1229989808, read 23 December 2026)
+ownership:
+  type: private
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 092540/FO/2010/S1 (Sampson Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1O8YIAV
+    planning_reference: 092540/FO/2010/S1
+    clause: Condition 4 (maintenance plan)
+    document_date: 2010-07-22
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Design and access statement for 092540/FO/2010/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2McCIAV
+    planning_reference: 092540/FO/2010/S1
+    clause: >-
+      Sections 2 (landowner), 3 (existing site) and 4 (design, layout and public access)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Sampson Square footpath (OpenStreetMap way 1229989808)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1229989808
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  An open square of grass, trees and paths in the Monton Street housing estate, there
+  since the 1970s and used as a way through. In 2010 a housing trust, named as the
+  landowner, planned to improve it with new surfaces, planting and play equipment. The
+  design statement says the site will be open to the public, with railings to separate
+  the front of the homes from the public part. The council gave planning permission on
+  22 July 2010 and asked for a maintenance plan to be followed from then on. Whether the
+  work was done as planned was not checked. The documents read do not set opening hours
+  or state a legal right of public access.

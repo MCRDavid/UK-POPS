@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/ancoats-mobility-hub-space
+name: Public space at Ancoats Mobility Hub, Poland Street
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/1417177715
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ancoats
+    Mobility Hub (way 1417177715, read 23 December 2026), the building beside the space
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Ancoats Mobility Hub
+    publisher: Buttress
+    url: https://buttress.net/projects/ancoats-mobility-hub
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Ancoats Mobility Hub has officially opened to the public
+    publisher: Buttress
+    url: https://buttress.net/journal/2025/09/02/ancoats-mobility-hub-has-officially-opened-public
+    document_date: 2025-09-02
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Ancoats Mobility Hub (OpenStreetMap way 1417177715)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1417177715
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  An area with seats, planting and room for cafe tables beside a car park and cycle hub. The
+  architects say it is open to people walking and cycling, and is a main route into Ancoats
+  Green. The hub had opened by September 2025. The pages read do not say who owns it or
+  state a legal right of public access.

@@ -44,16 +44,37 @@ sources:
     planning_reference: 132429/FO/2021
     clause: Section 6.2.3 (external landscaping)
     checked: 2026-12-22
+  s4:
+    kind: management_plan
+    title: Landscape management report for Trinity Islands (application CDN/25/0829)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKJLSIA5
+    planning_reference: CDN/25/0829
+    clause: >-
+      Section 2.2 (site proposals: public realm, river walkway and play area)
+    checked: 2026-12-23
+  s5:
+    kind: decision_notice
+    title: Partial approval of details for application CDN/25/0829
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKLMbIAP
+    planning_reference: CDN/25/0829
+    clause: >-
+      Conditions 19, 66, 113 and 157 (landscape management plan) of permission
+      141017/JO/2024
+    document_date: 2025-10-13
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
   Public realm around four residential towers on two plots beside the River Irwell,
-  between Regent Road, Water Street and Trinity Way, including landscaping along the
-  riverside. Planning permission 132429/FO/2021 was granted on 13 May 2022, to be built in
-  phases. Conditions require the details of the public realm for each phase to be agreed
-  and a landscape management plan before people move in. The management strategy sent
-  with the application says the public realm is to be kept in good repair for residents
-  and the general public. The section 106 agreement read does not set out public access
-  to the public realm. Whether each phase is built was not checked, and the legal basis
-  for public access is not yet confirmed.
+  between Regent Road, Water Street and Trinity Way. Planning permission 132429/FO/2021
+  was granted on 13 May 2022, to be built in phases. The landscape management report
+  says the space is for residents and the wider public. It describes lawns, seating,
+  straight walkways between the towers, steps and ramps to a riverside walk, and a small
+  play area placed for community access. The council approved this plan for conditions
+  on all four towers in October 2025. The section 106 agreement read does not set out
+  public access to the public realm. Whether each phase is built was not checked. The
+  documents read do not set opening hours for the outdoor space, and the legal basis for
+  public access is not yet confirmed.

@@ -4,6 +4,31 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, fifteenth batch
+
+Done:
+- Six more spaces, found on architects' and developers' project pages. Salford: a planned
+  promenade at Cotton Quay, and the play park and green space at Riverbank View. Manchester:
+  Islington Wharf canalside, New Victoria, the public route at Viadux, and the space by
+  Ancoats Mobility Hub.
+- Two entries covered the same LIVIA woodland. They are now one, with both sets of sources.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: larger housing estates in both cities.
+
+## 2026-12-23 (morning): Manchester spaces from the council's register
+
+Done:
+- Added 55 Manchester spaces and improved 21, from planning permissions, approvals of details,
+  management plans and planning agreements on the council's register.
+- The largest groups are city centre squares and walkways, riverside and canalside routes,
+  and estate squares and community gardens on housing trust land.
+- Access basis added, each with its clause: Gorton Curve path (planning obligation),
+  Mayfield Park and the Rochdale Canal undercroft (planning condition). It stays "Not yet
+  confirmed" for the others.
+
+Next: the rest of the housing estate schemes, and older city centre permissions.
+
 ## 2026-12-23 (morning): Salford spaces from the council's register, fifth batch
 
 - Added Theatre Square (Pendleton), LIVIA community woodland (Pendlebury and Clifton) and

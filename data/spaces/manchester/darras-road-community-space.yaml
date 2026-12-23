@@ -1,0 +1,65 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/darras-road-community-space
+name: Darras Road Community Space
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/637034261
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Darras Road
+    (way 637034261, read 23 December 2026)
+ownership:
+  type: private
+  sources: [s2, s3]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 106913/FO/2014/N2 (Darras Road Community Space)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q41mpIAB
+    planning_reference: 106913/FO/2014/N2
+    clause: Conditions 3 (lighting) and 5 (long term management and maintenance)
+    document_date: 2014-11-17
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Design and access statement for 106913/FO/2014/N2
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q41p5IAB
+    planning_reference: 106913/FO/2014/N2
+    clause: Sections 1 and 2 (landowners) and 4 (design, layout and public access)
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Application form for 106913/FO/2014/N2
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q48YNIAZ
+    planning_reference: 106913/FO/2014/N2
+    clause: Sections 3 and 4 (proposal and site)
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Darras Road (OpenStreetMap way 637034261)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/637034261
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small green space on the corner of Darras Road and Levenshulme Road in Gorton,
+  planned on the site of old garages that had been closed off to the public. The design
+  statement says the site will be kept for open access by the public. The plans show an
+  informal play area with a grassed mound, slide and sand pit, raised beds, fruit trees
+  and a new path to Levenshulme Road. The council gave planning permission on 17
+  November 2014 and asked for a long term management plan. The design statement says a
+  housing association was the majority landowner. The point on the map is on Darras
+  Road, not on the space itself. Whether it was built as planned was not checked. The
+  documents read do not state a legal right of public access.
