@@ -1,0 +1,81 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/circle-square-steps-charles-street
+name: Circle Square steps to Charles Street
+council: manchester
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/975708406
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles
+    Street (way 975708406, read 23 December 2026)
+ownership:
+  type: unknown
+  manager: >-
+    A joint venture management company (as planned in the landscape management plan)
+  sources: [s4]
+access:
+  basis: unknown
+  hours: 24 hours a day (council approval of 26 June 2020, condition 8(h))
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Approval of details CDN/20/0009 (plots 5 and 6, Circle Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuJtAIAV
+    planning_reference: CDN/20/0009
+    clause: >-
+      Condition 8(h) of permission 116450/FO/2017 (access control and hours for the
+      public)
+    document_date: 2020-06-26
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Letter with application CDN/20/0009 (plots 5 and 6)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuqvjIAB
+    planning_reference: CDN/20/0009
+    clause: Part (h) (which route is meant, and its hours)
+    checked: 2026-12-23
+  s3:
+    kind: decision_notice
+    title: Approval of details CDN/20/0008 (plots 7 and 8, Circle Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuSzbIAF
+    planning_reference: CDN/20/0008
+    clause: Condition 11(g) (access control and hours for the public)
+    document_date: 2020-06-01
+    checked: 2026-12-23
+  s4:
+    kind: management_plan
+    title: >-
+      Landscape management plan for plots 5 and 6, Circle Square (application
+      CDN/20/0009)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PueeWIAR
+    planning_reference: CDN/20/0009
+    clause: Introduction (who looks after the public realm)
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Charles Street (OpenStreetMap way 975708406)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/975708406
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A stepped walking route between two apartment buildings, plots 5 and 6, that leads
+  from the Circle Square neighbourhood down to Charles Street. A condition of the
+  planning permission asked the developer to confirm how access would be controlled and
+  the hours when the public could use it. The letter sent to the council says the route
+  is not gated and is open to the public 24 hours a day. The council approved the
+  details on that basis on 26 June 2020 (CDN/20/0009). It gave a similar approval for
+  plots 7 and 8 on 1 June 2020 (CDN/20/0008). The point on the map is on Charles Street,
+  not on the steps themselves. A joint venture company looks after the public realm. The
+  documents read do not say who owns the land. The legal basis for public access is not
+  yet confirmed.
