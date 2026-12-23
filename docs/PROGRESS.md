@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): Manchester spaces from the council's register
+
+Done:
+- Added 55 Manchester spaces and improved 21, from planning permissions, approvals of details,
+  management plans and planning agreements on the council's register.
+- The largest groups are city centre squares and walkways, riverside and canalside routes,
+  and estate squares and community gardens on housing trust land.
+- Access basis added, each with its clause: Gorton Curve path (planning obligation),
+  Mayfield Park and the Rochdale Canal undercroft (planning condition). It stays "Not yet
+  confirmed" for the others.
+
+Next: the rest of the housing estate schemes, and older city centre permissions.
+
 ## 2026-12-23 (morning): Salford spaces from the council's register, fifth batch
 
 - Added Theatre Square (Pendleton), LIVIA community woodland (Pendlebury and Clifton) and
