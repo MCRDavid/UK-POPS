@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/castings-square-piccadilly-east
+name: Square at The Castings, Piccadilly East
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/27994826
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Heyrod Street
+    at postcode M1 2WW (way 27994826, read 23 December 2026), a street beside the flats, not
+    at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Packaged-Fiera JV wins green light for Castings
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/packaged-fiera-jv-wins-green-light-for-castings/
+    document_date: 2021-02-10
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Castings, Piccadilly East, Manchester (designer's project list)
+    publisher: re-form landscape architecture
+    url: https://re-formlandscape.com/data/?a=getAll
+    document_date: 2024-04-01
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Heyrod Street (OpenStreetMap way 27994826)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/27994826
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small square that is part of a scheme of 352 flats near Piccadilly station. The council
+  approved the scheme in early 2021, and the landscape designers list the public square
+  among their finished work of 2024. How it can be used today was not checked. The pages
+  read do not say who owns it or state a legal right of public access.

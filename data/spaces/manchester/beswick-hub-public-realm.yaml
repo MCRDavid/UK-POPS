@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/beswick-hub-public-realm
+name: Public space at Beswick Hub, Grey Mare Lane
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: node/11056991661
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Beswick Library
+    (node 11056991661, read 23 December 2026), a building the space surrounds, not at the
+    space itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: East Manchester and the Etihad Campus (designer's project page)
+    publisher: Planit
+    url: https://planit-ie.com/case-studies/east-manchester-and-the-etihad-campus
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Beswick Library (OpenStreetMap node 11056991661)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/11056991661
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Outdoor space linking a library, a public swimming pool, a school and a sports science
+  institute in Beswick. The landscape designers describe it as public space and a focus for
+  the community. How it can be used today was not checked. The page read does not say who
+  owns it or state a legal right of public access.

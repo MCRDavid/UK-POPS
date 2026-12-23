@@ -42,6 +42,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1018626643
     checked: 2026-12-21
+  s4:
+    kind: news
+    title: Work starts on Manchester's Glade of Light
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=330202
+    document_date: 2021-03-24
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: The Glade of Light
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/The_Glade_of_Light
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-21
@@ -49,5 +62,6 @@ summary: >-
   A public square and new public space planned by the council beside Manchester Cathedral,
   in three phases, and approved on 25 January 2019 (121341/VO/2018). The first phase lies
   between the cathedral and Chetham's School of Music. Condition 16 asks for a plan for
-  managing events before the space opens. The documents read do not say which phases were
-  built, and do not set a legal right of public access.
+  managing events before the space opens. The Glade of Light, a memorial garden between
+  the cathedral and the school, opened to the public on 5 January 2022. The documents read
+  do not say which phases were built, and do not set a legal right of public access.
