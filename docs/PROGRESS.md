@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (early): Salford spaces from the council's register
+
+- Added from Salford planning documents: Bankside Boulevard and Collier Square (Greengate),
+  Chapel Wharf boulevard, Adelphi Wharf riverside walkway, St John's Place, Clarendon Park,
+  Exchange Quay, Soapworks riverside park, MediaCity park and dock terrace, and Michigan
+  Walk. Access basis not yet confirmed for any of them.
+- Updated with planning documents: the Piazza at MediaCity, Derwent Street riverside
+  walkway (its 2011 section 106 agreement is on the register), Soapworks and the Quayside
+  walkway.
+
+Next: more Salford leads (Middlewood Locks, Furness Quay, Regent Road, Castle Irwell).
+
 ## 2026-12-22 (night): spaces found on the web, sixth batch
 
 Done:

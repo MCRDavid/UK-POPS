@@ -1,0 +1,75 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. The section 106 agreement is a scan, read by OCR
+# and checked by eye.
+id: salford/michigan-walk
+name: Michigan Walk
+council: salford
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: node/5813634101
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Broadway tram
+    stop (node 5813634101, read 22 December 2026), which the site faces, not at the walk
+    itself
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for outline permission 18/72756/OUT (land west of Michigan Avenue), 2019
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000ZxIRIA0
+    planning_reference: 18/72756/OUT
+    clause: Recitals B and C (owners); definition of Permissive Route; Schedule 3, paragraphs 7 and 8
+    checked: 2026-12-22
+  s2:
+    kind: committee_report
+    title: Officer report on reserved matters application 19/74484/REM
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SFBOIA4
+    planning_reference: 19/74484/REM
+    clause: Landscaping and Public Realm
+    checked: 2026-12-22
+  s3:
+    kind: decision_notice
+    title: Decision notice for reserved matters application 19/74484/REM
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000S7NbIAK
+    planning_reference: 19/74484/REM
+    document_date: 2020-08-20
+    checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision letter OTH/2026/0971 (condition 14, landscape management, first phase)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000jLj9zIAC
+    planning_reference: OTH/2026/0971
+    clause: Condition 14 of 19/74484/REM
+    document_date: 2026-09-03
+    checked: 2026-12-22
+  s5:
+    kind: openstreetmap
+    title: Broadway tram stop (OpenStreetMap node 5813634101)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/5813634101
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A planned car-free route and linear park between new apartment buildings west of Michigan
+  Avenue, linking Broadway tram stop and MediaCity with land to the east. The council
+  approved the layout in August 2020 (19/74484/REM). Its report calls Michigan Walk the main
+  public route through the site for walking and cycling, with trees and places to sit. The
+  2019 section 106 agreement (a legal agreement tied to the planning permission) asks the
+  owners for a scheme for a permissive route through the site, open to the public on foot and
+  by cycle at all times, with closures only for emergencies, repairs or safety. The plan
+  showing that route has not been found, so its exact line is not yet confirmed. The council
+  accepted the landscape management plan for the first phase in September 2026.

@@ -1,0 +1,65 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/exchange-quay-public-realm
+name: Exchange Quay public realm
+council: salford
+status: unknown
+space_type: square
+level: podium
+location:
+  osm_point: way/796497976
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Exchange
+    Quay office estate (way 796497976, read 22 December 2026). The edges of the plaza and
+    paths were not checked against the approved plans
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Officer report for application 14/64635/FUL (Exchange Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000R9cAIAS
+    planning_reference: 14/64635/FUL
+    clause: Description of proposal, items 1, 5, 6 and 10; consultation replies
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 14/64635/FUL (Exchange Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000R89vIAC
+    planning_reference: 14/64635/FUL
+    document_date: 2014-08-06
+    checked: 2026-12-22
+  s3:
+    kind: council_report
+    title: Officer report for application 18/71781/FUL (3 Exchange Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Rp7DIAS
+    planning_reference: 18/71781/FUL
+    clause: Notes on the unadopted area in front of the cafe entrance and on landscaping
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Exchange Quay (OpenStreetMap way 796497976)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/796497976
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Paths, planting and a raised plaza between the office buildings at Exchange Quay, beside
+  the Manchester Ship Canal and Trafford Road. Planning permission 14/64635/FUL (6 August
+  2014) covered new landscaping, a clock tower, a three-metre-wide path to the Exchange Quay
+  tram stop, and better walking links with Soapworks and the riverside walkway. The
+  council's report on it refers to the public realm across the site. A 2018 report on a
+  cafe at 3 Exchange Quay (18/71781/FUL) says the area in front of it is unadopted, which
+  means it is not looked after by the council as a public highway. The documents read do
+  not say who may use the plaza or when, and whether all the 2014 works were carried out was
+  not checked.

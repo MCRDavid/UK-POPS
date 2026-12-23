@@ -1,0 +1,51 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/st-johns-place-chapel-street
+name: St John's Place, Chapel Street
+council: salford
+status: approved
+space_type: square
+level: ground
+location:
+  point: [-2.260234, 53.483185]
+  how_placed: >-
+    Placed at the centre of postcode M3 5JY (postcodes.io, read 22 December 2026), the
+    postcode the council gives for the site at 311 to 313 Chapel Street. The square is at
+    the front of the building, by Chapel Street and Islington Way; its edges were not
+    checked against the plans
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning panel report on application 21/78164/FUL (311 to 313 Chapel Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Nj3NIAS
+    planning_reference: 21/78164/FUL
+    clause: Description of the proposal, design and landscaping sections (public square called St John's Place)
+    document_date: 2021-11-04
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 21/78164/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NlpfIAC
+    planning_reference: 21/78164/FUL
+    clause: Condition 5 (hard and soft landscaping)
+    document_date: 2021-11-29
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square approved on 29 November 2021 on Chapel Street, Salford, opposite the
+  Cathedral of St John, as part of a block of 96 affordable apartments (21/78164/FUL). The
+  council's planning report calls it St John's Place. It describes a place to sit and look
+  at the listed cathedral, with paving, planting and paths, and says most of the spaces
+  around the building are for the public as well as residents. An area at the back corner is
+  only for residents. Condition 5 asks for full landscaping details before the homes are
+  occupied. No document read says who owns the square, sets opening hours or gives a legal
+  right of public access. Whether it has been finished was not checked.

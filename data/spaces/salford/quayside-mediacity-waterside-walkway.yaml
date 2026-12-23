@@ -14,9 +14,7 @@ location:
     postcode the council gives for the site. The line of the walkway was not checked
     against the approved plans
 ownership:
-  type: private
-  how_known: applicant
-  sources: [s1]
+  type: unknown
 access:
   basis: unknown
   sources: []
@@ -30,15 +28,41 @@ sources:
     clause: Part 1 (particulars of development), condition 5 (landscaping and landscape management plan) and condition 8 (opening hours of the container units and their seating)
     document_date: 2022-05-26
     checked: 2026-12-22
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for permission 18/72343/FUL (Lowry Outlet), 2019
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000a34OIAQ
+    planning_reference: 18/72343/FUL
+    clause: Recitals B and D (who holds the land) and the site plan
+    checked: 2026-12-22
+  s3:
+    kind: committee_report
+    title: Planning panel report on application 18/72343/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Rz2sIAC
+    planning_reference: 18/72343/FUL
+    clause: Public Realm and Landscape
+    checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 18/72343/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000YMTEIIA5
+    planning_reference: 18/72343/FUL
+    clause: Condition 9 (public realm management strategy)
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  The outdoor walkway around the Quayside MediaCity shopping centre beside the water at
-  Salford Quays. Planning permission 22/79657/FUL (26 May 2022) allowed the walkway to be
-  altered and extended, with outdoor seating, food, drink and shop units in shipping
-  containers at waterside level, and landscaping and public realm improvements.
-  Condition 8 limits when the units trade and says their seating is not to be used after
-  21:00; it does not set hours for the walkway itself. The applicant was a company, so
-  the owner is likely private. The documents read do not state a legal right of public
-  access.
+  The outdoor walkway around the Quayside MediaCity shopping centre, beside the Manchester
+  Ship Canal at Salford Quays. The council's 2019 report on 18/72343/FUL calls the area a
+  key piece of public realm that brings people on foot to the centre, the wider Quays and
+  the bridge. Permission 22/79657/FUL (26 May 2022) allowed the walkway to be altered and
+  extended, with outdoor seating, food, drink and shop units in shipping containers at
+  waterside level, and landscaping. Condition 8 limits when the units trade and says their
+  seating is not to be used after 21:00; it does not set hours for the walkway itself. The
+  2019 legal agreement says a private company holds the lease of the land next to the
+  building and the council owns the freehold of the rest. It covers payments only. The
+  documents read do not state a legal right of public access.

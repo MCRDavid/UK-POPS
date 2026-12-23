@@ -1,0 +1,60 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/soapworks-park
+name: Soapworks riverside park
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  point: [-2.279673, 53.466801]
+  how_placed: >-
+    Placed at the centre of postcode M5 3LZ (postcodes.io, read 22 December 2026), the
+    postcode the council gives for the site. The park is planned at the river side of the
+    site; its edges were not checked against the approved plans
+ownership:
+  type: public_body
+  how_known: document
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application PA/2023/0435 (Land at Soapworks, Colgate Lane)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000nvHstIAE
+    planning_reference: PA/2023/0435
+    clause: Condition 31 (phasing, including on-site public realm)
+    document_date: 2026-06-01
+    checked: 2026-12-22
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for PA/2023/0435, dated 1 June 2026
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000oOcNaIAK
+    planning_reference: PA/2023/0435
+    clause: Definitions of "Park", "Park Plan" and "Public Access"; Schedule 3, paragraphs 31, 33 and 34
+    document_date: 2026-06-01
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Design and Access Statement for application PA/2023/0435
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000AfdngIAB
+    planning_reference: PA/2023/0435
+    clause: Sections 7.3.6 and 7.3.16 (the park)
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A new park planned at the river side of Soapworks, the former soap factory on Colgate
+  Lane. Planning permission PA/2023/0435 was granted on 1 June 2026. The park
+  would sit beside the old boiler house. The application describes a large lawn, a play area, an orchard with seating and a community pavilion,
+  next to the existing riverside path. The section 106 agreement (a legal agreement tied to
+  the permission) of the same date sets when the park must be finished: within three years
+  of the first homes in phase 1 being lived in if phase 2 has not started within two years
+  of that, or otherwise by dates linked to phase 2. The documents show the plans, not
+  whether building has started.
