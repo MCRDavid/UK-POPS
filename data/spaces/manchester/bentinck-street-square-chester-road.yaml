@@ -52,6 +52,25 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/169761297
     checked: 2026-12-23
+  s5:
+    kind: decision_notice
+    title: >-
+      Decision notice for application CDN/21/0526 (public realm maintenance and other
+      conditions)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqiDOIAZ
+    planning_reference: CDN/21/0526
+    clause: Condition 25 (public realm maintenance schedule)
+    document_date: 2022-02-25
+    checked: 2026-12-23
+  s6:
+    kind: management_plan
+    title: Public realm maintenance schedule, June 2021 (application CDN/21/0526)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrbG6IAJ
+    planning_reference: CDN/21/0526
+    clause: Whole schedule
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
@@ -65,4 +84,6 @@ summary: >-
   the council's highways service as another. The documents read do not set opening hours
   or state a legal right of public access. Whether the square was built was not checked.
   It is a different place from the square planned beside Phoenix House on the same
-  street. The legal basis for public access is not yet confirmed.
+  street. The legal basis for public access is not yet confirmed. The building is now
+  called Sky Gardens. In February 2022 the council accepted a maintenance schedule for
+  its public realm, to be followed for good.

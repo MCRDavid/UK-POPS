@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/charles-street-public-realm
+name: Public space planned at Weston Hall, Charles Street
+council: manchester
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/1423253106
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles Street
+    (way 1423253106, read 23 December 2026), the street the site is on
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Eight-building Manchester student cluster given green light
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/eight-building-manchester-student-cluster-given-green-light
+    document_date: 2026-11-19
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: 50-storey skyscraper features in IQ's vision for Manchester PBSA overhaul
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/50-storey-skyscraper-features-in-iqs-vision-for-manchester-pbsa-overhaul
+    document_date: 2025-11-18
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Charles Street (OpenStreetMap way 1423253106)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1423253106
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  About 0.8 acres of planted public realm planned with five student housing blocks on the
+  site of Weston Hall and the Pendulum Hotel. Councillors voted to approve the scheme in
+  November 2026 (144791/FO/2025). The reports do not say how much of the space would be open
+  to everyone. The pages read do not say who owns it or state a legal right of public
+  access.

@@ -1,0 +1,50 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/river-irk-walkway-blackley-new-road
+name: River Irk walkway, Blackley New Road
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/1072298860
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Blackley
+    New Road (way 1072298860, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 066411/FO/NORTH1/02
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0rSoIAJ
+    planning_reference: 066411/FO/NORTH1/02
+    clause: >-
+      Description, condition 19 (upkeep of the riverside walkway) and condition 20
+      (walkway finished before homes are lived in)
+    document_date: 2003-03-20
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Blackley New Road (OpenStreetMap way 1072298860)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1072298860
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A riverside walkway by the River Irk, approved on 20 March 2003 with 57 homes on a
+  former bleach works off Blackley New Road (066411/FO/NORTH1/02). Condition 20 says no
+  home may be lived in until the walkway is finished. Condition 19 asks for a plan to
+  look after the walkway, its setting and a nearby reservoir. The notice does not set
+  opening hours or state a legal right of public access. A company made the application,
+  so the owner is likely private. The point on the map is on Blackley New Road, not on
+  the walkway itself. Whether the walkway was built, and whether it is open to everyone,
+  was not checked. The legal basis for public access is not yet confirmed.

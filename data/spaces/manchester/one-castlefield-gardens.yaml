@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/one-castlefield-gardens
+name: Green spaces planned at One Castlefield, Ellesmere Street
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: way/121040347
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ellesmere
+    Street (way 121040347, read 23 December 2026), one of the streets beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Allied London unveils One Castlefield proposals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/allied-london-unveils-one-castlefield-proposals
+    document_date: 2026-06-09
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Ellesmere Street (OpenStreetMap way 121040347)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/121040347
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Planted courtyards, play areas and walking routes planned with nearly 600 homes on an
+  empty site near Cornbrook tram stop. The developer said the new public realm would be for
+  residents and visitors alike. The report does not say which parts would be open to
+  everyone. What the council decided was not checked. The page read does not say who owns it
+  or state a legal right of public access.
