@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
 id: salford/springfield-lane-riverside-pocket-park
 name: Riverside pocket park, Springfield Lane (approved)
 council: salford
@@ -30,12 +30,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/47441314
     checked: 2026-12-22
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for 22/80643/FULEIA (Springfield Lane), August 2025
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000SmhowIAB
+    planning_reference: 22/80643/FULEIA
+    clause: Definition of Public Realm; Schedule 3, paragraph 11 (public realm)
+    checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 22/80643/FULEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000SwtiTIAR
+    planning_reference: 22/80643/FULEIA
+    document_date: 2025-08-20
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
-  A small park by the River Irwell, planned as an improvement outside the site of 183 new
-  homes at Springfield Business Centre. An April 2024 report said the council had approved
-  the scheme, application 22/80643/FULEIA. Whether the park has been started, and its exact
-  place, were not confirmed. The page read does not say who owns it or state a legal right
-  of public access.
+  A small park by the River Irwell, planned beside the site of 183 new homes at Springfield
+  Business Centre. The council issued the permission on 20 August 2025 (22/80643/FULEIA).
+  The section 106 agreement (a legal agreement tied to the permission) calls it a riverside
+  park, cycleway and footpath next to the site, to be built by the developer. The council
+  must approve its design before building starts, and nobody can move in until it is
+  finished. The parts of the agreement read do not state a legal right of public access or
+  opening hours. Whether work has started was not checked.
