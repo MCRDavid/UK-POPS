@@ -46,14 +46,35 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/198725251
     checked: 2026-12-17
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 082968/FO/2007/N1 (forming the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q16n8IAB
+    planning_reference: 082968/FO/2007/N1
+    clause: Description and condition 3 (litter bin before the use starts)
+    document_date: 2007-09-07
+    checked: 2026-12-23
+  s5:
+    kind: planning_application
+    title: Statement on adoption and maintenance for application 082968/FO/2007/N1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0zRKIAZ
+    planning_reference: 082968/FO/2007/N1
+    clause: Options 1 and 2 (who would own and look after the square)
+    document_date: 2007-04-24
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
   An area of landscaped public realm in Ancoats, south of Halle St Peter's, with shops,
   restaurants and homes around it. A 2020 officer report says the square is part of the
-  public realm in Ancoats that the City Council manages and maintains, and that the council
-  wants enough space kept in it for visitors and residents. The council has let nearby
-  businesses put tables and chairs on small parts of the square for set periods. The
-  documents read do not say who owns the square or state a legal right of public access
-  to it.
+  public realm in Ancoats that the City Council manages and maintains, and that the
+  council wants enough space kept in it for visitors and residents. The council has let
+  nearby businesses put tables and chairs on small parts of the square for set periods.
+  The documents read do not say who owns the square or state a legal right of public
+  access to it. The square was approved on 7 September 2007 as a sunken public square. A
+  2007 statement says a regional public body owned the land then, and that it would pass
+  either to the council, kept separate from the highway, or to a management company paid
+  for by local estate charges. Which one happened was not found.

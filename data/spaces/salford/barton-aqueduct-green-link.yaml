@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/barton-aqueduct-green-link
+name: Barton Aqueduct Green Link
+council: salford
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/591877688
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Barton Swing
+    Aqueduct (way 591877688, read 23 December 2026). The route crosses the boundary between
+    Salford and Trafford here; the Salford part is on the north side
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning officer's report on application 21/77582/FUL (Barton Aqueduct)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Ne1FIAS
+    planning_reference: 21/77582/FUL
+    clause: Description of the site and of the proposal
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 21/77582/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NgblIAC
+    planning_reference: 21/77582/FUL
+    clause: Conditions 20 (paths) and 21 (servicing and management strategy)
+    document_date: 2021-12-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Barton Swing Aqueduct (OpenStreetMap way 591877688)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/591877688
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walking and cycling route along the Bridgewater Canal over the Manchester Ship Canal,
+  approved in December 2021 (21/77582/FUL). It would replace a towpath removed in the 1980s,
+  with ramps on to the swing aqueduct, a new bridge over Barton Lane and a path through
+  Upper Pocket Park, which was overgrown and closed to the public at the time. Gates would
+  shut the aqueduct while it is moving. The permission asks for a plan for looking after the
+  site for as long as the public have access (condition 21), but does not say when or on what
+  terms it must be open. The land's owner is not named in the documents read, and whether the
+  route has been built was not checked. The legal basis for public access is not yet
+  confirmed.

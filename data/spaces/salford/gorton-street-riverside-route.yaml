@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. The agreement is a scan, read by OCR and checked
+# by eye where relied on.
+id: salford/gorton-street-riverside-route
+name: Permissive route, Gorton Street to the River Irwell (approved)
+council: salford
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/159131980
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gorton Street,
+    Greengate (way 159131980, read 23 December 2026), where the route starts
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for 23/82208/FULEIA (Gorton Street), March 2025
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000K0dcAIAR
+    planning_reference: 23/82208/FULEIA
+    clause: Part 6 (permissive route), paragraphs 7.1 to 7.6; definitions and plan of the permissive route
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 23/82208/FULEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000J8fmRIAR
+    planning_reference: 23/82208/FULEIA
+    clause: Condition 32 (public realm and access from the riverside walkway)
+    document_date: 2025-03-20
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Gorton Street (OpenStreetMap way 159131980)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/159131980
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new route for walking and cycling beside the railway arches at Gorton Street, Greengate,
+  joining the street to the existing walk along the River Irwell. It is part of a 42-storey
+  co-living building approved in March 2025 (23/82208/FULEIA). The section 106 agreement (a
+  legal agreement tied to the permission) says the building cannot be used until the route
+  is finished. After that the owner must allow the public to use it freely at all times and
+  for good. It may be closed for a time for emergencies, repairs or public safety, and the
+  council can ask for it to be reopened. Signs must say that the route is privately owned
+  and used by permission, and that it is not a public highway. Whether building has started
+  was not checked. The legal basis for public access is not yet confirmed here.

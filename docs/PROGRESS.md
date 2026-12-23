@@ -7,15 +7,26 @@ the owner. Keep entries short and factual.
 ## 2026-12-23 (morning): spaces found on the web, eleventh batch
 
 Done:
-- Thirteen more spaces, from a sweep of local news sites and community garden pages.
+- Twelve more spaces, from a sweep of local news sites and community garden pages.
   Manchester: Fallowfield Secret Garden, Chorlton Community Garden, the square by the
   Leonardo Hotel on Adair Street, and plans at Lever Street and 12 to 16 Piccadilly.
   Salford: Cleavley Community Forest Garden, the Islington Mill and Horsham Street gardens,
-  the square at Little Hulton District Centre, and plans at Hazelhurst Farm, Robert Hall
-  Street, Pendlebury Road and Trinity Way.
+  the square at Little Hulton District Centre, and plans at Robert Hall Street, Pendlebury
+  Road and Trinity Way.
 - Access basis is "Not yet confirmed" for all of them.
 
 Next: health, university and estate sites, then older leads.
+
+## 2026-12-23 (morning): Salford spaces from the council's register, third batch
+
+- Added from planning documents: routes at Gorton Street, Derwent Street and Furness Quay
+  (each with a section 106 agreement that has public access terms), Stanley Street gateway
+  (Plot A1), Walkden town centre boulevard, the village green at Hazelhurst Farm and the
+  Barton Aqueduct Green Link. Access basis not yet confirmed for any of them.
+- Added planning documents to Erie Basin, and the agreement's date to Crescent Innovation
+  North.
+
+Next: the last applications found by the register keyword sweep.
 
 ## 2026-12-23 (morning): spaces found on the web, tenth batch
 
