@@ -50,14 +50,34 @@ sources:
     planning_reference: 10/59710/FUL
     clause: Section 25, ownership certificate B, notice recipient
     checked: 2026-12-20
+  s5:
+    kind: committee_report
+    title: Planning officer's report on application 16/67779/FULEIA (35-storey building at Bridge Street and New Bailey Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RNNcIAO
+    planning_reference: 16/67779/FULEIA
+    clause: Description of the site; layout (public realm); planning history
+    checked: 2026-12-23
+  s6:
+    kind: decision_notice
+    title: Decision notice for application 16/67779/FULEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000REEaIAO
+    planning_reference: 16/67779/FULEIA
+    clause: Condition 20 (management of the public realm)
+    document_date: 2016-09-28
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-20
+  last_reviewed: 2026-12-23
 summary: >-
-  A new public space and riverside walkway on land beside the River Irwell at West
-  Riverside, New Bailey Street, approved on 1 February 2011 (planning permission
-  10/59710/FUL) together with a private car park. Condition 4 says the public realm and
-  landscaping are managed and maintained under an approved landscape management and
-  maintenance document. The application's ownership certificate names a company as an
-  owner of part of the land. The documents read do not say whether it was built, or set a
-  legal right of public access.
+  A public space and riverside walkway on land beside the River Irwell at West Riverside,
+  New Bailey Street, approved on 1 February 2011 (planning permission 10/59710/FUL)
+  together with a private car park. Condition 4 says the public realm and landscaping are
+  managed and maintained under an approved landscape management and maintenance document.
+  The application's ownership certificate names a company as an owner of part of the land.
+  In September 2016 a tall residential building was approved on part of the site
+  (16/67779/FULEIA). Its planning report says the land already had significant public
+  realm, most of it to be kept, linking New Bailey Street to the space in front of the
+  Lowry Hotel. Condition 20 asks for a scheme to manage the public realm. The documents
+  read do not set a legal right of public access.

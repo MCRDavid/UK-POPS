@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
 id: salford/oldfield-basin-public-spaces
 name: Public spaces at Oldfield Basin, Oldfield Road (approved)
 council: salford
@@ -11,7 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent Trading
     Estate (way 256408651, read 22 December 2026), the site being redeveloped
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -36,11 +38,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/256408651
     checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision notice for application PA/2024/1152 (Regent Trading Estate)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000DHE2HIAX
+    planning_reference: PA/2024/1152
+    document_date: 2024-11-08
+    checked: 2026-12-23
+  s5:
+    kind: committee_report
+    title: Planning officer's report on application PA/2024/1152
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000CsN5wIAF
+    planning_reference: PA/2024/1152
+    clause: Description of the proposal; site layout, public realm and connectivity
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
-  New public spaces planned with 90 affordable homes on the former Regent Trading Estate,
-  next to Islington Mill. Reports in late 2024 said the plans were approved and work would
-  start in 2025. How far the work has got was not checked. The pages read do not say who
-  owns them or state a legal right of public access.
+  New public spaces planned with 90 homes on the former Regent Trading Estate, next to
+  Islington Mill, approved on 8 November 2024 (PA/2024/1152). The planning report
+  describes a new street for walking and cycling, called Maker Street, joining the
+  Islington area to Oldfield Road with stepped and step-free ways in. It leads to
+  Festival Yard, a shared yard that would still be used for parking and deliveries and
+  could host outdoor events. A community garden with growing spaces is planned over the
+  old canal basin. The applicant was a development company, so the owner is likely private.
+  News reports said work would start in 2025, and how far it has got was not checked. The
+  documents read do not state a legal right of public access.
