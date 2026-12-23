@@ -22,8 +22,12 @@ ownership:
   how_known: applicant
   sources: [s1]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    The 1996 section 106 agreement says the Civic Square is not to be used other than as
+    public open space unless the council approves otherwise (clause 13). It sets no opening
+    hours. Whether a later agreement or approval changed this was not checked
+  sources: [s4]
 sources:
   s1:
     kind: planning_application
@@ -56,7 +60,7 @@ sources:
     clause: Definition of "The Civic Square" and clause 13 (the Civic Square not to be used otherwise than as public open space)
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
   A square in front of the Great Northern Warehouse, between Deansgate and Peter Street.
@@ -69,6 +73,6 @@ summary: >-
   agreement, for the 1990s redevelopment (048574/FO/CITY3/95), defines a new Civic Square
   on the land fronting Peter Street, Deansgate and Watson Street. In clause 13 the
   developer of the time promised the council that the Civic Square would not be used
-  other than as public open space, unless the council approved otherwise. Whether that
-  agreement still binds the square today was not checked, and the legal basis for public
-  access is not yet confirmed.
+  other than as public open space, unless the council approved otherwise. The access
+  basis shown is that clause. Whether a later agreement or approval changed it was not
+  checked.

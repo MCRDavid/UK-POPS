@@ -16,8 +16,15 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    On foot at all times, but only from 21 working days after the council gives a written
+    notice. Until then the footpath stays gated and closed. No record of the notice was
+    found (2014 section 106 agreement, Schedule 4, paragraphs 1 to 2.1)
+  closures: >-
+    May be closed for a time for emergencies, maintenance, repair or public health and
+    safety (Schedule 4, paragraph 2.1)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -41,7 +48,7 @@ sources:
     url: https://www.openstreetmap.org/way/256474191
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
   A footpath along the River Irwell at the edge of the One Greengate site, approved in June
