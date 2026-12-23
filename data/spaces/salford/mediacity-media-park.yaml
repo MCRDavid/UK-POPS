@@ -1,0 +1,47 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/mediacity-media-park
+name: Media Park, MediaCity
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/575381171
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for MediaCityUK
+    (way 575381171, read 22 December 2026), the wider area, not at the park itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: MediaCityUK opens (designer's news page)
+    publisher: Gillespies
+    url: https://www.gillespies.co.uk/news/mediacityuk-opens
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: >-
+      Planning permission is granted for the public realm of mediacity:uk (designer's news
+      page)
+    publisher: Gillespies
+    url: https://www.gillespies.co.uk/stories/planning-permission-is-granted-for-the-public-realm-of-mediacityuk
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: MediaCityUK (OpenStreetMap way 575381171)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/575381171
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A small park with natural planting and timber decking, beside the MediaCity piazza at
+  Salford Quays. The landscape designers call it a place for strolling, relaxing and working
+  outdoors, and part of about 11 acres of public spaces in the first phase of MediaCity. The
+  piazza has its own entry. The state of the park today was not checked. The pages read do
+  not say who owns it or state a legal right of public access.
