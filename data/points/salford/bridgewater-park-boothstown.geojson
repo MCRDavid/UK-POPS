@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/bridgewater-park-boothstown",
+  "osm": "way/68457768",
+  "read": "2026-12-23",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.4181771,
+   53.4983963
+  ]
+ }
+}
