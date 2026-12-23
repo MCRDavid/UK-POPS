@@ -1,0 +1,75 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/soda-pedestrian-route-boundary-street-west
+name: School of Digital Arts pedestrian route, Boundary Street West
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/693555191
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Boundary
+    Street West (way 693555191, read 23 December 2026), where the route starts, not at
+    the route itself
+ownership:
+  type: university
+  manager: The university, using its own maintenance plans
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1]
+sources:
+  s1:
+    kind: council_report
+    title: Officer report for application 125565/JO/2019 (School of Digital Arts)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuOzWIAV
+    planning_reference: 125565/JO/2019
+    clause: Description of the scheme and disabled access section
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 125565/JO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuIkUIAV
+    planning_reference: 125565/JO/2019
+    clause: Condition 16 (public realm maintenance)
+    document_date: 2020-04-24
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Application form for application 125565/JO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PunRsIAJ
+    planning_reference: 125565/JO/2019
+    clause: Certificate A (the applicant as sole owner)
+    checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision on details for application CDN/21/0370
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrEd1IAF
+    planning_reference: CDN/21/0370
+    clause: Condition 16 (public realm maintenance strategy)
+    document_date: 2021-10-15
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Boundary Street West (OpenStreetMap way 693555191)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/693555191
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped walking and cycling route between Boundary Street West and Rosamond
+  Street West, beside the School of Digital Arts at Manchester Metropolitan University.
+  The officer report for the April 2020 permission (125565/JO/2019) says it takes the
+  place of part of Higher Chatham Street, which would be closed to traffic and built
+  over. It describes a gap of 7.5 metres between the buildings, with paving, stone
+  benches, planters and lighting. The report says the route would be level and free of
+  obstacles. The university signed the application form as sole owner. The council
+  approved the maintenance plans on 15 October 2021. The documents read do not set
+  opening hours or state a legal right of public access.
