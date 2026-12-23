@@ -2,7 +2,7 @@
 id: manchester/gorton-public-square
 name: Gorton public square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -48,14 +48,32 @@ sources:
     publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
     url: https://api.postcodes.io/postcodes/M18%208LD
     checked: 2026-12-13
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 143786/VO/2025 (extension of the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKM19IAH
+    planning_reference: 143786/VO/2025
+    document_date: 2025-10-10
+    checked: 2026-12-23
+  s6:
+    kind: council_report
+    title: Officer report for application 143786/VO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKJceIAH
+    planning_reference: 143786/VO/2025
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-13
+  last_reviewed: 2026-12-23
 summary: >-
-  A new public square made from part of the Gorton Retail Market car park on Garratt Way,
-  approved on 16 October 2024 as a City Council development. A later change added a ramp
-  from Garratt Way and altered the planting. The permission requires lighting and soil
-  checks before the public uses the square, and management and maintenance arrangements,
-  but none of the documents read says who owns the square, sets opening hours or states a
-  legal right of public access. The officer report says Tesco owns the land between its
-  store and the square. Whether the square is open yet is not known.
+  A new public square made from part of the Gorton Retail Market car park on Garratt
+  Way, approved on 16 October 2024 as a City Council development. A later change added a
+  ramp from Garratt Way and altered the planting. The permission requires lighting and
+  soil checks before the public uses the square, and management and maintenance
+  arrangements, but none of the documents read says who owns the square, sets opening
+  hours or states a legal right of public access. The officer report says Tesco owns the
+  land between its store and the square. A
+  further permission of 10 October 2025 allows the square to grow into part of the car
+  park, with play equipment, and its officer report describes the first part as recently
+  completed.
