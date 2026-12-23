@@ -15,7 +15,7 @@ ownership:
   type: unknown
   sources: [s2]
 access:
-  basis: unknown
+  basis: planning_condition
   hours: 7am to 10pm (condition 5 of the 2015 permission for the gates)
   closures: Gates approved in 2015 let the towpath be closed between 10pm and 7am
   sources: [s1]
@@ -48,7 +48,7 @@ sources:
     url: https://www.openstreetmap.org/way/179047351
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
   The covered stretch of Rochdale Canal towpath that runs under buildings near
@@ -58,6 +58,4 @@ summary: >-
   of that permission covers the hours it must be open to everyone, 7am to 10pm. The
   application form says the night closure would rest on a public space protection order,
   which is a council order that can restrict access to a place. The form lists a
-  waterways charity, a court and a company as owners of parts of the site. The documents
-  were not checked against what happens on site today, and the legal basis for public
-  access is not yet confirmed.
+  waterways charity, a court and a company as owners of parts of the site. Whether the gates still follow these hours was not checked.
