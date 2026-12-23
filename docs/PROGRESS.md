@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): Salford spaces from the council's register, fourth batch
+
+- Ten Salford spaces now show a planning agreement as the access basis, each with its
+  clause: Derwent Street walkway and riverside link, Collier Square, Bankside Boulevard,
+  Soapworks routes and park, St Clement's Drive route, Gorton Street route, Furness Quay
+  and Wilburn Basin.
+- Added: the canalside walkway at The Moorings (Worsley), Ashtons Field (Little Hulton) and
+  Cleavley Community Forest Garden (Winton). Access basis not yet confirmed for them.
+- Updated Wilburn Basin (2015 agreement), Riverside Place (December 2026 landscape
+  statement) and West Riverside, which now includes the New Bailey Street riverside walk
+  that had a second entry.
+
+Next: follow-up decisions on how riverside walks and squares are managed.
+
 ## 2026-12-23 (morning): Salford spaces from the council's register, third batch
 
 - Added from planning documents: routes at Gorton Street, Derwent Street and Furness Quay
