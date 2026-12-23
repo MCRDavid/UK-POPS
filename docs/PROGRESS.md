@@ -18,6 +18,19 @@ the owner. Keep entries short and factual.
 
 Next: follow-up decisions on how riverside walks and squares are managed.
 
+## 2026-12-23 (morning): spaces found on the web, eleventh batch
+
+Done:
+- Twelve more spaces, from a sweep of local news sites and community garden pages.
+  Manchester: Fallowfield Secret Garden, Chorlton Community Garden, the square by the
+  Leonardo Hotel on Adair Street, and plans at Lever Street and 12 to 16 Piccadilly.
+  Salford: Cleavley Community Forest Garden, the Islington Mill and Horsham Street gardens,
+  the square at Little Hulton District Centre, and plans at Robert Hall Street, Pendlebury
+  Road and Trinity Way.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: health, university and estate sites, then older leads.
+
 ## 2026-12-23 (morning): Salford spaces from the council's register, third batch
 
 - Added from planning documents: routes at Gorton Street, Derwent Street and Furness Quay

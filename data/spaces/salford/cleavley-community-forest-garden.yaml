@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sources read on 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
 id: salford/cleavley-community-forest-garden
@@ -15,11 +16,29 @@ location:
 ownership:
   type: public_body
   sources: [s1]
+=======
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/cleavley-community-forest-garden
+name: Cleavley Community Forest Garden, Winton
+council: salford
+status: partly_open
+space_type: other
+level: ground
+location:
+  osm_point: relation/8514093
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cleavley
+    Athletics Track (relation 8514093, read 23 December 2026), the running track next to the
+    garden
+ownership:
+  type: unknown
+>>>>>>> origin/main
 access:
   basis: unknown
   sources: []
 sources:
   s1:
+<<<<<<< HEAD
     kind: committee_report
     title: Planning officer's report on application 21/77586/FUL (Cleavley Community Forest Garden)
     publisher: Salford City Council
@@ -41,11 +60,42 @@ sources:
     title: Cleavley allotments (OpenStreetMap way 93895082)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/93895082
+=======
+    kind: other
+    title: >-
+      Cleavley Community Forest Garden: Creating a thriving hub for the community
+    publisher: University of Salford
+    url: https://www.salford.ac.uk/news/cleavley-community-forest-garden-creating-a-thriving-hub-for-the-community
+    document_date: 2026-06-09
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Eccles Community Garden welcomes visitors to their new Ivy Den Café
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2021/10/05/ivy-den-cafe-eccles-community-garden/
+    document_date: 2021-10-05
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: >-
+      Green Salford: Eccles community garden receives sustainable rainwater collection
+      system
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2024/11/26/eccles-community-garden-to-receive-sustainable-watering-system/
+    document_date: 2024-11-26
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Cleavley Athletics Track (OpenStreetMap relation 8514093)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/8514093
+>>>>>>> origin/main
     checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
+<<<<<<< HEAD
   A community garden on a former tree nursery off Blantyre Street, Winton, close to the Port
   Salford Greenway. The council's planning report says the council owns the land and has
   leased it to a community organisation, which grows food there, runs learning sessions and
@@ -53,3 +103,10 @@ summary: >-
   it may open only from 10am to 4pm on weekdays and 11am to 4pm at weekends (condition 6).
   That limits the hours but does not promise public access. Whether the garden is open
   today was not checked. The legal basis for public access is not yet confirmed.
+=======
+  A garden and small woodland made from overgrown land, with a cafe that opened in 2021. A
+  social enterprise runs it and holds workshops for schools and local people. A university
+  page of June 2026 calls it a thriving community hub. It opens at set times, so check
+  before going. The pages read do not say who owns it or state a legal right of public
+  access.
+>>>>>>> origin/main

@@ -2,15 +2,24 @@
  "type": "Feature",
  "properties": {
   "id": "salford/cleavley-community-forest-garden",
+<<<<<<< HEAD
   "osm": "way/93895082",
+=======
+  "osm": "relation/8514093",
+>>>>>>> origin/main
   "read": "2026-12-23",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
+<<<<<<< HEAD
    -2.3760652,
    53.4900392
+=======
+   -2.3717789,
+   53.4874406
+>>>>>>> origin/main
   ]
  }
 }

@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/robert-hall-street-parks
+name: Public parks planned at Robert Hall Street, Ordsall
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/23937358
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Robert Hall
+    Street (way 23937358, read 23 December 2026), the street the site is off
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Vistry seals £60m deal to build 270 homes in Ordsall
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2024/08/22/vistry-seals-60m-deal-to-build-270-homes-in-ordsall/
+    document_date: 2024-08-22
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Seddon primed for £40m Salford contract
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/seddon-primed-for-40m-salford-contract
+    document_date: 2026-09-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Robert Hall Street (OpenStreetMap way 23937358)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/23937358
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New public parks, and better open space, planned with 274 homes on about 10 acres off
+  Robert Hall Street and West Park Street. The plans were approved in 2024. A September 2026
+  report said the City Council was about to sign a contract for the first 144 homes. Whether
+  work has started was not checked. The pages read do not say who owns it or state a legal
+  right of public access.

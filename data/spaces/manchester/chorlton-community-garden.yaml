@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/chorlton-community-garden
+name: Chorlton Community Garden, Manchester Road
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/60257373
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chorlton
+    Library (way 60257373, read 23 December 2026), the library next to the garden
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Escape city life and explore Greater Manchester's community gardens
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/explore-greater-manchesters-community-gardens
+    document_date: 2026-04-15
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Chorlton Library (OpenStreetMap way 60257373)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/60257373
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small garden between Chorlton Library and a pub on Manchester Road, on the site of old
+  public toilets. Local volunteers look after it. An April 2026 article describes it as a
+  welcoming space for people and wildlife, with free activities. Opening times were not
+  given. The page read does not say who owns it or state a legal right of public access.

@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/horsham-street-community-garden
+name: Horsham Street community garden, Langworthy
+council: salford
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/32338328
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Horsham Street
+    (way 32338328, read 23 December 2026), the street the garden is on
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Langworthy community garden project breaks ground
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2021/12/14/we-want-this-to-be-a-place-for-everyone-to-enjoy-langworthy-community-garden-project-breaks-ground/
+    document_date: 2021-12-14
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Horsham Street (OpenStreetMap way 32338328)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/32338328
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small garden made by neighbours on a patch of grass next to a dental practice. Work
+  began in December 2021, and the group said it wanted the garden to be a place for everyone
+  to enjoy. The state of the garden today was not checked. The page read does not say who
+  owns it or state a legal right of public access.

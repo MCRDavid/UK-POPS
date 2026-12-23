@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/pendlebury-road-pocket-park
+name: Pocket park planned off Pendlebury Road, Swinton
+council: salford
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/170515509
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pendlebury Road
+    (way 170515509, read 23 December 2026), the street the site is off
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: How brand-new social rent homes could create a new affordable community in Swinton
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/brand-new-social-rent-homes-create-new-affordable-community-swinton
+    document_date: 2026-09-17
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Pendlebury Road (OpenStreetMap way 170515509)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/170515509
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small park planned in the middle of 218 affordable homes on the site of an old toy
+  warehouse. A September 2026 report said a planning application had been made. It does not
+  say whether the park would be open to everyone. No decision was found. The page read does
+  not say who owns it or state a legal right of public access.

@@ -1,0 +1,54 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/trinity-square-bridge-street
+name: Trinity Square, Bridge Street
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/85618365
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Trinity
+    Square (way 85618365, read 23 December 2026)
+ownership:
+  type: public_body
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: Tree statement for application 095461/FO/2011/C1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pzeh0IAB
+    planning_reference: 095461/FO/2011/C1
+    clause: >-
+      Proposals including replanting (use of the square and the route to Spinningfields)
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Application form for application 095461/FO/2011/C1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q102bIAB
+    planning_reference: 095461/FO/2011/C1
+    clause: Applicant, site address and Certificate A (the applicant as sole owner)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Trinity Square (OpenStreetMap way 85618365)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/85618365
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small paved square in the city centre, bounded by Bridge Street, St Mary's Parsonage
+  and King Street West. In 2011 the council approved its own plans (095461/FO/2011/C1)
+  to repave it, plant 16 new trees and add seating. The application described the aim as
+  a place to sit, relax and meet, on the walking route between Spinningfields and the
+  main shopping area. The council signed the form as owner. OpenStreetMap maps the
+  square as a pedestrian area. The documents read do not say how much of it is public
+  highway, so the legal basis for public access is not yet confirmed.

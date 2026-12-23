@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/adair-street-hotel-square
+name: Square by the Leonardo Hotel, Adair Street
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1193781507
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Leonardo
+    Hotel Manchester Piccadilly (way 1193781507, read 23 December 2026), the hotel beside
+    the square
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: B&K confirmed for £35m Manchester 'Jenga' hotel
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2020/04/15/bk-confirmed-for-35m-manchester-jenga-hotel/
+    document_date: 2020-04-15
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: £28m Manchester Piccadilly East flats approved
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2022/03/21/28m-manchester-piccadilly-east-flats-approved/
+    document_date: 2022-03-21
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Leonardo Hotel Manchester Piccadilly (OpenStreetMap way 1193781507)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1193781507
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A planted square beside a hotel near Piccadilly station. In 2020 the developer said it was
+  creating a public square with a cafe bar, as outside space that anyone could enjoy. A
+  March 2022 report said the hotel and square were being built and due to open that spring.
+  The state of the square today was not checked. The pages read do not say who owns it or
+  state a legal right of public access.
