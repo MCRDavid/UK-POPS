@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/manchester-velopark
+name: Velopark public space, Etihad Campus
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/1217027017
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Velopark
+    Bridge (way 1217027017, read 23 December 2026), the bridge beside the space, not at the
+    space itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: East Manchester and the Etihad Campus (designer's project page)
+    publisher: Planit
+    url: https://planit-ie.com/case-studies/east-manchester-and-the-etihad-campus
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Velopark Bridge (OpenStreetMap way 1217027017)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1217027017
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Paved and planted space beside the National Cycling Centre in Clayton, stepping down to
+  the Ashton Canal. The landscape designers call it an urban park and a place for wheeled
+  sports and events through the year. A bridge over the canal links it to Beswick. Whether
+  it is open at all times was not checked. The page read does not say who owns it or state a
+  legal right of public access.

@@ -1,0 +1,55 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/medlock-square-etihad-campus
+name: Medlock Square, Etihad Campus
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: node/6990397522
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Etihad
+    Campus tram stop (node 6990397522, read 23 December 2026), which is near the square, not
+    at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Manchester City FC's Etihad Campus to see 3000-cap venue open this year
+    publisher: Access All Areas
+    url: https://accessaa.co.uk/?p=5311167
+    document_date: 2026-03-04
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: >-
+      Medlock Square: £300m Entertainment Destination Opening in East Manchester
+    publisher: Meet in Manchester
+    url: https://www.meetinmanchester.com/why-manchester/news/post/manchesters-new-entertainment-destination-named-medlock-square/
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Manchester City Museum Experience is now open at Etihad Campus
+    publisher: Secret Manchester
+    url: https://secretmanchester.com/manchester-city-football-club-museum-medlock-square/
+    document_date: 2026-12-14
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Etihad Campus tram stop (OpenStreetMap node 6990397522)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/6990397522
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new square with cafes, restaurants and a covered events space for 3,000 people, between
+  the Etihad Stadium and the Co-op Live arena. Those behind it say it is meant for everyday
+  visitors as well as event crowds. A museum there opened in December 2026. Whether the
+  square is open all the time, and what happens on event days, was not confirmed. The pages
+  read do not say who owns it or state a legal right of public access.

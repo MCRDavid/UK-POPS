@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/bexley-square
+name: Bexley Square, Chapel Street
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/263783852
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bexley Square
+    (way 263783852, read 23 December 2026), the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Salford finishes new Cathedral Gardens
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salford-finishes-new-cathedral-gardens/
+    document_date: 2010-08-10
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Salford Town Hall
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Salford_Town_Hall
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Bexley Square (OpenStreetMap way 263783852)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/263783852
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A paved square in front of the old Salford Town Hall, off Chapel Street. A 2010 report
+  said walkways around it were improved with the cathedral gardens next door, as part of
+  public space works along Chapel Street. The state of the square today was not checked. The
+  pages read do not say who owns it or state a legal right of public access.

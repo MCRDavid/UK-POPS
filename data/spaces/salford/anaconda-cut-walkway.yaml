@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/anaconda-cut-walkway
+name: Walkway through Anaconda Cut, Greengate
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/722893550
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Anaconda Cut
+    (way 722893550, read 23 December 2026), the building the walkway passes through
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Anaconda Cut (architect's project page)
+    publisher: OMI Architects
+    url: https://www.omiarchitects.com/works/anacondacut/
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Anaconda Cut (OpenStreetMap way 722893550)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/722893550
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walkway through the site of a tower of flats, designed to link the old street of
+  Greengate with the River Irwell. The architects call it public realm (outdoor space meant
+  for everyone) and say the building was completed in 2018. Whether the walkway is open
+  today, and at what times, was not checked. The page read does not say who owns it or state
+  a legal right of public access.

@@ -1,0 +1,54 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/holt-town-confluence-park
+name: Confluence Park, Holt Town (planned)
+council: manchester
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/1457219510
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
+    called Holt Town (way 1457219510, read 23 December 2026), a street in the area, so this
+    point is only a rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Green light for Holt Town (designer's news page)
+    publisher: Studio Egret West
+    url: https://studioegretwest.com/news/green-light-for-holt-town
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Sign-off nears for 4,500-home Holt Town vision as fresh images emerge
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/sign-off-nears-for-4500-home-holt-town-vision-as-fresh-images-emerge/
+    document_date: 2025-01-15
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Holt Town start nears with major land acquisition
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/holt-town-start-nears-with-major-land-acquisition/
+    document_date: 2025-04-29
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Holt Town (OpenStreetMap way 1457219510)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1457219510
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A river park suggested in the council's framework for new homes at Holt Town, between the
+  city centre and the Etihad Campus. The framework, approved in early 2025, speaks of 15
+  acres of green space in all, with better settings for the river and canal. No planning
+  application for the park was found. The pages read do not say who owns it or state a legal
+  right of public access.

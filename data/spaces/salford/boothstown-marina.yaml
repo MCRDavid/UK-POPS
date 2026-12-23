@@ -1,0 +1,38 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/boothstown-marina
+name: Boothstown Marina
+council: salford
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/148831622
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Boothstown
+    Marina (way 148831622, read 23 December 2026), the water, not the paths around it
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Countryside and waterways
+    publisher: Visit Salford
+    url: https://www.visitsalford.info/what-to-see-and-do/countryside-and-waterways/
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Boothstown Marina (OpenStreetMap way 148831622)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/148831622
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A marina on the Bridgewater Canal at Boothstown, with moorings, a pub and a walk of about
+  30 minutes along the canal to Worsley. The visitor website recommends it as a place to
+  spend time by the water. It does not say which paths are open at all times. The page read
+  does not say who owns it or state a legal right of public access.

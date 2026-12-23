@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/fishmarket-square-high-street
+name: Fishmarket square, High Street, Northern Quarter
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/236429523
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
+    part of High Street, Northern Quarter (way 236429523, read 23 December 2026), the street
+    beside the old fish market walls, not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Ician (designer's project page)
+    publisher: Landscape Projects
+    url: https://www.landscapeprojects.co.uk/copy-of-whitefield
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: High Street (OpenStreetMap way 236429523)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/236429523
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A square behind the old Smithfield fish market walls, with flats and shops around it. The
+  landscape designers say it was made for markets and events, as part of a set of streets,
+  squares and courtyards. Whether it is open to the public today was not checked. The page
+  read does not say who owns it or state a legal right of public access.

@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/engineering-campus-events-square
+name: Events square, Manchester Engineering Campus
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1067005194
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Booth Street
+    East (way 1067005194, read 23 December 2026), a street beside the engineering buildings,
+    not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Manchester Engineering Campus Development (designer's project page)
+    publisher: BDP
+    url: https://www.bdp.com/uk/projects/manchester-engineering-campus-development
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Booth Street East (OpenStreetMap way 1067005194)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1067005194
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A square with trees and planting, made as part of the University of Manchester's
+  engineering buildings near Oxford Road. The designers describe it as public space for
+  events. Whether anyone can use it at any time was not confirmed. The page read does not
+  say who owns it or state a legal right of public access.

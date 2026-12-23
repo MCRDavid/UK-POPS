@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/plant-noma-gardens
+name: Plant NOMA gardens, Dantzic Street
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/195773785
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Dantzic Street
+    in the NOMA area (way 195773785, read 23 December 2026), a street through the area, as
+    the gardens are spread around it
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: NOMA brings city gardening to Manchester
+    publisher: NOMA
+    url: https://noma-manchester.com/?p=5029
+    document_date: 2022-05-20
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: >-
+      Meet Plant NOMA: the team redefining Manchester's urban biodiversity
+    publisher: In Our Nature
+    url: https://inournature.squarespace.com/inspiration/meet-plant-noma
+    document_date: 2023-08-09
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Dantzic Street (OpenStreetMap way 195773785)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/195773785
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Community gardens made on spare pieces of land across the NOMA area, north of Victoria
+  station. A gardening group looks after them with the area's developers and local people,
+  and has run gardening sessions open to the public. Which gardens remain, as building work
+  goes on, was not checked. The pages read do not say who owns it or state a legal right of
+  public access.
