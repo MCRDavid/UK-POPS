@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/catalan-square
+name: Catalan Square, Castlefield
+council: manchester
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/28027260
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Catalan Square
+    (way 28027260, read 23 December 2026), the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: >-
+      Exploring Greater Manchester: Castlefield
+    publisher: Manchester Geographical Society
+    url: https://www.mangeogsoc.org.uk/egm/1_4_Castlefield.pdf
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: >-
+      Castlefield: Manchester's battered and tarnished jewel in the crown
+    publisher: Confidentials
+    url: https://confidentials.com/manchester/castlefield-manchesters-battered-and-tarnished-jewel-in-the-crown
+    document_date: 2022-07-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Catalan Square (OpenStreetMap way 28027260)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/28027260
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A paved canalside square from 1995, with bars around it. The Merchants' Bridge footbridge
+  joins it to Slate Wharf across the Bridgewater Canal. A walking guide by the Manchester
+  Geographical Society leads people through the square. A 2022 article says one estate
+  company owns much of the land south of the railway viaducts, but does not name this
+  square. No legal right of public access is stated.

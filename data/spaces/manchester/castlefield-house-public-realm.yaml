@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/castlefield-house-public-realm
+name: Public space planned at Castlefield House, Liverpool Road
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: way/29449838
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
+    House (way 29449838, read 23 December 2026), the building beside the space
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Allied's Castlefield House creative hub moves forward
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/allieds-castlefield-house-creative-hub-moves-forward
+    document_date: 2024-12-16
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Castlefield House (OpenStreetMap way 29449838)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/29449838
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small area of public realm planned in place of the car park on the Liverpool Road side
+  of an office block. The application was made in late 2024 (141586/FO/2024). What the
+  council decided, and whether the work has been done, was not checked. The page read does
+  not say who owns it or state a legal right of public access.
