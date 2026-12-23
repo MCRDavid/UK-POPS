@@ -1,0 +1,87 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/2-and-3-angel-square-public-realm
+name: Public realm at 2 and 3 Angel Square
+council: manchester
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/163383623
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Angel
+    Square (way 163383623, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 134307/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNqAlIAL
+    planning_reference: 134307/FO/2022
+    clause: >-
+      Conditions 36 (disabled access to all areas of public realm) and 40 (landscape
+      management plan)
+    document_date: 2022-10-11
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Application form for application 134307/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QO7UyIAL
+    planning_reference: 134307/FO/2022
+    clause: Applicant and description of the development
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: >-
+      Operational management strategy for 3 Angel Square, application 134307/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QOA18IAH
+    planning_reference: 134307/FO/2022
+    clause: Section 5 (public realm maintenance and events)
+    checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: Application form for the earlier application 124973/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pv5T7IAJ
+    planning_reference: 124973/FO/2019
+    clause: Description (new pedestrian route between Angel Street and Miller Street)
+    checked: 2026-12-23
+  s5:
+    kind: planning_application
+    title: Letter on completing the works that started the permission (134307/FO/2022)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000bVO43IAG
+    planning_reference: 134307/FO/2022
+    clause: First page (works to implement the planning consent)
+    document_date: 2025-03-04
+    checked: 2026-12-23
+  s6:
+    kind: openstreetmap
+    title: Angel Square (OpenStreetMap way 163383623)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/163383623
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Outdoor space planned around two new office buildings, 2 and 3 Angel Square, on land
+  between Miller Street and Angel Street in the NOMA area. The permission of 11 October
+  2022 (134307/FO/2022) asks for full access for disabled people to all areas of public
+  realm, and a plan for looking after the landscaping. The management strategy describes
+  security patrols, cleaning and events in the public realm. An earlier scheme for the
+  same land (124973/FO/2019) described a new walking route between Angel Street and
+  Miller Street. A letter from March 2025 says works to put the permission into effect
+  were nearly signed off, but it does not say the buildings or outdoor space are
+  finished. A company made the application, so the owner is likely private. This is
+  separate from the park called Angel Square and from the square at 4 Angel Square,
+  which have their own pages. The legal basis for public access is not yet confirmed.

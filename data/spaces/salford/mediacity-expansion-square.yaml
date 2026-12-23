@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/mediacity-expansion-square
+name: Square planned in the MediaCity expansion
+council: salford
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: node/5813634101
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Broadway tram
+    stop (node 5813634101, read 23 December 2026), the stop the new square would be linked
+    to, so this point is only a rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: MediaCity Strategic Regeneration Framework (February 2024)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/static/mediacity/Media-City-Phase-2-SRF-Final-ISSUE-February-2024-LR.pdf
+    clause: Section 3, Flexible framework plan (Development Zones; Living Hub)
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Broadway tram stop (OpenStreetMap node 5813634101)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/5813634101
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A large public square planned at the centre of the next stage of MediaCity, between Media
+  Park and Broadway tram stop. The February 2024 plan for the area describes it as a
+  neighbourhood space for local people, reached by a walking route from the tram stop. The
+  plan gives the idea, not a final design. No planning application was looked for. The plan
+  does not say who would own the square or state a legal right of public access.

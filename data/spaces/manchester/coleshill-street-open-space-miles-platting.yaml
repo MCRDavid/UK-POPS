@@ -1,0 +1,76 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/coleshill-street-open-space-miles-platting
+name: Coleshill Street open space, Miles Platting
+council: manchester
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/630379130
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Coleshill
+    Street (way 630379130, read 23 December 2026)
+ownership:
+  type: private
+  manager: >-
+    An estate management company controlled by the two housing owners (as planned in
+    2020)
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: Estate management plan for application 125596/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuWH7IAN
+    planning_reference: 125596/FO/2019
+    clause: Section 2 (who will own and look after the public open spaces)
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 125596/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsgE1IAJ
+    planning_reference: 125596/FO/2019
+    clause: Condition 39 (follow the estate management plan for public open spaces)
+    document_date: 2020-11-10
+    checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: Committee report for application 125596/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pt8cuIAB
+    planning_reference: 125596/FO/2019
+    clause: Site description, landscape design and trees (public open space)
+    checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: Open space assessment for application 125596/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PugUWIAZ
+    planning_reference: 125596/FO/2019
+    clause: Total provision for play and activity
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Coleshill Street (OpenStreetMap way 630379130)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/630379130
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New public open spaces planned among 410 homes on a former chemical works and the land
+  around it, south of the Rochdale Canal in Miles Platting. The committee report says
+  some of the land was already used as public open space, and that the new scheme
+  includes about 0.45 hectares of it. The open space assessment describes play areas,
+  green space and improvements to the canal towpath. The estate management plan says a
+  not for profit company, controlled by the two housing owners, would own and look after
+  the public open spaces, play areas, paths and roads that the council does not adopt.
+  Permission (125596/FO/2019) was granted on 10 November 2020. The documents read do not
+  set opening hours or state a legal right of public access. Whether the spaces have
+  been built was not checked. The legal basis for public access is not yet confirmed.

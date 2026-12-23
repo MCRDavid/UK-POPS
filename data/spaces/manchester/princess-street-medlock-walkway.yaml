@@ -1,0 +1,65 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/princess-street-medlock-walkway
+name: River Medlock walkway, Princess Street
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/187813150
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Princess
+    Street (way 187813150, read 23 December 2026)
+ownership:
+  type: private
+  sources: [s2]
+access:
+  basis: unknown
+  closures: >-
+    Condition 3 of the 2002 permission and the 2003 agreement both require locked gates
+    at each end until the council asks for the walkway to open
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 065163/FO/CITY2/02
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1XQXIA3
+    planning_reference: 065163/FO/CITY2/02
+    clause: >-
+      Condition 3 (walkway finished first, then gated) and condition 11 (walkway
+      specification)
+    document_date: 2002-08-24
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for land at Princess Street (065163/FO/CITY2/02)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q4JGiIAN
+    planning_reference: 065163/FO/CITY2/02
+    clause: >-
+      Recital 7 (owner), Schedule 1 paragraphs 1 and 2 (walkway agreement on request,
+      locked gates until then) and Schedule 2 (draft walkway agreement)
+    document_date: 2003-01-23
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Princess Street (OpenStreetMap way 187813150)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/187813150
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A raised walkway over the River Medlock, planned behind a block of 62 flats on
+  Princess Street, south of Charles Street. The permission of 24 August 2002
+  (065163/FO/CITY2/02) requires the walkway to be finished before people move in, then
+  kept locked until the council asks for the gates to be removed so the public can walk
+  through. A section 106 agreement (a legal agreement linked to a planning permission)
+  dated January 2003 says the owner must sign a walkway agreement within 28 days if the
+  council asks in writing. A walkway agreement would make it a public footpath. The
+  papers read include a draft of that agreement, but nothing shows that the council has
+  asked for it or that it was signed. Whether the walkway was built, and whether it is
+  open, was not checked. The legal basis for public access is not yet confirmed.
