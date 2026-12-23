@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/birley-fields-green-space
+name: Green space planned at Birley Fields, Hulme
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: way/1006536034
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Greenheys Lane
+    West in Hulme (way 1006536034, read 23 December 2026), a street beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Glenbrook submits plans for 100% Manchester affordable
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/glenbrook-submits-plans-for-100-manchester-affordable
+    document_date: 2026-12-14
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Glenbrook seeks views on Birley Fields vision
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/glenbrook-seeks-views-on-birley-fields-vision
+    document_date: 2026-07-07
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Greenheys Lane West (OpenStreetMap way 1006536034)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1006536034
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Green space planned with 298 affordable homes on a 2.7-acre site at Greenheys Lane West
+  and Old Birley Street. A December 2026 report said the plans had been submitted, and
+  quoted the developer as saying half the site would be public green space. The council had
+  not yet decided. The pages read do not say who owns it or state a legal right of public
+  access.

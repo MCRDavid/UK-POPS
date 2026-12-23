@@ -1,0 +1,55 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/one-medlock-street-pocket-park
+name: Pocket park at One Medlock Street
+council: manchester
+status: under_construction
+space_type: park
+level: ground
+location:
+  osm_point: way/4794840
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Medlock Street
+    (way 4794840, read 23 December 2026), the road beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Offices and resi tower lined up for One Medlock
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/offices-and-resi-tower-plotted-for-one-medlock
+    document_date: 2022-09-21
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Manchester approves every project on colossal planning agenda
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-approves-every-project-on-colossal-planning-agenda
+    document_date: 2023-06-01
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Starting gun fired for 1,000-bed Manchester PBSA
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/starting-gun-fired-for-1000-bed-manchester-pbsa
+    document_date: 2025-06-06
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Medlock Street (OpenStreetMap way 4794840)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4794840
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small park planned with a tower of student homes and an office block on Medlock Street,
+  near the Mancunian Way. The 2022 plans also showed a rain garden, where planting soaks up
+  rainwater, and a green street. The council approved them on 1 June 2023. Work on the
+  student tower had started by June 2025 and was due to finish in 2028. Whether the park is
+  part of that work was not confirmed. The pages read do not say who owns it or state a
+  legal right of public access.

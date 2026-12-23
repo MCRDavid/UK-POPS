@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/waterhouse-gardens-avenue
+name: Central avenue, Waterhouse Gardens
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/1218066698
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Waterhouse
+    Gardens (way 1218066698, read 23 December 2026), the middle of the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Salboy tops out at £195m Waterhouse Gardens
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salboy-tops-out-at-195m-waterhouse-gardens
+    document_date: 2025-05-21
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Residents move into first round of £195m Waterhouse Gardens
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/residents-move-into-first-round-of-195m-waterhouse-gardens
+    document_date: 2025-09-04
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Waterhouse Gardens (OpenStreetMap way 1218066698)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1218066698
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new public avenue through a group of five blocks of flats, shops and offices on part of
+  the former Boddingtons Brewery site. Reports in 2025 said the first two blocks were
+  finished and the rest were due by early 2026. The garden on the first floor is listed with
+  the residents' facilities. Whether the avenue is finished and open was not checked. The
+  pages read do not say who owns it or state a legal right of public access.

@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/blandford-road-mural-square
+name: Square by the Tree of Knowledge mural, Blandford Road
+council: salford
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/27948461
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Blandford Road
+    in Charlestown (way 27948461, read 23 December 2026), the street the site is off
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Housing proposed for Tree of Knowledge site
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/housing-proposed-for-tree-of-knowledge-site
+    document_date: 2021-06-01
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Go-ahead secured for 200+ Salford homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/go-ahead-secured-for-200-salford-homes
+    document_date: 2021-11-19
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Blandford Road (OpenStreetMap way 27948461)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/27948461
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public space planned in the middle of 45 council-led homes, overlooked by a listed mural
+  kept from the school that stood here. A November 2021 report said the council had approved
+  the plans and called it a public square. Whether it has been built was not checked. The
+  pages read do not say who owns it or state a legal right of public access.
