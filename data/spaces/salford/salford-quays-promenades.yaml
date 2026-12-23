@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/salford-quays-promenades
+name: Waterfront promenades, Salford Quays
+council: salford
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/37739380
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ontario Basin
+    (way 37739380, read 23 December 2026), one of the docks the promenades run beside, not
+    the promenades themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: >-
+      Salford Quays: the Development Plan for Salford Docks (1985)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/media/386144/quays-dev-plan-1985.pdf
+    clause: Paragraphs 2.12 to 2.15 (new walkways) and 3.24 (upkeep)
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: >-
+      Salford Quays milestones: the story of Salford Quays
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/media/385733/milestones_v2.pdf
+    checked: 2026-12-23
+  s3:
+    kind: regeneration_framework
+    title: Irwell River Park Strategy executive summary
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/city-centre-salford/irwell-river-park-strategy/irwell-river-park-strategy-executive-summary/
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Ontario Basin (OpenStreetMap way 37739380)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/37739380
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Walkways along the edges of the old docks at Salford Quays. The 1985 plan for the docks
+  proposed walkways along all the quay edges, to be managed and looked after by the City of
+  Salford, with service charges on developers. A later council history says over four miles
+  of public walkways had been built by 1990. Some stretches were added or rebuilt with newer
+  schemes and have their own entries here. The documents read do not say who owns each
+  stretch today or state a legal right of public access.
