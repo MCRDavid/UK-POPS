@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/livia-forest-bank
+name: Forest Bank woodland (LIVIA), Pendlebury
+council: salford
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/235216296
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for LIVIA Forest
+    Bank (way 235216296, read 23 December 2026), the woodland itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: management_plan
+    title: Greater Manchester Forest Plan 2020-2029
+    publisher: Forestry England
+    url: https://www.forestryengland.uk/sites/default/files/documents/Greater%20Manchester%20Forest%20Plan%202021.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: LIVIA Forest Bank (OpenStreetMap way 235216296)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/235216296
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Woodland beside the River Irwell, looked after by Forestry England. The forest plan for
+  2020 to 2029 says the southern half is open and well laid out, and scrub has spread over
+  old derelict land to the north. It forms one block with Drinkwater and Waterdale across
+  the river. The plan aims to keep the public access and paths. The page read does not say
+  who owns it or state a legal right of public access.

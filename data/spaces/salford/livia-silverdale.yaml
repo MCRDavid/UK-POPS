@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/livia-silverdale
+name: Silverdale and Clifton Hill woodland (LIVIA), Clifton
+council: salford
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/271913407
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for LIVIA (way
+    271913407, read 23 December 2026), the woodland itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: management_plan
+    title: Greater Manchester Forest Plan 2020-2029
+    publisher: Forestry England
+    url: https://www.forestryengland.uk/sites/default/files/documents/Greater%20Manchester%20Forest%20Plan%202021.pdf
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Livia
+    publisher: Woodland Trust
+    url: https://www.woodlandtrust.org.uk/visiting-woods/woods/livia/
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: LIVIA (OpenStreetMap way 271913407)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/271913407
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Young woodland on old industrial land in the Irwell Valley, looked after by Forestry
+  England. LIVIA stands for Lower Irwell Valley Improvement Area. The forest plan for 2020
+  to 2029 aims to keep the public access and paths. It describes a car park, a large fishing
+  pond and a view point at Silverdale, and some steep paths at Clifton Hill. The pages read
+  do not say who owns the land or state a legal right of public access.
