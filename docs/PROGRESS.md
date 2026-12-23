@@ -16,6 +16,14 @@ Done:
 
 Next: the council register searches, which have most of the evidence for access.
 
+## 2026-12-23 (later that morning): Salford spaces from the council's register, sixth batch
+
+- Added four spaces: the canalside walkway and pocket park at Blue (MediaCity), the One
+  Greengate riverside footpath, the riverside and link walkways approved at New Bridge
+  Street, and the Whitehead restored landfill at Boothstown.
+- Their access basis is not yet confirmed. The documents that describe public access are
+  linked from each page.
+
 ## 2026-12-23 (morning): spaces found on the web, fifteenth batch
 
 Done:
