@@ -1,0 +1,43 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/blue-peter-garden",
+  "osm": [
+   "way/151594725"
+  ],
+  "fetched": "2026-12-23",
+  "osm_data_as_of": "2026-12-23T22:59:58Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2970559,
+     53.4723197
+    ],
+    [
+     -2.2970694,
+     53.4722396
+    ],
+    [
+     -2.2968795,
+     53.4722905
+    ],
+    [
+     -2.2968855,
+     53.4723612
+    ],
+    [
+     -2.296978,
+     53.4723246
+    ],
+    [
+     -2.2970559,
+     53.4723197
+    ]
+   ]
+  ]
+ }
+}

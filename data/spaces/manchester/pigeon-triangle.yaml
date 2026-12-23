@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Pigeon Triangle
     (way 155732601, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/155732601]
+    source: s4
+    how_drawn: The small park named Pigeon Triangle in OpenStreetMap
 ownership:
   type: public_private_partnership
   sources: [s7]

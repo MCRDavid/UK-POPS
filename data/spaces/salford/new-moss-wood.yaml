@@ -11,6 +11,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for New Moss Woods
     (way 272116527, read 23 December 2026), the wood itself. The entrance and car park are
     on Moss Road
+  accuracy: exact
+  outline:
+    osm: [way/272116527]
+    source: s3
+    how_drawn: The wood as mapped in OpenStreetMap
 ownership:
   type: charity
   sources: [s1]

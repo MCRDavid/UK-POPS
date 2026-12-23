@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Bridgewater
     Park (way 68457768, read 23 December 2026), the park itself
+  accuracy: exact
+  outline:
+    osm: [way/68457768]
+    source: s2
+    how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: private
   how_known: document

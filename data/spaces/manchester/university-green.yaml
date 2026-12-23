@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for University
     Green (way 1069063535, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1069063535]
+    source: s2
+    how_drawn: The area named University Green in OpenStreetMap
 ownership:
   type: unknown
 access:
