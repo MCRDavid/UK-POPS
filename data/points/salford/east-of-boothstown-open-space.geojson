@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/east-of-boothstown-open-space",
+  "osm": "way/642984882",
+  "read": "2026-12-23",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.4026122,
+   53.5027192
+  ]
+ }
+}
