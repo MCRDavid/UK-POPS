@@ -1,0 +1,49 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/adelphi-wharf-riverside-walk
+name: Riverside walk at Adelphi Wharf, Adelphi Street
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/1060052035
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Adelphi Wharf 1
+    (way 1060052035, read 22 December 2026), a building beside the walk, not at the walk
+    itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Irwell River Park Strategy executive summary
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/city-centre-salford/irwell-river-park-strategy/irwell-river-park-strategy-executive-summary/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: >-
+      Approved: Planning application for luxury £75m Salford development
+    publisher: Bdaily
+    url: https://bdaily.co.uk/articles/2015/05/18/approved-planning-application-for-luxury-75m-salford-development
+    document_date: 2015-05-18
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Adelphi Wharf 1 (OpenStreetMap way 1060052035)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1060052035
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A walk by the River Irwell at the Adelphi Wharf flats. A May 2015 report said the scheme
+  was approved with a riverside walkway that would let residents reach the waterfront. The
+  City Council's strategy for the river suggests adding lighting, seating and planting to
+  the walk, and joining it up again with the Crescent and Adelphi Street. Whether the public
+  can use it today was not checked. The pages read do not say who owns it or state a legal
+  right of public access.
