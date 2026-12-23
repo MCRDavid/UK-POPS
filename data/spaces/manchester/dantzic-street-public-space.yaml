@@ -1,0 +1,59 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/dantzic-street-public-space
+name: Public space south of Dantzic Street
+council: manchester
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/353071427
+  how_placed: >-
+    Placed on Dantzic Street near Bromley Street, at the point OpenStreetMap's search
+    service (Nominatim) gives for that stretch of the street (way 353071427, read 23
+    December 2026). The site is south of the street, by the River Irk and the railway
+    viaduct, and the space was not placed exactly
+ownership:
+  type: private
+  how_known: document
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 114860/FO/2016 (land south of Dantzic Street)
+    publisher: Manchester City Council
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PutgQIAR
+    planning_reference: 114860/FO/2016
+    clause: Part 1 (proposal, including public realm) and the approved plans condition (public realm drawing L.505)
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 114860/FO/2016 (redacted copy, 2019)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuutRIAR
+    planning_reference: 114860/FO/2016
+    clause: Definitions of "Public Space" (public open space shown on Plan 1) and "Public Purpose"; parties
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Landscape Design Statement, revision A, sent with application 114860/FO/2016
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxjEWIAZ
+    planning_reference: 114860/FO/2016
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  An area of public open space and landscaping planned beside a residential building on
+  land south of Dantzic Street, near the River Irk and the railway viaduct. Planning
+  permission 114860/FO/2016 was granted on 24 October 2019 with a section 106 agreement
+  (a legal agreement tied to the permission). The agreement defines the "Public Space"
+  as the public open space the owner is to provide, shown on its Plan 1 as about 2,766
+  square metres. The landscape statement sent with the application describes a plaza at
+  street level and a new walking and cycling link to the railway viaduct. The agreement
+  read does not set out access terms. Whether the scheme is built was not checked, and
+  the legal basis for public access is not yet confirmed.
