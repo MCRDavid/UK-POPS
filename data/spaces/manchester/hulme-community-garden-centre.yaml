@@ -12,7 +12,7 @@ location:
     Garden Centre (way 655740107, read 22 December 2026)
 ownership:
   type: public_body
-  sources: [s1]
+  sources: [s1, s4]
 access:
   basis: unknown
   hours: Monday to Saturday 10am to 5pm, Sunday 10.30am to 4.30pm
@@ -36,12 +36,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/655740107
     checked: 2026-12-22
+  s4:
+    kind: planning_application
+    title: Application form for 122019/FO/2018 (new shop, cafe and volunteer hub)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvZG7IAN
+    planning_reference: 122019/FO/2018
+    clause: >-
+      Description of the current use (site is leased) and ownership certificate B
+      (council named as owner)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
   A community garden and plant nursery on about two acres in Hulme, run as a community
-  benefit society. A profile of the project says the council owns the site and leases it to
-  the garden for a very low rent. A membership directory says it is open to the public
-  during opening times. The lease has not been read, and the pages do not state a legal
-  right of public access.
+  benefit society. A profile of the project says the council owns the site and leases it
+  to the garden for a very low rent. A membership directory says it is open to the
+  public during opening times. The lease has not been read, and the pages do not state a
+  legal right of public access.
