@@ -43,3 +43,26 @@ for spaces that have only a point. ADR 0006 sketched how ("Outlines later").
   the outline is never evidence of an access basis.
 - Outlines go stale as OpenStreetMap changes. Fetching again with the workflow refreshes
   them; the file records when.
+
+## Update, 23 December 2026: approximate outlines, lines and accuracy
+
+Few spaces are mapped in OpenStreetMap as one named shape, so most had no outline. The
+owner asked for outlines for the rest too, using more than ready-made shapes.
+
+- `location.outline.approximate: true` marks an outline that was worked out from the
+  features mapped around the space: the open ground left between its buildings, water,
+  streets and paths. `osm` lists the elements it was worked out from and `how_drawn` says
+  what was done. Its edges are a guide only.
+- Aerial photographs and planning documents may be looked at to understand where a space
+  is and how far it goes. Their shapes are not copied: photographs and drawings belong to
+  their publishers, and planning drawings often sit on Ordnance Survey maps. The shape
+  itself is always built from OpenStreetMap features, so the outline files stay under the
+  ODbL 1.0.
+- An outline may be a LineString or MultiLineString, for a route mapped as a line.
+- `location.accuracy` says how good the point is: `exact` (on the space), `nearby` (on a
+  building, street or stop beside it, within about 100 metres) or `rough` (only the
+  general area is known).
+- `python -m pipeline.outlines` leaves approximate outlines alone, because there is no
+  single shape to fetch. `--server` names another public Overpass server.
+- A space that is not built yet has an outline only where the ground it will take up is
+  clear from the documents and the map.
