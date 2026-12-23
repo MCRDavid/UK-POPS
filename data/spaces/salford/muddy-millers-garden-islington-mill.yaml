@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/muddy-millers-garden-islington-mill
+name: Muddy Millers community garden, Islington Mill
+council: salford
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/256408644
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Islington Mill
+    (way 256408644, read 23 December 2026), the mill beside the garden
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Muddy Millers community garden opens at Islington Mill
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2021/10/19/its-also-about-self-and-community-care-muddy-millers-community-garden-opens-at-islington-mill/
+    document_date: 2021-10-19
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Islington Mill (OpenStreetMap way 256408644)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/256408644
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A community garden made by volunteers on an old concrete car park at Islington Mill, an
+  arts centre off Chapel Street. It opened in 2021 with planters and seats made from reused
+  materials. Homes are planned on the land next door. Whether the garden is still there was
+  not checked. The page read does not say who owns it or state a legal right of public
+  access.

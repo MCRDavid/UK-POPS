@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, eleventh batch
+
+Done:
+- Thirteen more spaces, from a sweep of local news sites and community garden pages.
+  Manchester: Fallowfield Secret Garden, Chorlton Community Garden, the square by the
+  Leonardo Hotel on Adair Street, and plans at Lever Street and 12 to 16 Piccadilly.
+  Salford: Cleavley Community Forest Garden, the Islington Mill and Horsham Street gardens,
+  the square at Little Hulton District Centre, and plans at Hazelhurst Farm, Robert Hall
+  Street, Pendlebury Road and Trinity Way.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: health, university and estate sites, then older leads.
+
 ## 2026-12-23 (morning): spaces found on the web, tenth batch
 
 Done:

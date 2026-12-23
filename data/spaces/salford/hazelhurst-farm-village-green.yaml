@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/hazelhurst-farm-village-green
+name: Village green and linear park planned at Hazelhurst Farm, Worsley
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/154105250
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hazelhurst Road
+    (way 154105250, read 23 December 2026), a street near the site, so this point is only a
+    rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Salford waves through 400 Peel homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salford-waves-through-400-peel-homes
+    document_date: 2025-03-21
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: New homes plan for Salford farmland reveals designs as developer seeks final approval
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/07/02/hazelhurst-farm-housing-development-salford-worsley/
+    document_date: 2026-07-02
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Hazelhurst Road (OpenStreetMap way 154105250)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/154105250
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A village green with play equipment, a linear park (a long, narrow park) and three pocket
+  parks planned with new homes on farmland south of the A580. The council approved the
+  scheme in March 2025, partly in outline (23/81719/HYBEIA). Detailed plans were with the
+  council in July 2026. The public footpath across the land would stay. The pages read do
+  not say who owns it or state a legal right of public access.
