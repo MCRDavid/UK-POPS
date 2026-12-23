@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/irwell-riverside-route
+name: Route to the river, Irwell Riverside
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/47441314
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Springfield
+    Lane in Lower Broughton (way 47441314, read 23 December 2026), a street beside the
+    homes, not at the route itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Irwell Riverside (architect's project page)
+    publisher: shedkm
+    url: https://www.shedkm.co.uk/work/irwell-riverside/
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Irwell River Park Strategy (council page)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/city-centre-salford/irwell-river-park-strategy/
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Springfield Lane (OpenStreetMap way 47441314)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/47441314
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public route through a group of town houses, joining the homes around it to the path by
+  the River Irwell. The council says the riverside path beside the houses was improved too.
+  The shared garden there is for residents. The state of the route today was not checked.
+  The pages read do not say who owns it or state a legal right of public access.

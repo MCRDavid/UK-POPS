@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (night): spaces found on the web, ninth batch
+
+Done:
+- Seven more spaces, mostly from architects' and landscape architects' project pages.
+  Manchester: River Street Tower, the Engineering Campus events square, the Plant NOMA
+  gardens and the Fishmarket square on High Street. Salford: the walkway through Anaconda
+  Cut, the Slate Yard and the route to the river at Irwell Riverside.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more designers' pages, estates and planned schemes.
+
 ## 2026-12-23 (night): spaces found on the web, eighth batch
 
 Done:
