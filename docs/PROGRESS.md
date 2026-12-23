@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, tenth batch
+
+Done:
+- Twelve more spaces, mostly from a sweep of Place North West's articles that mention public
+  space. Manchester: the Old Quadrangle, the Waterhouse Gardens avenue, and plans at Birley
+  Fields, Parsonage, Phoenix Ironworks, One Medlock Street and Chain Road. Salford: the
+  Local Blackfriars courtyard, the riverside walk by New Bailey Street, and plans at Upper
+  Wharf Street, Blandford Road and the former Swinton Park golf course.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: the same sweep on other local news sites that allow it.
+
 ## 2026-12-23 (night): spaces found on the web, ninth batch
 
 Done:

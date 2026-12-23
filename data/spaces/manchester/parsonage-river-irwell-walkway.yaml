@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/parsonage-river-irwell-walkway
+name: Walkway from Parsonage to the River Irwell
+council: manchester
+status: proposed
+space_type: route
+level: ground
+location:
+  osm_point: way/170156790
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for St Mary's
+    Parsonage (way 170156790, read 23 December 2026), the street in front of the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Relentless tables £535m Manchester mixed-use plan
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/relentless-tables-535m-manchester-mixed-use-plan
+    document_date: 2026-12-11
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: St Mary's Parsonage (OpenStreetMap way 170156790)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/170156790
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walkway planned between two towers on the sites of Alberton House and Cardinal House,
+  linking Parsonage to the River Irwell. A December 2026 report said the plans had been
+  submitted to the council. They were not yet decided. The report does not say whether the
+  walkway would be open at all times. The page read does not say who owns it or state a
+  legal right of public access.

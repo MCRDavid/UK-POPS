@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/swinton-park-golf-course-open-space
+name: Open space planned at the former Swinton Park golf course
+council: salford
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: way/32774248
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the closed
+    Swinton Park Golf Club (way 32774248, read 23 December 2026), the middle of the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Wain Estates ramps up plans for 100-acre Salford neighbourhood
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/wain-estates-ramps-up-plans-for-100-acre-swinton-neighbourhood
+    document_date: 2026-08-19
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Swinton Park Golf Club (OpenStreetMap way 32774248)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/32774248
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space planned with about 700 homes on a 100-acre site off the East Lancashire
+  Road. The golf club closed in 2020. An August 2026 report said the site was not open to
+  the public at the time and that the plans were out for public comment. No planning
+  decision had been made. The page read does not say who owns it or state a legal right of
+  public access.

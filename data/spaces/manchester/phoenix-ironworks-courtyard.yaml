@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/phoenix-ironworks-courtyard
+name: Public courtyard at Phoenix Ironworks, Ancoats
+council: manchester
+status: approved
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/1246946581
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Radium Street
+    in Ancoats (way 1246946581, read 23 December 2026), a street beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Manchester Life unveils plans for 256 homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-life-unveils-plans-for-256-homes
+    document_date: 2023-05-12
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Manchester waves through Ancoats resi, refuses 400,000 sq ft industrial
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-waves-through-ancoats-resi-refuses-400000-sq-ft-industrial
+    document_date: 2023-11-17
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Radium Street (OpenStreetMap way 1246946581)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1246946581
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public courtyard planned with 256 homes between Naval Street, Poland Street, Jersey
+  Street and Radium Street. A May 2023 report said it could hold events such as makers'
+  markets, and that residents would have a separate private courtyard. The council's
+  planning committee approved the scheme in November 2023 (137346/FO/2023). Whether building
+  has started was not checked. The pages read do not say who owns it or state a legal right
+  of public access.

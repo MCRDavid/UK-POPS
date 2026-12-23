@@ -1,0 +1,52 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/old-quadrangle
+name: Old Quadrangle, University of Manchester
+council: manchester
+status: open
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/79714496
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the John Owens
+    Building (way 79714496, read 23 December 2026), the building beside the quadrangle
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Regenerated Old Quad reopens to celebrate 200 years of education
+    publisher: University of Manchester
+    url: https://studentnews.manchester.ac.uk/2024/06/21/regenerated-old-quad-reopens-to-celebrate-200-years-of-education/
+    document_date: 2024-06-21
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Green spaces on campus
+    publisher: University of Manchester
+    url: https://www.manchester.ac.uk/study/student-life/campus/green-spaces/
+    checked: 2026-12-23
+  s3:
+    kind: other
+    title: University Old Quad to be remodelled
+    publisher: University of Manchester
+    url: https://www.staffnet.manchester.ac.uk/news/display/?id=30636
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: John Owens Building (OpenStreetMap way 79714496)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/79714496
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  The university's oldest courtyard, reached under the arch on Oxford Road. It was a car
+  park for more than 70 years and reopened on 21 June 2024 with a lawn, 16 new trees and
+  seats. The university says it hopes the space will benefit staff, students and the wider
+  community who visit. Whether it is closed at certain times was not checked. The pages read
+  do not say who owns it or state a legal right of public access.

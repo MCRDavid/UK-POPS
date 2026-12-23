@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/chain-road-church-garden
+name: Church garden planned at Chain Road, Blackley
+council: manchester
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/4957517
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chain Road in
+    Blackley (way 4957517, read 23 December 2026), the street the site is off
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Church outlines vision for new Manchester home
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/church-outlines-vision-for-new-manchester-home
+    document_date: 2024-09-05
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Manchester approves Jewish school, church relocation
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-approves-jewish-school-church-relocation
+    document_date: 2026-08-28
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Chain Road (OpenStreetMap way 4957517)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4957517
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A large garden planned around a new church and community building on private land. A
+  September 2024 report said it would be open to everyone to enjoy. The council approved the
+  church in August 2026 (141622/FO/2024). Whether the approved plans still open the garden
+  to the public was not checked. The pages read do not say who owns it or state a legal
+  right of public access.
