@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/bridgewater-park-boothstown
+name: Bridgewater Park, Boothstown
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/68457768
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bridgewater
+    Park (way 68457768, read 23 December 2026), the park itself
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: >-
+      Bridgewater Canal: vision and masterplan for a regional tourist attraction
+    publisher: URBED and Landscape Projects, for Salford City Council
+    url: https://urbed.coop/sites/default/files/100817%20Bridgewater%20Canal%20Rep%20V4%20lite.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Bridgewater Park (OpenStreetMap way 68457768)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/68457768
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Woods and paths beside the Bridgewater Canal, west of Boothstown Marina. A 2010 plan made
+  for the council described about 15 hectares already used as an informal park. It said a
+  private company owned it and the council leased the western part. It suggested better
+  paths, seats and picnic areas. Whether that work was done, and who owns or leases the park
+  now, were not checked. The plan does not state a legal right of public access.

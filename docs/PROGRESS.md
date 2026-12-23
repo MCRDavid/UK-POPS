@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, sixteenth batch
+
+Done:
+- Three more Salford spaces: Bridgewater Park and the Bridgewater Canal towpath, both named
+  as private land in a 2010 plan made for the council, and the open space planned east of
+  Boothstown.
+- One more Manchester space: the public spaces planned at the airport campus.
+- Access basis is "Not yet confirmed" for all of them.
+- Larger housing estates were checked. Most were already listed.
+
+Next: the council register searches, which have most of the evidence for access.
+
 ## 2026-12-23 (later that morning): Salford spaces from the council's register, sixth batch
 
 - Added four spaces: the canalside walkway and pocket park at Blue (MediaCity), the One

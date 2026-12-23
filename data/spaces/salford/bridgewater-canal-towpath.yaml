@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/bridgewater-canal-towpath
+name: Bridgewater Canal towpath, Worsley to Boothstown
+council: salford
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/50315636
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Bridgewater
+    Way (way 50315636, read 23 December 2026), one stretch of the towpath, beside the RHS
+    garden
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: >-
+      Bridgewater Canal: vision and masterplan for a regional tourist attraction
+    publisher: URBED and Landscape Projects, for Salford City Council
+    url: https://urbed.coop/sites/default/files/100817%20Bridgewater%20Canal%20Rep%20V4%20lite.pdf
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: The Bridgewater Way
+    publisher: The Bridgewater Canal Company
+    url: https://bridgewatercanal.co.uk/things-to-do/the-bridgewater-way/
+    checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: Walking and cycling links to RHS Garden Bridgewater
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/rhslinks
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Bridgewater Way (OpenStreetMap way 50315636)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/50315636
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walking and cycling path along the canal, part of a longer route called the Bridgewater
+  Way. A 2010 plan made for the council said a private company owned the canal. The
+  company's website welcomes people walking and cycling, asks cyclists to give way to people
+  on foot, and says parts may close for repairs. The council says the stretch by the RHS
+  garden was improved with public money. The pages read do not state a legal right of public
+  access.

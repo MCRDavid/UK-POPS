@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/east-of-boothstown-open-space
+name: Open space planned east of Boothstown, Leigh Road
+council: salford
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/642984882
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Occupation Road
+    (way 642984882, read 23 December 2026), a road near the site, so this point is only a
+    rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: A new flagship neighbourhood for Salford given the green light
+    publisher: Peel Land
+    url: https://www.peelland.co.uk/news-media/a-new-flagship-neighbourhood-for-salford-given-the-green-light
+    document_date: 2026-07-16
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Peel Land secures consent for 282 homes next to RHS Garden Bridgewater
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/peel-land-secures-consent-for-282-homes-next-to-rhs-garden-bridgewater
+    document_date: 2026-07-16
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Occupation Road (OpenStreetMap way 642984882)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/642984882
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Woodland, wetland, play areas and fitness trails planned with up to 282 homes on 53 acres
+  beside RHS Garden Bridgewater. The developer also promises better access to the canal and
+  the garden. The council gave outline permission in July 2026 (PA/2024/0749), so the
+  details are still to be settled. The pages read do not say who owns it or state a legal
+  right of public access.

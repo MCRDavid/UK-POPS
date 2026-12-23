@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/mix-manchester-public-space
+name: Public spaces planned at MIX Manchester, Manchester Airport
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: way/727824969
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Airport City
+    (way 727824969, read 23 December 2026), the wider business area, so this point is only a
+    rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Location
+    publisher: MIX Manchester
+    url: https://www.mix-manchester.com/location/
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: £1bn MIX Manchester gets all-clear
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/1bn-mix-manchester-gets-all-clear
+    document_date: 2024-11-21
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Airport City (OpenStreetMap way 727824969)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/727824969
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public spaces planned on a 60-acre campus of laboratories, workshops, offices and hotels
+  beside the airport. The council approved a framework, which guides later planning
+  applications, in November 2024. The campus website promises extensive public realm and
+  green spaces, but describes them mainly as a benefit for people who work there. The pages
+  read do not say who owns it or state a legal right of public access.
