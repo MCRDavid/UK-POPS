@@ -1,0 +1,67 @@
+# Sources read on 23 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/whitehead-restored-landfill-boothstown
+name: Whitehead restored landfill open space, Boothstown (approved)
+other_names: [Former Astley Green Colliery tip]
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  point: [-2.425813, 53.499492]
+  how_placed: >-
+    Placed at the centre of postcode M28 1JE on Vicars Hall Lane (postcodes.io, read 23
+    December 2026), near the site. The site lies further along the lane, south of the
+    Bridgewater Canal; its boundary is not yet mapped here
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Officer report on application 20/76333/FUL (Whitehead Landfill Site)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NQzwIAG
+    planning_reference: 20/76333/FUL
+    clause: Description of the site, the proposal and the planning history
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 20/76333/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NT9fIAG
+    planning_reference: 20/76333/FUL
+    document_date: 2021-02-04
+    checked: 2026-12-23
+  s3:
+    kind: decision_notice
+    title: Decision notice for application 08/57217/FUL (former Astley Green Colliery tip)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PpiEIAS
+    planning_reference: 08/57217/FUL
+    clause: Part 1 (particulars of development)
+    document_date: 2009-03-16
+    checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: Planning register record for application 23/81328/FUL (more time to finish the restoration)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq0000000qYIIAY?c__r=Arcus_BE_Public_Register
+    planning_reference: 23/81328/FUL
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A closed landfill on part of the former Astley Green Colliery tip, south of the
+  Bridgewater Canal, being turned into woodland, wildlife habitat, farmland and open space
+  with footpaths and viewpoints. The 2009 permission describes its later use as "community
+  forest and open space with public access" (08/57217/FUL). Most of the site is in Wigan;
+  the first of four phases is in Salford. Landfilling stopped in early 2012. The council
+  gave more time in February 2021, with the work to finish by June 2024 (20/76333/FUL). A
+  further request, for more time until December 2030, was still under consultation when
+  checked (23/81328/FUL). So the paths may not be open yet.
