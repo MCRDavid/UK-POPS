@@ -1,0 +1,38 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/slate-yard-public-realm
+name: Public space at the Slate Yard, New Bailey
+council: salford
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/1280233312
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Slate Yard
+    (way 1280233312, read 23 December 2026), the middle of the three blocks
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: The Slate Yard (architect's project page)
+    publisher: AHR
+    url: https://www.ahr.co.uk/projects/the-slate-yard
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: The Slate Yard (OpenStreetMap way 1280233312)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1280233312
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Planted space between three blocks of flats at New Bailey, near Salford Central station.
+  The architects say it was made for the community to spend time outdoors, and that people
+  on foot come first. Which parts anyone can use was not confirmed. The page read does not
+  say who owns it or state a legal right of public access.

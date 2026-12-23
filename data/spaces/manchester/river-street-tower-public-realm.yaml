@@ -1,0 +1,44 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/river-street-tower-public-realm
+name: Public space at River Street Tower
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/682060630
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for River Street
+    Tower (way 682060630, read 23 December 2026), the building beside the space
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: River Street (architect's project page)
+    publisher: SimpsonHaugh
+    url: https://simpsonhaugh.com/projects/river-street
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Landscape and public realm design for River Street development
+    publisher: SLR Consulting
+    url: https://www.slrconsulting.com/eur/projects/landscape-and-public-realm-design-for-river-street-development/
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: River Street Tower (OpenStreetMap way 682060630)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/682060630
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Paved and planted space around a tall block of student homes, along River Street and
+  beside the Mancunian Way. The designers say it was made so that it could join a wider
+  network of public spaces and walking routes nearby. The state of the space today was not
+  checked. The pages read do not say who owns it or state a legal right of public access.
