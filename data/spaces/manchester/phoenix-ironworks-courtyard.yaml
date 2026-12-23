@@ -36,13 +36,39 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1246946581
     checked: 2026-12-23
+  s4:
+    kind: council_report
+    title: Officer report for application 137346/FO/2023 (Phoenix Ironworks)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMiNWIA1
+    planning_reference: 137346/FO/2023
+    clause: Paragraphs on the Makers' Yard and residents' garden
+    checked: 2026-12-23
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 137346/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMONhIAP
+    planning_reference: 137346/FO/2023
+    document_date: 2023-12-12
+    checked: 2026-12-23
+  s6:
+    kind: s106_agreement
+    title: Section 106 agreement for 137346/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMdmAIAT
+    planning_reference: 137346/FO/2023
+    clause: Recitals (who holds the land)
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A public courtyard planned with 256 homes between Naval Street, Poland Street, Jersey
-  Street and Radium Street. A May 2023 report said it could hold events such as makers'
-  markets, and that residents would have a separate private courtyard. The council's
-  planning committee approved the scheme in November 2023 (137346/FO/2023). Whether building
-  has started was not checked. The pages read do not say who owns it or state a legal right
-  of public access.
+  A courtyard called the Makers' Yard, planned with 256 homes between Naval Street,
+  Poland Street, Jersey Street and Radium Street. The council gave planning permission
+  on 12 December 2023. The officer report says independent craft makers would be its
+  main users. Public access would be managed, through the building off Jersey Street,
+  and a sunken square with seating could host events and pop-up stalls. Residents would
+  have a separate private garden. The planning agreement says a private company and the
+  council each held parts of the site. Whether building has started was not checked. The
+  documents read do not set opening hours or state a legal right of public access.
