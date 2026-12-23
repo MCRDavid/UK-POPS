@@ -1,0 +1,74 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. The agreements are scans, read by OCR and checked
+# by eye where relied on.
+id: salford/st-clements-drive-riverside-route
+name: Shared route and pocket park, Ordsall Lane to the River Irwell
+other_names: [St Clement's Drive extension]
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/995910847
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bridgewater
+    Wharf, 257 Ordsall Lane (way 995910847, read 23 December 2026), the building on the
+    south-west side of the route
+ownership:
+  type: private
+  sources: [s1, s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for 16/69223/FUL (257 Ordsall Lane)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RVW1IAO
+    planning_reference: 16/69223/FUL
+    clause: Schedule 6 (permissive shared route), paragraphs 1 to 3; definitions of "Permissive Shared Route" and "Public Access"
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 19/74531/FUL (Fairbrother Street and Ordsall Lane), August 2020
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000S7ioIAC
+    planning_reference: 19/74531/FUL
+    clause: Schedule 6 (permissive shared route), paragraphs 1 to 3; Plan 2 (route hatched orange)
+    checked: 2026-12-23
+  s3:
+    kind: committee_report
+    title: Planning officer's report on application 16/69223/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RPmkIAG
+    planning_reference: 16/69223/FUL
+    clause: Description of the proposal (pocket park and new pedestrian walkway)
+    checked: 2026-12-23
+  s4:
+    kind: committee_report
+    title: Planning officer's report on application 19/74531/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SIhzIAG
+    planning_reference: 19/74531/FUL
+    clause: Public realm and landscaping; planning obligations
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Bridgewater Wharf (OpenStreetMap way 995910847)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/995910847
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walking and cycling route between two housing schemes in Ordsall, joining Ordsall Lane
+  to the path beside the River Irwell. The planning reports call it an extension of
+  St Clement's Drive, with a pocket park at the river end. Two section 106 agreements
+  (legal agreements tied to the permissions 16/69223/FUL and 19/74531/FUL) say that, once
+  the route is finished, the owners must allow the public to use it freely at all times
+  and for good. They may close it for a time for emergencies, repairs, cleaning or public
+  safety. Signs must say that the route is privately owned, that people use it by
+  permission and that it is not a public highway. Whether the route is finished was not
+  checked. The legal basis for public access is not yet confirmed here.
