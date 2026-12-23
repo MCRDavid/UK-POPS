@@ -56,7 +56,7 @@ PRIVACY_FORM = f"{ISSUE_FORM_URL}privacy.yml"
 OTHER_FORM = f"{ISSUE_FORM_URL}other.yml"
 DESCRIPTION = (
     "A free, open map and directory of privately owned public spaces in the UK, "
-    "starting with Manchester and Salford."
+    "starting with Greater Manchester."
 )
 # Blueprint section 9.7. README.md and DISCLAIMER.md carry the same words (a test checks).
 DISCLAIMER = (

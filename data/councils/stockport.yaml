@@ -1,0 +1,16 @@
+# Every value below was read on 23 December 2026 from the source listed under sources.
+# There is no planning_register_url or s106_publications on purpose: the lead finders read
+# those fields, and no search runs for this council.
+id: stockport
+name: Stockport Metropolitan Borough Council
+nation: england
+ons_code: E08000007
+local_planning_authority_code: E60000031
+planning_data_organisation: local-authority:SKP
+notes: >-
+  Spaces here come from published pages and documents found by hand. The planning register
+  has not been searched.
+sources:
+  - about: Name, ONS code, local planning authority code and planning.data.gov.uk organisation
+    url: https://www.planning.data.gov.uk/entity/299
+    checked: 2026-12-23
