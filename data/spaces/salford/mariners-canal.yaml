@@ -1,0 +1,53 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/mariners-canal
+name: Mariner's Canal, Salford Quays
+council: salford
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/133191061
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Watersports
+    Centre (way 133191061, read 22 December 2026), at the south end of the canal, not at the
+    canal itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Mariner's Canal Phase One (council page)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/mediacity-and-salford-quays/a-better-place-to-live-and-work/salford-quays-inner-loop/exciting-improvements-are-coming-to-mariner-s-canal
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Ownership of Water Areas (plan of Salford Quays)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/media/399036/quays-water-ownership-plan.pdf
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: Salford Quays set for environmental improvements in 2026
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2025/12/17/salford-quays-set-for-environmental-improvements-in-2026
+    document_date: 2025-12-17
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: the Watersports Centre (OpenStreetMap way 133191061)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/133191061
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Upper and lower paths beside a narrow canal that joins the enclosed docks at Salford
+  Quays. The City Council's page says the first phase of new planting was finished in 2026,
+  and invites anyone to join in with gardening there. A council plan marks the water as
+  council owned; it does not cover the paths. The pages read do not state a legal right of
+  public access.
