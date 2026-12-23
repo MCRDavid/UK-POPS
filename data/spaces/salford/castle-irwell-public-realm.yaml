@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/castle-irwell-public-realm
+name: Paths and play areas, Castle Irwell
+council: salford
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: relation/14273616
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castle Irwell
+    (relation 14273616, read 23 December 2026), the middle of the estate
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Castle Irwell (designer's project page)
+    publisher: Layer.studio
+    url: https://www.layer.studio/projects/castle-irwell
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: GALLERY | Salboy hands over final keys for £110m Castle Irwell
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gallery-salboy-hands-over-final-keys-for-110m-castle-irwell
+    document_date: 2024-11-07
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Castle Irwell (OpenStreetMap relation 14273616)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/14273616
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Walking trails, planting and play areas on a housing estate finished in 2024, on the old
+  Manchester Racecourse beside the River Irwell. The landscape designers say the outdoor
+  sports and play facilities are free and open to everyone. The pages read do not say who
+  owns it or state a legal right of public access.

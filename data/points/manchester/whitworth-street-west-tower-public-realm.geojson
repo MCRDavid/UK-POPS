@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/whitworth-street-west-tower-public-realm",
+  "osm": "way/155768981",
+  "read": "2026-12-23",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2456629,
+   53.4739949
+  ]
+ }
+}

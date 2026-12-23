@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/glade-of-light
+name: The Glade of Light, Fennel Street
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/1018626643
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for The Glade of
+    Light (way 1018626643, read 23 December 2026), the memorial garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Work starts on Manchester's Glade of Light
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=330202
+    document_date: 2021-03-24
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: The Glade of Light
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/The_Glade_of_Light
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: The Glade of Light (OpenStreetMap way 1018626643)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1018626643
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A quiet memorial garden between Manchester Cathedral and Chetham's School of Music, for
+  the people killed in the attack at Manchester Arena in 2017. It opened to the public on 5
+  January 2022. The pages read do not say who owns it or state a legal right of public
+  access.

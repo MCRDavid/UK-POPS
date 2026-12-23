@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/mayfield-homes-park-square
+name: Planned park square and gardens, Mayfield homes
+council: manchester
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/943229363
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
+    part of Baring Street (way 943229363, read 23 December 2026), a street beside the site,
+    not at the square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Manchester greenlights nearly 1,000 homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-greenlights-nearly-1000-homes/
+    document_date: 2025-07-31
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Mayfield Residential (designer's project page)
+    publisher: Studio Egret West
+    url: https://studioegretwest.com/places/mayfield-residential
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Baring Street (OpenStreetMap way 943229363)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/943229363
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A park square, a rain garden and a rock garden planned between four blocks with 879 flats
+  beside Mayfield Park, which has its own entry. The council approved the scheme in July
+  2025. The designers say these phases will bring more public space and that the park itself
+  will grow. The pages read do not say who owns it or state a legal right of public access.

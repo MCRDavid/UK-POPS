@@ -1,0 +1,55 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/whitworth-street-west-tower-public-realm
+name: Planned public space, Whitworth Street West tower
+council: manchester
+status: approved
+space_type: other
+level: ground
+location:
+  osm_point: way/155768981
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth
+    Street West near First Street (way 155768981, read 23 December 2026), the street beside
+    the site, not at the space itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: >-
+      Whitworth Street: Vibrant city centre public realm (designer's project page)
+    publisher: Layer.studio
+    url: https://www.layer.studio/projects/whitworth-street
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: UK's tallest tower outside London among Manchester approvals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/uks-tallest-tower-outside-of-london-among-manchester-approvals/
+    document_date: 2025-04-10
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Glenbrook's 44-storey Manchester tower clears Gateway 2
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/glenbrooks-44-storey-manchester-tower-clears-gateway-2/
+    document_date: 2026-10-19
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Whitworth Street West (OpenStreetMap way 155768981)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/155768981
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Planted space with trees and seats planned around the foot of a 44 storey block of flats.
+  The designers say it is for residents and the public to relax in. Councillors approved the
+  scheme in April 2025, and an October 2026 report said the plans had passed a building
+  safety check. The pages read do not say who owns it or state a legal right of public
+  access.

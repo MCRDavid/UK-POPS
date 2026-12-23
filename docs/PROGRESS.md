@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (night): spaces found on the web, eighth batch
+
+Done:
+- Fourteen more spaces. Manchester: Medlock Square, the Velopark, Beswick Hub, One Port
+  Street, The Castings, the Glade of Light, and plans at Whitworth Street West, Holt Town
+  and Mayfield. Salford: Castle Irwell, Kersal Wetlands, Bexley Square, Boothstown Marina
+  and the planned Church Street Square in Eccles.
+- Landscape architects' project pages were the best source for this batch.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more designers' pages, estates and planned schemes.
+
 ## 2026-12-23 (night): spaces found on the web, seventh batch
 
 Done:

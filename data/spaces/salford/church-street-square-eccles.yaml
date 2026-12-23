@@ -1,0 +1,53 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/church-street-square-eccles
+name: Church Street Square, Eccles (planned)
+council: salford
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/28043566
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
+    part of Church Street, Eccles (way 28043566, read 23 December 2026), the street the
+    square is planned for
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Eccles (council regeneration page)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/ecclesvision
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Major milestone for Eccles as town centre Masterplan Vision is approved
+    publisher: Salford City Council
+    url: https://news.salford.gov.uk/news/major-milestone-for-eccles-as-town-centre-masterplan-vision-is-approved/
+    document_date: 2026-11-10
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Scale of Eccles housing ambition revealed as 1,270-home masterplan emerges
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/scale-of-eccles-housing-ambition-revealed-as-1270-home-masterplan-emerges/
+    document_date: 2026-03-04
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Church Street (OpenStreetMap way 28043566)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/28043566
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new square planned in the middle of Eccles, linked to the gardens of St Mary's Church.
+  It is part of a plan for the town centre that the council's cabinet approved in November
+  2026. The plan is a guide, and detailed designs and planning applications come later. The
+  pages read do not say who owns it or state a legal right of public access.

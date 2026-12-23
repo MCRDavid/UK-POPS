@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/kersal-wetlands
+name: Kersal Wetlands
+council: salford
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/886175742
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Kersal Wetlands
+    (way 886175742, read 23 December 2026), the wetland itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Kersal Wetlands
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/parks-and-open-spaces/kersal-wetlands
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Environment Agency completes £10 million flood storage basin on World Wetlands Day
+    publisher: GOV.UK
+    url: https://www.gov.uk/government/news/environment-agency-completes-10-million-flood-storage-basin-on-world-wetlands-day
+    document_date: 2018-02-02
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Kersal Wetlands (OpenStreetMap way 886175742)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/886175742
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A wetland with about 2.5 km of paths around it, in a bend of the River Irwell. It is also
+  a flood basin, made by the Environment Agency and the City Council, so it can fill with
+  water after heavy rain. The council's page invites people to visit. The pages read do not
+  say who owns it or state a legal right of public access.
