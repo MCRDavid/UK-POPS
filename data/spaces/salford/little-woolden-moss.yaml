@@ -1,0 +1,56 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/little-woolden-moss
+name: Cadishead and Little Woolden Moss nature reserve
+council: salford
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/711872413
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cadishead Moss
+    (way 711872413, read 23 December 2026), part of the reserve. The entrance is off Astley
+    Road
+ownership:
+  type: charity
+  sources: [s1]
+access:
+  basis: unknown
+  hours: Open at all times, on the marked paths only (s1)
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: Cadishead & Little Woolden Moss
+    publisher: Lancashire Wildlife Trust
+    url: https://www.lancswt.org.uk/node/384
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Accessible nature reserves
+    publisher: Lancashire Wildlife Trust
+    url: https://www.lancswt.org.uk/index.php/node/1743
+    checked: 2026-12-23
+  s3:
+    kind: other
+    title: >-
+      Public notice: Risley, Holcroft and Chat Moss National Nature Reserve
+    publisher: Natural England
+    url: https://www.gov.uk/government/publications/risley-holcroft-and-chat-moss-national-nature-reserve/public-notice-risley-holcroft-and-chat-moss-nnr
+    document_date: 2025-03-25
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Cadishead Moss (OpenStreetMap way 711872413)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/711872413
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A peat bog being restored by a wildlife charity, on the edge of Irlam and Cadishead. The
+  charity says it bought Cadishead Moss and that the reserve is open at all times. Visitors
+  must keep to a public footpath around the edge and a permissive path, which is one the
+  landowner chooses to allow, from Astley Road. A surfaced path runs around three sides. The
+  reserve is part of a national nature reserve declared in 2025.

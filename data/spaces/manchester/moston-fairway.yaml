@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/moston-fairway
+name: Moston Fairway nature reserve
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/553059106
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Moston Fairway
+    Nature Reserve (way 553059106, read 23 December 2026), the reserve itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Open at all times (s1)
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: Moston Fairway
+    publisher: Lancashire Wildlife Trust
+    url: https://www.lancswt.org.uk/nature-reserves/moston-fairway
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Moston Fairway Nature Reserve (OpenStreetMap way 553059106)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/553059106
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A nature reserve of about 3 hectares beside the railway in New Moston, run by a wildlife
+  charity. It has marsh, grassland and trees. The charity says it is open at all times, and
+  that steep paths make access hard for wheelchair users. The page read does not say who
+  owns it or state a legal right of public access.
