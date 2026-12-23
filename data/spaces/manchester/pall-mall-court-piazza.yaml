@@ -64,15 +64,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/449252459
     checked: 2026-12-17
+  s6:
+    kind: other
+    title: >-
+      Design and access statement for 090388/LO/2009/C1 (security works to the piazza)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1EwRIAV
+    planning_reference: 090388/LO/2009/C1
+    clause: Section 1 (introduction) and section 2.1 (existing building)
+    document_date: 2009-06-12
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
   A paved piazza behind Pall Mall Court, a listed 1960s office building on King Street,
-  next to the pedestrianised Pall Mall. In 2009 the council gave listed building consent for
-  security works to the piazza, including gates at its south east corner and more CCTV. On
-  24 October 2022 the council approved a refurbishment with a new entrance from the piazza.
-  Its conditions ask for disabled access to all areas of public realm and for a strategy to
-  manage the public realm next to the piazza. A 2025 officer report calls the space Pollen
-  Square. The documents read do not say who owns the piazza, set its opening hours or state
-  a legal right of public access to it.
+  next to the pedestrianised Pall Mall. In 2009 it stood behind hoardings. The building
+  owner proposed to take them down and open the space for use by the general public and
+  the building's occupants. The council gave listed building consent that year for gates
+  at the south east corner and more CCTV. On 24 October 2022 the council approved a
+  refurbishment with a new entrance from the piazza. Its conditions ask for disabled
+  access to all areas of public realm and for a strategy to manage the public realm next
+  to the piazza. A 2025 officer report calls the space Pollen Square. The documents read
+  do not set its opening hours or state a legal right of public access to it.
