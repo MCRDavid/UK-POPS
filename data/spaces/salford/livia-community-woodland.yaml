@@ -3,7 +3,7 @@
 id: salford/livia-community-woodland
 name: LIVIA community woodland, Pendlebury and Clifton
 council: salford
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -34,6 +34,12 @@ sources:
     planning_reference: 07/54187/FUL
     document_date: 2007-05-08
     checked: 2026-12-23
+  s4:
+    kind: management_plan
+    title: Greater Manchester Forest Plan 2020-2029
+    publisher: Forestry England
+    url: https://www.forestryengland.uk/sites/default/files/documents/Greater%20Manchester%20Forest%20Plan%202021.pdf
+    checked: 2026-12-23
   s3:
     kind: openstreetmap
     title: LIVIA (OpenStreetMap way 271913407)
@@ -49,5 +55,7 @@ summary: >-
   212 hectares. In that year the Forestry Commission, a public body, applied to improve and
   build paths, play areas and a terraced outdoor events space there (07/54187/FUL, approved
   in May 2007). The report says routes across the site were already used on foot and by
-  bicycle. Whether the events space was built, and who owns and manages each part today,
-  were not checked. The legal basis for public access is not yet confirmed.
+  bicycle. Forestry England's plan for 2020 to 2029 aims to keep the public access and paths.
+  It describes a car park, a large fishing pond and a view point at Silverdale, and some
+  steep paths at Clifton Hill. Whether the events space was built, and who owns each part
+  today, were not checked. Forest Bank, by the river, is listed separately. The legal basis for public access is not yet confirmed.

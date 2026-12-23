@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/new-victoria-public-space
+name: Public space at New Victoria, Corporation Street
+council: manchester
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/333234114
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Corporation
+    Street (way 333234114, read 23 December 2026), the street beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: New Victoria
+    publisher: Muse
+    url: http://museplaces.com/our-places/new-victoria-manchester/
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Plans in for £185m New Victoria
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/plans-in-for-185m-new-victoria
+    document_date: 2016-05-26
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Corporation Street (OpenStreetMap way 333234114)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/333234114
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public space and landscaping made with 520 homes in two towers beside Victoria station.
+  The developer says it has delivered extensive public spaces there. The 2016 plans were for
+  land owned by the public body that runs the railways. The roof garden is for residents.
+  Who may use the space at street level today was not checked. The pages read do not say who
+  owns it or state a legal right of public access.
