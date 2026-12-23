@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, twelfth batch
+
+Done:
+- Eight more Salford spaces, read from the council's own plans for the river, Chapel Wharf,
+  MediaCity and the old docks: the riverside spaces at Trinity Bridge, the Ordsall Chord
+  footbridge, Waters Edge and South Bay, the waterfront promenades at Salford Quays, and
+  planned spaces near Ordsall Hall, East Philip Street and in the MediaCity expansion.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: Manchester area plans that can be read, health and district centre sites.
+
 ## 2026-12-23 (morning): spaces found on the web, eleventh batch
 
 Done:

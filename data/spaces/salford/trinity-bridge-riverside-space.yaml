@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/trinity-bridge-riverside-space
+name: Riverside space at Trinity Bridge, by the Lowry Hotel
+council: salford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/570246725
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Trinity Bridge
+    (way 570246725, read 23 December 2026), the footbridge that lands in the space
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Chapel Wharf Development Framework (March 2022)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/media/397954/chapel-wharf-development-framework-march-2022.pdf
+    clause: Catalyst project 'Re-Imagined Riverside'
+    checked: 2026-12-23
+  s2:
+    kind: regeneration_framework
+    title: Irwell River Park Connectivity and Movement Strategy
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/media/4voi0ge2/irwell-river-park-connectivity-movement-strategy.pdf
+    clause: Figure 36, map of green spaces and public spaces (Lowry Hotel Piazza)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Trinity Bridge (OpenStreetMap way 570246725)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/570246725
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A paved space beside the River Irwell, where the Trinity Bridge footbridge lands in
+  Salford. The City Council's 2022 plan for Chapel Wharf calls it one of the biggest areas
+  of open space on this part of the river. The plan suggests turning much of it green, with
+  terraces stepping down to the water. The council's river strategy also marks it as a
+  public space. The plan says most land in the wider area is privately held, but not who
+  owns this space. No legal right of public access is stated.

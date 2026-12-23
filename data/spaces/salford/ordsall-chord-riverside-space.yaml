@@ -1,0 +1,54 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/ordsall-chord-riverside-space
+name: Riverside space at the Ordsall Chord footbridge
+council: salford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/526744925
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Ordsall
+    Chord (way 526744925, read 23 December 2026), the railway bridge above the space
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Irwell River Park Strategy executive summary
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/city-centre-salford/irwell-river-park-strategy/irwell-river-park-strategy-executive-summary/
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: £12m Ordsall Chord footbridge finally opens
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/12m-ordsall-chord-footbridge-finally-opens
+    document_date: 2023-06-30
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: >-
+      Light, drama and bridges: the Ordsall Chord public realm is a triumph
+    publisher: Confidentials
+    url: https://confidentials.com/manchester/light-drama-and-bridges-the-ordsall-chord-public-realm-is-a-triumph
+    document_date: 2018-09-06
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Ordsall Chord (OpenStreetMap way 526744925)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/526744925
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Paved spaces and steps on the banks of the River Irwell, by the 1830 Stephenson railway
+  bridge. A footbridge joins the Salford side to Aviva Studios in Manchester. The bridge was
+  finished in 2017 and opened to the public in June 2023. Salford City Council's river
+  strategy calls the Salford side a public space. The pages read do not say who owns it or
+  state a legal right of public access.
