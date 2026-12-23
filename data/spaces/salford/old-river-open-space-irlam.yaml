@@ -1,0 +1,47 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. The decision notice is a scan, read by OCR.
+id: salford/old-river-open-space-irlam
+name: Old River open space, Irlam
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/201775590
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Old River
+    footpath (way 201775590, read 23 December 2026), beside the old course of the River
+    Irwell. The edges of the open space were not checked against the plans
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 99/40056/FUL (land west of Cadishead Way, Irlam)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QY7MIAW
+    planning_reference: 99/40056/FUL
+    clause: Conditions 5 (landscaping of the public open space) and 7 (management plan)
+    document_date: 2000-06-12
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Old River footpath (OpenStreetMap way 201775590)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/201775590
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space along the old course of the River Irwell in Irlam, planned with 350
+  homes on and around the former Ferry Hill Tip. The permission of 12 June 2000
+  (99/40056/FUL) asked for footpaths, a boardwalk, fishing pegs, seating and a trim trail
+  (a path with exercise equipment), and for the open space to be looked after under an
+  approved management plan (conditions 5 and 7). That plan was not found. A company applied
+  for the permission, but who owns and manages the space now was not checked. Whether
+  everything was built as planned was not checked either. The legal basis for public access
+  is not yet confirmed.
