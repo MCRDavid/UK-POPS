@@ -35,11 +35,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/14273616
     checked: 2026-12-23
+  s4:
+    kind: committee_report
+    title: Planning officer's report on application 22/80381/REM (Castle Irwell, phase 3)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000OHD0IAO
+    planning_reference: 22/80381/REM
+    clause: Description of the site and proposal; planning history
+    checked: 2026-12-23
+  s5:
+    kind: s106_agreement
+    title: Section 106 agreement for 18/71890/OUTEIA (Castle Irwell)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000KLna6IAD
+    planning_reference: 18/71890/OUTEIA
+    clause: Contributions towards sports pitches and open space facilities
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Walking trails, planting and play areas on a housing estate finished in 2024, on the old
-  Manchester Racecourse beside the River Irwell. The landscape designers say the outdoor
-  sports and play facilities are free and open to everyone. The pages read do not say who
-  owns it or state a legal right of public access.
+  Walking trails, planting, open space and play areas on a housing estate finished in 2024,
+  on the old Manchester Racecourse beside the River Irwell. The landscape designers say the
+  outdoor sports and play facilities are free and open to everyone. The council's 2022
+  planning report on the third phase (22/80381/REM) says the public open space, laid out
+  with the first phase, was already available for use. The section 106 agreement (a legal
+  agreement tied to the outline permission, 18/71890/OUTEIA) covers payments towards sports
+  pitches and open space, not public access to this space. The pages and documents read do
+  not say who owns it or state a legal right of public access.

@@ -31,10 +31,10 @@ Next: more designers' pages, estates and planned schemes.
 
 - Added from planning documents: St Clement's Drive riverside route (two section 106
   agreements with public access terms), Crescent Innovation North, Burgess Farm nature
-  parks, Castle Irwell open space and Clifton Hall Tip. Access basis not yet confirmed
+  parks and Clifton Hall Tip. Access basis not yet confirmed
   for any of them.
 - Added planning documents to Middlewood Locks square and park, Oldfield Basin, West
-  Riverside and Stanley Street.
+  Riverside, Stanley Street and Castle Irwell.
 
 Next: the rest of the applications found by the register keyword sweep.
 
