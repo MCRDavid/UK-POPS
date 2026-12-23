@@ -7,8 +7,8 @@ the owner. Keep entries short and factual.
 ## 2026-12-23 (morning): spaces found on the web, thirteenth batch
 
 Done:
-- Seven more Manchester spaces. Four are in Castlefield: Castlefield Bowl, Catalan Square, the
-  Roman Gardens, and planned public space at Castlefield House. The others are the Tootal
+- Six more Manchester spaces. Three are in Castlefield: Castlefield Bowl, Catalan Square
+  and planned public space at Castlefield House. The others are the Tootal
   Buildings courtyard, and plans at Charles Street and Ellesmere Street.
 - Access basis is "Not yet confirmed" for all of them.
 
