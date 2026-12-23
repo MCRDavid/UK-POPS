@@ -16,8 +16,11 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_condition
+  hours: >-
+    At all times, in line with a management scheme approved by the council (condition 39 of
+    permission 06/53168/OUT). A final approval of that scheme was not found
+  sources: [s2]
 sources:
   s1:
     kind: committee_report
@@ -46,7 +49,7 @@ sources:
     document_date: 2019-10-09
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
   A walkway beside the Manchester Ship Canal and a small park between two apartment
@@ -56,6 +59,7 @@ summary: >-
   area and a canalside path carried on along the whole of the neighbouring car park. In
   2017 the council accepted those plans under condition 37 of the main MediaCity
   permission, 06/53168/OUT, which asks for a drawing of all publicly accessible amenity
-  space. A decision letter in October 2019 asked for changes to the maintenance plan for
+  space. Condition 39 says that space must be open to the public at all times, in line
+  with a management scheme the council approves. A decision letter in October 2019 asked for changes to the maintenance plan for
   the spaces; a later version is on the register, but no later decision was found when
   checked.
