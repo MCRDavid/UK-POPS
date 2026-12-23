@@ -10,6 +10,13 @@ the owner. Keep entries short and factual.
   the Blue walkway and pocket park (MediaCity) shows a planning condition.
 - Each page names the clause and says what is still not known about opening.
 
+## 2026-12-23 (late morning): Great Northern Square access basis
+
+- Great Northern Square now shows its access basis as a planning obligation: clause 13 of
+  the 1996 section 106 agreement for 048574/FO/CITY3/95 keeps the Civic Square as public
+  open space unless the council approves otherwise. Whether a later agreement changed it
+  was not checked.
+
 ## 2026-12-23 (mid-morning): Salford updates from signed agreements
 
 - Springfield Lane riverside park: added the August 2025 section 106 agreement and the
