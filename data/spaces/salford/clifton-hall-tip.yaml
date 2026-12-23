@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. The document is a scan, read by OCR.
+id: salford/clifton-hall-tip
+name: Former Clifton Hall Tip, Lumns Lane (planned country park)
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/32861964
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Lumns Lane,
+    Clifton (way 32861964, read 23 December 2026), the road beside the site
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice, planning obligation and committee report for application 95/33963/FUL (one scanned file)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QQroIAG
+    planning_reference: 95/33963/FUL
+    clause: Planning obligation, promises (a) to (c) (site management plan and visitor centre); committee report, description of the proposal
+    document_date: 1996-03-07
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Lumns Lane (OpenStreetMap way 32861964)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/32861964
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A former waste tip in Clifton that was to be filled, landscaped and turned into a country
+  park. Salford City Council gave permission in March 1996 (95/33963/FUL). The planning
+  report said the site would become woodland and open space that the public could use, after
+  about seven years of filling. A planning obligation from the same year asked for a
+  management plan covering the restoration, the aftercare and when the site would open to
+  the public, and for a visitor centre once the work was done. Whether the park opened, and
+  who owns the land now, was not checked. The applicant was a company, so the owner is
+  likely private. The documents read do not set a legal right of
+  public access.

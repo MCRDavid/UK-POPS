@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/upper-wharf-street-linear-park
+name: Linear park planned at Upper Wharf Street
+council: salford
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/159132016
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Upper Wharf
+    Street (way 159132016, read 23 December 2026), a street beside the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: H20 Urban lodges plans for 200-home Salford scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/h20-urban-lodges-plans-for-200-home-salford-scheme
+    document_date: 2023-11-20
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Upper Wharf Street (OpenStreetMap way 159132016)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/159132016
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A long, narrow park planned along the line of the old Manchester, Bolton and Bury Canal,
+  which has been filled in here. It was part of plans for 204 flats off Oldfield Road,
+  submitted in 2023. What the council decided was not checked. The report does not say who
+  would be able to use the park. The page read does not say who owns it or state a legal
+  right of public access.

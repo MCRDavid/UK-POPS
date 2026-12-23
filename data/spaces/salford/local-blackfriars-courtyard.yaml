@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/local-blackfriars-courtyard
+name: Courtyard at Local Blackfriars, Trinity Way
+council: salford
+status: unknown
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/1052533886
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Black Friar
+    pub, which was restored as part of the development (way 1052533886, read 23 December
+    2026), the pub, not the courtyard itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: GALLERY | Local Blackfriars completed
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gallery-local-blackfriars-completed
+    document_date: 2019-09-25
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: The Black Friar (OpenStreetMap way 1052533886)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1052533886
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A central courtyard between two blocks of flats beside the restored Black Friar pub,
+  finished in 2019. A report at the time said the public would be able to use it during the
+  day and that it would be closed at night. Whether that is how it works today was not
+  checked. The page read does not say who owns it or state a legal right of public access.

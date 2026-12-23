@@ -4,6 +4,29 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): Salford spaces from the council's register, third batch
+
+- Added from planning documents: routes at Gorton Street, Derwent Street and Furness Quay
+  (each with a section 106 agreement that has public access terms), Stanley Street gateway
+  (Plot A1), Walkden town centre boulevard, the village green at Hazelhurst Farm and the
+  Barton Aqueduct Green Link. Access basis not yet confirmed for any of them.
+- Added planning documents to Erie Basin, and the agreement's date to Crescent Innovation
+  North.
+
+Next: the last applications found by the register keyword sweep.
+
+## 2026-12-23 (morning): spaces found on the web, tenth batch
+
+Done:
+- Twelve more spaces, mostly from a sweep of Place North West's articles that mention public
+  space. Manchester: the Old Quadrangle, the Waterhouse Gardens avenue, and plans at Birley
+  Fields, Parsonage, Phoenix Ironworks, One Medlock Street and Chain Road. Salford: the
+  Local Blackfriars courtyard, the riverside walk by New Bailey Street, and plans at Upper
+  Wharf Street, Blandford Road and the former Swinton Park golf course.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: the same sweep on other local news sites that allow it.
+
 ## 2026-12-23 (night): spaces found on the web, ninth batch
 
 Done:
@@ -26,6 +49,17 @@ Done:
 - Access basis is "Not yet confirmed" for all of them.
 
 Next: more designers' pages, estates and planned schemes.
+
+## 2026-12-23 (morning): Salford spaces from the council's register, second batch
+
+- Added from planning documents: St Clement's Drive riverside route (two section 106
+  agreements with public access terms), Crescent Innovation North, Burgess Farm nature
+  parks and Clifton Hall Tip. Access basis not yet confirmed
+  for any of them.
+- Added planning documents to Middlewood Locks square and park, Oldfield Basin, West
+  Riverside, Stanley Street and Castle Irwell.
+
+Next: the rest of the applications found by the register keyword sweep.
 
 ## 2026-12-23 (early): Salford spaces from the council's register
 
