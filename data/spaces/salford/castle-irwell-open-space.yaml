@@ -1,0 +1,54 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/castle-irwell-open-space
+name: Open space at Castle Irwell, Cromwell Road
+council: salford
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/1230862170
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Cromwell Road nearest the site (way 1230862170, read 23 December 2026), not at the open
+    space itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning officer's report on application 22/80381/REM (Castle Irwell, phase 3)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000OHD0IAO
+    planning_reference: 22/80381/REM
+    clause: Description of the site and proposal; planning history
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 18/71890/OUTEIA (Castle Irwell)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000KLna6IAD
+    planning_reference: 18/71890/OUTEIA
+    clause: Contributions towards sports pitches and open space facilities
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Cromwell Road (OpenStreetMap way 1230862170)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1230862170
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  An open space at the new homes on the former Castle Irwell student village, beside the
+  River Irwell. The council's 2022 planning report on the third phase (22/80381/REM) says
+  the public open space, laid out with the first phase, was available for use. Outline
+  permission for the whole scheme was given in June 2020 (18/71890/OUTEIA), and its report
+  said the space could also hold flood water. The section 106 agreement (a legal agreement
+  tied to the permission) read covers payments towards sports pitches and open space, not
+  public access to this space. Who owns and looks after it was not found. The documents read
+  do not set a legal right of public access.

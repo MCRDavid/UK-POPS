@@ -33,13 +33,24 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/38144870
     checked: 2026-12-17
+  s3:
+    kind: committee_report
+    title: Planning officer's report on application 20/75571/FUL (Plot B7, New Bailey)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000S6lkIAC
+    planning_reference: 20/75571/FUL
+    clause: Access and layout (permissive route along the northern edge of Stanley Street)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
   Public realm along Stanley Street, between New Bailey Street and Irwell Street, in the
   New Bailey part of the Salford Central regeneration area. Approved on 28 October 2020 as
   reserved matters (the detailed design) under outline planning permission
   09/57950/EIAHYB. Condition 5 asks for the site's history and archaeology to be marked in
-  the new public realm. The documents read do not say who owns the land or set a legal
-  right of public access.
+  the new public realm. The planning report on the office building beside it (20/75571/FUL,
+  approved in October 2020) says a permissive route, meaning one people use by the owner's
+  permission, had been made along the northern edge of the street, and that the building
+  would complete it. The documents read do not say who owns the land or set a legal right
+  of public access.
