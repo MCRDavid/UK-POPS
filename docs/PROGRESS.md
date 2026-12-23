@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): Salford spaces from the council's register, third batch
+
+- Added from planning documents: routes at Gorton Street, Derwent Street and Furness Quay
+  (each with a section 106 agreement that has public access terms), Stanley Street gateway
+  (Plot A1), Walkden town centre boulevard, the village green at Hazelhurst Farm and the
+  Barton Aqueduct Green Link. Access basis not yet confirmed for any of them.
+- Added planning documents to Erie Basin, and the agreement's date to Crescent Innovation
+  North.
+
+Next: the last applications found by the register keyword sweep.
+
 ## 2026-12-23 (morning): spaces found on the web, tenth batch
 
 Done:

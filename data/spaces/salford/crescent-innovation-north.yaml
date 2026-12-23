@@ -20,11 +20,12 @@ access:
 sources:
   s1:
     kind: s106_agreement
-    title: Section 106 agreement for 23/81238/OUTEIA (copy dated only 2024)
+    title: Section 106 agreement for 23/81238/OUTEIA
     publisher: Salford City Council (planning register)
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000EmSV0IAN
     planning_reference: 23/81238/OUTEIA
     clause: Schedule 7 (public realm and public access), paragraphs 1 to 6; recital C (land bound by the agreement)
+    document_date: 2024-12-12
     checked: 2026-12-23
   s2:
     kind: decision_notice
@@ -50,6 +51,15 @@ sources:
     planning_reference: 23/81238/OUTEIA
     clause: Sections on public realm, the former canal and planning obligations
     checked: 2026-12-23
+  s6:
+    kind: s106_agreement
+    title: Supplementary section 106 agreement for Plot A6 (NOT/2024/1885)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000VxEqAIAV
+    planning_reference: NOT/2024/1885
+    clause: Recitals B, D and E
+    document_date: 2025-10-02
+    checked: 2026-12-23
   s5:
     kind: openstreetmap
     title: Wallness Lane (OpenStreetMap way 1318053823)
@@ -67,6 +77,7 @@ summary: >-
   The section 106 agreement (a legal agreement tied to the permission) says the public
   realm must be kept open to the public at all times. It allows short closures for repairs
   and safety, one closed day a year, and events with the council's written consent. The
-  copy read has no day or month, and it binds only two plots, with other owners to sign up
-  as the land is developed. So the legal basis for public access to each space is not yet
-  confirmed. Detailed designs were not checked.
+  agreement of 12 December 2024 binds only two plots, with others to sign up as the land is
+  developed. The University of Salford did so on 2 October 2025, for a
+  building on Lissadel Street. So the legal basis for public access to each space is not
+  yet confirmed. Detailed designs were not checked.
