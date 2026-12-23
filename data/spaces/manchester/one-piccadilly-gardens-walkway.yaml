@@ -1,0 +1,72 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/one-piccadilly-gardens-walkway
+name: One Piccadilly Gardens walkway
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/28039124
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for One
+    Piccadilly Gardens (way 28039124, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  closures: >-
+    The applicant's design statement says the walkway has been closed at times for
+    security reasons. In May 2026 the council approved plans to enclose it
+  sources: [s1, s2, s3]
+sources:
+  s1:
+    kind: planning_application
+    title: Application form for application 144522/FO/2025 (1 Piccadilly Gardens)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxX6sIAF
+    planning_reference: 144522/FO/2025
+    clause: Pedestrian and vehicle access, roads and rights of way (walkway agreement)
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Design and access statement for application 144522/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000VtG8uIAF
+    planning_reference: 144522/FO/2025
+    clause: >-
+      Section 2 (existing walkway, closures and pedestrian routes) and the part on
+      enclosing the walkway
+    checked: 2026-12-23
+  s3:
+    kind: decision_notice
+    title: Decision notice for application 144522/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000WMDAiIAP
+    planning_reference: 144522/FO/2025
+    clause: >-
+      Description (enclosure of the ground level walkway) and the highway works
+      condition (stopping up)
+    document_date: 2026-05-29
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: One Piccadilly Gardens (OpenStreetMap way 28039124)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/28039124
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A covered walkway through the ground floor of the office building at One Piccadilly
+  Gardens, between Piccadilly Gardens and Portland Street. The application form for a
+  2025 planning application (144522/FO/2025) says access through the site is provided by
+  a walkway agreement. That is a type of legal agreement that can let the public walk
+  through a building. The agreement itself was not found, so its terms are not known. On
+  29 May 2026 the council approved plans to enclose the walkway and make it part of the
+  building. The permission asks for proof of a stopping up agreement (the legal step
+  that ends a right of way over a route). Whether the walkway is still open was not
+  checked. The legal basis for public access is not yet confirmed.
