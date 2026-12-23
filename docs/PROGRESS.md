@@ -11,6 +11,15 @@ the owner. Keep entries short and factual.
   Northern Square. Notes in docs/research/nightly-leads-2026-12-23.md.
 
 Next: Salford leads from the same run; the 23 December timer run.
+## 2026-12-23 (night): spaces found on the web, seventh batch
+
+Done:
+- Seven more spaces. Salford: Mariner's Canal, Media Park at MediaCity, the riverside walk
+  at Adelphi Wharf and the planned Copper Park. Manchester: the Art Garden at the
+  Whitworth, the gardens at Gorton Monastery and the Firs Botanical Grounds (open days).
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: more estates, planned schemes and older council papers.
 
 ## 2026-12-22 (night): spaces found on the web, sixth batch
 

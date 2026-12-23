@@ -1,0 +1,45 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/whitworth-art-garden
+name: Art Garden, the Whitworth
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/79713962
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Whitworth
+    (way 79713962, read 22 December 2026), the gallery the garden belongs to, not at the
+    garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Creative spaces
+    publisher: The Whitworth
+    url: https://www.whitworth.manchester.ac.uk/whats-on/creativespaces/
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Map of Whitworth Park and Gardens
+    publisher: The Whitworth
+    url: https://www.whitworth.manchester.ac.uk/getinvolved/nchs/mapofwhitworthparkandgardens/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: The Whitworth (OpenStreetMap way 79713962)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/79713962
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A garden in the grounds of the Whitworth, the university's art gallery on Oxford Road. The
+  gallery's pages invite people to visit it and to follow an outdoor sculpture trail through
+  the gardens and Whitworth Park next door, which has its own entry. The pages read do not
+  set opening hours or state a legal right of public access.

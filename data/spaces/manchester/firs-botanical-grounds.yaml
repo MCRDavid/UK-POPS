@@ -1,0 +1,48 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/firs-botanical-grounds
+name: The Firs Botanical Grounds, Fallowfield
+council: manchester
+status: partly_open
+space_type: other
+level: ground
+location:
+  osm_point: way/23014096
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth Lane
+    at postcode M14 6HE (way 23014096, read 22 December 2026), the road the university gives
+    as the address, not at the garden itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Open days only, such as 24 April 2026, 10am to 3pm
+  sources: [s1]
+sources:
+  s1:
+    kind: other
+    title: Open Day at The Firs Botanical Gardens
+    publisher: The University of Manchester
+    url: https://events.manchester.ac.uk/event/event:a213-mo1bmmya-90kfxt
+    document_date: 2026-04-24
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: >-
+      Lost Gardens of Fallowfield: Botanical Grounds open day
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/bicentenary/events-activities/lost-gardens-of-fallowfield/
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Whitworth Lane (OpenStreetMap way 23014096)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/23014096
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A university research garden in Fallowfield with greenhouses and an old plant collection.
+  The public can visit on open days, and the university says it hopes to turn the site into
+  a botanical garden for the city. The pages read do not state a legal right of public
+  access.
