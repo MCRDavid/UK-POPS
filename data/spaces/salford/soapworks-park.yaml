@@ -17,8 +17,12 @@ ownership:
   how_known: document
   sources: [s2]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times once the park is finished. Short closures are allowed for emergencies,
+    repairs, cleaning or safety, and for one day a year (2026 section 106 agreement,
+    Schedule 3, paragraph 31.1)
+  sources: [s2]
 sources:
   s1:
     kind: decision_notice
@@ -47,14 +51,15 @@ sources:
     clause: Sections 7.3.6 and 7.3.16 (the park)
     checked: 2026-12-22
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-23
 summary: >-
   A new park planned at the river side of Soapworks, the former soap factory on Colgate
-  Lane. Planning permission PA/2023/0435 was granted on 1 June 2026. The park
-  would sit beside the old boiler house. The application describes a large lawn, a play area, an orchard with seating and a community pavilion,
-  next to the existing riverside path. The section 106 agreement (a legal agreement tied to
-  the permission) of the same date sets when the park must be finished: within three years
-  of the first homes in phase 1 being lived in if phase 2 has not started within two years
-  of that, or otherwise by dates linked to phase 2. The documents show the plans, not
-  whether building has started.
+  Lane. Planning permission PA/2023/0435 was granted on 1 June 2026. The park would sit
+  beside the old boiler house. The application describes a large lawn, a play area, an
+  orchard with seating and a community pavilion, next to the existing riverside path.
+  The section 106 agreement (a legal agreement tied to the permission) of the same date
+  sets when the park must be finished: within three years of the first homes in phase 1
+  being lived in if phase 2 has not started within two years of that, or otherwise by
+  dates linked to phase 2. The documents show the plans, not whether building has
+  started.

@@ -15,8 +15,12 @@ ownership:
   how_known: document
   sources: [s6]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times once each part is finished. Short closures are allowed for emergencies,
+    repairs, cleaning or safety, and for one day a year (2026 section 106 agreement,
+    Schedule 3, paragraph 31.1)
+  sources: [s6]
 sources:
   s1:
     kind: other
@@ -71,15 +75,16 @@ sources:
     clause: Sections 7.3.6 and 7.3.14 (the square)
     checked: 2026-12-22
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-23
 summary: >-
-  Outdoor space around the former Colgate factory off Ordsall Lane. An earlier developer's
-  page says its first phase made a public route through the site, the Green Link, between
-  the Ordsall estate and the Manchester Ship Canal. Planning permission PA/2023/0435 was
-  granted on 1 June 2026 for homes, workspace, a car park and more public realm, including a
-  new square described as a place to meet and for small events. The section 106 agreement (a
-  legal agreement tied to the permission) of the same date counts the routes, park and
-  square of the first phase as public area. It covers access to them once each part is
-  finished (Schedule 3, paragraph 31). The planned park has its own entry. Whether building
-  has started, and the state of the route today, were not checked.
+  Outdoor space around the former Colgate factory off Ordsall Lane. An earlier
+  developer's page says its first phase made a public route through the site, the Green
+  Link, between the Ordsall estate and the Manchester Ship Canal. Planning permission
+  PA/2023/0435 was granted on 1 June 2026 for homes, workspace, a car park and more
+  public realm, including a new square described as a place to meet and for small
+  events. The section 106 agreement (a legal agreement tied to the permission) of the
+  same date counts the routes, park and square of the first phase as public area. It
+  covers access to them once each part is finished (Schedule 3, paragraph 31). The
+  planned park has its own entry. Whether building has started, and the state of the
+  route today, were not checked.

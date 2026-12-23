@@ -19,8 +19,12 @@ ownership:
   how_known: document
   sources: [s5]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    Once half the homes in the second phase are lived in, for recreational use by the
+    public by permission. It may be closed for up to three days a year, and for repairs,
+    cleaning or public safety (2011 section 106 agreement, Schedule 2, paragraph 2.7)
+  sources: [s5]
 sources:
   s1:
     kind: decision_notice
@@ -65,15 +69,16 @@ sources:
     document_date: 2011-08-16
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  A walkway beside the River Irwell at the flats between Derwent Street, Ordsall Lane and
-  South Hall Street, with an area of public realm east of Derwent Street that leads to it.
-  The section 106 agreement (a legal agreement tied to planning permission 10/58558/FUL)
-  dated 16 August 2011 calls it the Public Riverside Walkway. Schedule 2 covers public
-  access once half the homes in the second phase are lived in, short closures, and a
-  management company to look after the walkway. Condition 11 of the permission covers how it
-  is landscaped and managed; the council agreed the details for the second phase on 18 March
-  2026. A report sent to the council in 2021 says the walkway is not gated. The access basis
-  is not yet confirmed.
+  A walkway beside the River Irwell at the flats between Derwent Street, Ordsall Lane
+  and South Hall Street, with an area of public realm east of Derwent Street that leads
+  to it. The section 106 agreement (a legal agreement tied to planning permission
+  10/58558/FUL) dated 16 August 2011 calls it the Public Riverside Walkway. Schedule 2
+  covers public access once half the homes in the second phase are lived in, short
+  closures, and a management company to look after the walkway. Condition 11 of the
+  permission covers how it is landscaped and managed; the council agreed the details for
+  the second phase on 18 March 2026. A report sent to the council in 2021 says the
+  walkway is not gated. Whether the point at which public access starts has been reached
+  was not checked.

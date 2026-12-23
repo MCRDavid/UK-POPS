@@ -16,8 +16,12 @@ ownership:
   type: public_body
   sources: [s4]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times once the path is finished, unless opening hours are later set with the
+    council's written agreement. Short closures are allowed for emergencies, repairs or
+    public safety (2015 section 106 agreement, Schedule 4, paragraphs 2.1 and 4)
+  sources: [s4]
 sources:
   s1:
     kind: decision_notice
@@ -52,16 +56,16 @@ sources:
     url: https://www.openstreetmap.org/way/122044888
     checked: 2026-12-18
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  A riverside footpath beside Wilburn Basin, off Ordsall Lane, part of a housing scheme under
-  planning permission 14/64851/FUL. The section 106 agreement of 30 January 2015 (a legal
-  agreement tied to the permission) says the developer must let the public use the finished
-  path freely at all times, apart from short closures for emergencies, repairs or safety.
-  Opening hours can be set later if the council agrees in writing, and the path would then
-  be gated. Signs must say that it is privately owned, used by permission and not a public
-  highway. When the agreement was signed the council owned the freehold and gave the
-  developer a 250-year lease. A request to confirm the walkway condition was met
-  (18/72083/DISCON) was determined in September 2018. Whether opening hours have been set
-  was not checked. The legal basis for public access is not yet confirmed here.
+  A riverside footpath beside Wilburn Basin, off Ordsall Lane, part of a housing scheme
+  under planning permission 14/64851/FUL. The section 106 agreement of 30 January 2015
+  (a legal agreement tied to the permission) says the developer must let the public use
+  the finished path freely at all times, apart from short closures for emergencies,
+  repairs or safety. Opening hours can be set later if the council agrees in writing,
+  and the path would then be gated. Signs must say that it is privately owned, used by
+  permission and not a public highway. When the agreement was signed the council owned
+  the freehold and gave the developer a 250-year lease. A request to confirm the walkway
+  condition was met (18/72083/DISCON) was determined in September 2018. Whether opening
+  hours have been set was not checked.

@@ -16,8 +16,12 @@ ownership:
   type: private
   sources: [s1]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times. Short closures are allowed for emergencies, repairs, cleaning, safety
+    or building work, and for one day a year (2026 section 106 agreement, Schedule 7,
+    paragraph 1.1)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -43,15 +47,15 @@ sources:
     url: https://www.openstreetmap.org/way/37685667
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  Two joined routes for walking and cycling through new homes at Furness Quay. The section
-  106 agreement of 6 January 2026 (a legal agreement tied to permission 23/82067/FUL) says
-  the routes are finished and that the owner must allow the public to use them freely at
-  all times for the life of the development. The owner may close or divert them for a time
-  for emergencies, repairs, cleaning, public safety or building work, and for up to one day
-  a year. Signs must say that the routes are privately owned and used by permission, and are
-  not a public highway. A link to the land to the north is to be added if that land is
-  developed with a route of its own. A private company owns the freehold of part of the site
-  and leases other parts. The legal basis for public access is not yet confirmed here.
+  Two joined routes for walking and cycling through new homes at Furness Quay. The
+  section 106 agreement of 6 January 2026 (a legal agreement tied to permission
+  23/82067/FUL) says the routes are finished and that the owner must allow the public to
+  use them freely at all times for the life of the development. The owner may close or
+  divert them for a time for emergencies, repairs, cleaning, public safety or building
+  work, and for up to one day a year. Signs must say that the routes are privately owned
+  and used by permission, and are not a public highway. A link to the land to the north
+  is to be added if that land is developed with a route of its own. A private company
+  owns the freehold of part of the site and leases other parts.
