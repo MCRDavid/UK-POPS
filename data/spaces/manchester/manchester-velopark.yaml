@@ -29,12 +29,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1217027017
     checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: >-
+      Officer report for application 090961/FO/2009/N2 (public realm and canal
+      footbridge)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0hG3IAJ
+    planning_reference: 090961/FO/2009/N2
+    clause: The Proposal, and Boundary Treatments (space open to the public)
+    document_date: 2009-09-10
+    checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 090961/FO/2009/N2
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0qW6IAJ
+    planning_reference: 090961/FO/2009/N2
+    clause: Conditions 8 (landscape management) and 16 (footbridge)
+    document_date: 2009-09-11
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Paved and planted space beside the National Cycling Centre in Clayton, stepping down to
-  the Ashton Canal. The landscape designers call it an urban park and a place for wheeled
-  sports and events through the year. A bridge over the canal links it to Beswick. Whether
-  it is open at all times was not checked. The page read does not say who owns it or state a
-  legal right of public access.
+  Paved and planted space beside the National Cycling Centre in Clayton, stepping down
+  to the Ashton Canal. The landscape designers call it an urban park and a place for
+  wheeled sports and events through the year. The council approved this public realm on
+  11 September 2009, with a walking route from Ashton New Road and a new footbridge over
+  the canal. The officer report says the aim was a large open space for the community to
+  use, with the areas south of the buildings staying open to the public. The permission
+  asks for a long term management plan and says the bridge must be kept. The documents
+  read do not say who owns the land, set opening hours or state a legal right of public
+  access.
