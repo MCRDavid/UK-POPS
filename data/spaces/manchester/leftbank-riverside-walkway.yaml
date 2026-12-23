@@ -16,8 +16,8 @@ ownership:
   how_known: applicant
   sources: [s1]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_condition
+  sources: [s1]
 sources:
   s1:
     kind: decision_notice
@@ -37,7 +37,7 @@ sources:
     url: https://www.openstreetmap.org/way/30342931
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
   A riverside walkway and walking routes among the shops and flats at Leftbank, between
@@ -48,5 +48,4 @@ summary: >-
   reason is to make sure public pedestrian access throughout the site is available at
   all times. The details later agreed were not found. OpenStreetMap maps the paths as
   pedestrian areas. A company made the application, so the owner is likely private. The
-  garden at Leftbank has its own page. The legal basis for public access is not yet
-  confirmed.
+  garden at Leftbank has its own page.
