@@ -7,6 +7,7 @@
   --muted: #4a5560;
   --background: #ffffff;
   --surface: #f2f5f8;
+  --line: #d5dce3;
   --link: #0b4f9c;
   --focus: #b3006b;
   --border: #6b7782;
@@ -14,6 +15,7 @@
   --button: #1d4e89;
   --accent: #00695c;
   --heading: #1d4e89;
+  --bar: #00594e;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,6 +24,7 @@
     --muted: #c3ccd5;
     --background: #121518;
     --surface: #1e2328;
+    --line: #3a424a;
     --link: #8cc4ff;
     --focus: #ffb3e0;
     --border: #98a4af;
@@ -29,6 +32,7 @@
     --button: #8cc4ff;
     --accent: #4db6ac;
     --heading: #a9d3ff;
+    --bar: #0b3d37;
   }
 }
 
@@ -76,22 +80,45 @@ main:focus {
   top: 0.5rem;
 }
 
-.site-header,
+.site-header-inner,
 .site-footer,
 main {
-  max-width: 50rem;
+  max-width: 56rem;
   margin: 0 auto;
   padding: 1rem;
 }
 
-/* The map page is wider, so the map has room. */
+/* The map page uses the whole width, so the map has room. */
 main.wide {
-  max-width: 64rem;
+  max-width: 100rem;
+  padding-top: 0.75rem;
 }
 
 h1,
-h2 {
+h2,
+h3 {
   color: var(--heading);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0.75rem 0;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.1rem);
+}
+
+h2 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+h3 {
+  margin: 1rem 0 0.35rem;
+  font-size: 1.1rem;
+}
+
+p {
+  max-width: 44rem;
 }
 
 h2 a {
@@ -111,24 +138,37 @@ h2 a {
 }
 
 .site-header {
-  border-top: 6px solid var(--accent);
+  color: #ffffff;
+  background: var(--bar);
+}
+
+.site-header-inner {
+  max-width: 100rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  border-bottom: 1px solid var(--border);
+  gap: 0 1.25rem;
+  padding: 0.35rem 1rem;
 }
 
 .site-name {
   margin: 0;
   font-weight: 700;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
 }
 
-.site-name a {
-  color: var(--text);
+.site-header a {
+  color: #ffffff;
   text-decoration: none;
+}
+
+.site-header a:hover {
+  text-decoration: underline;
+}
+
+.site-header a:focus-visible {
+  outline-color: #ffffff;
 }
 
 nav ul {
@@ -146,12 +186,26 @@ nav a {
   padding: 0.25rem 0;
 }
 
-nav a[aria-current="page"] {
+.site-header nav ul {
+  gap: 0 clamp(0.75rem, 3vw, 1.5rem);
+}
+
+.site-header nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 3px solid transparent;
+  border-top: 3px solid transparent;
+}
+
+.site-header nav a[aria-current="page"] {
   font-weight: 700;
+  border-bottom-color: #ffffff;
 }
 
 .lead {
-  font-size: 1.2rem;
+  margin: 0 0 0.75rem;
+  color: var(--muted);
 }
 
 .site-footer {
@@ -166,7 +220,8 @@ nav a[aria-current="page"] {
 }
 
 .disclaimer {
-  font-style: italic;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
 }
 
 .updated {
@@ -196,82 +251,215 @@ td {
   vertical-align: top;
 }
 
-/* Map preview. The controls are real buttons, at least 44 by 44 CSS pixels. */
-.map-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0.75rem 0;
+.icon {
+  display: block;
 }
 
-.map-controls button {
-  min-width: 44px;
+/* Buttons and links that act as buttons: at least 44 by 44 CSS pixels. */
+.button,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
   min-height: 44px;
-  padding: 0.5rem 0.9rem;
+  padding: 0.4rem 0.9rem;
   font: inherit;
-  color: var(--button-text);
-  background: var(--button);
-  border: 2px solid transparent;
-  border-radius: 0.35rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid var(--button);
+  border-radius: 0.4rem;
   cursor: pointer;
 }
 
-.map-controls button:disabled {
+.button {
+  color: var(--button-text);
+  background: var(--button);
+}
+
+.button-secondary {
+  color: var(--button);
+  background: var(--background);
+}
+
+.button:hover,
+.button-secondary:hover {
+  text-decoration: underline;
+}
+
+.button-link {
+  min-height: 24px;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+  color: var(--link);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+button:disabled {
   cursor: not-allowed;
   opacity: 0.6;
 }
 
-.map-status {
-  color: var(--muted);
+[hidden] {
+  display: none !important;
 }
 
-.map-help {
-  margin-top: 0;
+/* The map page. On a phone: search, map, then the spaces on the map. On a wide screen the
+   map stays in view on the right while the rest scrolls on the left. */
+.explore-map {
+  margin: 0.5rem 0;
 }
 
-/* The map, with its key in a panel that opens over its top left corner. */
+.explore-intro h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.explore-intro .lead {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 56rem) {
+  .explore {
+    display: grid;
+    grid-template-columns: minmax(20rem, 26rem) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 1.25rem;
+  }
+
+  .explore-intro,
+  .finder,
+  .explore-results {
+    grid-column: 1;
+  }
+
+  .explore-map {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    position: sticky;
+    top: 0.75rem;
+    align-self: start;
+    margin: 0;
+  }
+
+  .search-matches {
+    display: none;
+  }
+}
+
 .map-frame {
   position: relative;
 }
 
 .map {
   width: 100%;
-  height: clamp(22rem, 65vh, 40rem);
+  height: clamp(19rem, 58svh, 40rem);
   border: 1px solid var(--border);
-  border-radius: 0.35rem;
+  border-radius: 0.5rem;
   background: var(--surface);
+  overflow: hidden;
 }
 
+@media (min-width: 56rem) {
+  .map {
+    height: calc(100svh - 9.5rem);
+    min-height: 24rem;
+  }
+}
+
+.no-map .map-frame,
+.no-map .map-tools {
+  display: none;
+}
+
+.map-pointer canvas {
+  cursor: pointer;
+}
+
+.map-zoom {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 2;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.map-zoom button,
+.map-move button {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--button);
+  background: var(--background);
+  border: 2px solid var(--button);
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.map-zoom button {
+  box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
+}
+
+.map-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.map-move {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.map-status {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+}
+
+/* The key, in a panel that opens over the map's top left corner. */
 .map-key {
   position: absolute;
   top: 0.5rem;
   left: 0.5rem;
-  z-index: 3;
-  max-width: calc(100% - 1rem);
+  z-index: 4;
+  max-width: calc(100% - 4.5rem);
 }
 
 .map-key summary {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0.5rem 0.9rem;
+  padding: 0.4rem 0.9rem;
   font-weight: 700;
   color: var(--button-text);
   background: var(--button);
   border: 2px solid var(--background);
-  border-radius: 0.35rem;
+  border-radius: 0.4rem;
   box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
   cursor: pointer;
 }
 
-.map-key summary:focus-visible {
+.map-key summary:focus-visible,
+.map-key-panel:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 
 .map-key-panel {
-  width: min(24rem, calc(100vw - 3rem));
-  max-height: calc(clamp(22rem, 65vh, 40rem) - 5rem);
+  width: min(24rem, 100%);
+  max-height: calc(clamp(19rem, 58svh, 40rem) - 5.5rem);
   overflow-y: auto;
   margin-top: 0.4rem;
   padding: 0.25rem 1rem 0.5rem;
@@ -281,17 +469,12 @@ td {
   border-radius: 0.5rem;
   box-shadow: 0 2px 10px rgb(0 0 0 / 35%);
   font-size: 0.95rem;
-}
-
-.map-key-panel:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 2px;
+  line-height: 1.4;
 }
 
 .map-key-panel h3 {
   margin: 0.75rem 0 0.25rem;
   font-size: 1rem;
-  color: var(--heading);
 }
 
 .map-key-panel ul {
@@ -301,56 +484,215 @@ td {
 }
 
 .map-key-panel li {
-  margin: 0.25rem 0;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.35rem 0;
 }
 
-.map[hidden] {
+/* The card about one space, over the bottom of the map and clear of the map's credits. */
+.space-card {
+  position: absolute;
+  inset: auto 0.5rem 2rem;
+  z-index: 3;
+  width: auto;
+  max-width: 28rem;
+  max-height: calc(100% - 3rem);
+  margin: 0;
+  overflow-y: auto;
+  padding: 0.75rem 1rem;
+  color: var(--text);
+  background: var(--background);
+  border: 2px solid var(--button);
+  border-radius: 0.6rem;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 40%);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.space-card h2 {
+  margin: 0 2.75rem 0 0;
+  font-size: 1.15rem;
+}
+
+.space-card h3 {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 1rem;
+}
+
+.space-card p {
+  margin: 0.4rem 0;
+}
+
+.space-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.space-card-close {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--text);
+  background: none;
+  border: 0;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.space-unknown {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.space-unknown:empty {
   display: none;
 }
 
-[hidden] {
-  display: none !important;
+/* Search and filters. */
+.finder {
+  margin: 0.5rem 0;
 }
 
-/* The list of spaces and its filters. */
-.filters {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-  gap: 0.75rem 1rem;
-  margin: 1rem 0;
-  padding: 1rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 4px solid var(--accent);
-  border-radius: 0.35rem;
-}
-
-.filters h2 {
-  font-size: 1.25rem;
-}
-
-.filters h2,
-.filter-count,
-.filter-actions {
-  grid-column: 1 / -1;
-  margin: 0;
-}
-
-.filter label {
+.finder label {
   display: block;
   font-weight: 600;
 }
 
-.filter input[type="search"],
-.filter select {
+.finder-row {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+}
+
+.finder-search {
+  flex: 1;
+  min-width: 0;
+}
+
+.finder input[type="search"],
+.finder select {
   width: 100%;
   min-height: 44px;
   font: inherit;
   color: var(--text);
   background: var(--background);
   border: 1px solid var(--border);
-  border-radius: 0.25rem;
-  padding: 0.4rem 0.5rem;
+  border-radius: 0.4rem;
+  padding: 0.4rem 0.6rem;
+}
+
+.finder input:focus-visible,
+.finder select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.search-matches {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  overflow: hidden;
+}
+
+.search-matches li + li {
+  border-top: 1px solid var(--line);
+}
+
+.search-matches button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.4rem 0.6rem;
+  font: inherit;
+  line-height: 1.35;
+  text-align: left;
+  color: var(--text);
+  background: var(--background);
+  border: 0;
+  cursor: pointer;
+}
+
+.search-matches .space-meta {
+  display: block;
+}
+
+.search-matches button:focus-visible {
+  outline-offset: -3px;
+}
+
+.finder label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#filter-active {
+  min-width: 1.5rem;
+  padding: 0 0.35rem;
+  color: var(--button-text);
+  background: var(--button);
+  border-radius: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.6rem 0;
+}
+
+/* On a phone the chips are one row that slides sideways, so the map stays in sight. */
+@media (max-width: 40rem) {
+  .chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0.35rem -1rem;
+    padding: 0.25rem 1rem;
+    scrollbar-width: none;
+  }
+}
+
+.chip {
+  flex: none;
+  min-height: 36px;
+  padding: 0.2rem 0.75rem;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  cursor: pointer;
+}
+
+.chip [data-count] {
+  font-weight: 400;
+}
+
+.chip[aria-pressed="true"] {
+  color: var(--button-text);
+  background: var(--button);
+  border-color: var(--button);
+}
+
+.filter-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  gap: 0.6rem 1rem;
+  padding: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
 }
 
 .filter-check {
@@ -366,61 +708,99 @@ td {
   flex: none;
 }
 
-.filter-check label {
+.finder .filter-check label {
   font-weight: 400;
 }
 
-.filter input:focus-visible,
-.filter select:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 2px;
+.finder-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  margin-top: 0.35rem;
 }
 
-.button-secondary {
-  min-height: 44px;
-  padding: 0.5rem 0.9rem;
-  font: inherit;
-  color: var(--link);
-  background: var(--background);
-  border: 2px solid var(--link);
-  border-radius: 0.35rem;
-  cursor: pointer;
+.filter-count {
+  margin: 0;
+  font-weight: 600;
 }
 
-.space-list {
+.finder-foot a {
+  margin-left: auto;
+}
+
+/* Lists of spaces. */
+.space-list,
+.area-list {
   list-style: none;
-  padding: 0;
   margin: 0 0 1rem;
+  padding: 0;
 }
 
 .space-item {
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--surface);
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.35;
 }
 
 .space-item a {
   font-weight: 600;
 }
 
+.space-item > div {
+  min-width: 0;
+}
+
 .space-meta {
-  display: block;
+  margin: 0;
   color: var(--muted);
   font-size: 0.95rem;
 }
 
-.filter-switch {
-  grid-column: 1 / -1;
-  margin: 0;
-  font-weight: 600;
-}
-
 .marker {
-  vertical-align: -0.2em;
-  margin-right: 0.35rem;
+  flex: none;
 }
 
-.link-list li {
-  margin: 0.25rem 0;
+@media (min-width: 48rem) {
+  .space-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+  }
+}
+
+.group-count {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.results-count {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+}
+
+#results-heading {
+  margin-top: 1rem;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin: 0.75rem 0;
+}
+
+.area-list a {
+  display: inline-block;
+  min-height: 24px;
+}
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
 }
 
 /* Coloured labels: what keeps a space open, who owns it and its status. Each colour has a
@@ -429,13 +809,9 @@ td {
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
-  margin: 0.3rem 0 0.15rem;
-}
-
-.space-item .tags,
-.space-item .space-meta {
-  margin-left: 1.75rem;
+  align-items: center;
+  gap: 0.3rem 0.4rem;
+  margin: 0.2rem 0 0;
 }
 
 .tag {
@@ -541,28 +917,6 @@ td {
   margin-bottom: 1rem;
 }
 
-/* The summary of a space opened from the map. */
-.space-details {
-  max-width: min(30rem, calc(100vw - 2rem));
-  color: var(--text);
-  background: var(--background);
-  border: 2px solid var(--border);
-  border-radius: 0.5rem;
-  padding: 1rem 1.25rem;
-}
-
-.space-details::backdrop {
-  background: rgb(0 0 0 / 50%);
-}
-
-.space-details h2 {
-  margin-top: 0;
-}
-
-.map-pointer canvas {
-  cursor: pointer;
-}
-
 /* MapLibre's attribution must stay readable in both themes. */
 .maplibregl-ctrl-attrib {
   color: #1b1f23;
@@ -583,13 +937,20 @@ td {
 }
 
 @media (forced-colors: active) {
-  .map-controls button,
+  .map-frame button,
   .map-key summary,
   .map-key-panel,
   .tag,
+  .chip,
+  .button,
   .button-secondary,
-  .space-details {
+  .space-card {
     border-color: ButtonText;
+  }
+
+  .chip[aria-pressed="true"] {
+    color: HighlightText;
+    background: Highlight;
   }
 
   a:focus-visible,

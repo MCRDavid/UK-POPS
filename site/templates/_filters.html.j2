@@ -1,43 +1,57 @@
-{# The filters, shared by the map page and the list of all spaces (filters.js). #}
-  <form class="filters" id="filters" hidden aria-labelledby="filters-heading"{% if filter_index %} data-index="{{ filter_index }}"{% endif %}>
-    <h2 id="filters-heading">{{ filters_heading }}</h2>
-    <div class="filter">
-      <label for="filter-search">Search by name</label>
-      <input type="search" id="filter-search" name="q" autocomplete="off">
+{# Search and filters, shared by the map page and the list of all spaces (filters.js).
+   Hidden until JavaScript runs. Only filters that could change something are written
+   (filter_choices in pipeline/build_site.py). #}
+<form class="finder" id="filters" hidden aria-labelledby="filters-heading" data-index="{{ root }}assets/space-index.json" data-page="{{ finder_page }}">
+  <h2 id="filters-heading" class="visually-hidden">Find a space</h2>
+  <div class="finder-row">
+    <div class="finder-search">
+      <label for="filter-search">Search name, street or area</label>
+      <input type="search" id="filter-search" name="q" autocomplete="off" enterkeyhint="search">
     </div>
+    <button type="button" id="filter-toggle" class="button-secondary" aria-expanded="false" aria-controls="filter-panel">Filters<span id="filter-active"></span></button>
+  </div>
+  {% if finder_page == "map" %}
+  <ul id="search-matches" class="search-matches" aria-label="Best matches" hidden></ul>
+  {% endif %}
+  <div class="chips" id="filter-chips" role="group" aria-label="Quick filters">
+    {% if "open" in filters.statuses %}
+    <button type="button" class="chip" data-filter="status" data-value="open" aria-pressed="false">Open <span data-count></span></button>
+    {% endif %}
+    {% if "not_yet" in filters.statuses %}
+    <button type="button" class="chip" data-filter="status" data-value="not_yet" aria-pressed="false">Planned <span data-count></span></button>
+    {% endif %}
+    {% for type, text in (("park", "Parks"), ("square", "Squares"), ("route", "Walkways")) if type in filters.types %}
+    <button type="button" class="chip" data-filter="type" data-value="{{ type }}" aria-pressed="false">{{ text }} <span data-count></span></button>
+    {% endfor %}
+    {% if filters.secured %}
+    <button type="button" class="chip" data-filter="basis" data-value="secured" aria-pressed="false">Access secured <span data-count></span></button>
+    {% endif %}
+  </div>
+  <div class="filter-panel" id="filter-panel" hidden>
     <div class="filter">
-      <label for="filter-council">Council</label>
-      <select id="filter-council" name="council">
-        <option value="">All councils</option>
-        {% for council, council_spaces in by_council if council_spaces %}
-        <option value="{{ council.id }}">{{ council.name }}</option>
-        {% endfor %}
-      </select>
-    </div>
-    <div class="filter">
-      <label for="filter-basis">What keeps it open</label>
-      <select id="filter-basis" name="basis">
-        <option value="">Any</option>
-        {% for basis in bases_used %}
-        <option value="{{ basis }}">{{ labels.basis[basis] }}</option>
-        {% endfor %}
-      </select>
-    </div>
-    <div class="filter">
-      <label for="filter-level">Level</label>
-      <select id="filter-level" name="level">
-        <option value="">Any level</option>
-        {% for key, (label, _) in level_groups.items() %}
-        <option value="{{ key }}">{{ label }}</option>
-        {% endfor %}
-      </select>
-    </div>
-    <div class="filter">
-      <label for="filter-status">Status</label>
+      <label for="filter-status">Can you visit?</label>
       <select id="filter-status" name="status">
-        <option value="">Any status</option>
-        {% for key, (label, _) in status_groups.items() %}
-        <option value="{{ key }}">{{ label }}</option>
+        <option value="">Any</option>
+        {% for key in filters.statuses %}
+        <option value="{{ key }}">{{ status_groups[key][0] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-type">Kind of space</label>
+      <select id="filter-type" name="type">
+        <option value="">Any kind</option>
+        {% for key in filters.types %}
+        <option value="{{ key }}">{{ labels.type[key] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter">
+      <label for="filter-council">Council area</label>
+      <select id="filter-council" name="council">
+        <option value="">All areas</option>
+        {% for council, council_spaces in by_council if council_spaces %}
+        <option value="{{ council.id }}">{{ council_short(council.name) }}</option>
         {% endfor %}
       </select>
     </div>
@@ -45,20 +59,53 @@
       <label for="filter-owner">Who owns it</label>
       <select id="filter-owner" name="owner">
         <option value="">Any owner</option>
-        {% for key, group in owner_groups.items() %}
-        <option value="{{ key }}">{{ group.label }}</option>
+        {% for key in filters.owner_sets %}
+        <option value="{{ key }}">{{ owner_sets[key][0] }}</option>
+        {% endfor %}
+        {% for key in filters.owners %}
+        <option value="{{ key }}">{{ owner_groups[key].label }}</option>
         {% endfor %}
       </select>
     </div>
+    <div class="filter">
+      <label for="filter-basis">What keeps it open</label>
+      <select id="filter-basis" name="basis">
+        <option value="">Any</option>
+        {% if filters.secured %}
+        <option value="secured">Secured by any legal duty</option>
+        {% endif %}
+        {% for basis in filters.bases %}
+        <option value="{{ basis }}">{{ labels.basis[basis] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% if filters.levels %}
+    <div class="filter">
+      <label for="filter-level">Level</label>
+      <select id="filter-level" name="level">
+        <option value="">Any level</option>
+        {% for key in filters.levels %}
+        <option value="{{ key }}">{{ level_groups[key][0] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+    {% if filters.customers %}
     <div class="filter filter-check">
       <input type="checkbox" id="filter-hide-customers" name="hide" value="customers_only">
       <label for="filter-hide-customers">Hide "Customers only" places</label>
     </div>
+    {% endif %}
+    {% if filters.free %}
     <div class="filter filter-check">
       <input type="checkbox" id="filter-free" name="free" value="yes">
       <label for="filter-free">Only places recorded as free to enter</label>
     </div>
-    <p class="filter-actions"><button type="reset" class="button-secondary">Clear filters</button></p>
-    <p id="filter-count" class="filter-count" role="status" aria-live="polite"></p>
-    <p class="filter-switch"><a id="filter-switch" href="{{ switch_href }}" data-base="{{ switch_href }}">{{ switch_text }}</a></p>
-  </form>
+    {% endif %}
+  </div>
+  <div class="finder-foot">
+    <p id="filter-count" class="filter-count" role="status"></p>
+    <button type="reset" id="filter-clear" class="button-link" hidden>Clear all</button>
+    <a id="filter-switch" href="{{ switch_href }}" data-base="{{ switch_href }}">{{ switch_text }}</a>
+  </div>
+</form>

@@ -1,31 +1,55 @@
 // The map on the home page (blueprint sections 6.2 and 7.2).
 //
 // The map is an extra: the page works without it, and the list of all spaces (its own
-// page) holds the same spaces. Each space is drawn as a symbol whose shape and colour show its access
-// basis group, its colour and letter the owner (the key on the page explains them in
-// words). Where a space's outline is known, its area is shaded in the owner's colour
-// under the symbol, with a dashed edge when it is not open. Selecting either opens a
-// dialog built with textContent, never HTML, and never a MapLibre popup. The
-// filters decide which spaces the map shows (filters.js sends a "spaces-filtered" event).
+// page) holds the same spaces. Zoomed out, each space is a dot in its owner's colour;
+// zoomed in, it is a symbol whose shape shows what keeps it open and whose colour and
+// letter show the owner, and its name appears beside it (the key on the page explains
+// them in words). Where a space's outline is known, its area or line is drawn in the
+// owner's colour, dashed when it is not known to be open. Selecting any of them opens a
+// card built with textContent, never HTML, and never a MapLibre popup. The filters decide
+// which spaces the map shows (filters.js sends "spaces-filtered"), and the list beside the
+// map follows the part of it on screen (this file sends "map-view" to results.js).
 //
-// The map is an extra: the page works without it. MapLibre GL JS is served from this site
-// (vendor/), never from a script host. The only outside host the map may contact is the
-// one listed in assets/config.json ("origins"), which is OpenFreeMap on the live site and
-// nothing at all in tests. Nothing is stored on the device: no cookies, no local or
-// session storage, no IndexedDB, no Cache Storage and no service worker. The map's
-// position lives in the page address after the #.
+// MapLibre GL JS is served from this site (vendor/), never from a script host. The only
+// outside host the map may contact is the one listed in assets/config.json ("origins"),
+// which is OpenFreeMap on the live site and nothing at all in tests. Nothing is stored on
+// the device: no cookies, no local or session storage, no IndexedDB, no Cache Storage and
+// no service worker. The map's position lives in the page address after the #, and the
+// selected space in ?space=.
+
+import { loadIndex } from "./space-index.js";
+import { labels as spaceLabels, place } from "./space-label.js";
 
 const STEP = 100; // pixels moved by each press of a pan button
-
-const ANSWERS = { yes: "Yes", no: "No", unknown: "Not known" };
+const TOUCH = 14; // pixels around a tap or click that still count as on a space
+const SAME_SPOT = 25; // metres within which spaces are offered together
+const CLOSE_UP = 16; // zoom for one chosen space
+const SYMBOL_ZOOM = 13.5; // dots become symbols
+const NAME_ZOOM = 15; // names appear
 
 const container = document.getElementById("map");
-const dialog = document.getElementById("space-details");
+const card = document.getElementById("space-details");
 const status = document.getElementById("map-status");
 const buttons = Array.from(document.querySelectorAll("[data-map]"));
+const root = new URL("../../", import.meta.url);
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function say(text) {
+let map = null;
+let words = null; // the labels in the index
+let spaces = new Map(); // id: { ...facts, at: [longitude, latitude] }
+let shown = null; // the ids the filters let through; null for every space
+let selected = null;
+
+function say(text, { quiet = false } = {}) {
   status.textContent = text;
+  status.classList.toggle("visually-hidden", quiet);
+}
+
+function fail(text) {
+  say(text);
+  container.closest(".explore-map").classList.add("no-map");
+  // Without a map the list beside it shows every space that matches.
+  document.dispatchEvent(new CustomEvent("map-view", { detail: { ids: null } }));
 }
 
 function setButtons(enabled) {
@@ -54,35 +78,45 @@ function hasWebGL2() {
   }
 }
 
+const readJson = async (url) => {
+  const response = await fetch(new URL(url, window.location.href).href);
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  return response.json();
+};
+
 async function start() {
-  setButtons(false);
   if (!container) return;
+  setButtons(false);
   if (!hasWebGL2()) {
-    say("The map cannot be shown because this browser does not support WebGL2.");
-    container.hidden = true;
+    fail("The map cannot be shown because this browser does not support WebGL2.");
     return;
   }
   let config;
   let maplibre;
+  let index;
+  let osm;
   try {
-    const response = await fetch(container.dataset.config);
-    config = await response.json();
-    maplibre = await import("../../vendor/maplibre-gl/maplibre-gl.mjs");
+    [config, index, osm, maplibre] = await Promise.all([
+      readJson(container.dataset.config),
+      loadIndex(container.dataset.index),
+      readJson(container.dataset.osm),
+      import("../../vendor/maplibre-gl/maplibre-gl.mjs"),
+    ]);
   } catch {
-    say("The map could not be loaded.");
-    container.hidden = true;
+    fail("The map could not be loaded.");
     return;
   }
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  words = index.labels;
+  const outlines = join(index.spaces, osm);
   const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
   const configBase = new URL(container.dataset.config, window.location.href);
-  const style = new URL(dark ? config.darkStyle : config.style, configBase).href;
+  const chosen = new URLSearchParams(window.location.search).get("space");
+  const placed = /^#[\d.]+\/-?[\d.]+\/-?[\d.]+/.test(window.location.hash);
 
-  let map;
   try {
     map = new maplibre.Map({
       container,
-      style,
+      style: new URL(dark ? config.darkStyle : config.style, configBase).href,
       center: config.center,
       zoom: config.zoom,
       maxBounds: config.maxBounds,
@@ -95,12 +129,11 @@ async function start() {
       fadeDuration: reducedMotion ? 0 : 300,
       locale: {
         "Map.Title":
-          "Map of the spaces. Its symbols cannot be reached by keyboard; the list of all spaces has the same information.",
+          "Map of the spaces. Its symbols cannot be reached by keyboard; the list beside it follows the map and has the same spaces.",
       },
     });
   } catch {
-    say("The map could not be started.");
-    container.hidden = true;
+    fail("The map could not be started.");
     return;
   }
 
@@ -112,175 +145,421 @@ async function start() {
     "pan-down": () => map.panBy([0, STEP], options),
     "pan-left": () => map.panBy([-STEP, 0], options),
     "pan-right": () => map.panBy([STEP, 0], options),
+    fit: () => fit(shown ?? [...spaces.keys()]),
   };
   for (const button of buttons) {
     button.addEventListener("click", () => actions[button.dataset.map]?.());
   }
 
   // The filters may finish before the map loads; keep the newest set of ids.
-  let shown = null;
   document.addEventListener("spaces-filtered", (event) => {
-    shown = event.detail.ids;
-    if (map.getLayer("spaces")) showOnly(map, shown);
+    const { ids, all, searching, reason } = event.detail;
+    shown = all ? null : ids;
+    if (selected && shown && !shown.includes(selected)) closeCard();
+    if (map.getLayer("spaces")) showOnly();
+    follow(reason, { ids, all, searching, placed, chosen });
+    sendView();
   });
+  document.addEventListener("space-select", (event) => {
+    goTo(event.detail.id);
+    container.scrollIntoView({ block: "nearest", behavior: reducedMotion ? "auto" : "smooth" });
+  });
+  document.addEventListener("space-point-at", (event) => ring("pointed", event.detail.id));
+  map.on("moveend", sendView);
 
   map.on("load", async () => {
     try {
-      const { points, outlines } = await loadData(container.dataset.spaces, container.dataset.osm);
-      await addOutlines(map, outlines, config.outlines);
-      await addSpaces(map, configBase, points, config.markers ?? []);
+      await loadMarkers(configBase);
+      addOutlines(outlines, config.outlines, dark);
+      addSpaces(config.outlines, dark);
     } catch {
       setButtons(true);
-      say("The map loaded, but the spaces could not be drawn on it. Use the list of all spaces instead.");
+      say("The map loaded, but the spaces could not be drawn on it. Use the list instead.");
       return;
     }
     document.dispatchEvent(new CustomEvent("spaces-ask"));
-    if (shown) showOnly(map, shown);
+    showOnly();
     setButtons(true);
-    say("Map loaded. Its symbols and shaded areas match the list of all spaces.");
+    say("Map loaded. The list beside it shows the spaces on screen.", { quiet: true });
+    if (chosen && spaces.has(chosen)) goTo(chosen, { move: !placed, focus: false });
   });
   map.on("error", () => {
     if (!map.isStyleLoaded()) say("The background map could not be loaded.");
   });
-  // A symbol sits above an area, so a click on both opens the symbol's space.
   map.on("click", (event) => {
-    const layers = ["spaces", "outline-fill"].filter((id) => map.getLayer(id));
-    const feature = map.queryRenderedFeatures(event.point, { layers })[0];
-    if (feature) openDetails(feature.properties, configBase, map);
-  });
-  for (const layer of ["spaces", "outline-fill"]) {
-    map.on("mouseenter", layer, () => container.classList.add("map-pointer"));
-    map.on("mouseleave", layer, () => container.classList.remove("map-pointer"));
-  }
-}
-
-async function loadMarker(map, base, name) {
-  const image = new Image(56, 56);
-  image.src = new URL(`markers/${name}.svg`, base).href;
-  await image.decode();
-  map.addImage(name, image, { pixelRatio: 2 });
-}
-
-// Our facts (spaces.geojson) and the OpenStreetMap points and outlines
-// (osm-geometry.geojson) are separate downloads under separate licences. The map joins
-// them by space id in the browser: a space placed from OpenStreetMap takes its point from
-// the second file, and each outline takes the details of its space from the first.
-async function loadData(spacesUrl, osmUrl) {
-  const read = async (url) => {
-    const response = await fetch(new URL(url, window.location.href).href);
-    if (!response.ok) throw new Error(`${url}: ${response.status}`);
-    return response.json();
-  };
-  const [facts, osm] = await Promise.all([read(spacesUrl), read(osmUrl)]);
-  const byId = new Map(facts.features.map((feature) => [feature.properties.id, feature]));
-  const osmPoints = new Map();
-  const outlines = [];
-  for (const feature of osm.features) {
-    const space = byId.get(feature.properties.id);
-    if (!space) continue;
-    if (feature.properties.kind === "point") osmPoints.set(space.properties.id, feature.geometry);
-    if (feature.properties.kind === "outline") {
-      outlines.push({
-        type: "Feature",
-        geometry: feature.geometry,
-        properties: { ...space.properties, outline_from: feature.properties.from },
-      });
+    const id = nearest(event.point);
+    if (!id) {
+      closeCard();
+      return;
     }
-  }
-  const points = [];
-  for (const feature of facts.features) {
-    const geometry = feature.geometry ?? osmPoints.get(feature.properties.id);
-    if (geometry) points.push({ type: "Feature", geometry, properties: feature.properties });
-  }
-  return {
-    points: { type: "FeatureCollection", features: points },
-    outlines: { type: "FeatureCollection", features: outlines },
-  };
+    openCard(id);
+    uncover(id);
+  });
+  map.on("mousemove", (event) => {
+    container.classList.toggle("map-pointer", Boolean(nearest(event.point, 4)));
+  });
 }
 
-async function addSpaces(map, base, points, names) {
-  await Promise.all(names.map((name) => loadMarker(map, base, name)));
+// Our facts and the OpenStreetMap points and outlines are separate files under separate
+// licences. They are joined here, by space id, in the browser only.
+function join(list, osm) {
+  const points = new Map();
+  const shapes = [];
+  for (const feature of osm.features) {
+    const { id, kind } = feature.properties;
+    if (kind === "point") points.set(id, feature.geometry.coordinates);
+    if (kind === "outline") shapes.push([id, feature.geometry]);
+  }
+  for (const space of list) {
+    const at = space.point ?? points.get(space.id);
+    if (at) spaces.set(space.id, { ...space, at });
+  }
+  return shapes
+    .filter(([id]) => spaces.has(id))
+    .map(([id, geometry]) => ({ type: "Feature", geometry, properties: drawn(spaces.get(id)) }));
+}
+
+// What the layers need to know about a space.
+function drawn(space) {
+  // Open spaces are drawn last, so they lie on top of the others.
+  const order = { open: 2, unknown: 1 }[space.status_group] ?? 0;
+  const { id, name, marker, owner, open, status_group: group } = space;
+  return { id, name, marker, owner, open, group, order };
+}
+
+async function loadMarkers(base) {
+  const names = new Set([...spaces.values()].map((space) => space.marker));
+  await Promise.all(
+    [...names].map(async (name) => {
+      const image = new Image(56, 56);
+      image.src = new URL(`markers/${name}.svg`, base).href;
+      await image.decode();
+      map.addImage(name, image, { pixelRatio: 2 });
+    }),
+  );
+}
+
+function ownerColour(colours) {
+  const match = ["match", ["get", "owner"]];
+  for (const [group, value] of Object.entries(colours)) match.push(group, value);
+  return [...match, colours.unknown];
+}
+
+function addSpaces(style, dark) {
+  const colour = ownerColour(style.colours);
+  const edge = dark ? ownerColour(style.darkColours) : colour;
+  const paper = dark ? "#121518" : "#ffffff";
+  const isOpen = ["get", "open"];
   map.addSource("spaces", {
     type: "geojson",
-    data: points,
-    promoteId: "id",
+    data: {
+      type: "FeatureCollection",
+      features: [...spaces.values()].map((space) => ({
+        type: "Feature",
+        geometry: { type: "Point", coordinates: space.at },
+        properties: drawn(space),
+      })),
+    },
+  });
+  // A ring round the space under the pointer or focus in the list, and the chosen one.
+  for (const [id, width] of [["pointed", 3], ["selected", 5]]) {
+    map.addLayer({
+      id,
+      type: "circle",
+      source: "spaces",
+      filter: ["==", ["get", "id"], ""],
+      paint: {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 10, SYMBOL_ZOOM, 17],
+        "circle-color": "#ffd54a",
+        "circle-opacity": 0.45,
+        "circle-stroke-color": "#1b1f23",
+        "circle-stroke-width": width / 2,
+      },
+    });
+  }
+  map.addLayer({
+    id: "space-dots",
+    type: "circle",
+    source: "spaces",
+    maxzoom: SYMBOL_ZOOM,
+    layout: { "circle-sort-key": ["get", "order"] },
+    paint: {
+      "circle-radius": [
+        "interpolate", ["linear"], ["zoom"],
+        9, ["case", isOpen, 4.5, 3],
+        SYMBOL_ZOOM, ["case", isOpen, 8.5, 6.5],
+      ],
+      // The three fills of the symbols: solid, pale and white.
+      "circle-color": ["match", ["get", "group"], ["not_yet", "closed"], paper, colour],
+      "circle-opacity": ["match", ["get", "group"], "unknown", 0.55, 1],
+      "circle-stroke-color": ["case", isOpen, "#ffffff", edge],
+      "circle-stroke-width": ["case", isOpen, 1.5, 1.8],
+    },
   });
   map.addLayer({
     id: "spaces",
     type: "symbol",
     source: "spaces",
+    minzoom: SYMBOL_ZOOM,
     layout: {
       "icon-image": ["get", "marker"],
       "icon-allow-overlap": true,
       "icon-ignore-placement": true,
+      "symbol-sort-key": ["get", "order"],
+    },
+  });
+  // Names need the background map's lettering, which the plain test map does not have.
+  if (!map.getStyle().glyphs) return;
+  map.addLayer({
+    id: "space-names",
+    type: "symbol",
+    source: "spaces",
+    minzoom: NAME_ZOOM,
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Regular"],
+      "text-size": 13,
+      "text-max-width": 11,
+      "text-variable-anchor": ["left", "right", "top", "bottom"],
+      "text-radial-offset": 1.2,
+      "text-justify": "auto",
+      "symbol-sort-key": ["-", 0, ["get", "order"]],
+    },
+    paint: {
+      "text-color": dark ? "#ffffff" : "#1b1f23",
+      "text-halo-color": paper,
+      "text-halo-width": 2,
     },
   });
 }
 
-// Outlines are drawn under the symbols: a see-through fill in the owner's colour and an
-// edge, solid for open spaces and dashed for the rest.
-async function addOutlines(map, outlines, style) {
-  if (!style) return;
-  const colour = ["match", ["get", "owner_group"]];
-  for (const [group, value] of Object.entries(style.colours)) colour.push(group, value);
-  colour.push(style.colours.unknown);
-  map.addSource("outlines", {
-    type: "geojson",
-    data: outlines,
-    promoteId: "id",
-  });
-  map.addLayer({
-    id: "outline-fill",
-    type: "fill",
-    source: "outlines",
-    paint: { "fill-color": colour, "fill-opacity": style.fillOpacity },
-  });
-  map.addLayer({
-    id: "outline-edge",
-    type: "line",
-    source: "outlines",
-    filter: ["==", ["get", "open"], true],
-    paint: { "line-color": colour, "line-width": style.edgeWidth },
-  });
-  map.addLayer({
-    id: "outline-edge-dashed",
-    type: "line",
-    source: "outlines",
-    filter: ["!=", ["get", "open"], true],
-    paint: { "line-color": colour, "line-width": style.edgeWidth, "line-dasharray": [3, 2] },
-  });
-}
-
-function showOnly(map, ids) {
-  const chosen = ["in", ["get", "id"], ["literal", ids]];
-  map.setFilter("spaces", chosen);
-  if (!map.getLayer("outline-fill")) return;
-  map.setFilter("outline-fill", chosen);
-  map.setFilter("outline-edge", ["all", chosen, ["==", ["get", "open"], true]]);
-  map.setFilter("outline-edge-dashed", ["all", chosen, ["!=", ["get", "open"], true]]);
-}
-
-// A summary of one space in a modal dialog: the browser moves focus into it, makes the
-// rest of the page inert and closes it on Escape. Focus then returns to the map.
-function openDetails(properties, base, map) {
-  if (!dialog) return;
-  const text = (id, value) => {
-    document.getElementById(id).textContent = value;
+// Outlines lie under the symbols: a see-through fill for an area, a thick line for a
+// route, both in the owner's colour, with a dashed edge unless the space is open.
+function addOutlines(features, style, dark) {
+  const colour = ownerColour(dark ? style.darkColours : style.colours);
+  const area = ["match", ["geometry-type"], ["Polygon", "MultiPolygon"], true, false];
+  const open = ["get", "open"];
+  map.addSource("outlines", { type: "geojson", data: { type: "FeatureCollection", features } });
+  const layer = (id, type, filter, paint) => {
+    map.addLayer({ id, type, source: "outlines", filter, metadata: { filter }, paint });
   };
-  text("space-details-name", properties.name);
-  text("space-details-basis", properties.access_basis_label);
-  text("space-details-status", properties.status_label);
-  text("space-details-owner", properties.owner_label);
-  text("space-details-free", ANSWERS[properties.free_to_enter] ?? "Not known");
-  const link = document.getElementById("space-details-link");
-  link.href = new URL(`../${properties.page}`, base).href;
-  link.textContent = `Read the full page about ${properties.name}`;
-  dialog.showModal();
-  dialog.addEventListener("close", () => map.getCanvas().focus(), { once: true });
+  const line = { "line-color": colour, "line-width": style.edgeWidth };
+  const route = { ...line, "line-width": style.routeWidth, "line-opacity": 0.7 };
+  const dashed = { "line-dasharray": [3, 2] };
+  layer("outline-fill", "fill", area, { "fill-color": colour, "fill-opacity": style.fillOpacity });
+  layer("outline-edge", "line", ["all", area, open], line);
+  layer("outline-edge-dashed", "line", ["all", area, ["!", open]], { ...line, ...dashed });
+  layer("outline-route", "line", ["all", ["!", area], open], route);
+  layer("outline-route-dashed", "line", ["all", ["!", area], ["!", open]], {
+    ...route,
+    "line-dasharray": [1.5, 1],
+  });
 }
 
-if (dialog) {
-  document.getElementById("space-details-close").addEventListener("click", () => dialog.close());
+const POINT_LAYERS = ["space-dots", "spaces", "space-names"];
+const OUTLINE_LAYERS = [
+  "outline-fill",
+  "outline-edge",
+  "outline-edge-dashed",
+  "outline-route",
+  "outline-route-dashed",
+];
+
+function showOnly() {
+  if (!map.getLayer("spaces")) return;
+  const chosen = shown ? ["in", ["get", "id"], ["literal", shown]] : true;
+  for (const id of [...POINT_LAYERS, ...OUTLINE_LAYERS].filter((each) => map.getLayer(each))) {
+    const own = map.getLayer(id).metadata?.filter ?? true;
+    map.setFilter(id, ["all", own, chosen]);
+  }
+}
+
+// The space at a point on the screen: the nearest symbol within reach, or else the area
+// or route under it.
+function nearest(point, reach = TOUCH) {
+  if (!map.getLayer("spaces")) return null;
+  const box = [
+    [point.x - reach, point.y - reach],
+    [point.x + reach, point.y + reach],
+  ];
+  const near = (layers) =>
+    map.queryRenderedFeatures(box, { layers: layers.filter((id) => map.getLayer(id)) });
+  let best = null;
+  let least = Infinity;
+  for (const { properties } of near(["space-dots", "spaces"])) {
+    const spot = map.project(spaces.get(properties.id).at);
+    const away = Math.hypot(spot.x - point.x, spot.y - point.y);
+    if (away < least) [best, least] = [properties.id, away];
+  }
+  if (best) return best;
+  const under = map.queryRenderedFeatures(point, {
+    layers: ["space-names", "outline-fill"].filter((id) => map.getLayer(id)),
+  })[0];
+  return under?.properties.id ?? near(OUTLINE_LAYERS.slice(3))[0]?.properties.id ?? null;
+}
+
+function metres(a, b) {
+  const rad = Math.PI / 180;
+  const x = (b[0] - a[0]) * rad * Math.cos(((a[1] + b[1]) / 2) * rad);
+  return Math.hypot(x, (b[1] - a[1]) * rad) * 6371000;
+}
+
+const isShown = (id) => !shown || shown.includes(id);
+
+// Tell the list which spaces are on screen, nearest the middle first.
+function sendView() {
+  if (!map) return;
+  const bounds = map.getBounds();
+  const { lng, lat } = map.getCenter();
+  const ids = [...spaces.values()]
+    .filter((space) => isShown(space.id) && bounds.contains(space.at))
+    .sort((a, b) => metres(a.at, [lng, lat]) - metres(b.at, [lng, lat]))
+    .map((space) => space.id);
+  document.dispatchEvent(new CustomEvent("map-view", { detail: { ids } }));
+}
+
+function move(camera) {
+  map.easeTo({ ...camera, duration: 600, animate: !reducedMotion });
+}
+
+// Move the map so every given space is on it.
+function fit(ids) {
+  const places = ids.map((id) => spaces.get(id)?.at).filter(Boolean);
+  if (!places.length) return;
+  const across = places.map(([x]) => x);
+  const up = places.map(([, y]) => y);
+  const box = [
+    [Math.min(...across), Math.min(...up)],
+    [Math.max(...across), Math.max(...up)],
+  ];
+  const camera = map.cameraForBounds(box, { padding: 48, maxZoom: CLOSE_UP });
+  if (camera) move(camera);
+}
+
+let waiting = null;
+
+// After a search or a change of filters, move the map to what it found: at once if none
+// of it is on screen or the change was a search or an area, otherwise leave it alone.
+function follow(reason, { ids, all, searching, placed, chosen }) {
+  clearTimeout(waiting);
+  if (reason === "start") {
+    if (!all && !placed && !chosen) fit(ids);
+    return;
+  }
+  if (all || !ids.length) return;
+  const bounds = map.getBounds();
+  const here = ids.filter((id) => spaces.has(id) && bounds.contains(spaces.get(id).at)).length;
+  // While someone types, wait until they pause.
+  if (searching) waiting = setTimeout(() => fit(ids), reason === "search" ? 500 : 0);
+  else if (here < Math.min(3, ids.length)) fit(ids);
+}
+
+function ring(layer, id) {
+  if (map?.getLayer(layer)) map.setFilter(layer, ["==", ["get", "id"], id ?? ""]);
+}
+
+function goTo(id, { move: moving = true, focus = true } = {}) {
+  const space = spaces.get(id);
+  if (!space) return;
+  openCard(id, { focus });
+  if (!moving) return;
+  move({ center: space.at, zoom: Math.max(map.getZoom(), CLOSE_UP), offset: [0, -hidden() / 2] });
+}
+
+// How much of the map's height the card covers, when it leaves no room beside it.
+function hidden() {
+  const frame = container.getBoundingClientRect();
+  const box = card.getBoundingClientRect();
+  return box.width > frame.width * 0.6 ? frame.bottom - box.top : 0;
+}
+
+// Move the map just enough for a chosen space to show above the card.
+function uncover(id) {
+  const spot = map.project(spaces.get(id).at);
+  const frame = container.getBoundingClientRect();
+  const box = card.getBoundingClientRect();
+  const right = box.right - frame.left;
+  const top = box.top - frame.top;
+  const over = spot.y + 24 - top;
+  if (over > 0 && spot.x < right + 16) map.panBy([0, over], { animate: !reducedMotion });
+}
+
+function writeAddress(id) {
+  const params = new URLSearchParams(window.location.search);
+  if (id) params.set("space", id);
+  else params.delete("space");
+  // Keep the slash in an id readable; it is allowed in a query.
+  const search = params.toString().replaceAll("%2F", "/");
+  const { pathname, hash } = window.location;
+  window.history.replaceState(null, "", `${pathname}${search ? `?${search}` : ""}${hash}`);
+}
+
+// A summary of one space in a card over the map. It is not modal, so the map and the
+// page stay in use. Focus moves into it, Escape closes it, and focus then goes back.
+let before = null;
+
+function openCard(id, { focus = true } = {}) {
+  const space = spaces.get(id);
+  const part = (name) => document.getElementById(`space-details-${name}`);
+  part("name").textContent = space.name;
+  part("place").textContent = place(space, words);
+  part("tags").replaceChildren(...spaceLabels(space, words));
+  part("intro").textContent = space.intro;
+  const missing = [];
+  if (space.owner === "unknown") missing.push("who owns it");
+  if (space.basis === "unknown") missing.push("what keeps it open");
+  part("unknown").textContent = missing.length ? `Not yet known: ${missing.join(" or ")}.` : "";
+  part("link").href = new URL(space.page, root).href;
+  part("link").setAttribute("aria-label", `Full details of ${space.name}`);
+  writeNeighbours(part("near"), space);
+  if (!card.open) before = document.activeElement;
+  if (!card.open && focus) card.show();
+  else if (!card.open) card.setAttribute("open", "");
+  card.scrollTop = 0;
+  selected = id;
+  ring("selected", id);
+  writeAddress(id);
+}
+
+// Spaces so close together that one symbol covers the others.
+function writeNeighbours(box, space) {
+  const near = [...spaces.values()].filter(
+    (each) => each.id !== space.id && isShown(each.id) && metres(each.at, space.at) < SAME_SPOT,
+  );
+  box.hidden = !near.length;
+  box.querySelector("ul").replaceChildren(
+    ...near.map((each) => {
+      const item = document.createElement("li");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "button-link";
+      button.textContent = each.name;
+      button.addEventListener("click", () => {
+        openCard(each.id);
+        uncover(each.id);
+        document.getElementById("space-details-close").focus();
+      });
+      item.append(button);
+      return item;
+    }),
+  );
+}
+
+function closeCard() {
+  if (!card.open) return;
+  const inside = card.contains(document.activeElement);
+  card.close();
+  selected = null;
+  ring("selected", null);
+  writeAddress(null);
+  if (inside) (before?.isConnected && before !== document.body ? before : map.getCanvas()).focus();
+}
+
+if (card) {
+  document.getElementById("space-details-close").addEventListener("click", closeCard);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && card.open) closeCard();
+  });
 }
 
 start();
