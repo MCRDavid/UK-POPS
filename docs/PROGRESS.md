@@ -12,6 +12,16 @@ the owner. Keep entries short and factual.
 
 Next: the signed agreements of large schemes since 2004, for public access terms.
 
+## 2026-12-23 (morning): spaces found on the web, fourteenth batch
+
+Done:
+- Seven more spaces, mostly nature reserves and woods run by charities or Forestry England.
+  Salford: Cadishead and Little Woolden Moss, New Moss Wood, Silverdale and Clifton Hill, and
+  Forest Bank. Manchester: Moston Vale, Moston Fairway and Platt Fields Market Garden.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: larger housing estates and developer pages in west Salford.
+
 ## 2026-12-23 (morning): spaces found on the web, thirteenth batch
 
 Done:
