@@ -1,0 +1,67 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/collier-square-greengate
+name: Collier Square, Greengate
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: node/2207129152
+  how_placed: >-
+    Placed at the mapped point of the Eagle Inn, Collier Street (OpenStreetMap node
+    2207129152, read 22 December 2026). The plan in the 2022 section 106 agreement shows
+    the square beside this pub; the square itself is not named in OpenStreetMap
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement (2022) for the section 73 permission 21/78473/HYBEIA
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NkGXIA0
+    planning_reference: 21/78473/HYBEIA
+    clause: Definitions of Collier Square, Permissive Shared Areas and Public Access; Schedule 2, Plan 4; Schedule 4, paragraphs 1.4 to 1.6, 2.1(b) and 2.2
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74465/HYBEIA (land bounded by Greengate, Collier Street, Queen and King Street and Gravel Lane)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SDo3IAG
+    planning_reference: 19/74465/HYBEIA
+    clause: Part 1 (a public square in Phases 2 and 3)
+    checked: 2026-12-22
+  s3:
+    kind: decision_notice
+    title: Decision letter OTH/2024/1786 (Phase 2 landscaping and public realm approved)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000HsqB8IAJ
+    planning_reference: 21/78473/HYBEIA
+    clause: Condition 20 (landscaping)
+    document_date: 2025-02-21
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Eagle Inn, Collier Street (OpenStreetMap node 2207129152)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/2207129152
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public square in Greengate, Salford, between Collier Street and a new street called The
+  Boulevard, part of Phases 2 and 3 of a scheme of residential towers. The 2022 section 106
+  agreement (a legal agreement tied to the planning permission) describes it as a flexible
+  open space for events and for tables outside shops and cafes. The agreement lists the
+  square among areas to be made available for public access on foot, by wheelchair or by
+  pedal cycle, and its plan is described as showing public access over privately owned
+  land. The relevant parts are to be finished before the second and third towers are
+  occupied, with temporary landscaping if the third phase starts late. The council approved
+  the Phase 2 public realm plans in February 2025. Whether all of the square has been laid
+  out was not checked.

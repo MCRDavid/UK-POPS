@@ -45,9 +45,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/8119112
     checked: 2026-12-17
+  s4:
+    kind: s106_agreement
+    title: >-
+      Section 106 agreement for application 048574/FO/CITY3/95 (site between Deansgate and
+      Lower Mosley Street), filed on the register as "10 October 1996 agreement"
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q46iGIAR
+    planning_reference: 048574/FO/CITY3/95
+    clause: Definition of "The Civic Square" and clause 13 (the Civic Square not to be used otherwise than as public open space)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
   A square in front of the Great Northern Warehouse, between Deansgate and Peter Street.
   Application 135565/FO/2022, for the wider Great Northern complex, includes public realm
@@ -55,5 +65,10 @@ summary: >-
   register showed it at "Recommendation Made", with no decision yet. A draft section 106
   agreement (a legal agreement with the council) filed in February 2024 deals with
   housing and viability; it has no public access terms and is not signed. The documents
-  read do not say who owns the square itself, set opening hours or state a legal right of
-  public access to it.
+  read do not say who owns the square itself or set opening hours. An older section 106
+  agreement, for the 1990s redevelopment (048574/FO/CITY3/95), defines a new Civic Square
+  on the land fronting Peter Street, Deansgate and Watson Street. In clause 13 the
+  developer of the time promised the council that the Civic Square would not be used
+  other than as public open space, unless the council approved otherwise. Whether that
+  agreement still binds the square today was not checked, and the legal basis for public
+  access is not yet confirmed.

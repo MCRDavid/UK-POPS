@@ -1,0 +1,69 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/chapel-wharf-boulevard
+name: Chapel Wharf boulevard
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.250424, 53.483215]
+  how_placed: >-
+    Placed at the centre of postcode M3 5LH (postcodes.io, read 22 December 2026), the
+    postcode the council gives for the whole site. The route's exact line, between two of
+    the blocks from Chapel Street towards the river, was not checked against the plans
+ownership:
+  type: private
+  how_known: document
+  sources: [s3]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning panel report on application 14/65224/FUL (Chapel Wharf, Chapel Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000REzmIAG
+    planning_reference: 14/65224/FUL
+    clause: Landscaping, design and crime, and riverside sections (new boulevard and public realm between blocks B and C)
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 14/65224/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RDsaIAG
+    planning_reference: 14/65224/FUL
+    clause: Condition 20 (management and maintenance of the public realm)
+    document_date: 2016-02-16
+    checked: 2026-12-22
+  s3:
+    kind: management_plan
+    title: Management and maintenance of the public realm, submitted under condition 20 (18/72003/DISCON)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Rr4ZIAS
+    planning_reference: 18/72003/DISCON
+    clause: Management Ethos; Public Realm; Landscaped Areas
+    checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision letter for 20/75566/DISCON (landscaping plan replaced; condition 20 information sufficient)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SJR2IAO
+    planning_reference: 20/75566/DISCON
+    clause: Conditions 8 and 20
+    document_date: 2020-08-21
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A pedestrian route and planted public realm through the Chapel Wharf apartment blocks in
+  Salford, from Chapel Street towards the River Irwell. The council's planning report on
+  application 14/65224/FUL describes a newly created boulevard and new public realm between
+  blocks B and C; a separate raised garden is for residents only. Permission was granted on
+  16 February 2016. Condition 20 asked for a scheme to manage and maintain the public realm
+  before homes were occupied. The management document says planters are laid out to leave a
+  clear footpath from Chapel Street through to the river, and that staff of the owner look
+  after the area. In August 2020 the council said the information sent for condition 20 was
+  enough. No document read sets a legal right of public access or opening hours.

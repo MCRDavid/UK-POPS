@@ -1,0 +1,54 @@
+# Sources read on 22 December 2026 from Salford City Council's own register; linked, never
+# copied. The section 106 agreement is a scanned document, read by OCR in memory; its site
+# plan was looked at by eye.
+id: salford/clarendon-park
+name: Clarendon Park, Pendleton
+council: salford
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/289548690
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
+    park named Clarendon Park, postcode M6 5BU (way 289548690, read 22 December 2026). The
+    permission changes the park's layout, so its future shape may differ from the map
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 23/81788/FUL (485 homes and the reconfiguration of Clarendon Park)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000FzqlpIAB
+    planning_reference: 23/81788/FUL
+    document_date: 2025-01-14
+    checked: 2026-12-22
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for planning permission 23/81788/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000feWZaIAM
+    planning_reference: 23/81788/FUL
+    clause: Definition of Leasehold Interest; Schedule 1 (the site)
+    checked: 2026-12-22
+  s3:
+    kind: openstreetmap
+    title: Clarendon Park (OpenStreetMap way 289548690)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/289548690
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park in Pendleton that is to be laid out again as part of a scheme for 485 homes,
+  approved on 14 January 2025 (planning permission 23/81788/FUL). The permission describes
+  the park as part of the scheme's public open space, with play areas, a ball court and a
+  skate park. The play areas, ball court and skate park must be kept afterwards and looked
+  after under an approved landscape management plan. The planning agreement for the scheme
+  says the council let the site, which includes the park, on a 990-year lease from 11
+  September 2025. The documents read do not set a legal right of public access to the park.

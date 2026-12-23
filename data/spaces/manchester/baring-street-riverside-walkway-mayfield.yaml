@@ -1,0 +1,68 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/baring-street-riverside-walkway-mayfield
+name: Baring Street riverside walkway, Mayfield (approved)
+council: manchester
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/441988186
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    southern part of Baring Street (way 441988186, read 23 December 2026), beside the
+    site, not at the walkway itself
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 137263/FO/2023 (Baring Street offices, Mayfield)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMzPHIA1
+    planning_reference: 137263/FO/2023
+    clause: >-
+      Description (public realm and riverside walkway) and the condition on disabled
+      access
+    document_date: 2023-09-18
+    checked: 2026-12-23
+  s2:
+    kind: committee_report
+    title: Officer report for application 137263/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMVtZIAX
+    planning_reference: 137263/FO/2023
+    clause: Planning policy section (generous public walkway) and landscaping section
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Covering letter for application 137263/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QN4NnIAL
+    planning_reference: 137263/FO/2023
+    clause: Opening page (applicant and site boundary)
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Baring Street (OpenStreetMap way 441988186)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/441988186
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walkway beside the River Medlock with new public realm, approved on 18 September
+  2023 as part of a nine storey office building between Baring Street and Mayfield Park
+  (137263/FO/2023). The officer report refers to the area's development framework, which
+  asks for buildings to be set back from the river to leave a generous public walkway. A
+  condition says disabled people must have full access to all areas of public realm. A
+  company made the application. Mayfield Park, next to the site, has its own page. The
+  documents read do not set opening hours for the walkway or state a legal right of
+  public access. Whether building work has started was not checked.
