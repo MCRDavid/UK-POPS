@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
 id: salford/middlewood-locks-square-and-park
 name: Public square and canalside park, Middlewood Locks (planned)
 council: salford
-status: proposed
+status: approved
 space_type: square
 level: ground
 location:
@@ -12,7 +12,9 @@ location:
     land mapped as Middlewood Locks (way 252746702, read 22 December 2026), not at the
     planned square itself
 ownership:
-  type: unknown
+  type: private
+  how_known: document
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -30,12 +32,43 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/252746702
     checked: 2026-12-22
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for 21/78212/OUTEIA
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000ANjptIAD
+    planning_reference: 21/78212/OUTEIA
+    clause: Schedule 3, paragraphs 3.1 to 3.3 (open space and public realm works) and 4 (pedestrian route); recital B (freehold)
+    checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 21/78212/OUTEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000ANDjfIAH
+    planning_reference: 21/78212/OUTEIA
+    clause: Condition 27 (public realm strategy)
+    document_date: 2024-09-03
+    checked: 2026-12-23
+  s5:
+    kind: committee_report
+    title: Planning officer's report on application 21/78212/OUTEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000005etm7IAA
+    planning_reference: 21/78212/OUTEIA
+    clause: Public realm (civic square and canalside park)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
-  A public square and a canalside park that the developers say will be part of the next
-  phase of Middlewood Locks, with offices, a hotel and a car park. An April 2026 report
-  confirmed the plan. The canalside paths already finished have their own entry. The
-  planning decision for the next phase was not checked. The page read does not say who owns
-  it or state a legal right of public access.
+  A public square and a canalside park planned for the next phase of Middlewood Locks, with
+  homes, offices, shops and a car park. Outline permission was given in September 2024
+  (21/78212/OUTEIA). The planning report says a civic square, and a planted park of about
+  1,500 square metres beside the canal, already had approval under earlier applications. The section 106 agreement (a legal
+  agreement tied to the permission) says the square must be finished before the buildings
+  around it are first used, and that a walking route must run from the crossing at East
+  Ordsall Lane along the north side of the canal to the square. It shows a private company
+  as the freeholder of the site. The parts read say when the spaces must be built, not
+  that the public must be let in, so the legal basis for access is not yet confirmed. An
+  April 2026 news report said the phase was going ahead. The canalside paths already
+  finished have their own entry.

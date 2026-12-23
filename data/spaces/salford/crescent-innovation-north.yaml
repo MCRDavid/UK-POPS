@@ -1,0 +1,72 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/crescent-innovation-north
+name: Public spaces at Crescent Innovation North (planned)
+council: salford
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/1318053823
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the northern part
+    of Wallness Lane (way 1318053823, read 23 December 2026), a street beside the site, not
+    at the planned plaza itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement for 23/81238/OUTEIA (copy dated only 2024)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000EmSV0IAN
+    planning_reference: 23/81238/OUTEIA
+    clause: Schedule 7 (public realm and public access), paragraphs 1 to 6; recital C (land bound by the agreement)
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 23/81238/OUTEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000EmMHbIAN
+    planning_reference: 23/81238/OUTEIA
+    document_date: 2024-12-12
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Public Realm Parameter Plan, revision 00
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000MYQLIA4
+    planning_reference: 23/81238/OUTEIA
+    document_date: 2023-05-19
+    checked: 2026-12-23
+  s4:
+    kind: committee_report
+    title: Planning officer's report on application 23/81238/OUTEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000EmVizIAF
+    planning_reference: 23/81238/OUTEIA
+    clause: Sections on public realm, the former canal and planning obligations
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Wallness Lane (OpenStreetMap way 1318053823)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1318053823
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New public spaces planned around Frederick Road and Lissadel Street, in a large scheme
+  given outline permission in December 2024 (23/81238/OUTEIA). The plan shows a pedestrian
+  plaza in the middle, green public open space along Wallness Lane and on the line of the
+  former Manchester, Bolton and Bury Canal, and routes to be kept between the buildings.
+  The section 106 agreement (a legal agreement tied to the permission) says the public
+  realm must be kept open to the public at all times. It allows short closures for repairs
+  and safety, one closed day a year, and events with the council's written consent. The
+  copy read has no day or month, and it binds only two plots, with other owners to sign up
+  as the land is developed. So the legal basis for public access to each space is not yet
+  confirmed. Detailed designs were not checked.
