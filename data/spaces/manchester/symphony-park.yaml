@@ -18,6 +18,8 @@ location:
       The area mapped in OpenStreetMap as the park named Symphony Park
 ownership:
   type: unknown
+  manager: A joint venture management company (as described in 2020)
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -45,13 +47,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1242612627
     checked: 2026-12-17
+  s4:
+    kind: management_plan
+    title: Landscape maintenance and management plan for Circle Square
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pt5v7IAB
+    planning_reference: CDN/20/0592
+    clause: Section 1.1.1 (who looks after the public realm)
+    checked: 2026-12-23
+  s5:
+    kind: decision_notice
+    title: Decision on details for application CDN/20/0592 (Plot 14, Circle Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsnlQIAR
+    planning_reference: CDN/20/0592
+    clause: Conditions 10(h) and 25 (public realm maintenance)
+    document_date: 2020-11-13
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
-  A park in the Circle Square neighbourhood off Oxford Road, built on the former BBC site.
-  A 2026 officer report describes Circle Square as offices, homes, shops and leisure on nine
-  building plots alongside a series of public realm works. On 28 August 2026 the council
-  refused a digital advertising totem at the corner of Oxford Road and Symphony Park, partly
-  because it would harm the place-making of the public realm. The documents read do not say
-  who owns the park, set opening hours or state a legal right of public access to it.
+  A park in the Circle Square neighbourhood off Oxford Road, built on the former BBC
+  site. A 2026 officer report describes Circle Square as offices, homes, shops and
+  leisure on nine building plots alongside a series of public realm works. The landscape
+  management plan the council approved in November 2020 for one of the plots says a
+  joint venture management company looks after the public realm at Circle Square. On 28
+  August 2026 the council refused a digital advertising totem at the corner of Oxford
+  Road and Symphony Park, partly because it would harm the place-making of the public
+  realm. The documents read do not say who owns the park, set opening hours or state a
+  legal right of public access to it.

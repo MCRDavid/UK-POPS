@@ -13,7 +13,8 @@ location:
     register gives for the application, not the exact position of the square
 ownership:
   type: private
-  sources: [s3]
+  manager: The building's management company, under the 2018 maintenance strategy
+  sources: [s3, s4]
 access:
   basis: unknown
   sources: [s1, s2]
@@ -43,9 +44,28 @@ sources:
     planning_reference: 105611/FO/2014/C1
     clause: Background, paragraph 2 (a company owns the freehold)
     checked: 2026-12-22
+  s4:
+    kind: management_plan
+    title: >-
+      Public realm maintenance strategy, sent for application CDN/17/0343 (1 Water
+      Street)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Px3vMIAR
+    planning_reference: CDN/17/0343
+    clause: Condition 23, management strategy section
+    checked: 2026-12-23
+  s5:
+    kind: decision_notice
+    title: Decision on details for application CDN/17/0343
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pvj78IAB
+    planning_reference: CDN/17/0343
+    clause: Condition 23 (public realm maintenance)
+    document_date: 2018-12-12
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
   A small arrival square with seating, planting, steps and a shared walking and cycling
   path, planned at the corner of Regent Road and Water Street beside the River Irwell.
@@ -55,4 +75,6 @@ summary: >-
   residents to the riverside walk, and that a continuous public link along the river is
   a longer term aim. The section 106 agreement says a company owned the freehold in
   2014. The documents read do not set a legal right of public access, and whether the
-  square was built as planned was not checked.
+  square was built as planned was not checked. The maintenance strategy approved on 12
+  December 2018 says the public realm must be kept in good repair for residents and the
+  general public.

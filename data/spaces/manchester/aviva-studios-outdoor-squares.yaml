@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
 id: manchester/aviva-studios-outdoor-squares
 name: River Square and City Square, Aviva Studios
 council: manchester
@@ -13,9 +13,12 @@ location:
     squares themselves
 ownership:
   type: unknown
+  manager: The estate management team for St John's
+  sources: [s6]
 access:
   basis: unknown
-  sources: []
+  hours: The venue's manual says the two squares will generally be open for public use
+  sources: [s5]
 sources:
   s1:
     kind: other
@@ -35,12 +38,46 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1089886229
     checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision on details for application CDN/23/0381 (Factory, now Aviva Studios)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QLZ2rIAH
+    planning_reference: CDN/23/0381
+    clause: >-
+      Condition 21 (public realm management)
+    document_date: 2024-10-08
+    checked: 2026-12-23
+  s5:
+    kind: management_plan
+    title: Venue operations manual, version 1.04 (Aviva Studios)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMNGvIAP
+    planning_reference: CDN/23/0381
+    clause: >-
+      Page 12 (public realm) and sections 3.2.2 to 3.2.5
+    checked: 2026-12-23
+  s6:
+    kind: management_plan
+    title: Venue operations manual, public realm extract (Aviva Studios)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNBbiIAH
+    planning_reference: CDN/23/0381
+    clause: >-
+      Section 1.2.2 (who looks after the public realm)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
-  Outdoor spaces around the Aviva Studios arts venue: River Square, City Square and a
-  covered area below the building called the Undercroft. The venue calls them its public
-  realm and hires them out for events, filming and pop-up shops. A local guide says the
-  squares are often open to the public for free. The pages read do not say who owns them,
-  set opening hours or state a legal right of public access.
+  Outdoor spaces around the Aviva Studios arts venue: River Square beside the River
+  Irwell, City Square on the side facing the rest of St John's, and a covered area below
+  the building called the Undercroft. The venue's operations manual says the two squares
+  will generally be open for public use, and are also designed for performances and
+  activities. It describes Water Street, which runs under the building, as adopted
+  highway (a road the council looks after) that is closed to through traffic. The manual
+  says the St John's estate managers look after the surfaces, lighting, planting and
+  litter. The council approved the public realm management details in October 2024 under
+  condition 21 of permission 130034/JO/2021. The venue also hires the spaces out for
+  events, filming and pop-up shops. The documents read do not say who owns the squares
+  or state a legal right of public access.

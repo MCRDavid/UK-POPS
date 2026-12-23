@@ -1,0 +1,76 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/victoria-riverside-square-dantzic-street
+name: Victoria Riverside square, Dantzic Street
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1220473034
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gould
+    Street (way 1220473034, read 23 December 2026), which meets Dantzic Street at the
+    square, not at the square itself
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: committee_report
+    title: Committee report for application 126944/FO/2020 (Victoria Riverside)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pt9ylIAB
+    planning_reference: 126944/FO/2020
+    clause: >-
+      Description of the scheme (a public square at the junction of Dantzic Street and
+      Gould Street)
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 126944/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsCEXIA3
+    planning_reference: 126944/FO/2020
+    clause: Description (new public realm, including bringing back Bromley Street)
+    document_date: 2021-01-15
+    checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Application form for application 126944/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuOWTIA3
+    planning_reference: 126944/FO/2020
+    clause: Applicant details and Certificate C
+    checked: 2026-12-23
+  s4:
+    kind: s106_agreement
+    title: Section 106 agreement for application 126944/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsGmxIAF
+    planning_reference: 126944/FO/2020
+    clause: Background, paragraph B (who owns parts of the site)
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Gould Street (OpenStreetMap way 1220473034)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1220473034
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square at the junction of Dantzic Street and Gould Street, in front of the
+  tallest of three towers of flats at Victoria Riverside. The committee report for the
+  January 2021 permission (126944/FO/2020) says the square would be created there, with
+  new paving, street trees and planting along Dantzic Street. The permission also brings
+  back Bromley Street as part of the public realm. The section 106 agreement (a legal
+  agreement made with the permission) says a company owns part of the site and holds a
+  lease on another part. It does not say who owns the square. The documents read do not
+  set opening hours or a legal right of public access. Whether the square is finished
+  and open was not checked.
