@@ -33,3 +33,15 @@ December 2026 from each council's own register.
   listed.
 - Many results were "public footpath" wording on application forms, Christmas market
   permissions, or public realm around buildings with no square, route or park described.
+
+## Later the same night
+
+- Added the Salford Shopping Centre squares on the former Pendleton Way (11/60692/FUL,
+  decided 5 July 2012): the road was to be turned into public realm with new squares.
+- Not added: Ordsall Park pocket park (15/66725/DISCON was disposed of, not decided);
+  Ashton's Field, Little Hulton (03/46311/OUT): a 2010 agreement asks for public open
+  space as a wildlife corridor beside an industrial scheme, with no sign it was built;
+  Circle Square (111025/FO/2016/C1): already listed; Bentinck Street and Chester Road
+  (115211/FO/2017) and Store Street (115545/FO/2017): only public realm next to the
+  buildings. Ralli Courts, Plot E2 MediaCity and Lower Broughton passed to the Salford
+  register thread.
