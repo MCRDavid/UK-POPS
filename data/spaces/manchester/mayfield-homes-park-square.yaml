@@ -36,11 +36,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/943229363
     checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: >-
+      Landscape design and access statement for application 141788/FO/2024 (Mayfield
+      phase 1B)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL2DRIA1
+    planning_reference: 141788/FO/2024
+    clause: >-
+      Section 10 (landscape and public realm) and section 12 (management and
+      maintenance)
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A park square, a rain garden and a rock garden planned between four blocks with 879 flats
-  beside Mayfield Park, which has its own entry. The council approved the scheme in July
-  2025. The designers say these phases will bring more public space and that the park itself
-  will grow. The pages read do not say who owns it or state a legal right of public access.
+  A park square, a rain garden and a rock garden planned between four blocks with 879
+  flats beside Mayfield Park, which has its own entry. The council approved the scheme
+  in July 2025. The designers say these phases will bring more public space and that the
+  park itself will grow. The pages read do not say who owns it or state a legal right of
+  public access. The landscape statement puts the square between a building called The
+  Republic and one of the new blocks, as a place to gather, with a feature pine tree and
+  a round bench. The team that runs Mayfield Park is meant to look after the new public
+  realm too.

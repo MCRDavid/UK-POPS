@@ -1,0 +1,57 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/old-moat-lane-huntington-avenue-green
+name: Old Moat Lane and Huntington Avenue green
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/142434741
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Old Moat
+    Lane (way 142434741, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1, s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 100704/FO/2012/S1 (improvements to the green)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PzmbCIAR
+    planning_reference: 100704/FO/2012/S1
+    clause: Particulars of the application
+    document_date: 2012-12-20
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Design and access statement for application 100704/FO/2012/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0A8eIAF
+    planning_reference: 100704/FO/2012/S1
+    clause: Sections 1 (applicant), 2 (site), 6 (layout) and 9 (access)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Old Moat Lane (OpenStreetMap way 142434741)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/142434741
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A grassed space with trees and paths in front of homes on Old Moat Lane, part of a
+  1930s housing estate in Withington. The 2012 design statement says it is used as a
+  walking route across the site and calls it the public space, next to private space by
+  the homes. A housing trust applied to add planting, stone paths, two small paved areas
+  and play boulders, and the council gave planning permission on 20 December 2012.
+  Nothing was planned that would stop people walking across it. The point on the map is
+  on Old Moat Lane. Whether the work was done as planned was not checked. The documents
+  read do not confirm who owns the land, set opening hours or state a legal right of
+  public access.

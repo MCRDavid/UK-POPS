@@ -1,0 +1,55 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/davies-square-moss-side
+name: Davies Square, Moss Side
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1229989807
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Davies
+    Square footpath (way 1229989807, read 23 December 2026)
+ownership:
+  type: private
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 092542/FO/2010/S1 (Davies Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q124gIAB
+    planning_reference: 092542/FO/2010/S1
+    clause: Condition 4 (maintenance plan)
+    document_date: 2010-07-16
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Design and access statement for 092542/FO/2010/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1YqqIAF
+    planning_reference: 092542/FO/2010/S1
+    clause: >-
+      Sections 2 (landowner), 3 (existing site) and 4 (design, layout and public access)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Davies Square footpath (OpenStreetMap way 1229989807)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1229989807
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small square in the Monton Street housing estate, with homes backing onto three
+  sides. In 2010 a housing trust, named as the landowner, planned a picnic area with a
+  pergola, a brick barbecue, planting and paving, and called it a low maintenance urban
+  square. The design statement says the site will be open to the public. The council
+  gave planning permission on 16 July 2010 and asked for a maintenance plan to be
+  followed from then on. Whether the work was done as planned was not checked. The
+  documents read do not set opening hours or state a legal right of public access.
