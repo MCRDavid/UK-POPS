@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: rochdale/northern-gateway-green-corridor
+name: Northern Gateway green corridor
+council: rochdale
+status: proposed
+space_type: route
+level: ground
+location:
+  osm_point: way/1198883965
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pilsworth
+    Road, Heywood (way 1198883965, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Northern Gateway
+    publisher: Russell LDP
+    url: https://russell-ldp.co.uk/portfolio/northern-gateway
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Pilsworth Road, Heywood (OpenStreetMap way 1198883965)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1198883965
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A green corridor planned within a large employment site by the M62 near Heywood, which
+  also reaches into Bury. The developer says the public will be able to use it, with
+  walking, cycling and public transport routes through the site. The page does not say
+  who will look after it. The pages read do not state a legal right of public access.

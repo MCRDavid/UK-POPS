@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "stockport/mirrlees-fields",
+  "osm": "way/78052012",
+  "read": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.13793,
+   53.38262
+  ]
+ }
+}

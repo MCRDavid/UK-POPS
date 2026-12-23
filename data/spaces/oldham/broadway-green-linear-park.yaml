@@ -1,0 +1,65 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: oldham/broadway-green-linear-park
+name: Broadway Green linear park
+council: oldham
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/156958849
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Foxdenton
+    Lane, Chadderton (way 156958849, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Aerial pictures show new 19-acre park at Broadway Green
+    publisher: The Oldham Times
+    url: https://www.theoldhamtimes.co.uk/news/25955172.new-19-acre-park-opens-broadway-green-chadderton/
+    document_date: 2026-03-23
+    checked: 2026-12-23
+  s2:
+    kind: council_report
+    title: Oldham's Infrastructure Funding Statement 2021-2022
+    publisher: Oldham Council
+    url: https://www.oldham.gov.uk/download/downloads/id/8547/infrastructure_funding_statement_2021-2022.pdf
+    planning_reference: "345659"
+    clause: Entry 450
+    checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: Oldham's Infrastructure Funding Statement 2023-2024
+    publisher: Oldham Council
+    url: https://www.oldham.gov.uk/download/downloads/id/8106/infrastructure_funding_statement_2023-2024.pdf
+    planning_reference: "351514"
+    clause: Entry 483
+    checked: 2026-12-23
+  s4:
+    kind: news
+    title: New park in Chadderton approved as part of homes masterplan
+    publisher: Quest Media Network
+    url: https://www.questmedianetwork.co.uk/news/oldham-reporter/new-park-in-chadderton-approved-as-part-of-homes-masterplan/
+    document_date: 2021-07-09
+    checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Foxdenton Lane, Chadderton (OpenStreetMap way 156958849)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/156958849
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A 19-acre park with a playground, opened by March 2026 beside about 500 new homes on
+  Foxdenton Lane, Chadderton. The council's summaries of two planning agreements say
+  that, once each phase is finished, the land passes to a management company for £1.
+  Whether that has happened yet, and what the agreements say about public access, were
+  not checked. The pages read do not state a legal right of public access.

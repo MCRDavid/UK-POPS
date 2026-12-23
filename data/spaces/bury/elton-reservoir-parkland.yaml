@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/elton-reservoir-parkland
+name: Elton Reservoir parkland
+council: bury
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/4787917
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Elton
+    Reservoir (way 4787917, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Elton Reservoir Development Framework, July 2026
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/01942-developmentframeworkdocument-accessible-july-2026.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Elton Reservoir (OpenStreetMap way 4787917)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4787917
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Parkland and green corridors planned around Elton Reservoir with a large new
+  neighbourhood. The council wrote the framework with the main private landowner. It
+  asks for a strategic amount of new open space that the public can use, and notes that
+  public rights of way already cross the site. This is a long-term plan, not a planning
+  permission. The legal basis for access beyond any public rights of way is not yet
+  confirmed.

@@ -1,0 +1,51 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/kersal-vale-road-track
+name: Kersal Vale Road access track
+council: bury
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: relation/14273618
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the homes
+    at Kersal Vale Road (relation 14273618, read 23 December 2026), so this point is
+    only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Infrastructure Funding Statement 2021/2022
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/infrastructure-funding-statement-2021-22-v2.pdf
+    planning_reference: "61474"
+    clause: Obligations list, entry for 61474 and 64462
+    checked: 2026-12-23
+  s2:
+    kind: council_report
+    title: Infrastructure Funding Statement 2023-2024
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/ifs-23-24-final.pdf
+    planning_reference: "61474"
+    clause: Obligations list, entry for 61474 and 64462
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: the homes at Kersal Vale Road (OpenStreetMap relation 14273618)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/14273618
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A track linked to new homes on Kersal Vale Road, Prestwich. The council's 2021/22 list
+  of planning obligations includes providing a public access track. The 2023/24 list
+  words it as keeping access for a possible track, and says the homes were finished in
+  April 2023. The track may not have been built. The agreement itself has not been read.
+  The pages read do not state a legal right of public access.

@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/viaduct-square
+name: Viaduct Square, Stockport 8
+council: stockport
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/51458589
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Viaduct
+    Street, Stockport (way 51458589, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Stockport 8: Statement of Consultation
+    publisher: Deloitte, for the applicant
+    url: https://docs.planning.org.uk/20241230/127/SO8IC2PJG6E00/bj28uv4alizuqdyv.pdf
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Approval for £350m Stockport 8
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/approval-for-350m-stockport-8/
+    document_date: 2025-08-15
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Viaduct Street, Stockport (OpenStreetMap way 51458589)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/51458589
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square planned near the railway viaduct, as the main outdoor space of a
+  scheme for up to 1,328 homes. The consultation document describes a place to meet and
+  relax, with cafes and shops around it. The council approved the scheme in August 2025.
+  A partnership that includes the council is developing it. Who will own and look after
+  the square was not stated. The pages read do not state a legal right of public access.

@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/westmere-gardens-canalside
+name: Westmere Gardens canalside open space
+council: wigan
+status: under_construction
+space_type: park
+level: ground
+location:
+  osm_point: way/1369217197
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Plank Lane,
+    Leigh (way 1369217197, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Taylor Wimpey kicks off 470 Leigh homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/taylor-wimpey-kicks-off-470-leigh-homes/
+    document_date: 2026-10-14
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Plank Lane, Leigh (OpenStreetMap way 1369217197)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1369217197
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space planned with about 470 homes off Plank Lane, Leigh. The
+  housebuilder, which has bought the land, also plans walking and cycling routes,
+  improvements beside the canal and a new bridge over it. Work had started by October
+  2026. Who will look after the space was not stated. The pages read do not state a
+  legal right of public access.

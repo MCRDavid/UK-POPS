@@ -1,0 +1,44 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/brindleys-place-pomona
+name: Brindley's Place, Pomona Island
+council: trafford
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: node/6355362619
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cornbrook
+    tram stop (node 6355362619, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Manchester Waters: design document, 9 December 2025
+    publisher: Jon Matthews Architects, for the applicant
+    url: https://docs.planning.org.uk/20251217/100/T72A6KQLGRG00/3439eps2ysz6eaps.pdf
+    clause: Page 46
+    document_date: 2025-12-09
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Cornbrook tram stop (OpenStreetMap node 6355362619)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/6355362619
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square planned at the north-east entrance to Pomona Island, by the Cornbrook
+  tram stop and the Bridgewater Canal. The design document describes a flexible central
+  space with buildings opening onto it. A second square and a park are planned further
+  into the site. This was a design for a planning application, not a permission. The
+  pages read do not state a legal right of public access.

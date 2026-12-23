@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/gibfield-park-country-park
+name: Country park planned at Gibfield Park
+council: wigan
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/33173871
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gibfield
+    Park Way (way 33173871, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Peel plans 500 homes, 490,000 sq ft industrial in Wigan
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/peel-plans-500-homes-490000-sq-ft-industrial-in-wigan/
+    document_date: 2026-02-09
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Peel reduces Gibfield Park industrial aspiration by 100,000 sq ft
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/peel-reduces-gibfield-park-industrial-aspiration-by-100000-sq-ft/
+    document_date: 2026-07-21
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Gibfield Park Way (OpenStreetMap way 33173871)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/33173871
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A 71-acre country park proposed between Atherton and Westhoughton, with 500 homes and
+  business space. The private landowner ran a second consultation on its plans in July
+  2026. It also proposed a five-acre green corridor between existing homes and new
+  buildings. These were plans for consultation, not a planning permission. The pages
+  read do not state a legal right of public access.

@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/central-street-river-croal
+name: Central Street and the River Croal
+council: bolton
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/56244460
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Central
+    Street, Bolton (way 56244460, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      Central Street: The Bolton development laying the foundations for town centre
+      living
+    publisher: Bolton Council
+    url: https://www.bolton.gov.uk/news/article/1597/central-street-the-bolton-development-laying-the-foundations-for-town-centre-living
+    document_date: 2023-07-21
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Central Street, Bolton (OpenStreetMap way 56244460)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/56244460
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New public space beside the River Croal, being made in July 2023 with 167 homes for
+  rent. The council said the developer would stay on site to manage the neighbourhood
+  after building. Whether the space is finished and open was not checked. The pages read
+  do not state a legal right of public access.

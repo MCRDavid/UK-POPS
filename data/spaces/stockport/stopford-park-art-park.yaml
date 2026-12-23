@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/stopford-park-art-park
+name: Art Park, Stopford Park
+council: stockport
+status: under_construction
+space_type: park
+level: ground
+location:
+  osm_point: way/239086714
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Greek
+    Street, Stockport (way 239086714, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Former Royal George Village project in Stockport on track for 2026 opening
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/former-royal-george-village-project-in-stockport-on-track-for-2026-opening/
+    document_date: 2024-07-17
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Greek Street, Stockport (OpenStreetMap way 239086714)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/239086714
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped Art Park planned between four buildings on the former Stockport College
+  site. The developer, which bought the site in 2023, said the gardens would be there
+  for everyone to enjoy. In July 2024 it expected the scheme to open in stages during
+  2026. Whether the park is open yet was not checked. The pages read do not state a
+  legal right of public access.

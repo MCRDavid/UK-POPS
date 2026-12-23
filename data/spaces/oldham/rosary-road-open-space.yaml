@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: oldham/rosary-road-open-space
+name: Open space planned south of Rosary Road
+council: oldham
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/64028148
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Rosary
+    Road, Oldham (way 64028148, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Planning Statement: South of Rosary Road, Oldham
+    publisher: AshtonHale, for the applicant
+    url: https://docs.planning.org.uk/20250731/156/T048PGMCFOY00/hs9z8p97dvkb3vpm.pdf
+    document_date: 2025-07-10
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Rosary Road, Oldham (OpenStreetMap way 64028148)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/64028148
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space planned with 72 homes at Fitton Hill, Oldham. The planning statement
+  says a public right of way, Oldham Footpath 45, would be moved and surfaced to run
+  through it. It says a management company, appointed by a housing provider, would look
+  after shared areas. The decision on the application was not checked. The legal basis
+  for access beyond any public rights of way is not yet confirmed.

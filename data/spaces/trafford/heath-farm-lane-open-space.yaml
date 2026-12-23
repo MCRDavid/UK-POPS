@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/heath-farm-lane-open-space
+name: Open space at Heath Farm Lane, Partington
+council: trafford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/77249154
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Heath Farm
+    Lane, Partington (way 77249154, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Double planning win for Barton Willmore
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/double-planning-win-for-barton-willmore/
+    document_date: 2019-04-15
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Vistry and L&Q draw up phase four Partington plans
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/vistry-and-lq-draw-up-phase-four-partington-plans/
+    document_date: 2024-07-04
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Heath Farm Lane, Partington (OpenStreetMap way 77249154)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/77249154
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Four large areas of public open space planned with 600 homes on a former gas storage
+  site in Partington. The scheme was approved in 2019. By July 2024, 148 homes were
+  finished and more were being built. Whether any of the open space is ready, and who
+  looks after it, were not checked. The pages read do not state a legal right of public
+  access.

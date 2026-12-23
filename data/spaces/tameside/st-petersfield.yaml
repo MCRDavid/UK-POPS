@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: tameside/st-petersfield
+name: St Petersfield public realm
+council: tameside
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/206367805
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Henry
+    Square, Ashton-under-Lyne (way 206367805, read 23 December 2026), so this point is
+    only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: St Petersfield
+    publisher: Ask
+    url: https://www.askrealestate.co.uk/projects/st-petersfield/
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Henry Square, Ashton-under-Lyne (OpenStreetMap way 206367805)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/206367805
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Outdoor spaces with seating and water features at an office quarter in
+  Ashton-under-Lyne. The developer says these large areas of public realm were made
+  first, before the offices, and that the scheme was finished in 2011. The council and
+  other public bodies were partners, so some or all of the land may be publicly owned.
+  That was not checked. The pages read do not state a legal right of public access.

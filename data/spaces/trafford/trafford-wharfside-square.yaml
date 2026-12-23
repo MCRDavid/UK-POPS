@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/trafford-wharfside-square
+name: Riverside square planned at Trafford Wharfside
+council: trafford
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/916578806
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Victoria
+    Place (way 916578806, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Unanimous approval secured for £250m Trafford Wharfside regeneration scheme
+    publisher: Chapman Taylor
+    url: https://www.chapmantaylor.com/news/unanimous-approval-secured-for-250m-trafford-wharfside-regeneration-scheme
+    document_date: 2025-09-16
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Victoria Place (OpenStreetMap way 916578806)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/916578806
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new public square planned beside the Manchester Ship Canal, near Trafford Wharf
+  Road. The architects say it is part of a set of public and private green spaces within
+  a scheme of homes, student rooms and teaching space. The council approved the scheme
+  in September 2025. Who will look after the square was not stated. The pages read do
+  not state a legal right of public access.

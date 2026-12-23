@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: oldham/butterworth-lane-open-space
+name: Butterworth Lane open space and canal links
+council: oldham
+status: under_construction
+space_type: park
+level: ground
+location:
+  osm_point: way/93879380
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Butterworth
+    Lane (way 93879380, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Rowland cracks on at former Chadderton school
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/rowland-cracks-on-at-former-chadderton-school/
+    document_date: 2026-05-26
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Butterworth Lane (OpenStreetMap way 93879380)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/93879380
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space planned with 149 homes on the former South Chadderton School site.
+  In May 2026 the housebuilder said a cycleway and walking links would run through it to
+  the Rochdale Canal. The council had sold the land to the housebuilder, and early work
+  was under way. Who will look after the space was not stated. The pages read do not
+  state a legal right of public access.

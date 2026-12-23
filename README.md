@@ -11,7 +11,8 @@ walkways, terraces and sky gardens that look public but sit on private or part-p
 land. For each space it records who owns and runs it, what keeps it open to the public (if
 anything), the stated rules and hours, and links to the documents that say so.
 
-It starts with Manchester and Salford and is built to grow one council at a time.
+It starts with Greater Manchester: Manchester and Salford most fully, and a first set of spaces
+in the other eight councils.
 
 ## Status
 

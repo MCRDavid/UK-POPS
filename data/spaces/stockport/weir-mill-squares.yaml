@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/weir-mill-squares
+name: Weir Mill squares
+council: stockport
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/951660317
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Weir Mill
+    (way 951660317, read 23 December 2026), the mill beside the squares
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Weir Mill
+    publisher: Capital&Centric
+    url: https://www.capitalandcentric.com/project/weir-mill
+    document_date: 2026-12-02
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Weir Mill (OpenStreetMap way 951660317)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/951660317
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New squares at a restored mill beside the River Mersey and Stockport's viaduct. The
+  developer describes a courtyard with trees and places to eat, and a second square by
+  the water that opens up access to the river. The homes were being let when the page
+  was read. The page does not say whether both squares are finished or when they are
+  open. The pages read do not state a legal right of public access.

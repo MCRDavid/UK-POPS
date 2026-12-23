@@ -1,0 +1,50 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/winstanley-hall-grounds
+name: Paths planned at Winstanley Hall
+council: wigan
+status: proposed
+space_type: route
+level: ground
+location:
+  osm_point: way/35136616
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Winstanley
+    Hall (way 35136616, read 23 December 2026), the hall itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Historic England 'champions' Kingswood's plans for Winstanley Park
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/historic-england-champions-kingswoods-plans-for-winstanley-park/
+    document_date: 2025-12-22
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Kingswood plans 432 homes at derelict Winstanley Hall
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/kingswood-plans-432-homes-at-derelict-winstanley-hall/
+    planning_reference: A/25/099717/MAJOR
+    document_date: 2025-10-07
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Winstanley Hall (OpenStreetMap way 35136616)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/35136616
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Footpaths that the public could use, planned in the grounds of the empty Winstanley
+  Hall near Wigan. The developer wants to restore the hall as homes and build 396 more
+  around it, with a community space and a heritage centre. The hall is empty and in very
+  poor condition, so the grounds should not be treated as open. The decision on the
+  application was not checked. The pages read do not state a legal right of public
+  access.

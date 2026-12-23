@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/ainsworth-road-railway-track
+name: Former railway track, Ainsworth Road
+council: bury
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/246131132
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ainsworth
+    Road, Radcliffe (way 246131132, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: >-
+      Section 106 agreements 2017/18: report to the Planning Control Committee
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s17613/2019%2002%20PCC%20report%20-%20S106%20agreements%20201718.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Ainsworth Road, Radcliffe (OpenStreetMap way 246131132)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/246131132
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A cycleway and road by new homes on a former railway track in Radcliffe. The council's
+  2017/18 list of planning agreements says the cycleway was provided, and that the
+  public should have access along the road if the council does not take it over as
+  public highway. Land was then due to pass to someone else, so the owner needs
+  checking. The agreement itself has not been read. The pages read do not state a legal
+  right of public access.

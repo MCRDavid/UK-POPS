@@ -1,0 +1,44 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/holcombe-mill-riverside
+name: Holcombe Mill riverside open space
+council: bury
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/888960004
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Peel Brow,
+    Ramsbottom (way 888960004, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: >-
+      Officer report on 65844: former Mondi/Holcombe Mill, Ramsbottom
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s31618/Final%20-%20Item%2001%201.pdf
+    planning_reference: "65844"
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Peel Brow, Ramsbottom (OpenStreetMap way 888960004)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/888960004
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Open space planned beside the River Irwell with new homes at the former Holcombe Mill
+  in Ramsbottom. The officer report describes public open space in two places: by the
+  river, and by the main access road and existing buildings. Comments in the report
+  asked who would look after it and whether everyone could use it. Whether it has been
+  built was not checked. The pages read do not state a legal right of public access.

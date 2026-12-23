@@ -1,0 +1,50 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/mosley-common-parks
+name: Parks planned at Mosley Common
+council: wigan
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: node/30416813
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the village
+    of Mosley Common (node 30416813, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Progress for 150-home phase of £155m Mosley Common
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/progress-for-150-home-phase-of-155m-mosley-common/
+    document_date: 2025-03-21
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Next phase of 1,000-home Wigan masterplan comes forward
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/next-phase-of-1000-home-wigan-masterplan-comes-forward/
+    document_date: 2025-08-11
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: the village of Mosley Common (OpenStreetMap node 30416813)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/30416813
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Three parks planned within about 1,000 homes at Mosley Common, Tyldesley. One building
+  stage alone includes 4.5 acres of public green space, with a tree-lined avenue, a
+  pocket park by the water and a park linking the stages. A housebuilder bought most of
+  the land in April 2025. Who will look after the parks was not stated. The pages read
+  do not state a legal right of public access.

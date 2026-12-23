@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/jacksons-lane-open-space
+name: Open space planned south of Jacksons Lane, Hazel Grove
+council: stockport
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/27808438
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wallbank
+    Road, Bramhall (way 27808438, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Land south of Jacksons Lane, Hazel Grove: Design and Access Statement
+    publisher: Stantec, for the applicant
+    url: https://docs.planning.org.uk/20241028/127/SLCQ4BPJKU500/f9rnoep8j9l4gr3d.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Wallbank Road, Bramhall (OpenStreetMap way 27808438)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/27808438
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Green space planned with homes and care homes on land beside a rugby club in Hazel
+  Grove. One of the design aims is to make sure the public can use the green spaces.
+  That is an aim, not a commitment. The decision on the application was not checked. The
+  pages read do not state a legal right of public access.

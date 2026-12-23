@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/trafford-waters-open-space
+name: Trafford Waters open space
+council: trafford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/1206114468
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the first
+    stage of Trafford Waters (way 1206114468, read 23 December 2026), so this point is
+    only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Peel L&P prepares to start work on Trafford Waters, TraffordCity
+    publisher: TraffordCity
+    url: https://traffordcity.co.uk/business/news/traffordwaters-work-to-start
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the first stage of Trafford Waters (OpenStreetMap way 1206114468)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1206114468
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Parks, a main square and green routes planned between the Trafford Centre and the
+  Manchester Ship Canal. The developer describes almost 20 acres of new public open
+  space over 15 years, with the first acre in the first stage of work. The council
+  approved the outline plans in 2018. How much has been made so far was not checked. The
+  pages read do not state a legal right of public access.

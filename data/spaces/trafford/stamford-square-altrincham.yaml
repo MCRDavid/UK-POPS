@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/stamford-square-altrincham
+name: Stamford Square, Altrincham
+council: trafford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/8091043
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Stamford
+    Square (way 8091043, read 23 December 2026), the square itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Stamford Quarter masterplan and consultation
+    publisher: Bruntwood
+    url: https://bruntwood.co.uk/news/stamford-quarter-masterplan-and-consultation/
+    document_date: 2021-03-23
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Stamford Square (OpenStreetMap way 8091043)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/8091043
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A square at the entrance to the Stamford Quarter shopping area in Altrincham. In 2021
+  a joint venture between a developer and the council planned seating terraces, trees
+  and new steps linking the square to Stamford New Road. Whether that work was done, and
+  who owns the square, were not checked. The pages read do not state a legal right of
+  public access.

@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: rochdale/watergrove-reservoir
+name: Watergrove Reservoir
+council: rochdale
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/4699555
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Watergrove
+    Reservoir (way 4699555, read 23 December 2026), the reservoir itself
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Watergrove trails leaflet
+    publisher: United Utilities
+    url: https://www.unitedutilities.com/globalassets/documents/pdf/watergrove-map-002.pdf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Watergrove Reservoir (OpenStreetMap way 4699555)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4699555
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A reservoir with walking trails, a bridleway and a bird hide above Wardle. The leaflet
+  says a water company owns the land and that it is open all day, every day, for people
+  to enjoy. Part of the Pennine Bridleway passes through. The leaflet is undated, and
+  does not say whether access to the rest of the land is a legal right. No legal right
+  of public access is confirmed yet.

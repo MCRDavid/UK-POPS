@@ -1,0 +1,54 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/mirrlees-fields
+name: Mirrlees Fields
+council: stockport
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/78052012
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Mirrlees
+    Fields (way 78052012, read 23 December 2026), the fields themselves
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Appeal decision: Mirrlees Fields, Stockport
+    publisher: Planning Inspectorate (copy on the Mirrlees Fields Friends Group site)
+    url: https://mirrleesfields.co.uk/wp-content/uploads/2024/02/Decision-Mirrlees.pdf
+    planning_reference: APP/C4235/W/23/3325351
+    clause: Paragraphs 3 and 111
+    document_date: 2024-01-24
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: An update on the development
+    publisher: Mirrlees Fields Friends Group
+    url: https://mirrleesfields.co.uk/an-update-on-the-development/
+    document_date: 2026-01-06
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Mirrlees Fields (OpenStreetMap way 78052012)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/78052012
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Fields between homes in Stockport, crossed by four public rights of way. In January
+  2024 a planning inspector allowed up to 200 homes on part of the land. The decision
+  says a planning agreement would improve 18.3 hectares, pass it to a charity or similar
+  body, and dedicate it as public open space for good. It also says there was no legal
+  public access then, apart from the paths. In January 2026 a local group said the paths
+  had to be built before the land was handed over. The agreement itself has not been
+  read. The legal basis for access beyond any public rights of way is not yet confirmed.

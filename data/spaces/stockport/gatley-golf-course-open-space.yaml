@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/gatley-golf-course-open-space
+name: Open space planned at Gatley Golf Course
+council: stockport
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/219596263
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the former
+    Gatley Golf Club (way 219596263, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Bellway snaps up Gatley Golf Course
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bellway-snaps-up-gatley-golf-course/
+    document_date: 2026-03-17
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the former Gatley Golf Club (OpenStreetMap way 219596263)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/219596263
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  About 25 acres of public open space planned with 278 homes on a former golf course.
+  The scheme was refused by the council, then allowed on appeal. A housebuilder bought
+  the 44-acre site in March 2026 and still needed some planning approvals before
+  starting. The appeal decision and any legal agreement were not opened for this entry.
+  The pages read do not state a legal right of public access.
