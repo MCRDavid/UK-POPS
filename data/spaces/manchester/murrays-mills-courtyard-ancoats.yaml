@@ -1,0 +1,52 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/murrays-mills-courtyard-ancoats
+name: Murrays' Mills courtyard, Ancoats
+council: manchester
+status: unknown
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/1250858271
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Murrays'
+    Mills (way 1250858271, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 108566/FO/2015/N2
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3d88IAB
+    planning_reference: 108566/FO/2015/N2
+    clause: >-
+      Description, condition 9 (public realm scheme), condition 10 (gates) and condition
+      24 (display of the canal basin)
+    document_date: 2015-07-02
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Murrays' Mills (OpenStreetMap way 1250858271)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1250858271
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped courtyard inside the former Murrays' Mills cotton mills on Redhill
+  Street, Ancoats, where a canal basin used to be. The 2015 permission
+  (108566/FO/2015/N2) for turning the mills into flats describes changes to the public
+  realm, including filling in the basin to make the courtyard. Condition 10 asks for
+  details of a vehicle gate on Bengal Street and a pedestrian gate on Murray Street.
+  Condition 24 asks for a display about the site's history, including the courtyard and
+  basin. The notice does not say when the gates are open or whether visitors can walk
+  in. Companies made the application, so the owner is likely private. Whether the
+  courtyard is open to everyone was not checked. The legal basis for public access is
+  not yet confirmed.

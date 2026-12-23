@@ -1,0 +1,52 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/macintosh-village-public-spaces
+name: Macintosh Village public spaces, Hulme Street
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/155998759
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hulme
+    Street (way 155998759, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 062484/FO/CITY3/01
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pzu2UIAR
+    planning_reference: 062484/FO/CITY3/01
+    clause: >-
+      Description, condition 7 (treatment and upkeep of open areas) and condition 15
+      (Gateway Square)
+    document_date: 2001-11-12
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Hulme Street (OpenStreetMap way 155998759)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/155998759
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public spaces approved as part of redeveloping Macintosh Mill and the land around it,
+  between Hulme Street, Cambridge Street and Gloucester Street. The permission of 12
+  November 2001 (062484/FO/CITY3/01) is for homes, offices and live and work units, and
+  its description includes the creation of public spaces. Condition 7 asks for a scheme
+  for all open areas, including how they would be looked after. Condition 15 asks for
+  details of a Gateway Square across Cambridge Street and mentions new pedestrian
+  routes. The notice does not set opening hours or state a legal right of public access.
+  Companies made the application, so the owner is likely private. Which spaces were
+  built, and which are open to everyone today, was not checked. The legal basis for
+  public access is not yet confirmed.
