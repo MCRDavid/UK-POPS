@@ -1,0 +1,40 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: salford/little-hulton-district-centre-square
+name: Square at Little Hulton District Centre
+council: salford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/62747280
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Haysbrook
+    Avenue (way 62747280, read 23 December 2026), the street beside the centre, not at the
+    square itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Little Hulton District Centre receives £500,000 investment for transformation works
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2025/07/25/500000-invested-in-little-hulton-district-centre-transformation-works/
+    document_date: 2025-07-25
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Haysbrook Avenue (OpenStreetMap way 62747280)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/62747280
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A paved square among the shops in Little Hulton. A housing association and the City
+  Council have each paid for half of a £500,000 scheme to improve its layout, planting and
+  drainage. Work began in February 2025. Whether it has been finished was not checked. The
+  page read does not say who owns it or state a legal right of public access.

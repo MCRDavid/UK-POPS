@@ -1,0 +1,48 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/room2-piccadilly-roof-terrace
+name: Roof terrace planned at 12 to 16 Piccadilly
+council: manchester
+status: approved
+space_type: roof_garden
+level: rooftop
+location:
+  osm_point: way/75313240
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
+    part of Piccadilly (way 75313240, read 23 December 2026), part of the street near the
+    site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Go-ahead for net zero carbon £78m hotel tower
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2024/08/30/go-ahead-for-net-zero-carbon-78m-hotel-tower/
+    document_date: 2024-08-30
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Lamington presses ahead with 32-storey Manchester hotel
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/lamington-presses-ahead-with-32-storey-manchester-hotel
+    document_date: 2023-12-13
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Piccadilly (OpenStreetMap way 75313240)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/75313240
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A planted roof terrace planned on a 34-storey hotel tower. An August 2024 report said the
+  council had approved it, that the terrace would be open to the public as well as hotel
+  guests, and that the hotel was due to open in late 2027. Whether people would have to buy
+  something or book was not said. Whether building has started was not checked. The pages
+  read do not say who owns it or state a legal right of public access.
