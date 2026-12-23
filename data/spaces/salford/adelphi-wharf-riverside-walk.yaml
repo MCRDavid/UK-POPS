@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read on 22 and 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
 id: salford/adelphi-wharf-riverside-walk
 name: Adelphi Wharf riverside walkway and central route
@@ -13,7 +13,9 @@ location:
     (way 1060052035, read 22 December 2026), a building beside the walk, not at the walk
     itself
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s2]
 access:
   basis: unknown
   sources: []
@@ -64,17 +66,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1060052035
     checked: 2026-12-22
+  s7:
+    kind: s106_agreement
+    title: Section 106 agreement for 15/66520/FUL (filed 19 April 2018)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RIesIAG
+    planning_reference: 15/66520/FUL
+    clause: Contribution towards the Meadows Bridge and its public square
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
   A new riverside walkway along the River Irwell at Adelphi Wharf, Salford, with a public
   route through the middle of the site joining it to Adelphi Street. The council's planning
   report on the scheme (15/66520/FUL, 383 apartments) says the two buildings stand either
   side of a central public route, that a ramp joins the public courtyard to the walkway, and
   that two other courtyards are private. It describes the walkway as part of a longer
-  walking and cycling route by the river. Condition 13 of the permission of 22 April 2016
-  asked for a scheme for the strip beside the river, showing the new walkway and how it
-  would be looked after. The approved plans were changed in September 2018. No document
-  read sets a legal right of public access, and whether the walkway is finished was not
+  walking and cycling route by the river. Condition 13 of the permission (decided on 3 December 2015 and issued on
+  22 April 2016) asked for a scheme for the strip beside the river, showing the new walkway and how it
+  would be looked after. The approved plans were changed in September 2018. The section 106 agreement (a legal agreement tied to the permission) read
+  covers money towards the Meadows Bridge, not access to the walkway. The applicant was a
+  company, so the owner is likely private. No document read sets a legal right of public access, and whether the walkway is finished was not
   checked.

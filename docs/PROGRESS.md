@@ -9,11 +9,20 @@ the owner. Keep entries short and factual.
 - Added from Salford planning documents: Bankside Boulevard and Collier Square (Greengate),
   Chapel Wharf boulevard, St John's Place, Clarendon Park, Exchange Quay, Soapworks
   riverside park, MediaCity dock terrace and Michigan Walk. Access basis not yet confirmed for any of them.
+- Joined the Weir site walkway entry into Adelphi Wharf: both are application 15/66520/FUL.
 - Updated with planning documents: the Piazza at MediaCity, Derwent Street riverside
   walkway (its 2011 section 106 agreement is on the register), Soapworks, the Quayside
   walkway, Media Park and the riverside walk at Adelphi Wharf.
 
 Next: more Salford leads (Middlewood Locks, Furness Quay, Regent Road, Castle Irwell).
+
+## 2026-12-23: leads from the 23 December run
+
+- Added the public space south of Dantzic Street, the Ducie Street to Rochdale Canal
+  public realm and the Weir site riverside walkway; added the 1996 agreement to Great
+  Northern Square. Notes in docs/research/nightly-leads-2026-12-23.md.
+
+Next: Salford leads from the same run; the 23 December timer run.
 
 ## 2026-12-23 (night): spaces found on the web, seventh batch
 
