@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/castlefield-roman-gardens
+name: Roman Gardens, Castlefield
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/171661488
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Roman
+    Gardens (way 171661488, read 23 December 2026), the gardens themselves
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Manchester Green Spaces Map
+    publisher: CityCo
+    url: https://cityco.com/app/uploads/2024/04/Manchester-Green-Spaces-Map.pdf
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: >-
+      Castlefield: Manchester's battered and tarnished jewel in the crown
+    publisher: Confidentials
+    url: https://confidentials.com/manchester/castlefield-manchesters-battered-and-tarnished-jewel-in-the-crown
+    document_date: 2022-07-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Roman Gardens (OpenStreetMap way 171661488)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/171661488
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Lawns and a rebuilt gateway on the site of the Roman fort, off Liverpool Road. A 2024 map
+  of green spaces to visit in the city centre lists the gardens and says the city owns them.
+  A 2022 article said the City Council cut the grass there. No document showing who owns the
+  land was read. No legal right of public access is stated.

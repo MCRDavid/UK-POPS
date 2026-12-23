@@ -1,0 +1,53 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/castlefield-bowl
+name: Castlefield Bowl
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/480681874
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
+    Bowl (way 480681874, read 23 December 2026), the space itself
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: How Castlefield Bowl was built in Manchester
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/how-castlefield-bowl-was-built
+    document_date: 2026-07-27
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Castlefield Bowl
+    publisher: Creative Tourist
+    url: https://www.creativetourist.com/venue/castlefield-bowl
+    checked: 2026-12-23
+  s3:
+    kind: other
+    title: >-
+      Exploring Greater Manchester: Castlefield
+    publisher: Manchester Geographical Society
+    url: https://www.mangeogsoc.org.uk/egm/1_4_Castlefield.pdf
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Castlefield Bowl (OpenStreetMap way 480681874)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/480681874
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  An outdoor events space with stepped seating by the canals and railway viaducts. A
+  government-backed development corporation made it in the early 1990s on old derelict land.
+  A July 2026 article says people are free to walk through or sit on the steps when no event
+  is on. It also hosts ticketed concerts and festivals. The pages read do not say who owns
+  it or state a legal right of public access.

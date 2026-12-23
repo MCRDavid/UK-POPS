@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/tootal-buildings-courtyard
+name: Tootal Buildings courtyard, Great Bridgewater Street
+council: manchester
+status: unknown
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/28174535
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Great
+    Bridgewater Street (way 28174535, read 23 December 2026), the street the courtyard is
+    reached from
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: XLB to spruce up Tootal courtyard
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/xlb-to-spruce-up-tootal-courtyard
+    document_date: 2021-08-18
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Great Bridgewater Street (OpenStreetMap way 28174535)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/28174535
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A courtyard between listed office buildings, reached from Great Bridgewater Street. In
+  2021 a planning application was made to replace its concrete benches with new seats and
+  planting. The plans called it a green space for office workers and visitors alike. What
+  was decided, and whether anyone may use the courtyard today, was not checked. The page
+  read does not say who owns it or state a legal right of public access.

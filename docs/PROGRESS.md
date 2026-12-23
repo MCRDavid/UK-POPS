@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (morning): spaces found on the web, thirteenth batch
+
+Done:
+- Eight more Manchester spaces. Four are in Castlefield: Castlefield Bowl, Catalan Square, the
+  Roman Gardens, and planned public space at Castlefield House. The others are the Tootal
+  Buildings courtyard, and plans at Charles Street, St Mary's Parsonage and Ellesmere Street.
+- Access basis is "Not yet confirmed" for all of them.
+
+Next: health and district centre sites.
+
 ## 2026-12-23 (morning): spaces found on the web, twelfth batch
 
 Done:

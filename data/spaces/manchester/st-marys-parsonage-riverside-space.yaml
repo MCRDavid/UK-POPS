@@ -1,0 +1,46 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: manchester/st-marys-parsonage-riverside-space
+name: Public space planned at Cardinal House, St Mary's Parsonage
+council: manchester
+status: proposed
+space_type: other
+level: ground
+location:
+  osm_point: node/9649624697
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cardinal House
+    (node 9649624697, read 23 December 2026), one of the buildings on the site
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Gary Neville's grand plans for yet more towers in Manchester city centre
+    publisher: The Manc
+    url: https://themanc.com/property/st-marys-parsonage-relentless-developments-plans/
+    document_date: 2026-11-20
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Relentless working up two Manchester towers
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/relentless-working-up-two-manchester-towers
+    document_date: 2026-10-30
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Cardinal House (OpenStreetMap node 9649624697)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/9649624697
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  New public space and a better link to the River Irwell, planned with two towers of
+  offices, homes and a hotel between Spinningfields and the river. The public could comment
+  on the idea until 1 December 2026. No planning decision has been made. The pages read do
+  not say who owns it or state a legal right of public access.
