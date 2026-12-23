@@ -1,6 +1,6 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
 id: salford/soapworks-public-realm
-name: Soapworks public realm and Green Link, Ordsall
+name: Soapworks square, routes and Green Link, Ordsall
 council: salford
 status: unknown
 space_type: route
@@ -11,7 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Soapworks
     building (way 147864101, read 22 December 2026), not at the route itself
 ownership:
-  type: unknown
+  type: public_body
+  how_known: document
+  sources: [s6]
 access:
   basis: unknown
   sources: []
@@ -42,13 +44,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/147864101
     checked: 2026-12-22
+  s5:
+    kind: decision_notice
+    title: Decision notice for application PA/2023/0435 (Land at Soapworks, Colgate Lane)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000nvHstIAE
+    planning_reference: PA/2023/0435
+    clause: Condition 31 (phasing, including on-site public realm)
+    document_date: 2026-06-01
+    checked: 2026-12-22
+  s6:
+    kind: s106_agreement
+    title: Section 106 agreement for PA/2023/0435, dated 1 June 2026
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000oOcNaIAK
+    planning_reference: PA/2023/0435
+    clause: Recital B; definitions of "Phase 1 Public Area", "Public Area" and "Public Access"; Schedule 3, paragraph 31
+    document_date: 2026-06-01
+    checked: 2026-12-23
+  s7:
+    kind: planning_application
+    title: Design and Access Statement for application PA/2023/0435
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000AfdngIAB
+    planning_reference: PA/2023/0435
+    clause: Sections 7.3.6 and 7.3.14 (the square)
+    checked: 2026-12-22
 verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
   Outdoor space around the former Colgate factory off Ordsall Lane. An earlier developer's
-  page says its first phase made a new public route through the site, the Green Link,
-  between the Ordsall estate and the Manchester Ship Canal. A May 2025 report said plans for
-  a larger scheme had been approved, with new public space in place of a car park and more
-  by the water later. The state of the route today was not checked. The pages read do not
-  say who owns it or state a legal right of public access.
+  page says its first phase made a public route through the site, the Green Link, between
+  the Ordsall estate and the Manchester Ship Canal. Planning permission PA/2023/0435 was
+  granted on 1 June 2026 for homes, workspace, a car park and more public realm, including a
+  new square described as a place to meet and for small events. The section 106 agreement (a
+  legal agreement tied to the permission) of the same date counts the routes, park and
+  square of the first phase as public area. It covers access to them once each part is
+  finished (Schedule 3, paragraph 31). The planned park has its own entry. Whether building
+  has started, and the state of the route today, were not checked.

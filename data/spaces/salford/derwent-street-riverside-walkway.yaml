@@ -1,4 +1,4 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read on 21 to 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
 id: salford/derwent-street-riverside-walkway
 name: Derwent Street riverside walkway
@@ -16,8 +16,8 @@ location:
     approved plans
 ownership:
   type: private
-  how_known: applicant
-  sources: [s1]
+  how_known: document
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -55,15 +55,25 @@ sources:
     planning_reference: 21/77784/DISCON
     clause: Sections 1.1 (section 106 agreement of 16 August 2011) and 2.1 (walkway not gated)
     checked: 2026-12-21
+  s5:
+    kind: s106_agreement
+    title: Section 106 agreement for 10/58558/FUL, dated 16 August 2011
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000T68tnIAB
+    planning_reference: 10/58558/FUL
+    clause: Definitions of "Public Access" and "Public Riverside Walkway"; Schedule 2, paragraphs 2.6 to 2.9
+    document_date: 2011-08-16
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-23
 summary: >-
   A walkway beside the River Irwell at the flats between Derwent Street, Ordsall Lane and
   South Hall Street, with an area of public realm east of Derwent Street that leads to it.
-  Condition 11 of planning permission 10/58558/FUL covers how both are landscaped and
-  managed; the council agreed the details for the second phase on 18 March 2026. A report
-  sent to the council in 2021 says a section 106 agreement (a legal agreement tied to the
-  permission) dated 16 August 2011 required a public riverside walkway, and that the
-  walkway is not gated. That agreement has not been found on the register, so the legal
-  basis for public access is not yet confirmed.
+  The section 106 agreement (a legal agreement tied to planning permission 10/58558/FUL)
+  dated 16 August 2011 calls it the Public Riverside Walkway. Schedule 2 covers public
+  access once half the homes in the second phase are lived in, short closures, and a
+  management company to look after the walkway. Condition 11 of the permission covers how it
+  is landscaped and managed; the council agreed the details for the second phase on 18 March
+  2026. A report sent to the council in 2021 says the walkway is not gated. The access basis
+  is not yet confirmed.

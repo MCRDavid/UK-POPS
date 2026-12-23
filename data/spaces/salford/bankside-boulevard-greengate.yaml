@@ -1,0 +1,68 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/bankside-boulevard-greengate
+name: Bankside Boulevard, Greengate
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/1589195391
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
+    Bankside Boulevard mapped as a pedestrian street (way 1589195391, read 22 December
+    2026). It lies where the plans in the 2022 section 106 agreement show the western part
+    of The Boulevard
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: s106_agreement
+    title: Section 106 agreement (2022) for the section 73 permission 21/78473/HYBEIA
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NkGXIA0
+    planning_reference: 21/78473/HYBEIA
+    clause: Definitions of The Boulevard, Permissive Shared Areas and Public Access; Schedule 2, Plans 4 and 6; Schedule 4, paragraphs 1.3 to 1.6, 2.1(b), 2.1(c) and 2.2
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 19/74465/HYBEIA (land bounded by Greengate, Collier Street, Queen and King Street and Gravel Lane)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SDo3IAG
+    planning_reference: 19/74465/HYBEIA
+    clause: Part 1 (new highways and public realm improvements)
+    checked: 2026-12-22
+  s3:
+    kind: decision_notice
+    title: Decision letter OTH/2024/1786 (Phase 2 landscaping and public realm approved)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000HsqB8IAJ
+    planning_reference: 21/78473/HYBEIA
+    clause: Condition 20 (landscaping)
+    document_date: 2025-02-21
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Bankside Boulevard (OpenStreetMap way 1589195391)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1589195391
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A tree-lined street through the Greengate towers in Salford, running from Gravel Lane
+  towards the former Collier Street Baths. The 2022 section 106 agreement (a legal agreement
+  tied to the planning permission) calls it The Boulevard; it is mapped as Bankside
+  Boulevard. The agreement lists it, with Collier Square and New Boond Street, among areas
+  to be made available for public access on foot, by wheelchair or by pedal cycle, and its
+  plans mark the area as privately owned public realm. Vehicles may use the eastern part;
+  the western part, beside Collier Square, is shown for emergency vehicles only. The eastern
+  part had to be finished before the first tower was occupied, and the western part before
+  the second and third. The council approved the Phase 2 public realm plans in February
+  2025. Whether every part has been finished was not checked.

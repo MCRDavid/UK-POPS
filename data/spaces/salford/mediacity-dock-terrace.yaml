@@ -1,0 +1,84 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. Older ones are scans, read by OCR and checked by
+# eye where quoted.
+id: salford/mediacity-dock-terrace
+name: MediaCity dock terrace
+other_names: [Dock Terrace, Dock Edge]
+council: salford
+status: open
+space_type: terrace
+level: ground
+location:
+  osm_point: node/2166333912
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the MediaCityUK
+    tram stop (node 2166333912, read 22 December 2026). The terrace lies just south of it,
+    along the edge of the dock
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1, s4]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for outline application 06/53168/OUT (MediaCityUK, Quay Point)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QwbTIAS
+    planning_reference: 06/53168/OUT
+    clause: Conditions 37 to 40 (publicly accessible amenity space)
+    document_date: 2006-10-26
+    checked: 2026-12-22
+  s2:
+    kind: decision_notice
+    title: Decision letter 15/67529/NMA (amended conditions of 06/53168/OUT)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RLx5IAG
+    planning_reference: 15/67529/NMA
+    clause: Conditions 37 to 41 as amended
+    checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Planning statement for application 08/56024/REM (phase 1 public realm landscaping)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PkIEIA0
+    planning_reference: 08/56024/REM
+    clause: Section on the Dock Terrace
+    checked: 2026-12-22
+  s4:
+    kind: committee_report
+    title: Planning panel report on application 06/53168/OUT (applicant to manage the amenity space)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PlFlIAK
+    planning_reference: 06/53168/OUT
+    checked: 2026-12-22
+  s5:
+    kind: council_report
+    title: Officer report for application PA/2024/1662 (describes the Piazza and the land around it)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000GmJn9IAF
+    planning_reference: PA/2024/1662
+    clause: Description of site and surrounding area
+    checked: 2026-12-22
+  s6:
+    kind: openstreetmap
+    title: MediaCityUK tram stop (OpenStreetMap node/2166333912)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/2166333912
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Wide steps, terraces and ramps along the dock edge at MediaCity, south of the Piazza and
+  the tram stop. The 2008 planning statement for the public realm calls it the Dock Terrace
+  and says the public should be able to reach the dock edge and sit there. The council
+  approved that landscaping in April 2008, and a council report on a 2024 application
+  describes a tiered seating area beside the water. The 2006 outline permission
+  (06/53168/OUT) asks for the areas of publicly accessible amenity space in phase 1,
+  including the piazza area and the canal or riverside walkway, to be shown on a drawing.
+  Condition 39, as amended in 2016, says such space must be accessible to the public at all
+  times, in line with an approved management scheme. The drawing and the scheme have not
+  been found, so the access basis for the terrace is not yet confirmed.
