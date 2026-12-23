@@ -1,0 +1,59 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/bramfield-walk-central-square
+name: Central Square, Bramfield Walk, Hulme
+council: manchester
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/611644140
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bramfield
+    Walk (way 611644140, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 101970/JO/2013/S1 (square next to 1 to 11
+      Bramfield Walk)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1WDhIAN
+    planning_reference: 101970/JO/2013/S1
+    clause: Particulars of the application (applicant and location)
+    document_date: 2013-05-23
+    checked: 2026-12-23
+  s2:
+    kind: planning_application
+    title: Supporting statement for application 101970/JO/2013/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q12eEIAR
+    planning_reference: 101970/JO/2013/S1
+    clause: Opening paragraphs (existing public space, and gates)
+    document_date: 2013-03-14
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Bramfield Walk (OpenStreetMap way 611644140)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/611644140
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A small paved square between homes on a housing estate in Hulme. A 2013 statement by
+  the landscape designers calls it an existing public space. It says low gates that
+  cannot be locked were planned at all three entrances, to make the square more of a
+  semi-private space for the people who live around it. A housing trust applied for the
+  changes. The council gave planning permission for the estate works in April 2012, and
+  in 2013 allowed a new layout with play panels, ground games and a round seat under a
+  tree. Part of that work had already been done. The documents read do not confirm who
+  owns the square, set opening hours or state a legal right of public access.
