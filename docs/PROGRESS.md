@@ -4,6 +4,12 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (late morning): access basis for three Salford routes
+
+- New Bridge Street walkways and One Greengate footpath now show a planning obligation;
+  the Blue walkway and pocket park (MediaCity) shows a planning condition.
+- Each page names the clause and says what is still not known about opening.
+
 ## 2026-12-23 (late morning): Great Northern Square access basis
 
 - Great Northern Square now shows its access basis as a planning obligation: clause 13 of
