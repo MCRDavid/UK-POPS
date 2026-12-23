@@ -12,10 +12,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles
     Street (way 975708406, read 23 December 2026)
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
   manager: >-
     A joint venture management company (as planned in the landscape management plan)
-  sources: [s4]
+  sources: [s4, s6]
 access:
   basis: unknown
   hours: 24 hours a day (council approval of 26 June 2020, condition 8(h))
@@ -65,6 +66,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/975708406
     checked: 2026-12-23
+  s6:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 116450/FO/2017 (blocks 5 and 6, Circle Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pwz54IAB
+    planning_reference: 116450/FO/2017
+    clause: >-
+      Condition 8(h) (access control and public hours for the route) and condition 22
+      (upkeep of the public realm)
+    document_date: 2017-09-12
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
@@ -76,6 +89,5 @@ summary: >-
   is not gated and is open to the public 24 hours a day. The council approved the
   details on that basis on 26 June 2020 (CDN/20/0009). It gave a similar approval for
   plots 7 and 8 on 1 June 2020 (CDN/20/0008). The point on the map is on Charles Street,
-  not on the steps themselves. A joint venture company looks after the public realm. The
-  documents read do not say who owns the land. The legal basis for public access is not
+  not on the steps themselves. A joint venture company looks after the public realm. The applicant was a company, so the owner is likely private. The legal basis for public access is not
   yet confirmed.
