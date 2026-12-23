@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/stretford-mall-park
+name: Park planned at the Stretford Mall site
+council: trafford
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/729693529
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Kingsway,
+    Stretford (way 729693529, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Planning application submitted for much-needed homes in Stretford town centre
+    publisher: Bruntwood
+    url: https://bruntwood.co.uk/news/planning-application-submitted-for-much-needed-homes-in-stretford-town-centre/
+    document_date: 2026-03-19
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Kingsway, Stretford (OpenStreetMap way 729693529)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/729693529
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new public park planned with 248 homes on the site of Stretford Mall. In March 2026
+  the developer said the layout would let the public walk through the development. A
+  joint venture between the developer and the council is behind the plans. The decision
+  on the application was not read. The pages read do not state a legal right of public
+  access.

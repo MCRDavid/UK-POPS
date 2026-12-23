@@ -1,0 +1,51 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/stanley-square-sale
+name: Stanley Square, Sale
+council: trafford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/110895135
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    pedestrian part of School Road, Sale (way 110895135, read 23 December 2026), so this
+    point is only a rough guide
+ownership:
+  type: private
+  how_known: document
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      Altered Space retained as asset manager following sale of Stanley Square shopping
+      centre
+    publisher: Retail Times
+    url: https://retailtimes.co.uk/altered-space-retained-as-asset-manager-following-sale-of-stanley-square-shopping-centre/
+    document_date: 2026-02-11
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Stanley Square, Sale Town Centre
+    publisher: SimpsonHaugh
+    url: https://www.simpsonhaugh.com/projects/stanley-square-sale-town-centre
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: the pedestrian part of School Road, Sale (OpenStreetMap way 110895135)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/110895135
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  The central square of a shopping centre in Sale. The architects describe trees,
+  planting and a flexible space used for pop-up activities and events, with cafes that
+  open onto it. A private investor bought the centre, as reported in February 2026, and
+  a private company manages it. The pages read do not give opening hours or state a
+  legal right of public access.

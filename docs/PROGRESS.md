@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (midday): first spaces in the other eight Greater Manchester councils
+
+- Added council files for Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Trafford and
+  Wigan. They hold no register or section 106 addresses, so no search runs for them, and a
+  test checks this.
+- Added 51 spaces there from published reports, planning documents and web pages: Bolton 7,
+  Bury 9, Oldham 5, Rochdale 3, Stockport 9, Tameside 3, Trafford 9 and Wigan 6. Many are
+  planned, not built.
+- The access basis is "Not yet confirmed" for all of them, and most points are a rough guide.
+- The site, README and issue form now say Greater Manchester.
+
+Next: read signed agreements for the strongest ones, such as Spen Moor and Mirrlees Fields,
+if they can be found online.
+
 ## 2026-12-23 (late morning): access basis for three Salford routes
 
 - New Bridge Street walkways and One Greengate footpath now show a planning obligation;

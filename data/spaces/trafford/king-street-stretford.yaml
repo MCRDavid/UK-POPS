@@ -1,0 +1,53 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/king-street-stretford
+name: King Street and its public square, Stretford
+council: trafford
+status: open
+space_type: square
+level: ground
+location:
+  osm_point: way/1252312627
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pinnington
+    Lane, Stretford, which joins the square (way 1252312627, read 23 December 2026), so
+    this point is only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: >-
+      Major Milestone Reached For Stretford Town Centre as King Street Opens to the
+      Public
+    publisher: Bruntwood
+    url: https://bruntwood.co.uk/news/major-milestone-reached-for-stretford-town-centre-as-king-street-opens-to-the-public/
+    document_date: 2025-08-21
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Stretford's King Street reopens this weekend after 60 years
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/stretfords-king-street-reopens-this-weekend-after-60-years/
+    document_date: 2025-08-22
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: >-
+      Pinnington Lane, Stretford, which joins the square (OpenStreetMap way 1252312627)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1252312627
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A street and new public square in Stretford town centre, open since 23 August 2025.
+  The street had been closed in by the shopping mall for about 60 years. The square has
+  seats, a large clock and space for events. A joint venture between a developer and the
+  council delivered it. The pages read do not say which of them owns the land, or
+  whether the street is public highway. The pages read do not state a legal right of
+  public access.
