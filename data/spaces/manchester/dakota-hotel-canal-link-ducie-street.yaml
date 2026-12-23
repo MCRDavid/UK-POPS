@@ -45,6 +45,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/770753616
     checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 114818/FO/2016 (Dakota Hotel)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxPsUIAV
+    planning_reference: 114818/FO/2016
+    clause: Description (public realm) and condition 16 (maintenance for good)
+    document_date: 2017-04-07
+    checked: 2026-12-23
+  s5:
+    kind: planning_application
+    title: Application form for application 114818/FO/2016
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pxr8uIAB
+    planning_reference: 114818/FO/2016
+    clause: Section 25, Certificate C (who was told as an owner)
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
@@ -57,4 +74,5 @@ summary: >-
   114818/FO/2016. The same decision lets the external seating areas run only between
   08:00 and midnight. The documents read do not say who owns the route, when it is open
   to walk through, or state a legal right of public access. Whether it was built as
-  shown was not checked.
+  shown was not checked. The 2016 application form lists a company and the council's
+  highways service among the owners who were told about the plans.

@@ -57,16 +57,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/383129146
     checked: 2026-12-20
+  s5:
+    kind: council_report
+    title: Officer report for applications 134087/FO/2022 and 134061 (New Century Hall)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNpiuIAD
+    planning_reference: 134087/FO/2022
+    clause: Description of the scheme and highway safety section (public walkway)
+    checked: 2026-12-23
+  s6:
+    kind: planning_application
+    title: Application form for application 134087/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNox5IAD
+    planning_reference: 134087/FO/2022
+    clause: Certificate A (the applicant as sole owner of the application site)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-20
+  last_reviewed: 2026-12-23
 summary: >-
   A pedestrianised square in the NOMA area of Manchester city centre, with a newer
-  pedestrian link past New Century Hall to Miller Street. A 2021 council report describes
-  Sadler's Yard as a public square created in earlier phases of NOMA, used for events and
-  markets. Permission 124348/FO/2019 for New Century Hall included new public realm with
-  a pedestrian connection between Sadler's Yard and Miller Street; condition 23 asked for
-  details including a management and maintenance strategy for that public realm. A 2022
-  variation replaced this with a condition to carry out the landscaping to approved
-  drawings. The documents read do not say who owns the square, set opening hours or
-  state a legal right of public access.
+  pedestrian link past New Century Hall to Miller Street. A 2021 council report
+  describes Sadler's Yard as a public square created in earlier phases of NOMA, used for
+  events and markets. Permission 124348/FO/2019 for New Century Hall included new public
+  realm with a pedestrian connection between Sadler's Yard and Miller Street; condition
+  23 asked for details including a management and maintenance strategy for that public
+  realm. A 2022 variation replaced this with a condition to carry out the landscaping to
+  approved drawings. The documents read do not say who owns the square, set opening
+  hours or state a legal right of public access. A 2022 officer report calls the link to
+  Miller Street a public walkway. A company signed that application as sole owner of the
+  New Century Hall site.
