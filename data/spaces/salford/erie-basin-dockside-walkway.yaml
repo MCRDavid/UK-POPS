@@ -33,13 +33,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/133217967
     checked: 2026-12-17
+  s3:
+    kind: committee_report
+    title: Planning officer's report on application 16/69216/FUL (Erie Basin)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RTPwIAO
+    planning_reference: 16/69216/FUL
+    clause: Description of the proposal; planning obligations (dockside walkway)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-23
 summary: >-
   A dockside walkway at Erie Basin, Salford Quays, part of a scheme of 270 apartments
   (planning permission 16/69216/FUL). Condition 10(b) says the landscaping, including the
   dockside walkway, must be provided before the building is first occupied. Condition
   6(xii) asks for the walkway to stay passable during building where practicable, for the
-  members of the public who use the route. The documents read do not say who owns the
+  members of the public who use the route. The planning report says the scheme completes the
+  walkway along a stretch that was unmade, to match the rest of Salford Quays, and that the
+  developer builds it in place of part of a payment for public realm. The documents read do not say who owns the
   walkway or set a lasting legal right of public access.
