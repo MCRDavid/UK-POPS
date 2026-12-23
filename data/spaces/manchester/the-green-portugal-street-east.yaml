@@ -1,0 +1,68 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/the-green-portugal-street-east
+name: The Green, Portugal Street East (approved)
+council: manchester
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/27928387
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Portugal
+    Street East (way 27928387, read 22 December 2026), the street beside the site, not
+    at the park itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 121099/FO/2018 (Portugal Street East)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsDHNIA3
+    planning_reference: 121099/FO/2018
+    clause: >-
+      Description (new public park) and condition 44 (homes not to be lived in until the
+      park is finished)
+    document_date: 2021-03-16
+    checked: 2026-12-22
+  s2:
+    kind: committee_report
+    title: Committee report for application 121099/FO/2018
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuognIAB
+    planning_reference: 121099/FO/2018
+    clause: Section describing the public park
+    document_date: 2020-01-16
+    checked: 2026-12-22
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for application 121099/FO/2018
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNuaJIAT
+    planning_reference: 121099/FO/2018
+    clause: Background, paragraphs B to D (who owns parts of the site)
+    document_date: 2021-03-16
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Portugal Street East (OpenStreetMap way 27928387)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/27928387
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A public park with lawns, trees, seating, paths and natural play, approved on 16 March
+  2021 with 488 homes near Piccadilly station (121099/FO/2018). Condition 44 says the
+  homes may not be lived in until the park is finished. The committee report says a
+  temporary layout may come first because of plans for the HS2 railway. The section 106
+  agreement says a company, a public transport body and the council each own parts of
+  the site. It does not say who owns the park. The documents read do not set opening
+  hours or a legal right of public access, and whether the park has opened was not
+  checked.

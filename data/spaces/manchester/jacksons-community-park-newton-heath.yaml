@@ -1,0 +1,63 @@
+# Sources read on 22 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/jacksons-community-park-newton-heath
+name: Jacksons Community Park and pocket parks, Newton Heath (approved)
+council: manchester
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/4955074
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hallam Road
+    (way 4955074, read 22 December 2026), beside the site, not at the park itself
+ownership:
+  type: private
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 133700/FO/2022 (former Jacksons Brickworks)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMyFUIA1
+    planning_reference: 133700/FO/2022
+    clause: Description (community park and pocket park) and the approved park plans
+    document_date: 2023-05-05
+    checked: 2026-12-22
+  s2:
+    kind: committee_report
+    title: Committee report for application 133700/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNBPSIA5
+    planning_reference: 133700/FO/2022
+    clause: Section on landscaping, green infrastructure and public realm
+    checked: 2026-12-22
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for application 133700/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QN5qsIAD
+    planning_reference: 133700/FO/2022
+    clause: Background, paragraph B (a company owns the freehold)
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Hallam Road (OpenStreetMap way 4955074)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4955074
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A community park, pocket parks and a strip of park along the Rochdale Canal, approved
+  on 5 May 2023 with new homes on the former Jacksons Brickworks between Ten Acres Lane
+  and Hallam Road (133700/FO/2022). The committee report gives about 1.36 hectares of
+  green space and public realm, with play areas and a path through to the canal, for
+  people who already live nearby as well as new residents. It says the site was private
+  land and not public open space before. The section 106 agreement says a company owns
+  the freehold. The documents read do not set a legal right of public access, and
+  whether the park has been built was not checked.
