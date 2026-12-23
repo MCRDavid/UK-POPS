@@ -7,10 +7,10 @@ the owner. Keep entries short and factual.
 ## 2026-12-23 (night): spaces found on the web, eighth batch
 
 Done:
-- Fourteen more spaces. Manchester: Medlock Square, the Velopark, Beswick Hub, One Port
-  Street, The Castings, the Glade of Light, and plans at Whitworth Street West, Holt Town
-  and Mayfield. Salford: Castle Irwell, Kersal Wetlands, Bexley Square, Boothstown Marina
+- Thirteen more spaces. Manchester: Medlock Square, the Velopark, Beswick Hub, One Port
+  Street, The Castings, and plans at Whitworth Street West, Holt Town and Mayfield. Salford: Castle Irwell, Kersal Wetlands, Bexley Square, Boothstown Marina
   and the planned Church Street Square in Eccles.
+- The Glade of Light was added to the entry for the square by Manchester Cathedral.
 - Landscape architects' project pages were the best source for this batch.
 - Access basis is "Not yet confirmed" for all of them.
 
