@@ -1,0 +1,61 @@
+# Sources read on 23 December 2026 from Salford City Council's own register; linked, never
+# copied.
+id: salford/blue-canalside-walkway-and-pocket-park
+name: Blue canalside walkway and pocket park, MediaCity
+other_names: [Lightbox, "Plots C1, D1 and E1"]
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.301118, 53.472519]
+  how_placed: >-
+    Placed at the centre of postcode M50 2AD (postcodes.io, read 23 December 2026), which
+    covers part of the street named Blue. The walkway runs along the Manchester Ship Canal
+    side of the plots; its exact line is not yet mapped here
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning panel report on application 15/67509/REM (Plots C1, D1 and E1, Blue)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000a2wEIAQ
+    planning_reference: 15/67509/REM
+    clause: Site layout and public realm
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision on conditions 15, 33, 37 and 45, application 17/69479/DISCON (Plots C1, D1 and E1, Blue)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RSSOIA4
+    planning_reference: 17/69479/DISCON
+    clause: Conditions 37, 38 and 39 of permission 06/53168/OUT
+    document_date: 2017-04-12
+    checked: 2026-12-23
+  s3:
+    kind: decision_notice
+    title: Decision on conditions 14, 24, 35 and 38, application 18/72428/DISCON (Plots C1 and D1, Blue)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RyKMIA0
+    planning_reference: 18/72428/DISCON
+    clause: Conditions 38 and 39 of permission 06/53168/OUT
+    document_date: 2019-10-09
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walkway beside the Manchester Ship Canal and a small park between two apartment
+  buildings called the Lightbox, on the street named Blue at MediaCity. The council
+  approved the layout in 2016. The report on that application describes open public realm
+  around both buildings, a pocket park beside the canal between them, a smaller planted
+  area and a canalside path carried on along the whole of the neighbouring car park. In
+  2017 the council accepted those plans under condition 37 of the main MediaCity
+  permission, 06/53168/OUT, which asks for a drawing of all publicly accessible amenity
+  space. A decision letter in October 2019 asked for changes to the maintenance plan for
+  the spaces; a later version is on the register, but no later decision was found when
+  checked.
