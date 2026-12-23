@@ -1,0 +1,56 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: salford/copper-park
+name: Copper Park, Lower Broughton (planned)
+council: salford
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/1564559613
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Broughton Lane
+    (way 1564559613, read 22 December 2026), the road on the north side of the planned park,
+    so this point is only a rough guide
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Strangeways and Cambridge regeneration framework, executive summary
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/city-centre-salford/strangeways-and-cambridge/executive-summary/
+    checked: 2026-12-22
+  s2:
+    kind: news
+    title: 60-acre Salford park planned as part of Strangeways regeneration
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/60-acre-salford-park-planned-as-part-of-strangeways-regeneration/
+    document_date: 2025-03-04
+    checked: 2026-12-22
+  s3:
+    kind: news
+    title: >-
+      Major regeneration plan for Salford neighbourhood given green light by city council
+      despite parking fears
+    publisher: Salford Now
+    url: https://salfordnow.co.uk/2025/11/11/major-regeneration-plan-for-salford-neighbourhood-given-green-light-by-city-council-despite-parking-fears/
+    document_date: 2025-11-11
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Broughton Lane (OpenStreetMap way 1564559613)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1564559613
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  A park of nearly 60 acres suggested for land north of the River Irwell, east of Great
+  Clowes Street and south of Broughton Lane, where the flood risk is high and industrial
+  units stand now. It is part of a long-term plan for the area around Strangeways, which
+  Salford's cabinet adopted in November 2025. The name may change. No planning application
+  was found. The pages read do not say who owns it or state a legal right of public access.

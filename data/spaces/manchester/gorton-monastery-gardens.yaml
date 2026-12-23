@@ -1,0 +1,55 @@
+# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+id: manchester/gorton-monastery-gardens
+name: Healing Garden and Peace Garden, Gorton Monastery
+council: manchester
+status: partly_open
+space_type: other
+level: ground
+location:
+  osm_point: way/79819345
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Monastery
+    (way 79819345, read 22 December 2026), the building the gardens belong to
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  hours: Sunday to Thursday, 10am to 4pm
+  closures: Some days for private events, and a festive break
+  sources: [s3]
+sources:
+  s1:
+    kind: other
+    title: Community Gardening Project at Gorton Monastery, Manchester
+    publisher: The Monastery
+    url: https://themonastery.co.uk/community-gardening-project-manchester/
+    document_date: 2025-08-27
+    checked: 2026-12-22
+  s2:
+    kind: other
+    title: Summer Family Fun Day Manchester
+    publisher: The Monastery
+    url: https://themonastery.co.uk/events/summer-family-fun-day-manchester-garden-party/
+    document_date: 2026-03-11
+    checked: 2026-12-22
+  s3:
+    kind: other
+    title: A Place to visit that's unique in Manchester and the UK
+    publisher: The Monastery
+    url: https://themonastery.co.uk/place-to-visit-manchester/
+    checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: The Monastery Manchester (OpenStreetMap way 79819345)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/79819345
+    checked: 2026-12-22
+verification:
+  level: unverified
+  last_reviewed: 2026-12-22
+summary: >-
+  Two gardens at a former friary in Gorton that is now a visitor attraction and events
+  venue. Its pages invite local people to come and wander, and say the Healing Garden has
+  welcomed visitors for many years. The gardens follow the opening days of the building,
+  which closes for some private events. The pages read do not say who owns it or state a
+  legal right of public access.
