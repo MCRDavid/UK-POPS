@@ -1,0 +1,60 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/high-bank-open-space-gorton-brook
+name: High Bank open space and path, Gorton
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/165548179
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for High Bank
+    (way 165548179, read 23 December 2026)
+ownership:
+  type: unknown
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 070820/FO/2004/N2
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0suPIAR
+    planning_reference: 070820/FO/2004/N2
+    clause: >-
+      Description, condition 6 (landscaping) and condition 15 (gates at the ends of the
+      new public footpath)
+    document_date: 2004-06-24
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 undertaking for land at High Bank, Gorton (070820)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvwIkIAJ
+    planning_reference: 070820/FO/2004/N2
+    clause: >-
+      Recital 11 (purpose) and Schedule 1 paragraphs 1 and 2 (transfer of the open space
+      to the council, and dedication of the footpath)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: High Bank (OpenStreetMap way 165548179)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/165548179
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped open space and footpath beside Gorton Brook, approved on 24 June 2004
+  with 16 new houses behind High Bank in Gorton (070820/FO/2004/N2). The developer
+  signed a section 106 undertaking, a legal promise linked to the planning permission.
+  It says its purpose is to make the land available for public use. It required the open
+  space to be transferred to the council, and the footpath to be dedicated as a right of
+  way for the public on foot. The permission also asks for details of gates at each end
+  of the path. Whether the houses were built, and whether the transfer and dedication
+  happened, was not checked, so the owner today is not known. The legal basis for public
+  access is not yet confirmed.

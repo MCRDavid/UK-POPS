@@ -1,0 +1,52 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/leftbank-riverside-walkway
+name: Leftbank riverside walkway and routes
+council: manchester
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/30342931
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Leftbank
+    (way 30342931, read 23 December 2026)
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 059972/FO/CITY1/00
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2djaIAB
+    planning_reference: 059972/FO/CITY1/00
+    clause: >-
+      Description of the development and condition 22 (pedestrian routes through the
+      site, hours for public use and management)
+    document_date: 2000-10-26
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Leftbank (OpenStreetMap way 30342931)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/30342931
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A riverside walkway and walking routes among the shops and flats at Leftbank, between
+  New Quay Street, Bridge Street and the River Irwell. The permission of 26 October 2000
+  (059972/FO/CITY1/00) includes a riverside walkway with an eating and drinking area.
+  Condition 22 asks for details of the walking routes through the site, including the
+  hours they would be open for public use and how they would be managed. Its stated
+  reason is to make sure public pedestrian access throughout the site is available at
+  all times. The details later agreed were not found. OpenStreetMap maps the paths as
+  pedestrian areas. A company made the application, so the owner is likely private. The
+  garden at Leftbank has its own page. The legal basis for public access is not yet
+  confirmed.
