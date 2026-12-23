@@ -1,0 +1,53 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: salford/adelphi-street-weir-riverside-walkway
+name: Riverside walkway at the Weir site, Adelphi Street
+council: salford
+status: unknown
+space_type: route
+level: ground
+location:
+  point: [-2.265528, 53.483866]
+  how_placed: >-
+    Placed at the centre of postcode M3 6EN (postcodes.io, read 23 December 2026), the
+    postcode the council gives for the site. The line of the walkway was not checked
+    against the approved plans
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 15/66520/FUL (Weir Site, Adelphi Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000CfaNCIAZ
+    planning_reference: 15/66520/FUL
+    clause: Particulars of development and condition 13 (buffer zone beside the River Irwell and the new riverside walkway)
+    document_date: 2015-12-03
+    checked: 2026-12-23
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 15/66520/FUL (filed 19 April 2018)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RIesIAG
+    planning_reference: 15/66520/FUL
+    clause: Contribution towards the Meadows Bridge and its public square
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A new riverside walkway beside the River Irwell at a residential scheme on Adelphi
+  Street, near the Meadows. Planning permission 15/66520/FUL (decided on 3 December 2015)
+  covers 383 flats with landscaping and public realm. Condition 13 asks for a buffer
+  zone at least 4 metres wide along the river, free of buildings, gardens and formal
+  landscaping, with plans for a new riverside walkway and a named body to manage it; it
+  says the zone could be green space open to the public. The section 106 agreement
+  (a legal agreement tied to the permission) read covers money towards the Meadows
+  Bridge and its public square, not access to the walkway. The applicant was a company,
+  so the owner is likely private. Whether it is built was not checked, and the legal
+  basis for public access is not yet confirmed.
