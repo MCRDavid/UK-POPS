@@ -1,0 +1,53 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied. They are scans, read by OCR.
+id: salford/livia-community-woodland
+name: LIVIA community woodland, Pendlebury and Clifton
+council: salford
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/271913407
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the park
+    mapped as LIVIA (way 271913407, read 23 December 2026)
+ownership:
+  type: public_body
+  how_known: applicant
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Planning officer's report on application 07/54187/FUL (land north of Carrington Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PmAYIA0
+    planning_reference: 07/54187/FUL
+    checked: 2026-12-23
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 07/54187/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PvWjIAK
+    planning_reference: 07/54187/FUL
+    document_date: 2007-05-08
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: LIVIA (OpenStreetMap way 271913407)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/271913407
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Community woodland in the Irwell valley between Pendlebury and Clifton. The name is short
+  for Lower Irwell Valley Improvement Area, which a 2007 council report says covers about
+  212 hectares. In that year the Forestry Commission, a public body, applied to improve and
+  build paths, play areas and a terraced outdoor events space there (07/54187/FUL, approved
+  in May 2007). The report says routes across the site were already used on foot and by
+  bicycle. Whether the events space was built, and who owns and manages each part today,
+  were not checked. The legal basis for public access is not yet confirmed.
