@@ -11,7 +11,8 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Pigeon Triangle
     (way 155732601, read 22 December 2026)
 ownership:
-  type: unknown
+  type: public_private_partnership
+  sources: [s7]
 access:
   basis: unknown
   sources: []
@@ -44,12 +45,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/155732601
     checked: 2026-12-22
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 144737/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UwudaIAB
+    planning_reference: 144737/FO/2025
+    clause: >-
+      Condition 6 (security and management strategy, with staff on site 24 hours a day)
+    document_date: 2026-03-26
+    checked: 2026-12-23
+  s6:
+    kind: council_report
+    title: Officer report for application 144737/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxFjRIAV
+    planning_reference: 144737/FO/2025
+    clause: Description of the public space, and crime and security section
+    checked: 2026-12-23
+  s7:
+    kind: s106_agreement
+    title: Section 106 agreement for Pigeon Triangle, 2026
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxFOPIA3
+    planning_reference: 144737/FO/2025
+    clause: Background B (owner of the freehold)
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-23
 summary: >-
-  A small garden on a triangle of land between Piccadilly Station and Mayfield Park, with 19
-  trees and seating, partly made from a 2025 Chelsea Flower Show garden. A May 2026 report
-  said it had recently been approved. The earlier application was made by the partnership
-  behind the Mayfield development. Whether it has opened was not confirmed. The pages read
-  do not say who owns it or state a legal right of public access.
+  A small garden on a triangle of land between Piccadilly Station and Mayfield Park,
+  partly made from a 2025 Chelsea Flower Show garden. The council approved it on 26
+  March 2026 (144737/FO/2025). Its report describes a relaxed public space of about 0.07
+  hectares, with 19 new trees, seating, stepping stones and level access. Condition 6
+  asks for a security and management strategy with staff on site 24 hours a day. The
+  section 106 agreement, a legal agreement linked to the permission, says the
+  partnership behind the Mayfield development owns the freehold. The parts of the
+  documents read do not set opening hours or state a legal right of public access.
+  Whether the garden has opened was not confirmed.
