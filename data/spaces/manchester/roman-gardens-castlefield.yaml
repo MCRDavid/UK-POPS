@@ -1,0 +1,58 @@
+# Sources read on 23 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/roman-gardens-castlefield
+name: Roman Gardens, Castlefield
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/171661488
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Roman
+    Gardens (way 171661488, read 23 December 2026)
+ownership:
+  type: public_body
+  manager: >-
+    The council, with help from a volunteer Friends group (as planned in the management
+    strategy)
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 136246/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMpICIA1
+    planning_reference: 136246/FO/2023
+    clause: Description (public realm, landscaping and heritage improvements)
+    document_date: 2023-11-06
+    checked: 2026-12-23
+  s2:
+    kind: management_plan
+    title: Management and maintenance strategy for application 136246/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNM2rIAH
+    planning_reference: 136246/FO/2023
+    clause: Paragraph 2.3.1 (owner and council duties) and section 2.4 (Friends group)
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Roman Gardens (OpenStreetMap way 171661488)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/171661488
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public garden in Castlefield, on the site of part of Manchester's Roman past. The
+  management strategy says the City Council owns it and would sweep paths, empty bins
+  and cut the grass, while a volunteer Friends group and local businesses help with
+  gardening. On 6 November 2023 the council approved improvements to the paths, planting
+  and heritage displays (136246/FO/2023). The strategy describes the aim as a new
+  gateway to Castlefield. The documents read do not set opening hours or state a legal
+  right of public access. Whether the improvement works have started was not checked.
+  The legal basis for public access is not yet confirmed.

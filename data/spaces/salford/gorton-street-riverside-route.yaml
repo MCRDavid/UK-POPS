@@ -15,8 +15,11 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  hours: >-
+    At all times once the route is finished. Short closures are allowed for emergencies,
+    repairs or public safety (2025 section 106 agreement, Part 6, paragraph 7.5.1)
+  sources: [s1]
 sources:
   s1:
     kind: s106_agreement
@@ -42,15 +45,15 @@ sources:
     url: https://www.openstreetmap.org/way/159131980
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  A new route for walking and cycling beside the railway arches at Gorton Street, Greengate,
-  joining the street to the existing walk along the River Irwell. It is part of a 42-storey
-  co-living building approved in March 2025 (23/82208/FULEIA). The section 106 agreement (a
-  legal agreement tied to the permission) says the building cannot be used until the route
-  is finished. After that the owner must allow the public to use it freely at all times and
-  for good. It may be closed for a time for emergencies, repairs or public safety, and the
-  council can ask for it to be reopened. Signs must say that the route is privately owned
-  and used by permission, and that it is not a public highway. Whether building has started
-  was not checked. The legal basis for public access is not yet confirmed here.
+  A new route for walking and cycling beside the railway arches at Gorton Street,
+  Greengate, joining the street to the existing walk along the River Irwell. It is part
+  of a 42-storey co-living building approved in March 2025 (23/82208/FULEIA). The
+  section 106 agreement (a legal agreement tied to the permission) says the building
+  cannot be used until the route is finished. After that the owner must allow the public
+  to use it freely at all times and for good. It may be closed for a time for
+  emergencies, repairs or public safety, and the council can ask for it to be reopened.
+  Signs must say that the route is privately owned and used by permission, and that it
+  is not a public highway. Whether building has started was not checked.

@@ -12,7 +12,8 @@ location:
     Athletics Track (relation 8514093, read 23 December 2026), the running track next to the
     garden
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -47,12 +48,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/8514093
     checked: 2026-12-23
+  s5:
+    kind: committee_report
+    title: Planning officer's report on application 21/77586/FUL (Cleavley Community Forest Garden)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NZBGIA4
+    planning_reference: 21/77586/FUL
+    clause: Description of the site and of the proposal
+    checked: 2026-12-23
+  s6:
+    kind: decision_notice
+    title: Decision notice for application 21/77586/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NfdtIAC
+    planning_reference: 21/77586/FUL
+    clause: Condition 6 (opening hours)
+    document_date: 2021-09-22
+    checked: 2026-12-23
 verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A garden and small woodland made from overgrown land, with a cafe that opened in 2021. A
-  social enterprise runs it and holds workshops for schools and local people. A university
-  page of June 2026 calls it a thriving community hub. It opens at set times, so check
-  before going. The pages read do not say who owns it or state a legal right of public
-  access.
+  A garden and small woodland made on a former tree nursery off Blantyre Street, with a cafe
+  that opened in 2021. The council's planning report says the council owns the land and has
+  leased it to a community organisation, which grows food and holds workshops for schools and
+  local people. A university page of June 2026 calls it a thriving community hub. The
+  permission of September 2021 (21/77586/FUL) says it may open only from 10am to 4pm on
+  weekdays and 11am to 4pm at weekends (condition 6). That limits the hours but does not
+  promise public access, so check before going. The documents read do not state a legal right
+  of public access.
