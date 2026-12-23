@@ -1,0 +1,59 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/hulton-trail-hulton-park
+name: Hulton Trail, Hulton Park
+council: bolton
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/41209949
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hulton Park
+    (way 41209949, read 23 December 2026), so this point is only a rough guide
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Secretary of State's decision and inspector's report on Hulton Park, 30 July 2020
+    publisher: Ministry of Housing, Communities and Local Government
+    url: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/905485/20-09-30_DL+IR_Hulton_Park.pdf
+    planning_reference: APP/N4205/V/18/3208426
+    clause: Condition 6
+    checked: 2026-12-23
+  s2:
+    kind: council_report
+    title: Bolton Council's reply to the examiner of the Over Hulton Neighbourhood Plan
+    publisher: Bolton Council
+    url: https://www.bolton.gov.uk/downloads/file/6014/over-hulton-neighbourhood-plan-bolton-council-response-to-neighbourhood-plan-examiner-question-1-(EQ1
+    checked: 2026-12-23
+  s3:
+    kind: news
+    title: Peel wins Hulton Park appeal… again
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/peel-wins-hulton-park-appeal-again/
+    document_date: 2022-10-25
+    checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: Hulton Park (OpenStreetMap way 41209949)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/41209949
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walking route planned through Hulton Park as part of a scheme for a golf course and
+  up to 1,036 homes. Condition 6 of the 2020 permission said no more than 499 homes
+  could be lived in until the trail was finished and open to the public. It called the
+  trail public right of way infrastructure, so parts may become highway. A second
+  permission was granted on appeal in October 2022. Its conditions were not read. No
+  page read says the trail has been built. The pages read do not state a legal right of
+  public access.

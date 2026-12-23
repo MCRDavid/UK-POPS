@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "rochdale/watergrove-reservoir",
+  "osm": "way/4699555",
+  "read": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.13651,
+   53.65879
+  ]
+ }
+}

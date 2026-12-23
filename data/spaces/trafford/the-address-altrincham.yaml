@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: trafford/the-address-altrincham
+name: Square at The Address, Altrincham
+council: trafford
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1174789706
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent
+    Road, Altrincham (way 1174789706, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: The Address, Regent Road, Altrincham
+    publisher: Citybranch
+    url: https://www.citybranch.co.uk/project/regent-road-altrincham/
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Regent Road, Altrincham (OpenStreetMap way 1174789706)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1174789706
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped public square around 70 flats and a council-run car park on Regent Road,
+  Altrincham. The developer says the square adds green space and makes it easier to walk
+  to the shops. The two blocks of flats were finished in December 2022 and April 2023.
+  Whether the square belongs to the council or a private owner was not checked. The
+  pages read do not state a legal right of public access.

@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "bolton/hulton-trail-hulton-park",
+  "osm": "way/41209949",
+  "read": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.48529,
+   53.54154
+  ]
+ }
+}

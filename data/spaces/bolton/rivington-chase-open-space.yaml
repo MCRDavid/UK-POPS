@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/rivington-chase-open-space
+name: Rivington Chase open space
+council: bolton
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/81383682
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Aspinall
+    Way, Horwich (way 81383682, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Development Masterplan
+    publisher: Rivington Chase
+    url: https://www.rivington-chase-horwich.co.uk/masterplan/
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Aspinall Way, Horwich (OpenStreetMap way 81383682)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/81383682
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Open space planned with new homes on the former locomotive works in Horwich. The
+  developer's plan promises a significant amount of open space that the public can use,
+  including a green corridor across the site towards Middlebrook. How much has been
+  built, and who will look after it, were not checked. The pages read do not state a
+  legal right of public access.

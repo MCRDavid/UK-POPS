@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "wigan/galleries-square",
+  "osm": "way/1184810207",
+  "read": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.63223,
+   53.54764
+  ]
+ }
+}

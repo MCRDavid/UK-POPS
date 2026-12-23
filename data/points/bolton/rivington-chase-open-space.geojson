@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "bolton/rivington-chase-open-space",
+  "osm": "way/81383682",
+  "read": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.54111,
+   53.58525
+  ]
+ }
+}

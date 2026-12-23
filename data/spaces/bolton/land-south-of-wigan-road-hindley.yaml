@@ -1,0 +1,44 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/land-south-of-wigan-road-hindley
+name: Open space planned south of Wigan Road, Hindley
+council: bolton
+status: proposed
+space_type: park
+level: ground
+location:
+  osm_point: way/1082199296
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wigan Road,
+    Hindley Green (way 1082199296, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Land South of Wigan Road, Hindley: Planning Statement
+    publisher: Lichfields, for the applicant
+    url: https://docs.planning.org.uk/20260713/111/THLRT0DEJ2800/eyedx97amjr48ei9.pdf
+    clause: Paragraphs 2.15, 3.19 and 5.101
+    document_date: 2026-04-28
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Wigan Road, Hindley Green (OpenStreetMap way 1082199296)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1082199296
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Green space proposed with up to 310 homes, just inside Bolton and next to Hindley. The
+  planning statement says the public cannot use the site now, and that the plans would
+  open large parts of it. It gives 2.8 hectares of open space that the public could use.
+  The application was not decided in the documents read. The pages read do not state a
+  legal right of public access.

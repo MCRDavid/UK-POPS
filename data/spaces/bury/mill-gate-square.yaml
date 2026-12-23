@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/mill-gate-square
+name: New square at Mill Gate
+council: bury
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: way/253097389
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Mill Gate
+    Shopping Centre (way 253097389, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Mill Gate regeneration plans revealed for Bury
+    publisher: Planning Geek
+    url: https://www.planninggeek.co.uk/2026/mill-gate-regeneration/
+    document_date: 2026-11-06
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Mill Gate Shopping Centre (OpenStreetMap way 253097389)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/253097389
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A landscaped public square proposed at the Mill Gate shopping centre in Bury, with
+  better walking routes to the market and the transport interchange. A joint venture
+  between a developer and the council held a consultation in November 2026 and planned
+  to apply for permission in December. The square did not have planning permission when
+  the page was written. The pages read do not state a legal right of public access.

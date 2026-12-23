@@ -1,0 +1,45 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/the-rock-squares
+name: Squares and streets at The Rock
+council: bury
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/264106157
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    pedestrian part of The Rock (way 264106157, read 23 December 2026), so this point is
+    only a rough guide
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: >-
+      Planning Control Committee, 20 November 2007: The Rock Triangle
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/Data/Planning%20Control%20Committee/200711201900/Agenda/$att8784.RTF.pdf
+    planning_reference: "48384"
+    document_date: 2007-11-20
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the pedestrian part of The Rock (OpenStreetMap way 264106157)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/264106157
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Open streets and squares planned as part of The Rock shopping area in Bury town
+  centre. The 2007 committee report names St Johns Square and Angouleme Place as the
+  main public spaces, similar in size to Market Place and Kay Gardens. It describes
+  streets for walking that join them. No page read says who looks after the spaces today
+  or when they are open. The pages read do not state a legal right of public access.

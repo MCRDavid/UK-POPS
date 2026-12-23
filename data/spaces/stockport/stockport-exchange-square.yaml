@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: stockport/stockport-exchange-square
+name: Stockport Exchange square
+council: stockport
+status: unknown
+space_type: square
+level: ground
+location:
+  osm_point: way/1258441382
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Stockport
+    Exchange (way 1258441382, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Muse lodges 245,000 sq ft Stockport office plans
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/muse-lodges-245000-sq-ft-stockport-office-plans/
+    document_date: 2024-03-22
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Stockport Exchange (OpenStreetMap way 1258441382)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1258441382
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square and outdoor spaces at the Stockport Exchange offices, next to the
+  railway station. In 2024 the developer asked people how the square could be used, for
+  example for live music, food and drink, or sitting in green space. The council is a
+  partner in the scheme, so the land may be council owned. That was not checked. The
+  pages read do not state a legal right of public access.

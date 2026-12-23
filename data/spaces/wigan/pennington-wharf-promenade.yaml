@@ -1,0 +1,39 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/pennington-wharf-promenade
+name: Pennington Wharf promenade and village green
+council: wigan
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/148848114
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pennington
+    Wharf Marina (way 148848114, read 23 December 2026), the marina
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: other
+    title: Pennington Wharf
+    publisher: Taylor Wimpey
+    url: https://www.taylorwimpey.co.uk/land-and-planning/case-studies/pennington-wharf
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Pennington Wharf Marina (OpenStreetMap way 148848114)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/148848114
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A promenade around a marina and a one-acre village green in Leigh, planned with 471
+  homes by the Leeds and Liverpool Canal. The housebuilder lists them as part of the
+  permission. The page does not say who owns or looks after them, or whether they are
+  open at all times. The pages read do not state a legal right of public access.

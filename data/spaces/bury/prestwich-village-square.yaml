@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/prestwich-village-square
+name: Prestwich village square
+council: bury
+status: proposed
+space_type: square
+level: ground
+location:
+  osm_point: node/7734919354
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    Longfield Centre bus stop on Bury New Road (node 7734919354, read 23 December 2026),
+    so this point is only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Muse submits updated plans for £100m Prestwich regeneration
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/muse-submits-updated-plans-for-100m-prestwich-regeneration/
+    document_date: 2026-03-27
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: >-
+      the Longfield Centre bus stop on Bury New Road (OpenStreetMap node 7734919354)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/7734919354
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square planned at the Longfield Centre site in Prestwich, with homes, a
+  market hall and a library. Updated plans sent in during March 2026 made the square
+  5,000 square feet bigger. A developer and the council are working on the scheme
+  together. Who will own and look after the square was not stated. The pages read do not
+  state a legal right of public access.

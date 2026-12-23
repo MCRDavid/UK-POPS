@@ -1,0 +1,51 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/church-wharf-riverside
+name: Church Wharf riverside
+council: bolton
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/740419843
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bank
+    Street, Bolton (way 740419843, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: regeneration_framework
+    title: Church Wharf Supplementary Planning Document
+    publisher: Bolton Council
+    url: https://www.bolton.gov.uk/churchwharf
+    clause: Paragraph 5.8
+    document_date: 2018-04-09
+    checked: 2026-12-23
+  s2:
+    kind: news
+    title: Bolton gives green light to Watson's £100m Church Wharf
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bolton-gives-green-light-to-watsons-100m-church-wharf/
+    document_date: 2025-10-02
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Bank Street, Bolton (OpenStreetMap way 740419843)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/740419843
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Land beside the River Croal on the edge of Bolton town centre. The council's 2018
+  planning guidance says public access along the riverside must be kept and improved,
+  and asks for new public space by the water. In October 2025 the council approved 415
+  homes, a hotel and shops on 7.5 acres here. The committee report and the decision were
+  not read, so what was agreed for the riverside needs checking. The pages read do not
+  state a legal right of public access.

@@ -1,0 +1,41 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: oldham/dovestone-reservoir
+name: Dovestone Reservoir
+council: oldham
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/76145242
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Dove Stone
+    Reservoir (way 76145242, read 23 December 2026), the reservoir itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: United Utilities 'no' to temporary Dovestone closure
+    publisher: Saddleworth Independent
+    url: https://saddind.co.uk/united-utilities-no-to-temporary-dovestone-closure/
+    document_date: 2020-06-24
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Dove Stone Reservoir (OpenStreetMap way 76145242)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/76145242
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A reservoir and moorland on the edge of Saddleworth, run by a water company. In 2020
+  the company said the site is open countryside, with public rights of way and land that
+  has to stay open under the Countryside and Rights of Way Act. Who owns each part, and
+  which paths and areas those rights cover, were not checked, so the legal basis is not
+  yet confirmed. The pages read do not state a legal right of public access.

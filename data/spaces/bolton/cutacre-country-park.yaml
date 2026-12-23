@@ -1,0 +1,49 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/cutacre-country-park
+name: Cutacre Country Park
+council: bolton
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/582530223
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cutacre
+    Country Park (way 582530223, read 23 December 2026), the park itself
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Harworth Moves Forward With Logistics North Country Park
+    publisher: Harworth Group
+    url: https://harworthgroup.com/harworth-moves-forward-logistics-north-country-park/
+    document_date: 2017-04-11
+    checked: 2026-12-23
+  s2:
+    kind: other
+    title: Logistics North
+    publisher: Mosodi
+    url: https://mosodi.co.uk/projects/logistics-north/
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Cutacre Country Park (OpenStreetMap way 582530223)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/582530223
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A large country park on a former surface mine, made with the Logistics North business
+  park. In 2017 the developer described 550 acres of park with paths, ponds and viewing
+  platforms, and said later work would open all of it to the public. The scheme spans
+  Bolton, Salford and Wigan. A transport consultant says about 17 km of paths went
+  through public rights of way orders, so many routes may be public paths. Who owns and
+  runs the park now was not checked. The pages read do not state a legal right of public
+  access.

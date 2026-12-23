@@ -1,0 +1,52 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bury/salisbury-road-route
+name: Salisbury Road recreation route, Radcliffe
+council: bury
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/4945563
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Salisbury
+    Road, Radcliffe (way 4945563, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: >-
+      Planning applications report, April 2015: 58233
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s7811/planning%20applications%20report.pdf
+    planning_reference: "58233"
+    checked: 2026-12-23
+  s2:
+    kind: council_report
+    title: >-
+      Section 106 agreements 2017/18: report to the Planning Control Committee
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s17613/2019%2002%20PCC%20report%20-%20S106%20agreements%20201718.pdf
+    planning_reference: "58233"
+    checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Salisbury Road, Radcliffe (OpenStreetMap way 4945563)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/4945563
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A walking and cycling route through 86 homes, joining existing paths at Wilton Lane
+  and Station Close. The 2015 officer report said a planning condition and a section 106
+  agreement (a legal agreement made with planning permission) would secure the route and
+  public access along it. The 2017/18 list said the route was due before the 68th home
+  was lived in, and was then being made. The signed agreement and the permission have
+  not been read. The pages read do not state a legal right of public access.

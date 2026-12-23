@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: rochdale/trub-farm-open-space
+name: Trub Farm open space and canal path
+council: rochdale
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: node/30877197
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the suburb
+    of Trub, Castleton (node 30877197, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Rochdale signs off 158 affordable homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/rochdale-signs-off-158-affordable-homes/
+    planning_reference: 24/01007/FUL
+    document_date: 2025-08-01
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the suburb of Trub, Castleton (OpenStreetMap node 30877197)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/30877197
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public open space and a walking and cycling path to the Rochdale Canal, planned with
+  158 affordable homes off Manchester Road, Castleton. Councillors backed the scheme in
+  July 2025, with a legal agreement still to be signed. That agreement was not read, and
+  who will look after the space was not stated. The pages read do not state a legal
+  right of public access.

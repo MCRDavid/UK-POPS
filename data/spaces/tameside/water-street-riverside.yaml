@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: tameside/water-street-riverside
+name: Water Street riverside, Stalybridge
+council: tameside
+status: approved
+space_type: route
+level: ground
+location:
+  osm_point: way/78145652
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Water
+    Street, Stalybridge (way 78145652, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Tameside approves 102 affordable homes, primary school
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/tameside-approves-102-affordable-homes-primary-school/
+    planning_reference: 25/00972/FUL
+    document_date: 2026-04-15
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Water Street, Stalybridge (OpenStreetMap way 78145652)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/78145652
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public realm (paths and open space) planned beside the River Tame with 102 homes on
+  the former Rassbottom Mill site in Stalybridge. The council approved the scheme in
+  April 2026. Who will own and look after the riverside was not stated. The pages read
+  do not state a legal right of public access.

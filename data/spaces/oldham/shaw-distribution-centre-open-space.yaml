@@ -1,0 +1,43 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: oldham/shaw-distribution-centre-open-space
+name: Open space at the former Shaw Distribution Centre
+council: oldham
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: node/1965786635
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the former
+    Shaw distribution centre (node 1965786635, read 23 December 2026), so this point is
+    only a rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: council_report
+    title: Oldham's Infrastructure Funding Statement 2021-2022
+    publisher: Oldham Council
+    url: https://www.oldham.gov.uk/download/downloads/id/8547/infrastructure_funding_statement_2021-2022.pdf
+    planning_reference: "345898"
+    clause: Entry 458
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the former Shaw distribution centre (OpenStreetMap node 1965786635)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/node/1965786635
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Open space planned with new homes on the former Shaw Distribution Centre site at
+  Linney Lane. The council's summary of the planning agreement, signed on 30 March 2022,
+  says the developer must provide open space on the site, run by a management company.
+  The agreement itself has not been read. Whether the space is finished was not checked.
+  The pages read do not state a legal right of public access.

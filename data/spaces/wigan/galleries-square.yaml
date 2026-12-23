@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: wigan/galleries-square
+name: The Galleries public square, Wigan
+council: wigan
+status: approved
+space_type: square
+level: ground
+location:
+  osm_point: way/1184810207
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
+    Galleries site (way 1184810207, read 23 December 2026), so this point is only a
+    rough guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Wigan to give consent for leisure element of £135m Galleries
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/wigan-to-give-consent-for-leisure-element-of-135m-galleries/
+    document_date: 2023-07-05
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: the Galleries site (OpenStreetMap way 1184810207)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1184810207
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  A public square and other landscaped spaces planned on the site of the Galleries
+  shopping centre in Wigan town centre. The scheme was approved in November 2021, with
+  homes, a hotel and a market hall. The council and a developer are partners, so the
+  land may be council owned. That, and whether the square is finished, were not checked.
+  The pages read do not state a legal right of public access.

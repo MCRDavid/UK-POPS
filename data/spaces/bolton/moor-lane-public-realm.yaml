@@ -1,0 +1,42 @@
+# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+id: bolton/moor-lane-public-realm
+name: Moor Lane public realm
+council: bolton
+status: unknown
+space_type: other
+level: ground
+location:
+  osm_point: way/185171228
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Black Horse
+    Street, Bolton (way 185171228, read 23 December 2026), so this point is only a rough
+    guide
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: news
+    title: Spades in the ground at 208-home Bolton scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/spades-in-the-ground-at-208-home-bolton-scheme/
+    document_date: 2022-03-01
+    checked: 2026-12-23
+  s2:
+    kind: openstreetmap
+    title: Black Horse Street, Bolton (OpenStreetMap way 185171228)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/185171228
+    checked: 2026-12-23
+verification:
+  level: unverified
+  last_reviewed: 2026-12-23
+summary: >-
+  Public realm (the paths and spaces between buildings) planned with 208 homes on the
+  old Moor Lane bus station. A 2022 report said work had started, and that the design
+  included cycle paths and better walking routes. Whether the spaces are finished, and
+  who owns and looks after them, were not checked. The pages read do not state a legal
+  right of public access.
