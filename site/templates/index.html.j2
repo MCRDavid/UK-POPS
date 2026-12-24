@@ -1,10 +1,10 @@
 {% extends "base.html.j2" %}
 {% from "macros.html.j2" import marker, icon, space_row with context %}
 {% block head %}
-<link rel="stylesheet" href="{{ root }}vendor/maplibre-gl/maplibre-gl.css">
-<script type="module" src="{{ root }}assets/js/filters.js"></script>
-<script type="module" src="{{ root }}assets/js/results.js"></script>
-<script type="module" src="{{ root }}assets/js/map.js"></script>
+<link rel="stylesheet" href="{{ root }}vendor/maplibre-gl/maplibre-gl.css?v={{ fingerprint }}">
+<script type="module" src="{{ root }}assets/js/filters.js?v={{ fingerprint }}"></script>
+<script type="module" src="{{ root }}assets/js/results.js?v={{ fingerprint }}"></script>
+<script type="module" src="{{ root }}assets/js/map.js?v={{ fingerprint }}"></script>
 {% endblock %}
 {% block main %}
 <div class="explore">
@@ -58,7 +58,7 @@
       <button type="button" data-map="zoom-out">{{ icon("minus") }}<span class="visually-hidden">Zoom out</span></button>
     </div>
     <button type="button" class="map-here" data-map="near-me">{{ icon("here") }}Near me</button>
-    <div id="map" class="map" data-config="{{ root }}assets/config.json" data-index="{{ root }}assets/space-index.json" data-osm="{{ root }}data/osm-geometry.geojson"></div>
+    <div id="map" class="map" data-config="{{ root }}assets/config.json?v={{ fingerprint }}" data-index="{{ root }}assets/space-index.json?v={{ fingerprint }}" data-osm="{{ root }}data/osm-geometry.geojson?v={{ fingerprint }}"></div>
     <dialog id="space-details" class="space-card" aria-labelledby="space-details-name">
       <button type="button" id="space-details-close" class="space-card-close">{{ icon("close") }}<span class="visually-hidden">Close</span></button>
       <h2 id="space-details-name"></h2>

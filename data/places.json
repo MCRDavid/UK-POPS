@@ -1801,6 +1801,16 @@
    "point": 326314516,
    "ward": "Saddleworth South"
   },
+  "oldham/rosary-road-open-space": {
+   "point": 1127475614,
+   "postcode": "OL8 2RT",
+   "ward": "Medlock Vale",
+   "stop": {
+    "kind": "bus",
+    "name": "Wester Hill Road",
+    "metres": 150
+   }
+  },
   "oldham/shaw-distribution-centre-open-space": {
    "point": 782395761,
    "postcode": "OL2 8BT",
@@ -1809,6 +1819,16 @@
     "kind": "tram",
     "name": "Shaw and Crompton",
     "metres": 510
+   }
+  },
+  "rochdale/trub-farm-open-space": {
+   "point": 1906179633,
+   "postcode": "OL11 2XH",
+   "ward": "Castleton",
+   "stop": {
+    "kind": "bus",
+    "name": "Thornham New Road",
+    "metres": 300
    }
   },
   "rochdale/watergrove-reservoir": {

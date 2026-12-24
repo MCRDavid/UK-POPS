@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: oldham/butterworth-lane-open-space
 name: Butterworth Lane open space and canal links
 council: oldham
@@ -14,10 +14,18 @@ location:
 ownership:
   type: private
   how_known: document
-  sources: [s1]
+  manager: A private maintenance company, not yet named
+  sources: [s1, s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Trail exercise equipment and boulders planned
+    source: s3
+  - kind: seating
+    note: Benches planned along the green corridor
+    source: s3
 sources:
   s1:
     kind: news
@@ -32,11 +40,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1274084636
     checked: 2026-12-24
+  s3:
+    kind: committee_report
+    title: >-
+      Officer report on FUL/354904/25: land at Butterworth Lane
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s157469/FUL.354904.25%20-%20Committee%20Report%20-%20South%20Chadderton%20School%20-%20FINAL%20EDIT%2002.02.2026.pdf
+    planning_reference: FUL/354904/25
+    clause: Paragraphs 4.8, 4.9 and 13.11
+    document_date: 2026-02-11
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Oldham greenlights two Chadderton proposals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/oldham-greenlights-two-chadderton-proposals/
+    document_date: 2026-02-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Public open space planned with 149 homes on the former South Chadderton School site.
-  In May 2026 the housebuilder said a cycleway and walking links would run through it to
-  the Rochdale Canal. The council had sold the land to the housebuilder, and early work
-  was under way.
+  The council approved the scheme in February 2026. The officer report describes a green
+  corridor with trail exercise equipment, boulders, benches and bins, joining existing
+  footpaths and the Rochdale Canal towpath. It says a private maintenance company, paid
+  for by residents, would look after the open space. In May 2026 the housebuilder said a
+  cycleway and walking links would run through it to the canal. The council had sold the
+  land to the housebuilder, and early work was under way.

@@ -30,6 +30,13 @@ access:
     needed
   step_free_source: s6
   sources: [s1, s7, s8]
+features:
+  - kind: seating
+    note: Seats and outdoor work spaces
+    source: s1
+  - kind: events
+    note: An events space, in the improvement plans
+    source: s2
 sources:
   s1:
     kind: other

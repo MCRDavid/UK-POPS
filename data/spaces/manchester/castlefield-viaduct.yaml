@@ -8,8 +8,8 @@ level: elevated
 location:
   osm_point: way/1066894506
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
-    Viaduct (relation 18881992, read 22 December 2026)
+    Placed on the part of the viaduct mapped as Castlefield Viaduct Urban Park
+    (OpenStreetMap way 1066894506)
   accuracy: exact
   outline:
     osm: [way/1066894506]
@@ -39,6 +39,19 @@ access:
     - text: Dogs must be on a lead
       source: s1
   sources: [s1, s4]
+features:
+  - kind: planting
+    note: A garden on the viaduct
+    source: s1
+  - kind: cycle_parking
+    note: At the entrance
+    source: s1
+  - kind: seating
+    note: Seats along the viaduct
+    source: s1
+  - kind: toilets
+    note: Two accessible toilets near the entrance
+    source: s1
 sources:
   s1:
     kind: other

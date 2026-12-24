@@ -34,6 +34,17 @@ access:
     - text: Dogs must be on a lead (the estate's rule for its gardens)
       source: s5
   sources: [s5]
+features:
+  - kind: seating
+    source: s2
+  - kind: planting
+    source: s2
+  - kind: lighting
+    note: New lighting columns, in the plans approved in 2023
+    source: s1
+  - kind: cycle_parking
+    note: In the plans approved in 2023
+    source: s1
 sources:
   s1:
     kind: decision_notice

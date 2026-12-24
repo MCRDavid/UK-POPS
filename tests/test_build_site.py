@@ -13,6 +13,7 @@ import pytest
 from site_helpers import need_node_modules
 
 from pipeline import build_site, osm_details
+from schema.models import Feature
 
 ROOT = build_site.ROOT
 FIXTURES = Path(__file__).parent / "fixtures" / "data"
@@ -135,6 +136,28 @@ def test_links_inside_the_site_point_at_pages_that_exist(built):
             assert target.exists(), f"{path} links to {href}, which is missing"
 
 
+def test_an_update_cannot_mix_with_files_a_browser_kept(built, tmp_path):
+    """Every page and script asks for its files with the same fingerprint, and it changes
+    when any of them does."""
+    code = build_site.fingerprint(built)
+    loaded = re.compile(r'"[^"]*?(?:assets|vendor|data)/[^"]*?\.(?:css|js|json|geojson)(\?[^"]*)?"')
+    seen = 0
+    for path, html in pages(built):
+        head = re.sub(r"<a [^>]*>", "", html)  # links to downloads are not loaded by the page
+        for match in loaded.finditer(head):
+            assert match.group(1) == f"?v={code}", f"{path}: {match.group(0)}"
+            seen += 1
+    assert seen > len(PAGE_PATHS)
+    for script in (built / "assets" / "js").glob("*.js"):
+        for used in re.findall(r'"(\.\.?/[^"]+js[^"]*)"', script.read_text(encoding="utf-8")):
+            assert used.endswith(f"?v={code}"), f"{script.name} imports {used}"
+    copy = tmp_path / "site"
+    shutil.copytree(built, copy)
+    with (copy / "assets" / "app.css").open("a", encoding="utf-8") as styles:
+        styles.write("p { color: red; }")
+    assert build_site.fingerprint(copy) != code
+
+
 def test_the_live_build_allows_only_openfreemap(live):
     config = json.loads((live / "assets" / "config.json").read_text())
     assert config["origins"] == [build_site.TILE_HOST]
@@ -193,7 +216,7 @@ def test_sitemap_lists_every_page(built):
 
 def test_404_links_from_the_site_root(built):
     html = (built / "404.html").read_text()
-    assert f'href="{build_site.BASE_PATH}assets/app.css"' in html
+    assert f'href="{build_site.BASE_PATH}assets/app.css?v=' in html
 
 
 def test_refuses_to_build_into_the_site_folder():
@@ -382,7 +405,7 @@ def test_the_map_page_has_its_parts_in_order(built):
     ]
     places = [html.index(part) for part in order]
     assert places == sorted(places)
-    assert 'data-index="./assets/space-index.json"' in html
+    assert 'data-index="./assets/space-index.json?v=' in html
     # The list starts with the open spaces nearest the middle; the full one has its own page.
     first = re.findall(r'data-id="([^"]+)"', html)
     assert first[0] == "example/example-square" and len(first) <= build_site.FIRST_LIST
@@ -456,7 +479,8 @@ def test_space_page_starts_with_the_answers_and_numbers_its_sources(built):
         "07:00 to 23:00 every day.",
         "Public access secured by a planning agreement.",
         "Example Estate Management Ltd.",
-        "Seating (benches along the north side)",
+        "<li>Seating: Benches along the north side</li>",
+        "<li>Art</li>",
         "What is there",
     ):
         assert text in glance, text
@@ -478,6 +502,32 @@ def test_what_keeps_a_space_open_cites_only_what_can_prove_it(built):
     assert "#source-s1" in row["Hours"] and "#source-s2" in row["Hours"]
     assert "#source-s1" in row["What keeps it open"]
     assert "#source-s2" not in row["What keeps it open"]
+
+
+@pytest.mark.parametrize(
+    "kind, note, planned, text",
+    [
+        ("play", "Play area with sensory equipment", False, "Play area with sensory equipment"),
+        ("seating", "benches", False, "Seating: Benches"),
+        ("planting", "A lawn and 16 new trees", False, "A lawn and 16 new trees"),
+        ("water", "Beside the canal", False, "Water: Beside the canal"),
+        ("lighting", None, False, "Lighting"),
+        ("lighting", "Planned, not built yet", True, "Lighting"),
+        ("lighting", "Planned, not built yet", False, "Lighting: Planned, not built yet"),
+        ("play", "Planned: natural play along the paths", True, "Natural play along the paths"),
+        ("seating", "As planned in 2014", True, "Seating: As planned in 2014"),
+        ("seating", "Two seats (planned)", True, "Two seats"),
+    ],
+)
+def test_what_is_there_does_not_repeat_itself(kind, note, planned, text):
+    feature = Feature(kind=kind, note=note, source="s1")
+    assert build_site.feature_text(feature, planned) == text
+
+
+def test_a_source_shared_by_everything_in_a_space_is_cited_once(built):
+    glance = space_html(built, "example/example-square").split('<dl class="glance">')[1]
+    row = glance.split("What is there")[1].split("</div>")[0]
+    assert row.count("#source-s2") == 1
 
 
 def test_space_page_says_once_what_is_not_known(built):
@@ -685,7 +735,7 @@ def test_the_map_config_gives_outline_colours_and_the_key_has_an_area(built):
     for name in ("area", "area-hollow", "dots"):
         assert (built / "assets" / "markers" / f"{name}.svg").read_text().startswith("<svg")
     html = (built / "index.html").read_text(encoding="utf-8")
-    assert 'data-osm="./data/osm-geometry.geojson"' in html
+    assert 'data-osm="./data/osm-geometry.geojson?v=' in html
     assert "A shaded area or thick line in the owner" in html
 
 

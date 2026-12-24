@@ -26,10 +26,26 @@ access:
   basis: unknown
   step_free: "yes"
   step_free_note: >-
-    A ramp from Garratt Way was added to the plans so that everyone can reach the
-    square, says a 2025 report
-  step_free_source: s3
+    The council's 2025 report says level and ramped access has been provided
+  step_free_source: s6
   sources: [s7]
+features:
+  - kind: seating
+    source: s3
+  - kind: lighting
+    note: Lit walking routes, in the approved plans
+    source: s3
+  - kind: play
+    note: Play equipment, approved in 2025
+    source: s6
+  - kind: events
+    note: Pop-up events and market stalls, as planned
+    source: s2
+  - kind: planting
+    source: s2
+  - kind: cycle_parking
+    note: Short-stay stands, as planned
+    source: s2
 sources:
   s1:
     kind: decision_notice

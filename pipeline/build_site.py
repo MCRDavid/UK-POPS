@@ -21,6 +21,7 @@ contact an outside host.
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 import re
@@ -864,6 +865,48 @@ def spaces_csv(spaces: list[Space]) -> str:
     return buffer.getvalue()
 
 
+def fingerprint(out: Path) -> str:
+    """A short code for the contents of every file the pages load. It goes on the end of
+    their addresses. Browsers keep files for ten minutes, so without it a page from a new
+    build could be shown with the styles or scripts of the one before."""
+    files = [
+        *(out / "assets").glob("*.css"),
+        *(out / "assets").glob("*.json"),
+        *(out / "assets" / "js").glob("*.js"),
+        out / "data" / "osm-geometry.geojson",
+    ]
+    found = hashlib.sha256(MAPLIBRE_VERSION.encode())
+    for file in sorted(files):
+        found.update(file.name.encode())
+        # Without the fingerprints already on it, so the answer stays the same.
+        found.update(re.sub(rb"\?v=[0-9a-f]{10}", b"", file.read_bytes()))
+    return found.hexdigest()[:10]
+
+
+def stamp_scripts(folder: Path, code: str) -> None:
+    """Put the fingerprint on the scripts that the site's own scripts import."""
+    for file in folder.glob("*.js"):
+        text = file.read_text(encoding="utf-8")
+        text = re.sub(r'"(\.\.?/[^"?]+\.m?js)"', rf'"\1?v={code}"', text)
+        file.write_text(text, encoding="utf-8")
+
+
+def feature_text(feature, planned: bool = False) -> str:
+    """One thing in a space, in words. The note stands alone when it already uses a word of
+    the label ("Stone benches and seats", not "Seating: Stone benches and seats"). Under the
+    heading "What is planned", a note need not say so again."""
+    label, note = FEATURE_LABELS[feature.kind], feature.note or ""
+    if planned:
+        note = re.sub(r"^(As p|P)lanned(, not built yet)?$|^Planned: | \(planned\)$", "", note)
+    if not note:
+        return label
+    note = note[0].upper() + note[1:]
+    stems = [re.sub(r"(ing|s)$", "", word) for word in label.lower().split() if word != "and"]
+    if re.search(rf"\b({'|'.join(stems)})", note.lower()):
+        return note
+    return f"{label}: {note}"
+
+
 def basis_sources(space: Space) -> list[str]:
     """The sources that prove what keeps a space open. The access sources also cover its
     hours and closures; for a legal basis only the documents that can prove one count."""
@@ -1242,6 +1285,7 @@ def build(
         "not_yet_known": not_yet_known,
         "facts_known": facts_known,
         "basis_sources": basis_sources,
+        "feature_text": feature_text,
         "counts": choice_counts(spaces),
         "council_names": {council.id: council_short(council.name) for council in councils.values()},
         "directions": directions,
@@ -1283,6 +1327,8 @@ def build(
     (out / "assets" / "space-index.json").write_text(
         json.dumps(index, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
+    common["fingerprint"] = fingerprint(out)
+    stamp_scripts(out / "assets" / "js", common["fingerprint"])
 
     written = []
     for template, path, title, description in PAGES:

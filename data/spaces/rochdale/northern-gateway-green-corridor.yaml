@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: rochdale/northern-gateway-green-corridor
 name: Northern Gateway green corridor
 council: rochdale
@@ -13,8 +13,9 @@ location:
     guide
   accuracy: rough
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: applicant
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -31,10 +32,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1198883965
     checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: >-
+      Northern Gateway (JPA1.1) Outline Planning Application: Planning Statement
+    publisher: Rochdale Borough Council planning register, from the applicant
+    url: https://account.rochdale.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PHZYOIA5
+    planning_reference: 25/00418/OUT
+    clause: Paragraph 10.15
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: >-
+      Northern Gateway environmental statement, chapter 5: Development Specification
+    publisher: Rochdale Borough Council planning register, from the applicant
+    url: https://account.rochdale.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PHUwsIAH
+    planning_reference: 25/00418/OUT
+    clause: Paragraphs 5.87 to 5.89
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A green corridor planned within a large employment site by the M62 near Heywood, which
-  also reaches into Bury. The developer says the public will be able to use it, with
-  walking, cycling and public transport routes through the site.
+  also reaches into Bury. The outline application was made to Rochdale council in April
+  2025 and had no decision when its register was read in December 2026. The planning
+  statement sets aside about 37 hectares for open space, landscaping, plants and water,
+  which people from the surrounding communities could use too. Walking and cycling
+  routes would run through the site. Some public rights of way would close, and the
+  application says better ones would replace them.

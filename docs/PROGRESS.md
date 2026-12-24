@@ -4,19 +4,32 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-24 (afternoon): one square, one entry, and four better points
+## 2026-12-24 (afternoon): one square, one entry, and six better points
 
 - The square between the Leonardo Hotel, Victoria House and The Castings had three entries.
   They are now one, Portugal Street East square, with the sources from all three.
 - Every other pair of spaces within 70 metres of each other, or sharing an outline shape,
   was compared. All are different places, so they stay separate.
-- Four points that were only rough are now on or beside the space: Riverbank View (which
-  also has an outline), Burgess Farm and the Whitehead landfill in Salford, and the former
-  Shaw Distribution Centre in Oldham.
-- 27 points are still rough. Most are plans that do not yet show where the space will be.
+- Six points that were only rough are now on or beside the space: Riverbank View (which
+  also has an outline), Burgess Farm and the Whitehead landfill in Salford, the former Shaw
+  Distribution Centre and Rosary Road in Oldham, and Trub Farm in Rochdale.
+- 25 points are still rough. Most are plans that do not yet show where the space will be.
 - All 337 spaces now say how good their map point is, and 168 have an outline.
 
 Next: nothing left on locations. New spaces need a point quality and an outline when added.
+
+## 2026-12-24 (afternoon): "What is there" put back on seven Manchester pages
+
+- A merge earlier today dropped the list of what is there from seven Manchester spaces: All
+  Saints Park, Angel Square, Castlefield Viaduct, Crown Square, Gorton public square,
+  Mayfield Park and Square Gardens. The lists are back, word for word.
+- Gorton public square again gives the council's 2025 report on level and ramped access.
+- The High Street courtyard page again says that whether building work has started was not
+  checked.
+- Every Manchester file was compared before and after that day's merges. Nothing else was
+  lost by accident.
+
+Next: nothing left over from this fix.
 
 ## 2026-12-24 (afternoon): map points and outlines, the other councils
 
@@ -84,6 +97,17 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
   of 13 February 2026, Schedule 4, paragraphs 1 to 3.
 - The agreement gives no opening hours, so none are shown. The space is not built yet.
 
+## 2026-12-24 (afternoon): missing facts for the other eight councils, part 3
+
+- The last 11 spaces filled in from committee reports, planning documents, council pages
+  and Companies House: Oldham (5), Rochdale (2), Tameside (3) and Bolton (1). All 51 spaces
+  in these eight councils have now been through this check.
+- Dovestone Reservoir and St Petersfield are now shown as open, Shaw Distribution Centre as
+  under construction and Rosary Road as approved.
+- Nine of the 11 now show a known or likely owner type. Broadway Green and Godley Green stay unknown:
+  one is passing to a management company and the other has several owners.
+- No access basis was added in this part.
+
 ## 2026-12-24 (afternoon): missing facts for Manchester, part 3
 
 - 17 Manchester space files improved from planning documents read overnight: who owns or
@@ -106,6 +130,19 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 - No new access basis in this part. Several planning agreements could not be found.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
+
+## 2026-12-24 (afternoon): pages that never pair with old files
+
+- After an update, a browser could show the new page with styles it had kept from the page
+  before (GitHub Pages lets browsers keep files for ten minutes). The "Near me" button then
+  sat above the map. The build now puts a fingerprint of the files' contents on the address
+  of every style, script and data file a page loads, so a new page asks for new files.
+- The map's credit line can be read on the dark map.
+
+## 2026-12-24 (afternoon): "What is there" without the repeats
+
+- On a space's page, what is there is a short list. A label is left out when the words
+  after it already say it, and a source that covers the whole list is cited once.
 
 ## 2026-12-24 (afternoon): "Near me", and buildings drawn flat
 

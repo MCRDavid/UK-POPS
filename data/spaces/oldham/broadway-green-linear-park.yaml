@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: oldham/broadway-green-linear-park
 name: Broadway Green linear park
 council: oldham
@@ -13,7 +13,8 @@ location:
   accuracy: nearby
 ownership:
   type: unknown
-  sources: []
+  manager: Broadway Green Park Management Company Limited
+  sources: [s8]
 access:
   basis: unknown
   sources: []
@@ -61,10 +62,40 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1237638181
     checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: >-
+      Officer report on RES/345691/20: linear park at Broadway Green
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s125824/345691%20Comm%20rep.pdf
+    planning_reference: RES/345691/20
+    clause: Pages 4 and 5
+    document_date: 2021-07-07
+    checked: 2026-12-24
+  s7:
+    kind: council_report
+    title: Oldham's Monitoring Report, April 2024 to March 2025
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s158307/App-1-Oldham-monitoring-report.pdf
+    clause: Page 18
+    checked: 2026-12-24
+  s8:
+    kind: other
+    title: Articles of association, Broadway Green Park Management Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/14274797/filing-history
+    clause: Definition of the Estate
+    document_date: 2022-08-03
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A 19-acre park with a playground, opened by March 2026 beside about 500 new homes on
-  Foxdenton Lane, Chadderton. The council's summaries of two planning agreements say
-  that, once each phase is finished, the land passes to a management company for £1.
+  Foxdenton Lane, Chadderton. The 2021 officer report describes gravel paths, benches,
+  picnic areas and two natural play areas. It says public footpaths Chadderton 44 and 45
+  would stay, with a new path along the length of the park joining them. A management
+  company looks after the park, paid for by a service charge on the new homes. The
+  council's summaries of two planning agreements say that, once each phase is finished,
+  the land passes to a management company for £1. The council is one of the partners in
+  the joint venture that built the scheme.
