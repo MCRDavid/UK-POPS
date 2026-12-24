@@ -1,6 +1,7 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied. Older ones are scans, read by OCR and checked by
 # eye where quoted.
+# More facts read and added on 24 December 2026.
 id: salford/mediacity-media-park
 name: Media Park, MediaCity
 council: salford
@@ -15,11 +16,32 @@ location:
     to where the approved plans show the park
 ownership:
   type: private
-  how_known: applicant
-  sources: [s1, s4]
+  manager: The MediaCity estate's own team
+  sources: [s3, s9, s10]
 access:
   basis: unknown
-  sources: []
+  free_to_enter: "yes"
+  step_free: "yes"
+  step_free_note: >-
+    A walking group's step-free route crosses the gardens on compacted gravel paths.
+    Other paths were not checked
+  step_free_source: s11
+  rules:
+    - text: >-
+        No private drone flying over the estate. Filming by drone needs the estate's
+        permission
+      source: s12
+  sources: [s10]
+features:
+  - kind: planting
+    note: Planted beds beside the gravel paths
+    source: s11
+  - kind: food_and_drink
+    note: Street food market in the gardens in summer (2026)
+    source: s13
+  - kind: events
+    note: A year-round programme of events, says the 2024 plan
+    source: s9
 sources:
   s1:
     kind: decision_notice
@@ -81,17 +103,55 @@ sources:
     publisher: Gillespies
     url: https://www.gillespies.co.uk/stories/planning-permission-is-granted-for-the-public-realm-of-mediacityuk
     checked: 2026-12-22
+  s9:
+    kind: regeneration_framework
+    title: MediaCity Strategic Regeneration Framework (February 2024)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/static/mediacity/Media-City-Phase-2-SRF-Final-ISSUE-February-2024-LR.pdf
+    clause: Page 16 (landowners) and page 28 (existing public realm)
+    checked: 2026-12-24
+  s10:
+    kind: other
+    title: MediaCity awarded the coveted Green Flag Award
+    publisher: MediaCity
+    url: https://www.mediacityuk.co.uk/newsroom/mediacity-awarded-the-coveted-green-flag-award-as-it-is-officially-recognised-as-one-of-the-countrys-best-parks/
+    document_date: 2025-08-28
+    checked: 2026-12-24
+  s11:
+    kind: other
+    title: Salford Quays circular (GM Ringway walk)
+    publisher: Go Jauntly
+    url: https://walks.gojauntly.com/walks/salford-quays-circular-14849506010212995566
+    clause: Steps 1 to 6
+    checked: 2026-12-24
+  s12:
+    kind: other
+    title: Drone Policy
+    publisher: MediaCity
+    url: https://www.mediacityuk.co.uk/drone-policy
+    document_date: 2023-03-07
+    checked: 2026-12-24
+  s13:
+    kind: news
+    title: >-
+      20 unmissable events, intimate gigs, and food festivals taking over Manchester
+      this September
+    publisher: Secret Manchester
+    url: https://secretmanchester.com/september-things-to-do-events-manchester/
+    document_date: 2026-08-28
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A park beside the Piazza and the MediaCityUK tram stop, planned as Media Park. The 2008
-  planning statement for the public realm describes a softer, more sheltered space than the
-  square, made of small outdoor rooms with paths, walls and planting. The council approved
-  that landscaping in April 2008, and a council report on a 2024 application says there is a
-  park east of the square. The 2006 outline permission (06/53168/OUT) asks for the areas of
-  publicly accessible amenity space in phase 1, including pocket parks, to be shown on a
-  drawing. Condition 39, as amended in 2016, says such space must be accessible to the
-  public at all times, in line with an approved management scheme. The drawing and the
-  scheme have not been found, so the access basis for this park is not yet confirmed. The
-  applicant told the council it would manage and maintain these areas.
+  A park beside the Piazza and the MediaCityUK tram stop. It was planned as Media Park
+  and is now called the Gardens at MediaCity. It has gravel paths between planted beds,
+  and the Blue Peter Garden, which has its own entry here. A street food market runs
+  here in summer. The gardens won a Green Flag Award in 2025, a national quality mark
+  for parks. The award's organisers called them a free and safe space for families. The
+  2006 outline permission for MediaCity (06/53168/OUT) asks for the publicly accessible
+  amenity space in phase 1, including pocket parks, to be shown on a drawing. Condition
+  39, as amended in 2016, says such space must be accessible to the public at all times,
+  in line with an approved management scheme. The drawing and the scheme for this park
+  have not been found, so the legal basis for access is not yet confirmed. The 2008
+  planning papers describe the public realm as part of a private estate.
