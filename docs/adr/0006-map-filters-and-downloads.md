@@ -77,3 +77,7 @@ Outlines from OpenStreetMap are a later step. The plan, so nothing built now blo
   block inside the page, and the tests refuse any inline script. Left for a later task.
 - Points on the map still cannot be reached by keyboard; the list has the same spaces, and
   the accessibility statement says so.
+
+## Update, 24 December 2026
+
+Symbols, filters and details were changed for hundreds of spaces: see ADR 0012.

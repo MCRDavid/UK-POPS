@@ -15,6 +15,19 @@ the owner. Keep entries short and factual.
 Next: go through every other space, move its point onto the space where it can be found,
 and draw an approximate outline.
 
+## 2026-12-24 (early): a map page and lists for hundreds of spaces
+
+- Map page: dots that become symbols and names, a list beside the map that follows it, a card
+  for the chosen space, search with matches, quick filters with counts, and a map that moves
+  to what a search or filter finds (ADR 0012).
+- List of all spaces and council pages: shorter rows, two columns on wide screens, links to
+  each area. The list is 42% shorter on a phone.
+- New symbol fill for "not known if open". Lines for routes. Names from zoom 15.
+- Browser tests cover the new behaviour, and axe also runs with the key, the filters and a
+  card open, in both themes.
+
+Next: space pages with known facts first, then rules that cover a whole council area.
+
 ## 2026-12-23 (midday): first spaces in the other eight Greater Manchester councils
 
 - Added council files for Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Trafford and

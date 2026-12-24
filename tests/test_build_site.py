@@ -283,9 +283,9 @@ def test_csv_text_cannot_start_a_formula(value):
 
 
 def test_every_marker_is_written(built):
-    config = json.loads((built / "assets" / "config.json").read_text())
-    assert len(config["markers"]) == len(build_site.BASIS_GROUPS) * len(build_site.OWNER_GROUPS) * 2
-    for name in config["markers"]:
+    names = build_site.marker_names()
+    assert len(names) == len(build_site.BASIS_GROUPS) * len(build_site.OWNER_GROUPS) * 3
+    for name in names:
         svg = (built / "assets" / "markers" / f"{name}.svg").read_text()
         owner = name.split("-")[1]
         group = build_site.OWNER_GROUPS[owner]
@@ -325,49 +325,100 @@ def test_the_legend_names_every_symbol_in_words(built):
     for group in build_site.OWNER_GROUPS.values():
         letter = "Small letter" if group.get("applicant") else "Letter"
         assert f"{letter} {group['letter']}: {group['label']}" in html
-    assert "Hollow with a dashed edge" in html
+    for words in ("Filled: open", "Pale with a solid edge", "White with a dashed edge"):
+        assert words in html
 
 
-def test_the_list_carries_what_the_filters_need(built):
+def test_the_index_holds_what_the_map_and_the_filters_need(built):
+    index = json.loads((built / "assets" / "space-index.json").read_text(encoding="utf-8"))
+    by_id = {entry["id"]: entry for entry in index["spaces"]}
+    assert len(by_id) == 5
+    terrace = by_id["example/example-cafe-terrace"]
+    assert (terrace["basis"], terrace["basis_group"]) == ("customers_only", "customers")
+    assert terrace["level"] == "raised"
+    assert terrace["free"] == "no"
+    assert terrace["owner"] == "private"
+    assert by_id["sample/sample-yard"]["owner"] == "public"
+    assert by_id["example/example-walk"]["owner"] == "unknown"
+    gardens = by_id["example/example-gardens"]
+    assert gardens["status_group"] == "not_yet"
+    assert "Example Sky Park" in gardens["also"]
+    # Every code has its words.
+    for entry in index["spaces"]:
+        for key in ("council", "type", "status", "basis", "owner"):
+            assert index["labels"][key][entry[key]], (entry["id"], key)
+        assert (built / entry["page"] / "index.html").exists()
+        assert (built / "assets" / "markers" / f"{entry['marker']}.svg").exists()
+    for groups in index["sets"]["owner"].values():
+        assert set(groups) <= set(build_site.OWNER_GROUPS)
+
+
+def test_the_index_holds_no_openstreetmap_points(built):
+    # Our facts are CC BY-NC 4.0 and OpenStreetMap's points ODbL 1.0, so they stay apart.
+    index = json.loads((built / "assets" / "space-index.json").read_text(encoding="utf-8"))
+    by_id = {entry["id"]: entry for entry in index["spaces"]}
+    assert "point" not in by_id["example/example-gardens"]
+    assert by_id["example/example-square"]["point"] == [-2.24, 53.48]
+
+
+def test_the_list_has_every_space_in_the_index(built):
+    index = json.loads((built / "assets" / "space-index.json").read_text(encoding="utf-8"))
     items = [
-        attrs
+        attrs["data-id"]
         for tag, attrs in Page((built / "spaces" / "index.html").read_text()).tags
         if tag == "li" and "data-id" in attrs
     ]
-    by_id = {item["data-id"]: item for item in items}
-    assert len(by_id) == 5
-    terrace = by_id["example/example-cafe-terrace"]
-    assert terrace["data-basis"] == "customers_only"
-    assert terrace["data-level"] == "raised"
-    assert terrace["data-free"] == "no"
-    assert terrace["data-owner"] == "private"
-    assert by_id["sample/sample-yard"]["data-owner"] == "public"
-    assert by_id["example/example-walk"]["data-owner"] == "unknown"
-    assert by_id["example/example-gardens"]["data-status"] == "not_yet"
-    assert "Example Sky Park" in by_id["example/example-gardens"]["data-name"]
+    assert sorted(items) == sorted(entry["id"] for entry in index["spaces"])
 
 
-def test_the_map_page_filters_read_the_same_facts_as_the_list(built):
-    index = json.loads((built / "assets" / "space-filters.json").read_text())
-    items = {
-        attrs["data-id"]: attrs
-        for tag, attrs in Page((built / "spaces" / "index.html").read_text()).tags
-        if tag == "li" and "data-id" in attrs
-    }
-    assert {entry["id"] for entry in index} == set(items)
-    for entry in index:
-        item = items[entry["id"]]
-        for key, value in entry.items():
-            assert item[f"data-{key}"] == value, (entry["id"], key)
-
-
-def test_the_map_comes_first_and_its_key_is_a_panel_on_it(built):
+def test_the_map_page_has_its_parts_in_order(built):
     html = (built / "index.html").read_text(encoding="utf-8")
-    assert html.index('id="map"') < html.index('id="filters"') < html.index('id="about-heading"')
-    assert '<details class="map-key"' in html
-    assert html.index('<details class="map-key"') < html.index('id="map"')
-    assert 'data-index="./assets/space-filters.json"' in html
-    assert "data-id=" not in html  # the list is on its own page
+    order = [
+        'id="filters"',
+        '<details class="map-key"',
+        'id="map"',
+        'id="results"',
+        "about-heading",
+    ]
+    places = [html.index(part) for part in order]
+    assert places == sorted(places)
+    assert 'data-index="./assets/space-index.json"' in html
+    assert "data-id=" not in html  # the full list is on its own page
+
+
+def test_filters_that_could_change_nothing_are_left_out(built):
+    choices = build_site.filter_choices([])
+    assert not choices["customers"] and not choices["free"] and choices["levels"] == []
+    spaces = build_site.validate(FIXTURES).spaces.values()
+    assert build_site.filter_choices(list(spaces))["customers"] is True
+    without = [space for space in spaces if space.access.basis != "customers_only"]
+    assert build_site.filter_choices(without)["customers"] is False
+    html = (built / "spaces" / "index.html").read_text(encoding="utf-8")
+    assert 'id="filter-hide-customers"' in html and 'id="filter-free"' in html
+
+
+@pytest.mark.parametrize(
+    ("name", "short"),
+    [
+        ("Bolton Metropolitan Borough Council", "Bolton"),
+        ("Manchester City Council", "Manchester"),
+        ("Example Council", "Example"),
+        ("City of London Corporation", "City of London Corporation"),
+    ],
+)
+def test_short_council_names(name, short):
+    assert build_site.council_short(name) == short
+
+
+def test_the_first_sentence_introduces_a_space():
+    intro = build_site.intro
+    assert intro("A square by St. Peter's Church. It opened in 2020.") == (
+        "A square by St. Peter's Church."
+    )
+    assert intro("A park of 6.5 acres. More follows.") == "A park of 6.5 acres."
+    assert intro("One sentence only") == "One sentence only."
+    long = intro("A square " + "with trees " * 40 + "and more.")
+    assert len(long) <= build_site.INTRO_LENGTH + 3 and long.endswith("trees...")
 
 
 def test_every_label_colour_is_in_the_style_sheet(built):
@@ -400,7 +451,7 @@ def test_text_from_data_is_escaped_in_pages(tmp_path):
     )
     out = tmp_path / "out"
     build_site.build(out, offline_style=True, data=data)
-    assert 'data-name="Walk &#34;A&#34; &amp; B"' in (out / "spaces" / "index.html").read_text()
+    assert ">Walk &#34;A&#34; &amp; B</a>" in (out / "spaces" / "index.html").read_text()
     page = (out / "spaces" / "example" / "example-walk" / "index.html").read_text()
     assert "<h1>Walk &#34;A&#34; &amp; B</h1>" in page
 
@@ -486,11 +537,12 @@ def test_the_map_config_gives_outline_colours_and_the_key_has_an_area(built):
         key: group["colour"] for key, group in build_site.OWNER_GROUPS.items()
     }
     assert 0 < config["outlines"]["fillOpacity"] < 1
-    for name in ("area", "area-hollow"):
+    assert set(config["outlines"]["darkColours"]) == set(config["outlines"]["colours"])
+    for name in ("area", "area-hollow", "dots"):
         assert (built / "assets" / "markers" / f"{name}.svg").read_text().startswith("<svg")
     html = (built / "index.html").read_text(encoding="utf-8")
     assert 'data-osm="./data/osm-geometry.geojson"' in html
-    assert "A shaded area in the owner" in html
+    assert "A shaded area or thick line in the owner" in html
 
 
 def test_space_pages_say_how_the_outline_was_drawn(built):

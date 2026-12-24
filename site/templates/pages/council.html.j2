@@ -1,23 +1,23 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker, tags with context %}
+{% from "macros.html.j2" import space_row, icon with context %}
 {% block main %}
+{% set short = council_short(council.name) %}
 <nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li></ol></nav>
-<h1>{{ council.name }}</h1>
-<p>{{ site_name }} lists {{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} in the area of {{ council.name }}. The list grows as documents are checked, so a space missing here may simply not have been researched yet.</p>
-
-<h2>Spaces</h2>
+<h1>Spaces in {{ short }}</h1>
+<p>{{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} so far in the area of {{ council.name }}. A space missing here may simply not have been researched yet.</p>
 {% if council_spaces %}
-<ul class="space-list">
-  {% for space in council_spaces %}
-  <li class="space-item">
-    {{ marker(root, marker_name(space)) }}
-    <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
-    {{ tags(space) }}
-  </li>
+<p class="page-actions"><a class="button" href="{{ root }}?council={{ council.id }}">{{ icon("pin") }}See them on the map</a></p>
+{% for key, (label, statuses) in status_groups.items() %}
+{% set found = council_spaces | selectattr("status", "in", statuses) | list %}
+{% if found %}
+<h2>{{ label }} <span class="group-count">{{ found | length }}</span></h2>
+<ul class="space-list space-columns">
+  {% for space in found %}
+  {{ space_row(root, space) }}
   {% endfor %}
 </ul>
-{% else %}
-<p>No spaces are listed for this council yet.</p>
+{% endif %}
+{% endfor %}
 {% endif %}
 
 <h2>Where its planning documents are</h2>
