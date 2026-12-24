@@ -196,14 +196,27 @@ OSM_ELEMENT = r"^(way|relation)/[1-9][0-9]*$"
 
 
 class Outline(Model):
-    """The area of a space. The shape itself is in data/outlines/<council>/<slug>.geojson,
-    written by pipeline.outlines from OpenStreetMap, or drawn by hand on an open base map."""
+    """The area of a space, or the line of a route. The shape itself is in
+    data/outlines/<council>/<slug>.geojson. It is an OpenStreetMap shape fetched by
+    pipeline.outlines, an approximate shape worked out from the OpenStreetMap features
+    around the space (approximate: true), or drawn by hand after a visit."""
 
     osm: list[Annotated[str, Field(pattern=OSM_ELEMENT)]] = Field(
-        default=[], description="OpenStreetMap ways or relations, such as way/123"
+        default=[],
+        description=(
+            "OpenStreetMap ways or relations, such as way/123: the ones that map the space, "
+            "or for an approximate outline the ones it was worked out from"
+        ),
     )
     source: str = Field(pattern=SOURCE_ID)
     how_drawn: Text
+    approximate: bool = Field(
+        default=False,
+        description=(
+            "true when nobody has mapped the space as one shape and the outline was worked "
+            "out from the features around it, so its edges are a guide only"
+        ),
+    )
 
 
 OSM_POINT = r"^(node|way|relation)/[1-9][0-9]*$"
@@ -225,6 +238,13 @@ class Location(Model):
         description="The OpenStreetMap element the point was placed from, such as way/123",
     )
     how_placed: Text
+    accuracy: Literal["exact", "nearby", "rough"] | None = Field(
+        default=None,
+        description=(
+            "exact: the point is on the space. nearby: on a building, street or stop beside "
+            "it, within about 100 metres. rough: only the general area is known"
+        ),
+    )
     outline: Outline | None = None
 
     @model_validator(mode="after")
@@ -396,6 +416,11 @@ class Space(Model):
                 raise ValueError(
                     "an outline from OpenStreetMap lists its elements in osm and names a "
                     "source of kind openstreetmap; one drawn on a visit lists none"
+                )
+            if outline.approximate and not outline.osm:
+                raise ValueError(
+                    "an approximate outline lists the OpenStreetMap elements it was worked out "
+                    "from; one drawn on a visit is not marked approximate"
                 )
             if len(set(outline.osm)) != len(outline.osm):
                 raise ValueError("location.outline.osm lists an element twice")

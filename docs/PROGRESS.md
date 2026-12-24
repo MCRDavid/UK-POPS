@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-23 (night): ready-made outlines, and room for approximate ones
+
+- 41 more spaces now have an outline: parks and squares that OpenStreetMap maps as one
+  area. That makes 56 of 341.
+- The data can now hold an approximate outline (worked out from the buildings, water,
+  streets and paths around a space), an outline that is a line (for routes) and how exact
+  a point is (exact, nearby or rough). ADR 0008 says how.
+
+Next: go through every other space, move its point onto the space where it can be found,
+and draw an approximate outline.
+
 ## 2026-12-23 (midday): first spaces in the other eight Greater Manchester councils
 
 - Added council files for Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Trafford and

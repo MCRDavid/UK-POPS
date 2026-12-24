@@ -1,0 +1,47 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/platt-fields-market-garden",
+  "osm": [
+   "way/912939661"
+  ],
+  "fetched": "2026-12-23",
+  "osm_data_as_of": "2026-12-23T22:59:58Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2233754,
+     53.4459017
+    ],
+    [
+     -2.2234789,
+     53.4453947
+    ],
+    [
+     -2.2234342,
+     53.4453914
+    ],
+    [
+     -2.2221755,
+     53.4452976
+    ],
+    [
+     -2.2220785,
+     53.4457219
+    ],
+    [
+     -2.2220612,
+     53.4457979
+    ],
+    [
+     -2.2233754,
+     53.4459017
+    ]
+   ]
+  ]
+ }
+}

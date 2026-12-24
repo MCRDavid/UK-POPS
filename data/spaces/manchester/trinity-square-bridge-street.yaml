@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Trinity
     Square (way 85618365, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/85618365]
+    source: s3
+    how_drawn: The pedestrian area named Trinity Square in OpenStreetMap
 ownership:
   type: public_body
   sources: [s2]

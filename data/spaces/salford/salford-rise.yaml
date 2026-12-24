@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     bridge named Salford Rise over Frederick Road (way 1425790137, read 17 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1425790137]
+    source: s3
+    how_drawn: The bridge named Salford Rise in OpenStreetMap
 ownership:
   type: unknown
 access:

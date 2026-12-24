@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Lowry Plaza
     (way 151075201, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/151075201]
+    source: s3
+    how_drawn: The pedestrian area named Lowry Plaza in OpenStreetMap
 ownership:
   type: public_body
   sources: [s1]
