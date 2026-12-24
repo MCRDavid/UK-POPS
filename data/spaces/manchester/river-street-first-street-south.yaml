@@ -1,0 +1,100 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/river-street-first-street-south
+name: River Street and the paths south of James Grigor Square, First Street
+council: manchester
+status: unknown
+space_type: route
+level: ground
+location:
+  osm_point: way/1341449131
+  how_placed: >-
+    Placed on the part of River Street mapped as a pedestrian street (OpenStreetMap way
+    1341449131, read 24 December 2026)
+  accuracy: exact
+ownership:
+  type: private
+  how_known: applicant
+  manager: The First Street estate (as planned in 2023)
+  sources: [s2, s6]
+access:
+  basis: unknown
+  sources: [s1, s4, s5]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 132600/FO/2021 (Plot 9, First Street)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqSAAIA3
+    planning_reference: 132600/FO/2021
+    clause: Condition on the programme for public realm and landscaping
+    document_date: 2022-04-14
+    checked: 2026-12-24
+  s2:
+    kind: council_report
+    title: Officer report for application 132600/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqdNJIAZ
+    planning_reference: 132600/FO/2021
+    clause: >-
+      Proposal, and the section on the Green and Blue Infrastructure Strategy (landscape
+      that would be public)
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: >-
+      Landscape design and access statement for Plot 10A, application 136043/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNRS4IAP
+    planning_reference: 136043/FO/2023
+    clause: Masterplan development (First Street, River Street and Hulme Street)
+    document_date: 2023-01-12
+    checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 136043/FO/2023 (Plot 10A)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNAMhIAP
+    planning_reference: 136043/FO/2023
+    clause: >-
+      Condition 24 (access for disabled people to publicly accessible areas) and the
+      condition on public realm details
+    document_date: 2023-05-12
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 136170/FO/2023 (Plot 10B)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMxO9IAL
+    planning_reference: 136170/FO/2023
+    clause: Description (public realm) and the condition on access for disabled people
+    document_date: 2023-07-25
+    checked: 2026-12-24
+  s6:
+    kind: management_plan
+    title: Food hall management plan, application 136170/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNNYDIA5
+    planning_reference: 136170/FO/2023
+    clause: Sections on access and on managing outside areas
+    checked: 2026-12-24
+  s7:
+    kind: openstreetmap
+    title: River Street (OpenStreetMap way 1341449131)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1341449131
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  Pedestrian streets and paths planned around three buildings on the south side of the
+  First Street estate. The council approved them in 2022 and 2023 (132600/FO/2021,
+  136043/FO/2023 and 136170/FO/2023). The designs carry First Street on as a walking
+  route to Hulme Street, and pave River Street in stone to match James Grigor Square.
+  The 2022 officer report says the landscape there would be public. Both 2023
+  permissions ask for full disabled access to the publicly accessible areas during the
+  hours they are open to the general public, but do not give those hours. The food hall
+  plan says the estate will manage the public realm, with public seating. OpenStreetMap
+  shows part of River Street as a pedestrian street. No source was found that says which
+  of the other paths are finished.

@@ -1,0 +1,74 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/brunswick-mill-canal-link
+name: Brunswick Mill canal link, Bradford Road
+council: manchester
+status: under_construction
+space_type: route
+level: ground
+location:
+  osm_point: relation/7022639
+  how_placed: >-
+    Placed on the mill building (OpenStreetMap relation 7022639, read 24 December 2026).
+    The planned route beside it is not mapped yet
+  accuracy: nearby
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 130394/FO/2021 (Brunswick Mill)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PqXrOIAV
+    planning_reference: 130394/FO/2021
+    clause: >-
+      Description (pedestrian access to the Ashton Canal) and condition 44 (disabled
+      access to the courtyard and communal walkways)
+    document_date: 2022-04-19
+    checked: 2026-12-24
+  s2:
+    kind: planning_application
+    title: Design and access statement for application 130394/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrS7UIAV
+    planning_reference: 130394/FO/2021
+    clause: Section 2.8 (public realm and landscape, Canal Link)
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Landscape statement for application 130394/FO/2021
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrpXnIAJ
+    planning_reference: 130394/FO/2021
+    clause: Section 2 (concept plan)
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Big Red kicks off £50m Brunswick Mill project
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/big-red-kicks-off-50m-brunswick-mill-project
+    document_date: 2024-02-12
+    checked: 2026-12-24
+  s5:
+    kind: openstreetmap
+    title: Brunswick Mill (OpenStreetMap relation 7022639)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/7022639
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A walking route planned from Bradford Road to steps down to the Ashton Canal, beside
+  Brunswick Mill in Ancoats. The council approved it on 19 April 2022 as part of a plan
+  for 277 flats and ground floor workspaces (130394/FO/2021). The design statement calls
+  the route an important part of the public realm, marked by a stripe of different
+  paving. The mill's cobbled inner courtyard is described as private, so it is not
+  included here. Work to convert the mill was under way in February 2024. The first
+  phase was due to finish in early 2026, but no source was found that says the canal
+  link is open.
