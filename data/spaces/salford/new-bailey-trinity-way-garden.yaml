@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/new-bailey-trinity-way-garden
 name: Street garden planned by Trinity Way, New Bailey
 council: salford
-status: proposed
+status: under_construction
 space_type: other
 level: ground
 location:
@@ -12,10 +13,18 @@ location:
     (way 1280233312, read 23 December 2026), the flats next to the site, not the garden
     itself
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s7]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Planned
+    source: s5
+  - kind: planting
+    note: Planned
+    source: s5
 sources:
   s1:
     kind: news
@@ -37,11 +46,46 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1280233312
     checked: 2026-12-23
+  s4:
+    kind: decision_notice
+    title: Decision notice for application PA/2024/1691 (Plot A1, New Bailey)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000MjxQjIAJ
+    planning_reference: PA/2024/1691
+    document_date: 2025-05-20
+    checked: 2026-12-24
+  s5:
+    kind: committee_report
+    title: Planning officer's report on application PA/2024/1691 (Plot A1, Salford Central)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000LtFYeIAN
+    planning_reference: PA/2024/1691
+    clause: Description of the proposal; layout and public realm
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: ECF resi clears Gateway 2 hurdle
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/ecf-resi-clears-gateway-2-hurdle/
+    document_date: 2026-09-21
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: New Bailey, Stanley Street (future development)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A public garden facing the street, planned with an 18-storey block of 153 flats between
-  the Slate Yard and Trinity Way. A November 2024 report said the plans had been sent to the
-  council (PA/2024/1691). What the council decided was not checked. The pages read do not
-  say who owns it or state a legal right of public access.
+  A public garden planned between the Slate Yard and Trinity Way, as part of the last
+  block of flats at New Bailey (Plot A1). The first plans in 2024 were for 18 storeys
+  and 153 flats. The council approved a larger version, 22 storeys and 189 flats, on 20
+  May 2025 (PA/2024/1691). The planning report describes an open area at the western end
+  of the site with seats and planting, for residents and members of the public. Place
+  North West reported in September 2026 that early work on the site began in May 2026
+  and that main building work would follow soon. The council's property map shows the
+  plot as council land kept for development.
