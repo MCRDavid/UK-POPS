@@ -1,4 +1,5 @@
 # Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/springfield-lane-riverside-pocket-park
 name: Riverside pocket park, Springfield Lane (approved)
 council: salford
@@ -12,10 +13,18 @@ location:
     Lane (way 47441314, read 22 December 2026), the street the development is off, not at
     the park itself
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s5]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s5]
+features:
+  - kind: seating
+    note: Seats with river views, as planned in 2022; not built yet
+    source: s6
+  - kind: planting
+    note: Wildlife planting, as planned in 2022; not built yet
+    source: s6
 sources:
   s1:
     kind: news
@@ -46,14 +55,34 @@ sources:
     planning_reference: 22/80643/FULEIA
     document_date: 2025-08-20
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: East Philip Street and Trinity Way linear parkway and
+      walkway
+    checked: 2026-12-24
+  s6:
+    kind: planning_application
+    title: Tall building statement for application 22/80643/FULEIA (Springfield Lane), October 2022
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000001Fyd9IAC
+    planning_reference: 22/80643/FULEIA
+    clause: Paragraphs 6.18 to 6.22 (riverside walk)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A small park by the River Irwell, planned beside the site of 183 new homes at Springfield
-  Business Centre. The council issued the permission on 20 August 2025 (22/80643/FULEIA).
-  The section 106 agreement (a legal agreement tied to the permission) calls it a riverside
-  park, cycleway and footpath next to the site, to be built by the developer. The council
-  must approve its design before building starts, and nobody can move in until it is
-  finished. The parts of the agreement read do not state a legal right of public access or
-  opening hours. Whether work has started was not checked.
+  A small park planned on a strip of council land beside the River Irwell, between the
+  end of Springfield Lane and the East Philip Street footbridge. The riverside path
+  already runs through it. The park is to be built by the developer of 183 homes next
+  door, approved on 20 August 2025 (22/80643/FULEIA). The section 106 agreement (a legal
+  agreement tied to the permission) describes a riverside park, cycleway and footpath.
+  The council must approve the design before building starts, and nobody can move into
+  the homes until the park is finished. The 2022 plans show seats with river views,
+  wildlife planting and a shared path 3 metres wide for walking and cycling. The
+  council's own map lists the strip as a linear parkway and walkway that it owns and
+  runs itself.

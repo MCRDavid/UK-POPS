@@ -1,6 +1,7 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
 id: salford/church-street-square-eccles
 name: Church Street Square, Eccles (planned)
+other_names: [Church Square]
 council: salford
 status: proposed
 space_type: square
@@ -12,7 +13,8 @@ location:
     part of Church Street, Eccles (way 28043566, read 23 December 2026), the street the
     square is planned for
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s5, s6]
 access:
   basis: unknown
   sources: []
@@ -43,11 +45,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/28043566
     checked: 2026-12-23
+  s5:
+    kind: regeneration_framework
+    title: Eccles Town Centre Masterplan Vision 2026
+    publisher: Salford City Council and its development partner (Eccles Town Centre website)
+    url: https://ecclestowncentre.co.uk/wp-content/uploads/2026/11/03792-Eccles-Town-Centre_Masterplan-Vision_REV-S-Accessible-DRAFT-04.11.26.pdf
+    clause: Pages 3, 61, 70, 121 and 127 to 129 (land, location, use and timing)
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: "Property and estates layers: The Mall Shopping Centre, Church Street"
+    checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-23
 summary: >-
-  A new square planned in the middle of Eccles, linked to the gardens of St Mary's Church.
-  It is part of a plan for the town centre that the council's cabinet approved in November
-  2026. The plan is a guide, and detailed designs and planning applications come later. The
-  pages read do not say who owns it or state a legal right of public access.
+  A new square planned in the middle of Eccles, across Church Street from St Mary's Church
+  and its gardens. It would take the place of part of the shopping centre, which the council
+  bought in 2022. The council's cabinet approved the plan for the town centre in November
+  2026. The plan suggests seats, planting, play and room for markets, performances and
+  seasonal events, perhaps with some cover, and a new walking route west to Albert Street.
+  It says the square can go ahead once the shopping centre is knocked down. The first part
+  was cleared by December 2025; the rest, with its shops, is still open and has no published
+  date. Work across the town centre may take 10 to 15 years. The plan is a guide: detailed
+  designs and planning applications come later, so nothing yet sets out rights of public
+  access.

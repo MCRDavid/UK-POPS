@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/robert-hall-street-parks
-name: Public parks planned at Robert Hall Street, Ordsall
+name: Public parks at Robert Hall Street, Ordsall (under construction)
 council: salford
-status: approved
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -11,10 +12,24 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Robert Hall
     Street (way 23937358, read 23 December 2026), the street the site is off
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s4]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: >-
+      Planned: wildflower meadow, trees, hedges and bulbs
+    source: s5
+  - kind: play
+    note: >-
+      Planned: natural play features along the paths, not a formal playground
+    source: s5
+  - kind: seating
+    note: >-
+      Planned: seating areas in the Tatton Street park
+    source: s5
 sources:
   s1:
     kind: news
@@ -36,11 +51,50 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/23937358
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Belfort Drive/Robert Hall Street
+    checked: 2026-12-24
+  s5:
+    kind: planning_application
+    title: Design and access statement, part 2, sent with OTH/2026/0136
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000dV41MIAS
+    planning_reference: PA/2023/0425
+    clause: >-
+      Section 15 (the public realm): 15.2 Wetland pocket park; 15.2 The Park at Tatton
+      Street
+    checked: 2026-12-24
+  s6:
+    kind: decision_notice
+    title: Decision notice for application OTH/2026/0136 (changes to PA/2023/0425)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000t7fBnIAI
+    planning_reference: PA/2023/0425
+    clause: Conditions 12 and 33 (landscaping)
+    document_date: 2026-08-03
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: 144 new affordable homes development underway in Ordsall
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/12/18/144-new-affordable-homes-underway-in-ordsall/
+    document_date: 2026-12-18
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  New public parks, and better open space, planned with 274 homes on about 10 acres off
-  Robert Hall Street and West Park Street. The plans were approved in 2024. A September
-  2026 report said the City Council was about to sign a contract for the first 144
-  homes. Whether work has started was not checked.
+  Two green spaces planned with 274 homes on council land off Robert Hall Street and
+  West Park Street (PA/2023/0425, approved in March 2024). The first is a new wetland
+  pocket park, with a path through mown grass, wildflower meadow and shallow basins that
+  hold rainwater. The second is the existing small park at Tatton Street, which would
+  stay and be improved with new planting, seating, paths and natural play features.
+  Salford Now reported in December 2026 that work had started on the first 144 homes.
+  The Tatton Street park belongs to a later phase, and its final details still need the
+  council's approval. The documents read do not state a legal right of public access to
+  the new spaces.

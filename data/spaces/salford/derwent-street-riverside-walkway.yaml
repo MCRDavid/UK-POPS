@@ -22,8 +22,10 @@ access:
   basis: planning_obligation
   hours: >-
     Once half the homes in the second phase are lived in, for recreational use by the
-    public by permission. It may be closed for up to three days a year, and for repairs,
-    cleaning or public safety (2011 section 106 agreement, Schedule 2, paragraph 2.7)
+    public by permission (2011 section 106 agreement, Schedule 2, paragraph 2.7)
+  closures: >-
+    May be closed for up to three days a year, and for repairs, cleaning or public safety
+    (same paragraph)
   step_free_note: >-
     The approved plan shows steps from Derwent Street and a ramp through the open
     space to the north. Not checked on site

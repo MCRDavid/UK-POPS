@@ -1,5 +1,6 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/collier-square-greengate
 name: Collier Square, Greengate
 council: salford
@@ -14,15 +15,19 @@ location:
     the square beside this pub; the square itself is not named in OpenStreetMap
 ownership:
   type: private
-  how_known: document
-  sources: [s1]
+  manager: A neighbourhood management company (not named)
+  sources: [s1, s6]
 access:
   basis: planning_obligation
+  free_to_enter: "yes"
   hours_kind: always
   hours: >-
-    Every day, without restriction, once the square is in use. Short closures are
-    allowed for emergencies, repairs, cleaning, safety or antisocial behaviour (2022
-    section 106 agreement, Schedule 4, paragraphs 2.1(b) and 2.2)
+    Every day, without restriction, once the square is in use (2022 section 106
+    agreement, Schedule 4, paragraph 2.1(b))
+  closures: >-
+    May be closed for a short time for emergencies, maintenance, repair or cleaning,
+    public health and safety, or antisocial behaviour (2022 section 106 agreement,
+    Schedule 4, paragraph 2.2)
   step_free_note: >-
     The section 106 agreement covers public access by wheelchair and mobility scooter
     as well as on foot. Not checked on site
@@ -30,8 +35,14 @@ access:
   sources: [s1]
 features:
   - kind: events
-    note: Space for events, in the 2022 agreement
-    source: s1
+    note: Flexible space for markets and other small events, as planned
+    source: s6
+  - kind: planting
+    note: Street trees and planting beds, as planned
+    source: s6
+  - kind: seating
+    note: Seats and planters, as planned
+    source: s6
 sources:
   s1:
     kind: s106_agreement
@@ -64,16 +75,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/2207129152
     checked: 2026-12-22
+  s5:
+    kind: news
+    title: Renaker unveils plans for 54-storey Salford skyscraper
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/renaker-unveils-plans-for-54-storey-salford-tower/
+    document_date: 2026-11-09
+    checked: 2026-12-24
+  s6:
+    kind: management_plan
+    title: Landscape Management Report for Phase 2 (submitted under OTH/2024/0042)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000002812bIAA
+    planning_reference: OTH/2024/0042
+    clause: Pages 3 and 4 (management; description of Collier Square)
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square in Greengate, Salford, between Collier Street and a new street called
-  The Boulevard, part of Phases 2 and 3 of a scheme of residential towers. The 2022
-  section 106 agreement (a legal agreement tied to the planning permission) describes it
-  as a flexible open space for events and for tables outside shops and cafes. The
-  agreement lists the square among areas to be made available for public access on foot,
-  by wheelchair or by pedal cycle, and its plan is described as showing public access
-  over privately owned land. The relevant parts are to be finished before the second and
-  third towers are occupied, with temporary landscaping if the third phase starts late.
-  The council approved the Phase 2 public realm plans in February 2025.
+  A public square in Greengate, Salford, between Collier Street and Bankside Boulevard,
+  beside the Eagle Inn and facing the former Collier Street Baths. It is mostly paved,
+  with room for markets and for tables outside shops and cafes. The 2022 section 106
+  agreement (a legal agreement tied to the planning permission) lists the square among
+  areas for public access on foot, by wheelchair or by pedal cycle, over privately owned
+  land. It is being laid out in stages with the second and third residential towers, and
+  each stage is to be ready for the public before its tower is occupied. In November
+  2026 the second tower had been delivered and the third was still being built, so part
+  of the square may be unfinished.

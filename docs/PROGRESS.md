@@ -4,6 +4,21 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): missing facts for Salford, part 1
+
+- 44 Salford space files filled in from planning documents, the council's own public maps
+  and recent web pages: all of Salford Quays, and part of New Bailey, Greengate, MediaCity,
+  Ordsall and north Salford. They now say more about whether each space is open or built,
+  the type of owner, who looks after it, step-free access, visitor rules and what is there.
+- Four spaces are shown as public land, from the council's land and property map: New
+  Bailey Square, the Salford Quays promenades, Mariners Canal and the pocket park planned at
+  Springfield Lane.
+- Closures now have their own line in every file that had them mixed in with the hours.
+- Two entries removed because each described the same place as another: the Cotton Quay
+  promenade (see Waterfront Quay) and the Trinity Way garden (see Stanley Street, Plot A1).
+
+Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
+
 ## 2026-12-24 (afternoon): missing facts for Manchester, part 3
 
 - 17 Manchester space files improved from planning documents read overnight: who owns or

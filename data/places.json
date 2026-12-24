@@ -2102,16 +2102,6 @@
     "metres": 50
    }
   },
-  "salford/cotton-quay-promenade": {
-   "point": 1653680459,
-   "postcode": "M50 3XR",
-   "ward": "Quays",
-   "stop": {
-    "kind": "tram",
-    "name": "Salford Quays",
-    "metres": 180
-   }
-  },
   "salford/crescent-innovation-north": {
    "point": 699188415,
    "postcode": "M6 6AJ",
@@ -2482,16 +2472,6 @@
     "kind": "rail",
     "name": "Salford Central",
     "metres": 190
-   }
-  },
-  "salford/new-bailey-trinity-way-garden": {
-   "point": 942056659,
-   "postcode": "M3 5GA",
-   "ward": "Ordsall",
-   "stop": {
-    "kind": "rail",
-    "name": "Salford Central",
-    "metres": 360
    }
   },
   "salford/new-bridge-street-riverside-and-link-walkways": {
