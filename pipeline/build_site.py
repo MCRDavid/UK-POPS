@@ -67,7 +67,7 @@ DISCLAIMER = (
     'not legal advice. Everything is provided "as is", with no warranty. Always follow '
     "the signs and rules on site."
 )
-PRIVACY_UPDATED = "13 December 2026"
+PRIVACY_UPDATED = "24 December 2026"
 # Our own facts (the space and council files, spaces.geojson, spaces.csv) are under CC BY-NC
 # 4.0 (address and name read on creativecommons.org, 21 December 2026). Points and outlines
 # from OpenStreetMap are kept apart, in osm-geometry.geojson, under ODbL 1.0 (address from
@@ -76,7 +76,7 @@ DATA_LICENCE = "Creative Commons Attribution-NonCommercial 4.0 International (CC
 DATA_LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
 OSM_LICENCE = "Open Database License (ODbL) 1.0"
 OSM_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
-ACCESSIBILITY_TESTED = "18 December 2026"
+ACCESSIBILITY_TESTED = "24 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 MAPLIBRE_VERSION = _PACKAGE_JSON["dependencies"]["maplibre-gl"]

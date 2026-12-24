@@ -28,6 +28,7 @@ const SUGGESTIONS = 6;
 
 let index = null;
 let last = null;
+let matching = []; // the spaces that match now, best first
 
 // A filter the build left out (nothing to choose from) has no field in the form.
 const field = (name) => form.elements[name];
@@ -200,6 +201,7 @@ function apply(reason) {
   if (form.dataset.page === "list") writeList(shown);
   if (reason !== "start") writeAddress(filter);
   if (reason === "search") writeSuggestions(filter, shown);
+  matching = shown;
   last = {
     ids: shown.map((space) => space.id),
     all: shown.length === index.spaces.length,
@@ -257,7 +259,7 @@ async function start() {
     setTimeout(() => apply("clear"), 0);
   });
   if (suggestions) {
-    field("q").addEventListener("focus", () => apply("search"));
+    field("q").addEventListener("focus", () => writeSuggestions(current(), matching));
     form.addEventListener("keydown", (event) => {
       if (event.key === "Escape") suggestions.hidden = true;
       const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];

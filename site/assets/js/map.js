@@ -552,7 +552,9 @@ function closeCard() {
   selected = null;
   ring("selected", null);
   writeAddress(null);
-  if (inside) (before?.isConnected && before !== document.body ? before : map.getCanvas()).focus();
+  // What had focus before may be gone by now, such as a search match that is put away.
+  const back = before !== document.body && before?.checkVisibility?.() ? before : map.getCanvas();
+  if (inside) back.focus({ preventScroll: true });
 }
 
 if (card) {

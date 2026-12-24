@@ -266,6 +266,27 @@ def test_axe_finds_no_wcag_22_aa_problems(visit, site, path, viewport):
     assert problems == []
 
 
+@pytest.mark.parametrize("scheme", ["light", "dark"])
+@pytest.mark.parametrize("viewport", [PHONE, WIDE], ids=["phone", "wide"])
+def test_axe_with_the_key_the_filters_and_a_card_open(visit, site, viewport, scheme):
+    v = visit(viewport=viewport, bypass_csp=True, color_scheme=scheme, reduced_motion="reduce")
+    v.page.goto(site + "?space=example/example-square&council=example")
+    _wait_for_map(v.page)
+    v.page.locator("#filter-toggle").click()
+    v.page.locator("#filter-search").fill("example")
+    v.page.add_script_tag(path=str(ROOT / "node_modules" / "axe-core" / "axe.min.js"))
+    run = "tags => axe.run(document, { runOnly: { type: 'tag', values: tags } })"
+
+    def problems():
+        found = v.page.evaluate(run, AXE_TAGS)["violations"]
+        return [(item["id"], [node["target"] for node in item["nodes"]]) for item in found]
+
+    expect(v.page.get_by_role("dialog", name="Example Square")).to_be_visible()
+    assert problems() == []
+    v.page.locator("#map-key summary").click()
+    assert problems() == []
+
+
 def test_reflows_at_320_pixels_without_sideways_scrolling(visit, site):
     v = visit(viewport={"width": 320, "height": 640})
     for path in PAGES:
