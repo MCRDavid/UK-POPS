@@ -3,7 +3,7 @@ id: bolton/central-street-river-croal
 name: Central Street and the River Croal
 council: bolton
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/56244460
@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Croal
+    source: s1
 sources:
   s1:
     kind: news
@@ -58,4 +62,3 @@ summary: >-
   architects describe a walking route through the site and new links to the river. There
   are also communal outdoor spaces. The council said in 2023 that the developer would
   stay on site to manage the neighbourhood. Who owns the public parts was not stated.
-  The pages read do not state a legal right of public access.

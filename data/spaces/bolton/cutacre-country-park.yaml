@@ -23,6 +23,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Ponds, described in 2017
+    source: s1
 sources:
   s1:
     kind: news
@@ -75,5 +79,4 @@ summary: >-
   community orchard. The park is privately owned. A management company in the owner's
   group maintains it as public open space. The council's rights of way plan says new
   footpaths and bridleways were made on the site, so many routes are public paths. The
-  scheme spans Bolton, Salford and Wigan. The legal basis for access beyond any public
-  rights of way is not yet confirmed.
+  scheme spans Bolton, Salford and Wigan.

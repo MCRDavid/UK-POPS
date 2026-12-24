@@ -17,6 +17,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Picnic benches
+    source: s1
+  - kind: play
+    note: A playground
+    source: s1
 sources:
   s1:
     kind: news
@@ -61,5 +68,3 @@ summary: >-
   A 19-acre park with a playground, opened by March 2026 beside about 500 new homes on
   Foxdenton Lane, Chadderton. The council's summaries of two planning agreements say
   that, once each phase is finished, the land passes to a management company for £1.
-  Whether that has happened yet, and what the agreements say about public access, were
-  not checked. The pages read do not state a legal right of public access.

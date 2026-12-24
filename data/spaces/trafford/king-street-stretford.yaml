@@ -18,6 +18,12 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: events
+    note: Space for events
+    source: s1
 sources:
   s1:
     kind: news
@@ -65,5 +71,4 @@ summary: >-
   seats, a large clock and space for events. A 50/50 joint venture between a developer
   and the council is rebuilding the old shopping mall site and delivered the street. The
   council's public map of adopted highways, read in December 2026, shows only a short
-  strip at the east end of King Street as public highway. The pages read do not state a
-  legal right of public access.
+  strip at the east end of King Street as public highway.

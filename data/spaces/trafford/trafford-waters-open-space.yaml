@@ -21,6 +21,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Large play spaces, as planned
+    source: s1
 sources:
   s1:
     kind: news
@@ -81,5 +85,4 @@ summary: >-
   first 83 affordable homes were finished in April 2026, with new trees, lawns and seats
   around them. A care home is also open. The main park and square have not been reported
   as finished. The land is privately owned, and a management company has been set up to
-  take over the shared areas. The pages read do not state a legal right of public
-  access.
+  take over the shared areas.
