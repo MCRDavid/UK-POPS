@@ -7,10 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/1157439999
+  osm_point: way/232842264
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Aspin Lane
-    (way 1157439999, read 23 December 2026)
+    Placed on the traffic-free part of Aspin Lane, between the flats and Angel Meadow
+  accuracy: exact
+  outline:
+    osm: [way/232842264, way/195773695, way/333255628, way/1072183473, way/1072183474]
+    source: s4
+    how_drawn: >-
+      Approximate: the ground along the traffic-free part of Aspin Lane, between the new
+      flats and the edges of Angel Meadow and St Michael's Flags
+    approximate: true
 ownership:
   type: unknown
   sources: []
@@ -48,10 +55,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Aspin Lane (OpenStreetMap way 1157439999)
+    title: Map of Aspin Lane green link, Angel Meadow (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1157439999
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48890/-2.23697
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -196,14 +196,27 @@ OSM_ELEMENT = r"^(way|relation)/[1-9][0-9]*$"
 
 
 class Outline(Model):
-    """The area of a space. The shape itself is in data/outlines/<council>/<slug>.geojson,
-    written by pipeline.outlines from OpenStreetMap, or drawn by hand on an open base map."""
+    """The area of a space, or the line of a route. The shape itself is in
+    data/outlines/<council>/<slug>.geojson. It is an OpenStreetMap shape fetched by
+    pipeline.outlines, an approximate shape worked out from the OpenStreetMap features
+    around the space (approximate: true), or drawn by hand after a visit."""
 
     osm: list[Annotated[str, Field(pattern=OSM_ELEMENT)]] = Field(
-        default=[], description="OpenStreetMap ways or relations, such as way/123"
+        default=[],
+        description=(
+            "OpenStreetMap ways or relations, such as way/123: the ones that map the space, "
+            "or for an approximate outline the ones it was worked out from"
+        ),
     )
     source: str = Field(pattern=SOURCE_ID)
     how_drawn: Text
+    approximate: bool = Field(
+        default=False,
+        description=(
+            "true when nobody has mapped the space as one shape and the outline was worked "
+            "out from the features around it, so its edges are a guide only"
+        ),
+    )
 
 
 OSM_POINT = r"^(node|way|relation)/[1-9][0-9]*$"
@@ -225,6 +238,13 @@ class Location(Model):
         description="The OpenStreetMap element the point was placed from, such as way/123",
     )
     how_placed: Text
+    accuracy: Literal["exact", "nearby", "rough"] | None = Field(
+        default=None,
+        description=(
+            "exact: the point is on the space. nearby: on a building, street or stop beside "
+            "it, within about 100 metres. rough: only the general area is known"
+        ),
+    )
     outline: Outline | None = None
 
     @model_validator(mode="after")
@@ -291,23 +311,61 @@ Basis = Literal[
 ]
 
 
+class Feature(Model):
+    """Something a visitor would find there, such as seats or a play area."""
+
+    kind: Literal[
+        "seating",
+        "lighting",
+        "toilets",
+        "play",
+        "sport",
+        "food_and_drink",
+        "water",
+        "planting",
+        "art",
+        "events",
+        "cycle_parking",
+    ]
+    note: Text | None = Field(
+        default=None, max_length=120, description="A few words more, when they help"
+    )
+    source: str = Field(pattern=SOURCE_ID)
+
+
 class Access(Model):
     basis: Basis = "unknown"
     free_to_enter: YesNoUnknown = "unknown"
     booking: Literal["none", "required", "recommended", "unknown"] = "unknown"
+    hours_kind: Literal["always", "daylight", "set", "unknown"] = Field(
+        default="unknown",
+        description="Open at all times, in daylight only, or at set hours. Give the exact "
+        "words of the hours in hours, where a source has them",
+    )
     hours: Text | None = None
     closures: Text | None = None
     step_free: StepFree = "unknown"
+    step_free_note: Text | None = Field(
+        default=None,
+        max_length=200,
+        description="What the source says. Say so when it is a plan or a condition, not "
+        "something seen on site",
+    )
+    step_free_source: str | None = Field(default=None, pattern=SOURCE_ID)
     rules: list[Rule] = []
     sources: list[Annotated[str, Field(pattern=SOURCE_ID)]] = []
 
     @model_validator(mode="after")
     def _sourced(self):
-        claims = self.basis != "unknown" or self.hours or self.closures
+        claims = (
+            self.basis != "unknown" or self.hours or self.hours_kind != "unknown" or self.closures
+        )
         if claims and not self.sources:
             raise ValueError(
                 "claims about the access basis, hours or closures need a source id in sources"
             )
+        if (self.step_free != "unknown" or self.step_free_note) and not self.step_free_source:
+            raise ValueError("a claim about step-free access needs step_free_source")
         return self
 
 
@@ -339,12 +397,16 @@ class Space(Model):
         "roof_garden",
         "viewing_gallery",
         "atrium",
+        "community_garden",
+        "waterside",
+        "nature",
         "other",
     ]
     level: Literal["ground", "podium", "elevated", "rooftop", "indoor", "unknown"]
     location: Location
     ownership: Ownership
     access: Access
+    features: list[Feature] = []
     sources: dict[Annotated[str, Field(pattern=SOURCE_ID)], Source] = Field(min_length=1)
     verification: Verification
     summary: Text = Field(max_length=1200)
@@ -363,11 +425,17 @@ class Space(Model):
             ("ownership.sources", self.ownership.sources),
             ("access.sources", self.access.sources),
             ("access.rules", [rule.source for rule in self.access.rules]),
+            ("access.step_free_source", [self.access.step_free_source or ""]),
+            ("features", [feature.source for feature in self.features]),
         ]
         for where, ids in references:
             for source_id in ids:
-                if source_id not in self.sources:
+                if source_id and source_id not in self.sources:
                     raise ValueError(f"{where} names source '{source_id}', which is not listed")
+
+        kinds_listed = [feature.kind for feature in self.features]
+        if len(set(kinds_listed)) != len(kinds_listed):
+            raise ValueError("features lists the same kind twice")
 
         # ADR 0010: a likely owner type needs a planning source that names the applicant.
         if self.ownership.how_known == "applicant" and not any(
@@ -396,6 +464,11 @@ class Space(Model):
                 raise ValueError(
                     "an outline from OpenStreetMap lists its elements in osm and names a "
                     "source of kind openstreetmap; one drawn on a visit lists none"
+                )
+            if outline.approximate and not outline.osm:
+                raise ValueError(
+                    "an approximate outline lists the OpenStreetMap elements it was worked out "
+                    "from; one drawn on a visit is not marked approximate"
                 )
             if len(set(outline.osm)) != len(outline.osm):
                 raise ValueError("location.outline.osm lists an element twice")
@@ -457,6 +530,17 @@ class CouncilSource(Model):
     checked: date
 
 
+class AreaRule(Model):
+    """A rule that covers a whole council area, such as a public spaces protection order. It
+    is written once here and shown on the council's page and on the pages of its spaces."""
+
+    title: Text = Field(description="What the rule is about, in a word or two")
+    text: Text = Field(description="The rule in our own words, and where it does not apply")
+    url: Url
+    checked: date
+    until: date | None = Field(default=None, description="The day it ends, when a source says")
+
+
 class Council(Model):
     id: str = Field(pattern=SLUG)
     name: Text
@@ -467,5 +551,6 @@ class Council(Model):
     planning_register_url: Url | None = None
     document_terms: Text | None = None
     s106_publications: list[Url] = []
+    area_rules: list[AreaRule] = []
     notes: Text | None = None
     sources: list[CouncilSource] = Field(min_length=1)

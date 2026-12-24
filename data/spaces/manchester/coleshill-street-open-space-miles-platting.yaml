@@ -7,10 +7,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/630379130
+  osm_point: way/629938633
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Coleshill
-    Street (way 630379130, read 23 December 2026)
+    Placed on the former works site beside the Rochdale Canal, where the homes and open
+    spaces are planned (OpenStreetMap way 629938633). The separate open spaces were not
+    placed one by one
+  accuracy: nearby
 ownership:
   type: private
   manager: >-
@@ -56,10 +58,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Coleshill Street (OpenStreetMap way 630379130)
+    title: Map of the area (OpenStreetMap way 629938633)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/630379130
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/629938633
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/birley-fields-green-space",
-  "osm": "way/1006536034",
-  "read": "2026-12-23",
+  "osm": "way/136104915",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.248039,
-   53.4628708
+   -2.2477687,
+   53.4635336
   ]
  }
 }

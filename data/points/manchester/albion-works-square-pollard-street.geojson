@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/albion-works-square-pollard-street",
-  "osm": "way/1136435586",
-  "read": "2026-12-23",
+  "osm": "way/1156599352",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2204594,
-   53.479596
+   -2.2201106,
+   53.4796878
   ]
  }
 }

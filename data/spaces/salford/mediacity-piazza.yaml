@@ -12,6 +12,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     square named The Piazza (relation 8412723, read 21 December 2026)
+  accuracy: exact
+  outline:
+    osm: [relation/8412723]
+    source: s3
+    how_drawn: The square named The Piazza in OpenStreetMap
 ownership:
   type: unknown
 access:

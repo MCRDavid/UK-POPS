@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Catalan Square
     (way 28027260, read 23 December 2026), the square itself
+  accuracy: exact
+  outline:
+    osm: [way/28027260]
+    source: s3
+    how_drawn: The pedestrian area named Catalan Square in OpenStreetMap
 ownership:
   type: unknown
 access:

@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for All Saints Park
     (way 4819651, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/4819651]
+    source: s3
+    how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: unknown
 access:

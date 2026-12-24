@@ -40,6 +40,18 @@
           "title": "Booking",
           "type": "string"
         },
+        "hours_kind": {
+          "default": "unknown",
+          "description": "Open at all times, in daylight only, or at set hours. Give the exact words of the hours in hours, where a source has them",
+          "enum": [
+            "always",
+            "daylight",
+            "set",
+            "unknown"
+          ],
+          "title": "Hours Kind",
+          "type": "string"
+        },
         "hours": {
           "anyOf": [
             {
@@ -77,6 +89,34 @@
           "title": "Step Free",
           "type": "string"
         },
+        "step_free_note": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "What the source says. Say so when it is a plan or a condition, not something seen on site",
+          "title": "Step Free Note"
+        },
+        "step_free_source": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z][a-z0-9_]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Step Free Source"
+        },
         "rules": {
           "default": [],
           "items": {
@@ -96,6 +136,55 @@
         }
       },
       "title": "Access",
+      "type": "object"
+    },
+    "Feature": {
+      "additionalProperties": false,
+      "description": "Something a visitor would find there, such as seats or a play area.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "seating",
+            "lighting",
+            "toilets",
+            "play",
+            "sport",
+            "food_and_drink",
+            "water",
+            "planting",
+            "art",
+            "events",
+            "cycle_parking"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "A few words more, when they help",
+          "title": "Note"
+        },
+        "source": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "source"
+      ],
+      "title": "Feature",
       "type": "object"
     },
     "Location": {
@@ -144,6 +233,24 @@
           "title": "How Placed",
           "type": "string"
         },
+        "accuracy": {
+          "anyOf": [
+            {
+              "enum": [
+                "exact",
+                "nearby",
+                "rough"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "exact: the point is on the space. nearby: on a building, street or stop beside it, within about 100 metres. rough: only the general area is known",
+          "title": "Accuracy"
+        },
         "outline": {
           "anyOf": [
             {
@@ -164,11 +271,11 @@
     },
     "Outline": {
       "additionalProperties": false,
-      "description": "The area of a space. The shape itself is in data/outlines/<council>/<slug>.geojson,\nwritten by pipeline.outlines from OpenStreetMap, or drawn by hand on an open base map.",
+      "description": "The area of a space, or the line of a route. The shape itself is in\ndata/outlines/<council>/<slug>.geojson. It is an OpenStreetMap shape fetched by\npipeline.outlines, an approximate shape worked out from the OpenStreetMap features\naround the space (approximate: true), or drawn by hand after a visit.",
       "properties": {
         "osm": {
           "default": [],
-          "description": "OpenStreetMap ways or relations, such as way/123",
+          "description": "OpenStreetMap ways or relations, such as way/123: the ones that map the space, or for an approximate outline the ones it was worked out from",
           "items": {
             "pattern": "^(way|relation)/[1-9][0-9]*$",
             "type": "string"
@@ -185,6 +292,12 @@
           "minLength": 1,
           "title": "How Drawn",
           "type": "string"
+        },
+        "approximate": {
+          "default": false,
+          "description": "true when nobody has mapped the space as one shape and the outline was worked out from the features around it, so its edges are a guide only",
+          "title": "Approximate",
+          "type": "boolean"
         }
       },
       "required": [
@@ -453,6 +566,9 @@
         "roof_garden",
         "viewing_gallery",
         "atrium",
+        "community_garden",
+        "waterside",
+        "nature",
         "other"
       ],
       "title": "Space Type",
@@ -478,6 +594,14 @@
     },
     "access": {
       "$ref": "#/$defs/Access"
+    },
+    "features": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Feature"
+      },
+      "title": "Features",
+      "type": "array"
     },
     "sources": {
       "minProperties": 1,

@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Hulme Community
     Garden Centre (way 655740107, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/655740107]
+    source: s3
+    how_drawn: The garden centre as mapped in OpenStreetMap
 ownership:
   type: public_body
   sources: [s1, s4]

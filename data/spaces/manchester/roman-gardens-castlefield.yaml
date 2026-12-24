@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Roman
     Gardens (way 171661488, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/171661488]
+    source: s3
+    how_drawn: The park named Roman Gardens in OpenStreetMap
 ownership:
   type: public_body
   manager: >-

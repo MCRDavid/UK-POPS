@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/church-street-car-park-squares",
-  "osm": "way/450777081",
-  "read": "2026-12-22",
+  "osm": "way/30909679",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2374387,
-   53.483212
+   -2.236538,
+   53.4832415
   ]
  }
 }

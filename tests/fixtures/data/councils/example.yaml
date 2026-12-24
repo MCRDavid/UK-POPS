@@ -5,6 +5,12 @@ name: Example Council
 nation: england
 planning_register_url: https://example.invalid/planning/search
 document_terms: Fictional terms for tests only.
+area_rules:
+  - title: Dogs
+    text: Keep dogs on a lead on roads. Assistance dogs are exempt.
+    url: https://example.invalid/council/dogs
+    checked: 2026-12-13
+    until: 2029-10-01
 notes: A fictional council used by the tests.
 sources:
   - about: Name and planning register address

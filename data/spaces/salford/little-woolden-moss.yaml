@@ -11,6 +11,13 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Cadishead Moss
     (way 711872413, read 23 December 2026), part of the reserve. The entrance is off Astley
     Road
+  accuracy: exact
+  outline:
+    osm: [way/711872413]
+    source: s4
+    how_drawn: >-
+      The part of the moss mapped in OpenStreetMap as Cadishead Moss, also called Little
+      Woolden Moss
 ownership:
   type: charity
   sources: [s1]

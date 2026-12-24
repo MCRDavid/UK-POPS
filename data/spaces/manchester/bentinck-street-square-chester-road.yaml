@@ -7,10 +7,19 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/169761297
+  osm_point: way/1263201603
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bentinck
-    Street (way 169761297, read 23 December 2026)
+    Placed in the gap between the flats called Sky Gardens and City Gardens, between
+    Bentinck Street and Chester Road. The documents describe the square there, and its exact
+    edges were not checked
+  accuracy: exact
+  outline:
+    osm: [way/1263201603, way/1263201597, way/1186238500]
+    source: s4
+    how_drawn: >-
+      Approximate: the gap between the flats called Sky Gardens and City Gardens, on the
+      line of Bentinck Street towards Chester Road
+    approximate: true
 ownership:
   type: private
   sources: [s1, s2]
@@ -48,10 +57,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Bentinck Street (OpenStreetMap way 169761297)
+    title: Map of Bentinck Street square, off Chester Road (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/169761297
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47121/-2.26123
+    checked: 2026-12-24
   s5:
     kind: decision_notice
     title: >-

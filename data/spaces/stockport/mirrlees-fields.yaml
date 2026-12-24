@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Mirrlees
     Fields (way 78052012, read 23 December 2026), the fields themselves
+  accuracy: exact
+  outline:
+    osm: [way/78052012]
+    source: s3
+    how_drawn: The fields as mapped in OpenStreetMap
 ownership:
   type: private
   how_known: document

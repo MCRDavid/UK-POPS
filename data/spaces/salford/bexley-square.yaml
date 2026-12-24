@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Bexley Square
     (way 263783852, read 23 December 2026), the square itself
+  accuracy: exact
+  outline:
+    osm: [way/263783852]
+    source: s3
+    how_drawn: The pedestrian area named Bexley Square in OpenStreetMap
 ownership:
   type: unknown
 access:

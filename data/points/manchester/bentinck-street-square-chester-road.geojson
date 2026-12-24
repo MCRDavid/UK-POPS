@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/bentinck-street-square-chester-road",
-  "osm": "way/169761297",
-  "read": "2026-12-23",
+  "osm": "way/1263201603",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2615352,
-   53.4715654
+   -2.2612312,
+   53.4712114
   ]
  }
 }
