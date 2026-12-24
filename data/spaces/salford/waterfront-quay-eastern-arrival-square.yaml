@@ -62,6 +62,13 @@ sources:
     planning_reference: PA/2024/0675
     clause: Site description; planning appraisal (implementation works, 15 to 24 April 2024)
     checked: 2026-12-24
+  s6:
+    kind: news
+    title: Agents appointed to sell 'nationally significant' Salford Quays resi site
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/agents-appointed-to-sell-once-in-a-generation-salford-quays-resi-site
+    document_date: 2025-06-06
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24

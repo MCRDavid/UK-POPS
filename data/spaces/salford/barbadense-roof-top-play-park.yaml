@@ -80,6 +80,13 @@ sources:
     planning_reference: 19/74411/HYBEIA
     clause: Page 5 (play park)
     checked: 2026-12-24
+  s7:
+    kind: news
+    title: Agents appointed to sell 'nationally significant' Salford Quays resi site
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/agents-appointed-to-sell-once-in-a-generation-salford-quays-resi-site
+    document_date: 2025-06-06
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24
