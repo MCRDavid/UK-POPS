@@ -24,12 +24,12 @@ ownership:
   type: public_body
   sources: [s2, s6]
 access:
-  basis: public_land
+  basis: unknown
   step_free_note: >-
     The 2022 plans added a lift by the main steps, to make it easier to get up from the
     dock edge. This is a plan. Not checked on site.
   step_free_source: s7
-  sources: [s6]
+  sources: []
 features:
   - kind: water
     note: Beside the Manchester Ship Canal

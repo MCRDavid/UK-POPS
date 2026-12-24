@@ -20,8 +20,8 @@ ownership:
   type: public_body
   sources: [s1, s4]
 access:
-  basis: public_land
-  sources: [s4]
+  basis: unknown
+  sources: []
 features:
   - kind: events
     note: Makers markets are often held here, and a triathlon is planned for August 2027
