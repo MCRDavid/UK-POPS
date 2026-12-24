@@ -383,7 +383,11 @@ def test_the_map_page_has_its_parts_in_order(built):
     places = [html.index(part) for part in order]
     assert places == sorted(places)
     assert 'data-index="./assets/space-index.json"' in html
-    assert "data-id=" not in html  # the full list is on its own page
+    # The list starts with the open spaces nearest the middle; the full one has its own page.
+    first = re.findall(r'data-id="([^"]+)"', html)
+    assert first[0] == "example/example-square" and len(first) <= build_site.FIRST_LIST
+    assert "All 5 spaces" in html
+    assert 'data-value="open" aria-pressed="false">Open <span data-count>4</span>' in html
 
 
 def test_filters_that_could_change_nothing_are_left_out(built):
@@ -495,12 +499,45 @@ def test_rules_for_a_council_area_show_on_its_page_and_its_spaces(built):
 
 
 def test_nearby_spaces_and_distances(built):
-    assert build_site.about_distance(20) == "next to it"
-    assert build_site.about_distance(212) == "about 200 metres away"
-    assert build_site.about_distance(990) == "about 1 kilometre away"
-    assert round(build_site.distance((-2.24, 53.48), (-2.24, 53.489))) == 1001
+    assert build_site.about_distance(20) == "less than 100 metres"
+    assert build_site.about_distance(212) == "about 200 metres"
+    assert build_site.about_distance(990) == "about 1 kilometre"
     html = space_html(built, "example/example-square")
     assert "Close by" in html and "About 150 metres away" in html
+
+
+def test_the_about_page_explains_every_label_and_counts_the_facts(built):
+    html = (built / "about" / "index.html").read_text(encoding="utf-8")
+    assert set(build_site.BASIS_MEANINGS) == set(build_site.BASIS_LABELS)
+    for basis, label in build_site.BASIS_LABELS.items():
+        assert label.replace("'", "&#39;") in html, basis
+        assert build_site.BASIS_MEANINGS[basis].replace("'", "&#39;") in html, basis
+    facts = dict(build_site.facts_known(list(build_site.validate(FIXTURES).spaces.values())))
+    assert facts["Whether it is open, planned or closed"] == 5
+    assert facts["Whether it is step-free"] == 2
+    assert facts["Its outline on the map"] == 2
+    walk = space_html(built, "example/example-walk")
+    assert 'href="../../../about/#words"' in walk and 'id="words"' in html
+
+
+def test_a_council_page_links_to_its_parts(built):
+    html = (built / "councils" / "example" / "index.html").read_text(encoding="utf-8")
+    for part in ("open", "not_yet", "rules", "documents"):
+        assert f'href="#{part}"' in html and f'id="{part}"' in html, part
+
+
+def test_where_a_space_is_in_words_and_in_the_search(built):
+    square = space_html(built, "example/example-square")
+    assert (
+        "Near EX1 1EX, in Example Central ward. The nearest stop is Example Cross tram stop, "
+        "about 250 metres away."
+    ) in square
+    index = json.loads((built / "assets" / "space-index.json").read_text(encoding="utf-8"))
+    near = {space["id"]: space.get("near") for space in index["spaces"]}
+    assert near["example/example-square"] == "EX1 1EX Example Central Example Cross"
+    # Looked up for a point the walk no longer has.
+    assert near["example/example-walk"] is None
+    assert "Moved Since" not in space_html(built, "example/example-walk")
 
 
 def test_a_summary_becomes_short_paragraphs_with_no_words_changed():

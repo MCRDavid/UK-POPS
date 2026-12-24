@@ -63,6 +63,21 @@ Next: the rest of Manchester, then Salford and the other eight councils.
 Next: go through every other space, move its point onto the space where it can be found,
 and draw an approximate outline.
 
+## 2026-12-24 (early): where each space is, in words
+
+- Each space's page says the nearest postcode, its ward and the nearest tram stop, railway
+  station or bus stop, and the search finds spaces by them. They come from postcodes.io and
+  NaPTAN, both open data, through `pipeline/places.py`.
+- An entry is left out when the point has moved since it was looked up, so run
+  `uv run python -m pipeline.places --changed` after moving points.
+
+- The about page explains every label and a few planning words, and counts how many spaces
+  have each fact. Council pages start with links to their parts.
+- The map page no longer jumps while it loads: the search, the counts and the first spaces of
+  the list are in the page from the start.
+
+Next: a second look at every page, by keyboard, in high contrast and on small screens.
+
 ## 2026-12-24 (early): space pages that answer first
 
 - Space pages start with the answers a visitor wants, each with the number of its source.

@@ -17,6 +17,7 @@
 <link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
 {% block head %}{% endblock %}
 <link rel="stylesheet" href="{{ root }}assets/app.css">
+<noscript><link rel="stylesheet" href="{{ root }}assets/no-script.css"></noscript>
 </head>
 <body>
 <a class="skip-link" href="#{{ skip_target | default('main') }}">{{ skip_text | default('Skip to main content') }}</a>
