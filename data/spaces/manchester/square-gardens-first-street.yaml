@@ -33,6 +33,12 @@ features:
   - kind: seating
     note: As planned
     source: s7
+  - kind: lighting
+    note: Column and festoon lights, as planned in 2019
+    source: s15
+  - kind: events
+    note: Room for outdoor events and market stalls, as planned in 2019
+    source: s15
 sources:
   s1:
     kind: decision_notice
@@ -136,6 +142,16 @@ sources:
     title: Acer, Square Gardens (OpenStreetMap way 1217569813)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1217569813
+    checked: 2026-12-24
+  s15:
+    kind: planning_application
+    title: Landscape design statement for application 125573/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PutmlIAB
+    planning_reference: 125573/FO/2019
+    clause: >-
+      Sections 4.1 (landscape masterplan), 4.2 (users and uses) and 4.6 (feature
+      lighting)
     checked: 2026-12-24
 verification:
   level: unverified

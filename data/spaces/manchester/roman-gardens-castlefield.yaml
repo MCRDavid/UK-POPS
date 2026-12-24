@@ -29,6 +29,9 @@ features:
   - kind: planting
     note: A public garden
     source: s2
+  - kind: seating
+    note: A timber stage to sit on, as planned in 2023
+    source: s8
 sources:
   s1:
     kind: decision_notice
@@ -79,6 +82,13 @@ sources:
     publisher: Castlefield Forum
     url: https://www.ourcastlefield.co.uk/roman-gardens
     checked: 2026-12-23
+  s8:
+    kind: planning_application
+    title: Note on the timber stage for application 136246/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNFGWIA5
+    planning_reference: 136246/FO/2023
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

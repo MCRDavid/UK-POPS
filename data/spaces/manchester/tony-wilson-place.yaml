@@ -19,7 +19,8 @@ location:
       Whitworth Street West
 ownership:
   type: private
-  sources: [s2]
+  manager: A management company, as described in 2017
+  sources: [s2, s8]
 access:
   basis: unknown
   sources: [s5]
@@ -27,6 +28,12 @@ features:
   - kind: art
     note: A statue, approved in 2017
     source: s1
+  - kind: planting
+    note: Trees near the statue, as described in 2017
+    source: s8
+  - kind: cycle_parking
+    note: Bike racks near the statue, as described in 2017
+    source: s8
 sources:
   s1:
     kind: decision_notice
@@ -78,6 +85,14 @@ sources:
     url: https://www.placenorthwest.co.uk/?p=419388
     document_date: 2014-09-12
     checked: 2026-12-23
+  s8:
+    kind: planning_application
+    title: Design and access statement for application 115937/FO/2017
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxY0zIAF
+    planning_reference: 115937/FO/2017
+    clause: Site description
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

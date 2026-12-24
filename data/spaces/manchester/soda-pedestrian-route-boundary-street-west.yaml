@@ -87,6 +87,15 @@ sources:
     publisher: Bailey Street Furniture Group
     url: https://www.bsfg.co.uk/casestudy/soda-school-of-digital-arts-manchester
     checked: 2026-12-23
+  s7:
+    kind: decision_notice
+    title: Decision for application 049132/FO/CITY2/96 (pedestrian routes on the All Saints campus)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0Q0sIAF
+    planning_reference: 049132/FO/CITY2/96
+    clause: Condition 7 (pedestrian and cycle routes)
+    document_date: 2000-03-31
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -98,5 +107,8 @@ summary: >-
   the place of part of Higher Chatham Street, which would be closed to traffic and built
   over. It describes a gap of 7.5 metres between the buildings, with paving, stone
   benches, planters and lighting. The university signed the application form as sole
-  owner. The council approved the maintenance plans on 15 October 2021. No page was
-  found that says whether the route is open to everyone.
+  owner. The council approved the maintenance plans on 15 October 2021. An older
+  permission of 31 March 2000 covers the block this route is in. Its condition 7 says
+  the walking and cycling routes on the approved drawings must be available to the
+  public at all times. Those drawings are not online, so it is not known whether they
+  show this route or if the condition still applies here.

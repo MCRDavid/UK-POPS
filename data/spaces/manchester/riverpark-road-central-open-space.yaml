@@ -1,0 +1,57 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/riverpark-road-central-open-space
+name: Central open space, Riverpark Road (planned)
+council: manchester
+status: approved
+space_type: park
+level: ground
+location:
+  osm_point: way/37056198
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Riverpark
+    Road (way 37056198, read 24 December 2026), the street beside the site, so this
+    point is only a rough guide
+  accuracy: rough
+ownership:
+  type: private
+  sources: [s2]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Committee report for application 142464/FO/2025 (Riverpark Road homes)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxE8zIAF
+    planning_reference: 142464/FO/2025
+    clause: Description of the proposal; Open Space and Sports Provision
+    document_date: 2025-11-20
+    checked: 2026-12-24
+  s2:
+    kind: s106_agreement
+    title: Section 106 agreement for 142464/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000bGlNdIAK
+    planning_reference: 142464/FO/2025
+    clause: Recital B (freehold owner)
+    document_date: 2026-03-25
+    checked: 2026-12-24
+  s3:
+    kind: openstreetmap
+    title: Riverpark Road, beside the site (OpenStreetMap way 37056198)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/37056198
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A planned open space in the middle of 498 homes on a former trading estate in Newton
+  Heath. The report to the planning committee of 20 November 2025 calls it a central
+  public open space, with informal play areas, seating and wildlife-friendly planting.
+  The council gave permission on 25 March 2026. A company owned the freehold when the
+  legal agreement was signed that day. The agreement deals with money for affordable
+  homes and has no terms on public access. No page was found that shows whether building
+  has started.

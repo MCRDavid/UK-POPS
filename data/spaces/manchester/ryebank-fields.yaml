@@ -51,6 +51,32 @@ sources:
     publisher: Manchester Metropolitan University
     url: https://mmu.ac.uk/ryebank-fields
     checked: 2026-12-24
+  s5:
+    kind: committee_report
+    title: Committee report for 142223/FO/2025 (120 homes at Ryebank Fields)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fntdHIAQ
+    planning_reference: 142223/FO/2025
+    clause: Recommendation (agreement terms on public open space and paths)
+    document_date: 2026-12-17
+    checked: 2026-12-24
+  s6:
+    kind: decision_notice
+    title: Decision notice for 143413/FO/2025 (community woodland and meadow)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000boDT5IAM
+    planning_reference: 143413/FO/2025
+    clause: Conditions 4 and 8
+    document_date: 2026-09-28
+    checked: 2026-12-24
+  s7:
+    kind: planning_application
+    title: Operational statement for 143413/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000ZIwD1IAL
+    planning_reference: 143413/FO/2025
+    clause: Paragraph 2(a)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -58,6 +84,11 @@ summary: >-
   About ten acres of former playing fields in Chorlton, owned by a university since the
   1970s. Clay was dug there before the fields were made. A September 2026 report said
   its owner closed the site to the public in 2020 after asbestos was found near the
-  surface. The council approved two different plans in 2026: a community woodland and
-  meadow in September, and 120 homes in December. The reports say what happens is the
-  landowner's decision.
+  surface. Two different plans went to the council in 2026. On 28 September it approved
+  a community woodland and meadow (143413/FO/2025). Condition 8 says that use must
+  follow a statement under which the land is open to the public at all times, apart from
+  areas kept for wildlife. On 17 December the planning committee backed 120 homes
+  (142223/FO/2025). The report for that meeting asks for a legal agreement that keeps
+  the planned open spaces and paths open to the public for good. That application had no
+  decision notice on 24 December 2026. The reports say what happens is the landowner's
+  decision.

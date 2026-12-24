@@ -26,6 +26,12 @@ features:
   - kind: art
     note: The Sphere and Cone sculpture, approved in 2013
     source: s1
+  - kind: seating
+    note: Benches, listed in 2013
+    source: s4
+  - kind: planting
+    note: Trees, listed in 2013
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -49,6 +55,14 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/14224891
     checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Application form for 103902/FO/2013/C1 (sculpture)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q4GJHIA3
+    planning_reference: 103902/FO/2013/C1
+    clause: Question 14 (existing use)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -56,7 +70,8 @@ summary: >-
   An open space in front of St Peter's House on Oxford Road, by the University of
   Manchester. Planning permission 103902/FO/2013/C1 (December 2013) allowed a sculpture,
   The Sphere and Cone, to be put in what the permission calls the public open space in
-  front of the building. In October 2024 the building was put up for sale. A report said
-  a charity's trustees held the building then, but did not say whether that included the
-  open space, or whether it was sold. No page was found that says who manages the space
-  today, and the legal basis for public access is not yet confirmed.
+  front of the building. The application form said this space, with trees and benches,
+  belonged with the building. In October 2024 the building was put up for sale. A report
+  said a charity's trustees held the building then, but did not say whether that
+  included the open space, or whether it was sold. No page was found that says who
+  manages the space today, and the legal basis for public access is not yet confirmed.

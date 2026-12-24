@@ -247,6 +247,16 @@
     "metres": 250
    }
   },
+  "manchester/arrowfield-estate-green-chorlton": {
+   "point": 2492115958,
+   "postcode": "M21 7UL",
+   "ward": "Chorlton Park",
+   "stop": {
+    "kind": "tram",
+    "name": "Withington",
+    "metres": 640
+   }
+  },
   "manchester/aspin-lane-green-link-angel-meadow": {
    "point": 1513449707,
    "postcode": "M4 4GS",
@@ -985,6 +995,16 @@
     "kind": "rail",
     "name": "Manchester Piccadilly",
     "metres": 270
+   }
+  },
+  "manchester/leaf-street-community-garden-hulme": {
+   "point": 3116197042,
+   "postcode": "M15 5FF",
+   "ward": "Hulme",
+   "stop": {
+    "kind": "rail",
+    "name": "Deansgate",
+    "metres": 530
    }
   },
   "manchester/leftbank-riverside-walkway": {
