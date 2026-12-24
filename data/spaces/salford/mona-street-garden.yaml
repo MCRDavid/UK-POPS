@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/mona-street-garden
 name: Mona Street Garden
 council: salford
-status: unknown
+status: partly_open
 space_type: community_garden
 level: ground
 location:
@@ -13,7 +14,9 @@ location:
     itself
   accuracy: nearby
 ownership:
-  type: unknown
+  type: public_body
+  manager: A group of local people
+  sources: [s3, s4]
 access:
   basis: unknown
   hours_kind: set
@@ -37,10 +40,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/173180766
     checked: 2026-12-22
+  s3:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Cheltenham Street and Mona Street (community project)
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Mona Street - Salford
+    publisher: Manchester Urban Diggers
+    url: https://wearemud.org/previous-projects/monastreet
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A community garden on a former car park, set up by the social enterprise Manchester
-  Urban Diggers with other groups. An August 2021 report said it was open to the public
-  every Tuesday afternoon and that the City Council was involved.
+  A community garden on a former car park, about five minutes' walk from Salford
+  precinct. It was set up again by a social enterprise with the council's health
+  improvement team and other groups, for growing food, workshops and wellbeing sessions.
+  An August 2021 report said it was open to the public every Tuesday afternoon. The
+  social enterprise has since moved on, and says local people now work there every week.

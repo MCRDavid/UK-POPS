@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (night): missing facts for Salford, part 3
+
+- The last 41 Salford spaces were researched: the Crescent and Pendleton, the north and the
+  west of the city. 28 pages changed. For the other 13, nothing new could be shown.
+- Six now show as open and one as partly open, with a source for each. Salford Rise and the
+  Walkden boulevard now show as under construction.
+- The open space east of Boothstown went back from approved to proposed. News reports said it
+  was approved, but the council's register does not show a decision yet.
+- 13 more show the kind of owner. No owner is named.
+- Every Salford space has now been through this pass once.
+
+Next: nothing planned for Salford facts. Many hours, rules and step-free facts need a visit.
+
 ## 2026-12-24 (evening): missing facts for Salford, part 2
 
 - 25 more Salford spaces were researched: New Bailey, Chapel Street, Greengate, MediaCity,
