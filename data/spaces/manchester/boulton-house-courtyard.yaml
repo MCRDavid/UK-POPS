@@ -1,0 +1,61 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/boulton-house-courtyard
+name: Boulton House courtyard, Chorlton Street
+council: manchester
+status: approved
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/188051168
+  how_placed: >-
+    Placed on Boulton House as mapped (OpenStreetMap way 188051168, read 24 December
+    2026). The planned courtyard is behind it
+  accuracy: nearby
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 143253/FO/2025 (Boulton House)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKIAbIAP
+    planning_reference: 143253/FO/2025
+    clause: >-
+      Description (public realm), condition 18 (how the Hart Street entrance is run) and
+      the condition on access for disabled people
+    document_date: 2025-09-18
+    checked: 2026-12-24
+  s2:
+    kind: council_report
+    title: Delegated officer report for application 143253/FO/2025
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKN0eIAH
+    planning_reference: 143253/FO/2025
+    clause: >-
+      Description of the works, and the sections on permeability and on crime and public
+      disorder
+    checked: 2026-12-24
+  s3:
+    kind: openstreetmap
+    title: Boulton House (OpenStreetMap way 188051168)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/188051168
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A landscaped courtyard planned in the middle of the Boulton House site, with trees and
+  shrubs. The council approved it on 18 September 2025 as part of a plan to turn the
+  building into serviced apartments (143253/FO/2025). The officer report calls it public
+  realm and says it would make a walking route from Hart Street to Bloom Street. Hart
+  Street is a dead end behind a gate today. The report says access from Hart Street
+  should be controlled until all the buildings on that street are in use. Condition 18
+  asks for a plan that covers the hours, any gates and who keeps watch. No source was
+  found that says work has started.
