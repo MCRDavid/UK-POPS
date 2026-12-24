@@ -559,9 +559,10 @@ def test_the_list_beside_the_map_follows_the_map(visit, site):
     expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
     # Open spaces come first; the only planned one is last.
     assert _results(v.page)[-1] == "example/example-gardens"
-    # A place far from every space.
+    # A place far from every space. The blank page between them stops the first map writing
+    # its own position over the address.
+    v.page.goto("about:blank")
     v.page.goto(site + "#14/53.9/-2.9")
-    v.page.reload()
     _wait_for_map(v.page)
     expect(v.page.locator("#results-count")).to_have_text(
         "None in this part of the map; 5 elsewhere."
