@@ -3,7 +3,7 @@ id: manchester/one-port-street-garden
 name: Urban garden, One Port Street
 council: manchester
 status: unknown
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/1579299692
@@ -18,6 +18,9 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: news
@@ -79,10 +82,9 @@ summary: >-
   and the public, planted with more than 50 trees. Reports speak of about 22,000 square
   feet of public green space there in all, but one also lists the garden with the
   residents' facilities. The flats were approved in 2022 (132489/FO/2021). A change
-  approved in May 2025 (142363/NMC/2025) keeps a private residents' courtyard and separate
-  public gardens with play features and seating. It removed a planned gate on Great
-  Ancoats Street, so that a footpath runs through to the Tariff Street scheme next door.
-  The officer's report says this removes earlier controls that would have limited access
-  at certain hours. The council approved the public realm details in September 2025. The
-  applicant is a company, so the owner is likely private. The documents read do not set
-  opening hours or a legal right of public access.
+  approved in May 2025 (142363/NMC/2025) keeps a private residents' courtyard and
+  separate public gardens with play features and seating. It removed a planned gate on
+  Great Ancoats Street, so that a footpath runs through to the Tariff Street scheme next
+  door. The officer's report says this removes earlier controls that would have limited
+  access at certain hours. The council approved the public realm details in September
+  2025.

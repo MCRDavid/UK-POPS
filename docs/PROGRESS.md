@@ -307,9 +307,10 @@ Next: run `uv run python -m pipeline.osm_details --changed` whenever outlines ar
   when a fact comes from a plan and was not checked on site.
 - Woods, nature reserves, community gardens and waterside places now have their own kind.
 - A step-free note now shows even when the answer itself is not known.
+- Later the same day: the last six pages that still needed it (four in Salford, one in
+  Manchester and one in Wigan).
 
-Next: the same for the rest of Salford and the other eight councils once their new facts are
-merged.
+Next: nothing left from this pass.
 
 ## 2026-12-24 (early): a map page and lists for hundreds of spaces
 
