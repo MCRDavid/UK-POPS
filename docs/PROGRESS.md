@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): what proves each answer
+
+- On a space's page, "What keeps it open" now cites only the documents that can prove it.
+  Before, it also cited every source used for the hours and closures.
+- A source that is a web page is called "Web page" instead of "Other", and a planning
+  reference that is already in a document's title is not repeated.
+
+Next: other ways of showing the map, kept as pictures to choose from.
+
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
 
 The rest of the Manchester spaces, and four in Oldham and Rochdale, were checked against
