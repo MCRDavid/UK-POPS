@@ -42,6 +42,7 @@ let selected = null;
 
 function say(text, { quiet = false } = {}) {
   status.textContent = text;
+  status.classList.remove("map-loading");
   status.classList.toggle("visually-hidden", quiet);
 }
 

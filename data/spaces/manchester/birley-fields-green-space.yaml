@@ -3,7 +3,7 @@ id: manchester/birley-fields-green-space
 name: Green space planned at Birley Fields, Hulme
 council: manchester
 status: proposed
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/136104915
@@ -76,5 +76,4 @@ summary: >-
   residents and the public. A December 2026 report said more than half of the site would
   be landscaped, and that work could start in autumn 2027 and finish in late 2029. The
   council is the landowner now. In a notice of 1 July 2026 it said it intends to dispose
-  of the land, which it calls open space. The outcome was not found. The documents read
-  do not set opening hours or state a legal right of public access.
+  of the land, which it calls open space. The outcome was not found.

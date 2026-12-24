@@ -3,7 +3,7 @@ id: manchester/birley-campus-gardens
 name: Birley campus plaza and gardens, Hulme
 council: manchester
 status: open
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/693554801
@@ -26,6 +26,16 @@ ownership:
 access:
   basis: unknown
   sources: [s5]
+features:
+  - kind: planting
+    note: Lawns, a herb garden and a community orchard
+    source: s1
+  - kind: water
+    note: An eco garden with wetland
+    source: s1
+  - kind: events
+    note: Space for community events
+    source: s1
 sources:
   s1:
     kind: other
@@ -73,5 +83,4 @@ summary: >-
   landscape architect describes an open public realm that keeps the walking routes
   people already used, with public gardens and space for community events. A university
   page says the herbs in the sensory garden are available to all, and that people may
-  pick some of the woodland plants. The pages read do not say who owns the land, set
-  opening hours or state a legal right of public access.
+  pick some of the woodland plants.

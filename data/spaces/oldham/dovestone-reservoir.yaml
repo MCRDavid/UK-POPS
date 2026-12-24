@@ -3,7 +3,7 @@ id: oldham/dovestone-reservoir
 name: Dovestone Reservoir
 council: oldham
 status: unknown
-space_type: other
+space_type: nature
 level: ground
 location:
   osm_point: way/76145242
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A reservoir
+    source: s1
 sources:
   s1:
     kind: news
@@ -36,6 +40,4 @@ verification:
 summary: >-
   A reservoir and moorland on the edge of Saddleworth, run by a water company. In 2020
   the company said the site is open countryside, with public rights of way and land that
-  has to stay open under the Countryside and Rights of Way Act. Who owns each part, and
-  which paths and areas those rights cover, were not checked. The legal basis for access
-  beyond any public rights of way is not yet confirmed.
+  has to stay open under the Countryside and Rights of Way Act.

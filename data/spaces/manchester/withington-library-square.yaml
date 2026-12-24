@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/withington-library-square
 name: Square outside Withington Library, Rutherford Place
 council: manchester
@@ -15,6 +15,14 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: planting
+    source: s2
+  - kind: events
+    note: A craft market on the last Saturday of each month
+    source: s4
 sources:
   s1:
     kind: news
@@ -36,11 +44,16 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/319634782
     checked: 2026-12-22
+  s4:
+    kind: listing
+    title: Our Markets
+    publisher: Pop Up Market Co
+    url: https://popupmarketco.co.uk/pages/our-markets
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square with seating and planting at the edge of Withington village centre, made
-  by the City Council in 2025 with government funding. An April 2026 article described
-  people using it. The pages read do not say who owns it or state a legal right of public
-  access.
+  A public square with seating and planting at the edge of Withington village centre,
+  made by the City Council in 2025 with government funding. An April 2026 article
+  described people using it. A monthly craft market is held there, outside the library.

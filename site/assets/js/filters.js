@@ -194,6 +194,7 @@ function send(reason) {
 }
 
 function apply(reason) {
+  if (!index) return; // start() applies what was chosen once the spaces are here
   const filter = current();
   const found = searched(filter);
   const shown = found.filter((space) => fits(space, filter));
@@ -219,7 +220,8 @@ function openPanel(open) {
 
 function readAddress() {
   const params = new URLSearchParams(window.location.search);
-  field("q").value = params.get("q") ?? "";
+  // Keep anything typed while the page was loading.
+  field("q").value ||= params.get("q") ?? "";
   for (const name of SELECTS) {
     const value = params.get(name);
     if (value && Array.from(field(name)?.options ?? []).some((option) => option.value === value)) {
@@ -230,15 +232,10 @@ function readAddress() {
   if (field("hide")) field("hide").checked = params.get("hide") === "customers_only";
 }
 
+// The form works from the first moment: what is typed or chosen while the spaces load is
+// applied when they arrive.
 async function start() {
   if (!form) return;
-  try {
-    index = await loadIndex(form.dataset.index);
-  } catch {
-    return; // the form stays hidden; every space shows
-  }
-  readAddress();
-  form.hidden = false;
   toggle.addEventListener("click", () => openPanel(panel.hidden));
   field("q").addEventListener("input", () => apply("search"));
   panel.addEventListener("change", () => apply("filter"));
@@ -280,6 +277,13 @@ async function start() {
       }, 200);
     });
   }
+  try {
+    index = await loadIndex(form.dataset.index);
+  } catch {
+    form.hidden = true; // every space still shows
+    return;
+  }
+  readAddress();
   apply("start");
 }
 

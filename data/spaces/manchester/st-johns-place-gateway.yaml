@@ -19,6 +19,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Trees, as planned in 2020
+    source: s4
+  - kind: art
+    note: Public art, as planned in 2020
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -104,6 +111,4 @@ summary: >-
   changes to that scheme on 29 January 2020. It asked for a maintenance strategy for the
   outdoor areas. Building 2, now called the Globe Building, was finished in May 2022. In
   March 2026 the St John's Place plot, meant for a tower, was still listed as a future
-  development site. The pages read do not say how much of the public space around the
-  Globe Building is finished. They do not set opening hours or state a legal right of
-  public access.
+  development site.

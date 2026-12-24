@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/soda-pedestrian-route-boundary-street-west
 name: School of Digital Arts pedestrian route, Boundary Street West
@@ -18,7 +18,20 @@ ownership:
   sources: [s3, s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2020 officer report says the route would be level and free of obstacles
+  step_free_source: s1
   sources: [s1]
+features:
+  - kind: seating
+    note: Stone benches, as planned in 2020
+    source: s1
+  - kind: planting
+    note: Planters, as planned in 2020
+    source: s1
+  - kind: lighting
+    note: As planned in 2020
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -60,16 +73,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/693555191
     checked: 2026-12-23
+  s6:
+    kind: other
+    title: SODA School of Digital Arts, Manchester (case study)
+    publisher: Bailey Street Furniture Group
+    url: https://www.bsfg.co.uk/casestudy/soda-school-of-digital-arts-manchester
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped walking and cycling route between Boundary Street West and Rosamond
   Street West, beside the School of Digital Arts at Manchester Metropolitan University.
-  The officer report for the April 2020 permission (125565/JO/2019) says it takes the
-  place of part of Higher Chatham Street, which would be closed to traffic and built
+  The school opened in June 2022, and a supplier dates the outdoor works to March 2023.
+  The officer report for the April 2020 permission (125565/JO/2019) says the route takes
+  the place of part of Higher Chatham Street, which would be closed to traffic and built
   over. It describes a gap of 7.5 metres between the buildings, with paving, stone
-  benches, planters and lighting. The report says the route would be level and free of
-  obstacles. The university signed the application form as sole owner. The council
-  approved the maintenance plans on 15 October 2021. The documents read do not set
-  opening hours or state a legal right of public access.
+  benches, planters and lighting. The university signed the application form as sole
+  owner. The council approved the maintenance plans on 15 October 2021. No page was
+  found that says whether the route is open to everyone.

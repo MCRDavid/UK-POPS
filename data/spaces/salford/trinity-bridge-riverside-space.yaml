@@ -15,6 +15,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: regeneration_framework
@@ -41,8 +45,8 @@ verification:
   last_reviewed: 2026-12-23
 summary: >-
   A paved space beside the River Irwell, where the Trinity Bridge footbridge lands in
-  Salford. The City Council's 2022 plan for Chapel Wharf calls it one of the biggest areas
-  of open space on this part of the river. The plan suggests turning much of it green, with
-  terraces stepping down to the water. The council's river strategy also marks it as a
-  public space. The plan says most land in the wider area is privately held, but not who
-  owns this space. No legal right of public access is stated.
+  Salford. The City Council's 2022 plan for Chapel Wharf calls it one of the biggest
+  areas of open space on this part of the river. The plan suggests turning much of it
+  green, with terraces stepping down to the water. The council's river strategy also
+  marks it as a public space. The plan says most land in the wider area is privately
+  held, but not who owns this space.

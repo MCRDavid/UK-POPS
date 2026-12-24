@@ -1,10 +1,10 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/great-bridgewater-street-canalside
 name: 70 Great Bridgewater Street canalside public realm
 council: manchester
 status: approved
-space_type: other
+space_type: waterside
 level: ground
 location:
   point: [-2.24611, 53.474685]
@@ -28,15 +28,22 @@ sources:
     planning_reference: 137638/FO/2023
     clause: Part 1 (proposal), condition 5 (lift to canalside level, its management and access to it) and condition 6 (landscaping details)
     checked: 2026-12-22
+  s2:
+    kind: news
+    title: Manchester's Havelock on the block with £60m price tag
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchesters-havelock-on-the-block-with-60m-price-tag/
+    document_date: 2026-06-10
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   An area of public realm beside 70 Great Bridgewater Street, running down to the canal
   side. Planning permission 137638/FO/2023 (decided on 2 February 2024) covers improving
   it: bringing back an outside lift to the canalside level, upgrading the stairs and the
   canalside railings, and new planting and seating. Condition 5 asks for a management
   strategy that covers securing the lift and giving access to it, and says the lift is
-  to be kept working. The applicant was a company, so the owner is likely private.
-  Whether the works are done was not checked, and the legal basis for public access is
-  not yet confirmed.
+  to be kept working. The office building, now called Havelock, was refitted by July
+  2024 and was for sale in June 2026. No page was found that says whether the canalside
+  works are done.

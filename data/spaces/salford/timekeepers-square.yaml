@@ -16,6 +16,9 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: art
+    source: s1
 sources:
   s1:
     kind: news
@@ -35,5 +38,4 @@ verification:
 summary: >-
   A square with artworks at the centre of 36 houses near St Philip's Church, off Chapel
   Street. An architecture magazine calls it a new public square and says the car park
-  courtyards behind the houses are private. The page read does not say who owns the square,
-  set opening hours or state a legal right of public access.
+  courtyards behind the houses are private.

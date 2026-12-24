@@ -7,10 +7,20 @@
 <p>{{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} so far in the area of {{ council.name }}. A space missing here may simply not have been researched yet.</p>
 {% if council_spaces %}
 <p class="page-actions"><a class="button" href="{{ root }}?council={{ council.id }}">{{ icon("pin") }}See them on the map</a></p>
+<nav aria-label="On this page">
+  <ul class="area-list">
+    {% for key, (label, statuses) in status_groups.items() %}
+    {% set found = council_spaces | selectattr("status", "in", statuses) | list %}
+    {% if found %}<li><a href="#{{ key }}">{{ label }}</a> {{ found | length }}</li>{% endif %}
+    {% endfor %}
+    {% if council.area_rules %}<li><a href="#rules">Rules across {{ short }}</a></li>{% endif %}
+    <li><a href="#documents">Planning documents</a></li>
+  </ul>
+</nav>
 {% for key, (label, statuses) in status_groups.items() %}
 {% set found = council_spaces | selectattr("status", "in", statuses) | list %}
 {% if found %}
-<h2>{{ label }} <span class="group-count">{{ found | length }}</span></h2>
+<h2 id="{{ key }}">{{ label }} <span class="group-count">{{ found | length }}</span></h2>
 <ul class="space-list space-columns">
   {% for space in found %}
   {{ space_row(root, space) }}
@@ -21,11 +31,11 @@
 {% endif %}
 
 {% if council.area_rules %}
-<h2>Rules across {{ short }}</h2>
+<h2 id="rules">Rules across {{ short }}</h2>
 {{ area_rules(council) }}
 {% endif %}
 
-<h2>Where its planning documents are</h2>
+<h2 id="documents">Where its planning documents are</h2>
 <dl class="facts">
   <dt>Planning register</dt><dd>{% if council.planning_register_url %}<a href="{{ council.planning_register_url }}">Search the council's planning applications</a>{% else %}Not yet recorded{% endif %}</dd>
   <dt>Section 106 publications</dt><dd>{% if council.s106_publications %}<ul>{% for url in council.s106_publications %}<li><a href="{{ url }}">Published list or report {{ loop.index }}</a></li>{% endfor %}</ul>{% else %}None recorded yet{% endif %}</dd>

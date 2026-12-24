@@ -17,6 +17,10 @@ ownership:
 access:
   basis: unknown
   sources: [s5]
+features:
+  - kind: art
+    note: A statue, approved in 2017
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -80,5 +84,4 @@ summary: >-
   application for a statue gives the existing use as "Public Square", and its ownership
   certificate says notice was given to a company as owner. The council approved the
   statue on 16 June 2017 (115937/FO/2017). Parts of the estate have been sold since, so
-  the owner may have changed. The pages and documents read do not set opening hours or a
-  legal right of public access.
+  the owner may have changed.

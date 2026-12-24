@@ -1,10 +1,10 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/holland-street-community-garden
 name: Community garden, Holland Street and Wardle Street
 council: manchester
-status: unknown
-space_type: park
+status: open
+space_type: community_garden
 level: ground
 location:
   osm_point: way/28038073
@@ -17,7 +17,18 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  step_free: "yes"
+  step_free_note: >-
+    Planned in 2011 with level access from the footpath and across the garden
+  step_free_source: s2
+  sources: [s2, s4]
+features:
+  - kind: seating
+    note: As planned in 2011
+    source: s1
+  - kind: planting
+    note: Raised planters, as planned in 2011
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -44,15 +55,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/28038073
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Residents Get Growing
+    publisher: Jigsaw Homes Group
+    url: https://www.jigsawhomes.org.uk/news/gardens-and-allotments/residents-get-growing/
+    document_date: 2022-06-29
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  An enclosed garden planned on open land between Holland Street and Wardle Street in
-  Miles Platting, with seating, raised planters, fencing and gates. The design statement
-  says a housing association looked after the land under a council housing contract. It
-  would run the garden for local residents and encourage the wider community to use it,
-  as a space that all can use. The council gave planning permission on 1 November 2011
-  and asked for a management strategy. The point on the map is on Wardle Street. Whether
-  the garden was built was not checked. The documents read do not say who owns the land,
-  set opening hours or state a legal right of public access.
+  A garden between Holland Street and Wardle Street in Miles Platting, with seating,
+  raised planters, fencing and gates. In June 2022 a housing association said the garden
+  was thriving, with local residents doing the gardening. The council had given planning
+  permission on 1 November 2011 and asked for a management strategy. The design
+  statement for that application says the garden would be a space that all can use, run
+  for local residents by a housing association that looked after the land under a
+  council housing contract. It describes level access from the footpath and across the
+  garden. The point on the map is on Wardle Street.

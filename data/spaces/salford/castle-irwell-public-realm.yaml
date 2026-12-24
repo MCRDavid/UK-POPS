@@ -15,6 +15,17 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    source: s1
+  - kind: sport
+    note: Outdoor sports facilities
+    source: s1
+  - kind: planting
+    source: s1
+  - kind: water
+    note: Beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: other
@@ -55,11 +66,11 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Walking trails, planting, open space and play areas on a housing estate finished in 2024,
-  on the old Manchester Racecourse beside the River Irwell. The landscape designers say the
-  outdoor sports and play facilities are free and open to everyone. The council's 2022
-  planning report on the third phase (22/80381/REM) says the public open space, laid out
-  with the first phase, was already available for use. The section 106 agreement (a legal
-  agreement tied to the outline permission, 18/71890/OUTEIA) covers payments towards sports
-  pitches and open space, not public access to this space. The pages and documents read do
-  not say who owns it or state a legal right of public access.
+  Walking trails, planting, open space and play areas on a housing estate finished in
+  2024, on the old Manchester Racecourse beside the River Irwell. The landscape
+  designers say the outdoor sports and play facilities are free and open to everyone.
+  The council's 2022 planning report on the third phase (22/80381/REM) says the public
+  open space, laid out with the first phase, was already available for use. The section
+  106 agreement (a legal agreement tied to the outline permission, 18/71890/OUTEIA)
+  covers payments towards sports pitches and open space, not public access to this
+  space.

@@ -3,7 +3,7 @@ id: salford/bridgewater-community-garden
 name: Bridgewater Community Garden
 council: salford
 status: open
-space_type: park
+space_type: community_garden
 level: ground
 location:
   osm_point: way/165515233
@@ -17,6 +17,12 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Fruit trees, herbs and raised beds
+    source: s1
+  - kind: seating
+    source: s1
 sources:
   s1:
     kind: news

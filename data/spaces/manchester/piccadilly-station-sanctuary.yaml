@@ -3,7 +3,7 @@ id: manchester/piccadilly-station-sanctuary
 name: Station Sanctuary garden, Piccadilly station
 council: manchester
 status: open
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: node/5064005964
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A community garden
+    source: s1
 sources:
   s1:
     kind: news
@@ -52,6 +56,4 @@ summary: >-
   March 2026 on a space that had been little used. Network Rail's announcement says it
   is for passengers, visitors and city residents. The social enterprise Sow the City
   designed and planted it with Network Rail, the National Trust and a Manchester charity
-  for women, and local groups, volunteers and schools garden there. The pages read do
-  not say who owns the land, who will look after the garden in the long run, or when it
-  is open. They do not state a legal right of public access.
+  for women, and local groups, volunteers and schools garden there.

@@ -4,7 +4,7 @@ id: salford/waters-edge-riverside-space
 name: Riverside space by Waters Edge, Ordsall Lane
 council: salford
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/797035173
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: regeneration_framework

@@ -20,6 +20,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: As planned in 2012
+    source: s2
+  - kind: planting
+    note: Trees and planting, as planned in 2012
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -52,6 +59,4 @@ summary: >-
   (decided on 5 July 2012) covers an extension to the shopping precinct, a new indoor
   market and turning the road into public realm with landscaping. The applicant's public
   realm leaflet describes new public squares with seating, trees and planting at new
-  entrances to the centre. The applicant was a company, so the owner is likely private.
-  Whether the road was closed and the squares built was not checked, and the legal basis
-  for public access is not yet confirmed.
+  entrances to the centre.

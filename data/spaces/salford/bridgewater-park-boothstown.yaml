@@ -22,6 +22,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Bridgewater Canal
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -40,8 +44,8 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Woods and paths beside the Bridgewater Canal, west of Boothstown Marina. A 2010 plan made
-  for the council described about 15 hectares already used as an informal park. It said a
-  private company owned it and the council leased the western part. It suggested better
-  paths, seats and picnic areas. Whether that work was done, and who owns or leases the park
-  now, were not checked. The plan does not state a legal right of public access.
+  Woods and paths beside the Bridgewater Canal, west of Boothstown Marina. A 2010 plan
+  made for the council described about 15 hectares already used as an informal park. It
+  said a private company owned it and the council leased the western part. It suggested
+  better paths, seats and picnic areas. The plan does not state a legal right of public
+  access.

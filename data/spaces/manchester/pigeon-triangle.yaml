@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/pigeon-triangle
 name: Pigeon Triangle, Mayfield
 council: manchester
-status: approved
+status: open
 space_type: park
 level: ground
 location:
@@ -17,10 +17,11 @@ location:
     how_drawn: The small park named Pigeon Triangle in OpenStreetMap
 ownership:
   type: public_private_partnership
-  sources: [s7]
+  manager: The team that looks after Mayfield Park's planting
+  sources: [s7, s8]
 access:
   basis: unknown
-  sources: []
+  sources: [s8]
 sources:
   s1:
     kind: news
@@ -76,16 +77,23 @@ sources:
     planning_reference: 144737/FO/2025
     clause: Background B (owner of the freehold)
     checked: 2026-12-23
+  s8:
+    kind: other
+    title: Avanade Intelligent Garden in its permanent home in Manchester
+    publisher: Royal Horticultural Society
+    url: https://www.rhs.org.uk/shows-events/misc-shows/relocations/relocation-stories/avanade-intelligent-garden
+    document_date: 2026-12-10
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A small garden on a triangle of land between Piccadilly Station and Mayfield Park,
-  partly made from a 2025 Chelsea Flower Show garden. The council approved it on 26
-  March 2026 (144737/FO/2025). Its report describes a relaxed public space of about 0.07
-  hectares, with 19 new trees, seating, stepping stones and level access. Condition 6
-  asks for a security and management strategy with staff on site 24 hours a day. The
-  section 106 agreement, a legal agreement linked to the permission, says the
-  partnership behind the Mayfield development owns the freehold. The parts of the
-  documents read do not set opening hours or state a legal right of public access.
-  Whether the garden has opened was not confirmed.
+  once a traffic island and partly made from a 2025 Chelsea Flower Show garden. The
+  council approved it on 26 March 2026 (144737/FO/2025). In December 2026 the Royal
+  Horticultural Society described it as in place, with visitors able to try its tree
+  sensors. The officer report describes a relaxed public space of about 0.07 hectares,
+  with 19 new trees, seating, stepping stones and level access. Condition 6 asks for a
+  security and management strategy with staff on site 24 hours a day. The section 106
+  agreement, a legal agreement linked to the permission, says the partnership behind the
+  Mayfield development owns the freehold.

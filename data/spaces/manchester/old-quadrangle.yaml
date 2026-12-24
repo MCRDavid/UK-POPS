@@ -17,6 +17,12 @@ ownership:
 access:
   basis: unknown
   sources: [s5]
+features:
+  - kind: planting
+    note: A lawn and 16 new trees
+    source: s1
+  - kind: seating
+    source: s1
 sources:
   s1:
     kind: other
@@ -58,6 +64,4 @@ summary: >-
   park for more than 70 years and reopened on 21 June 2024 with a lawn, 16 new trees and
   seats, in a project run by the university's estates team. The university says it hopes
   the space will benefit staff, students and the wider community who visit. During
-  planting work in spring 2026 the main footpaths stayed open. The pages read do not say
-  who owns the land, whether the gates are ever closed, or state a legal right of public
-  access.
+  planting work in spring 2026 the main footpaths stayed open.

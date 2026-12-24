@@ -22,6 +22,10 @@ access:
   basis: public_highway
   free_to_enter: "yes"
   sources: [s4]
+features:
+  - kind: art
+    note: A wooden sculpture, reported in 2010
+    source: s1
 sources:
   s1:
     kind: news

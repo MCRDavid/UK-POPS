@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/river-irk-walkway-blackley-new-road
 name: River Irk walkway, Blackley New Road
@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irk, as approved in 2003
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -38,13 +42,12 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A riverside walkway by the River Irk, approved on 20 March 2003 with 57 homes on a
   former bleach works off Blackley New Road (066411/FO/NORTH1/02). Condition 20 says no
   home may be lived in until the walkway is finished. Condition 19 asks for a plan to
   look after the walkway, its setting and a nearby reservoir. The notice does not set
-  opening hours or state a legal right of public access. A company made the application,
-  so the owner is likely private. The point on the map is on Blackley New Road, not on
-  the walkway itself. Whether the walkway was built, and whether it is open to everyone,
-  was not checked. The legal basis for public access is not yet confirmed.
+  opening hours or state a legal right of public access. The point on the map is on
+  Blackley New Road, not on the walkway itself. No page was found that shows whether the
+  walkway was built or is open to everyone.

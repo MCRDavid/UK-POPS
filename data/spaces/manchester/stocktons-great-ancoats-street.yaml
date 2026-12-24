@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/stocktons-great-ancoats-street
 name: Public realm at the former Stocktons site, Great Ancoats Street (approved)
 council: manchester
@@ -11,10 +11,12 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Stocktons
     shop (node 11090435163, read 22 December 2026), on the site
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -36,13 +38,37 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/11090435163
     checked: 2026-12-22
+  s4:
+    kind: committee_report
+    title: Committee report for application 142535/FO/2025 (140 Great Ancoats Street)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fnwrJIAQ
+    planning_reference: 142535/FO/2025
+    clause: Applicant and the description of the public realm
+    document_date: 2026-12-17
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Stocktons redevelopment approved after councillor demands met
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/stocktons-redevelopment-approved-after-councillor-demands-met/
+    document_date: 2026-12-17
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Relentless scales down Ancoats skyscraper vision
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/relentless-scales-down-ancoats-skyscraper-vision/
+    document_date: 2026-08-18
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  New outdoor space planned with two towers on the former Stocktons furniture site. A
-  December 2026 report said plans for 723 flats with new public realm had been approved. An
-  earlier version, application 142535/FO/2025, set aside about 55 per cent of the four-acre
-  site for public realm. That version was refused, and the share in the approved plans was
-  not checked. The pages read do not say who owns it or state a legal right of public
-  access.
+  New outdoor space planned with two towers on the former Stocktons furniture site. The
+  council's planning committee approved the scheme on 17 December 2026: 723 homes,
+  offices and a food and drink unit (142535/FO/2025). It had turned down an earlier
+  version in January 2026. The committee report says there would be a small park between
+  the two buildings, and that public realm would take up 55 per cent of the site, with
+  trees, seating and places for children to play. The report also describes private
+  outdoor space for residents.

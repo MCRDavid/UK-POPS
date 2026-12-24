@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/moor-lane-public-realm
 name: Moor Lane public realm
 council: bolton
-status: unknown
+status: partly_open
 space_type: other
 level: ground
 location:
@@ -12,11 +12,12 @@ location:
     Street, Bolton (way 185171228, read 23 December 2026), so this point is only a rough
     guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_body
+  how_known: document
+  sources: [s5]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s5]
 sources:
   s1:
     kind: news
@@ -31,12 +32,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/185171228
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: Moor Lane Phase 2 Moves Towards Construction
+    publisher: AEW Architects
+    url: https://www.aewarchitects.com/journal/moor-lane-phase-2-moves-towards-construction/
+    document_date: 2026-07-10
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: GMPF commits £19m for 114 Bolton flats
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gmpf-commits-19m-for-114-bolton-flats/
+    document_date: 2026-06-18
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Bolton Council's public map of council land and highways
+    publisher: Bolton Council
+    url: https://maps.bolton.gov.uk/residents/
+    clause: My Maps, Property ownership and Transport and streets
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Public realm (the paths and spaces between buildings) planned with 208 homes on the
-  old Moor Lane bus station. A 2022 report said work had started, and that the design
-  included cycle paths and better walking routes. Whether the spaces are finished, and
-  who owns and looks after them, were not checked. The pages read do not state a legal
-  right of public access.
+  Streets, paths and small parks among new homes on the old Moor Lane bus station in
+  Bolton town centre. The first stage, with 44 houses and 60 flats, is finished. The
+  design has walking and cycling routes through the site. The second stage, with 114
+  flats and a new linear park, was about to start in summer 2026 and is due to finish in
+  early 2028. The council's public map lists the whole site as land it owns. The paths
+  between the homes are not marked as public highway on the council's map.

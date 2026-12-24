@@ -23,6 +23,11 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: other
@@ -47,7 +52,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  An area with seats, planting and room for cafe tables beside a car park and cycle hub. The
-  architects say it is open to people walking and cycling, and is a main route into Ancoats
-  Green. The hub had opened by September 2025. The pages read do not say who owns it or
-  state a legal right of public access.
+  An area with seats, planting and room for cafe tables beside a car park and cycle hub.
+  The architects say it is open to people walking and cycling, and is a main route into
+  Ancoats Green. The hub had opened by September 2025.

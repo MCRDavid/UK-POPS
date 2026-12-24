@@ -1,0 +1,27 @@
+{
+ "about": "Fictional postcodes and stops, for the tests",
+ "read": "2026-12-24",
+ "attribution": "Fictional",
+ "places": {
+  "example/example-square": {
+   "point": 2386232414,
+   "postcode": "EX1 1EX",
+   "ward": "Example Central",
+   "stop": {
+    "kind": "tram",
+    "name": "Example Cross",
+    "metres": 260
+   }
+  },
+  "example/example-walk": {
+   "point": 2681742410,
+   "postcode": "EX9 9EX",
+   "ward": "Moved Since",
+   "stop": {
+    "kind": "bus",
+    "name": "Old Place",
+    "metres": 100
+   }
+  }
+ }
+}

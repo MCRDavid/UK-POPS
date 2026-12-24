@@ -27,6 +27,10 @@ access:
     May be closed temporarily for emergencies, maintenance, repair or cleaning (Schedule 3,
     paragraph 9.3)
   sources: [s1]
+features:
+  - kind: planting
+    note: Mostly soft landscaping and an educational garden, as planned
+    source: s1
 sources:
   s1:
     kind: s106_agreement

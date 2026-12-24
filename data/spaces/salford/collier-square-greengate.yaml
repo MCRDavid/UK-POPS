@@ -18,11 +18,20 @@ ownership:
   sources: [s1]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     Every day, without restriction, once the square is in use. Short closures are
     allowed for emergencies, repairs, cleaning, safety or antisocial behaviour (2022
     section 106 agreement, Schedule 4, paragraphs 2.1(b) and 2.2)
+  step_free_note: >-
+    The section 106 agreement covers public access by wheelchair and mobility scooter
+    as well as on foot. Not checked on site
+  step_free_source: s1
   sources: [s1]
+features:
+  - kind: events
+    note: Space for events, in the 2022 agreement
+    source: s1
 sources:
   s1:
     kind: s106_agreement
@@ -67,5 +76,4 @@ summary: >-
   by wheelchair or by pedal cycle, and its plan is described as showing public access
   over privately owned land. The relevant parts are to be finished before the second and
   third towers are occupied, with temporary landscaping if the third phase starts late.
-  The council approved the Phase 2 public realm plans in February 2025. Whether all of
-  the square has been laid out was not checked.
+  The council approved the Phase 2 public realm plans in February 2025.

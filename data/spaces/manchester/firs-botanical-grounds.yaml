@@ -3,7 +3,7 @@ id: manchester/firs-botanical-grounds
 name: The Firs Botanical Grounds, Fallowfield
 council: manchester
 status: partly_open
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/23014096
@@ -17,9 +17,14 @@ ownership:
   sources: [s4]
 access:
   basis: unknown
+  hours_kind: set
   free_to_enter: "yes"
   hours: Open days only, such as 24 April 2026, 10am to 3pm
   sources: [s1, s4, s5]
+features:
+  - kind: planting
+    note: An old plant collection and greenhouses
+    source: s1
 sources:
   s1:
     kind: other
@@ -62,5 +67,4 @@ summary: >-
   A university research garden in Fallowfield with greenhouses and an old plant
   collection. The public can visit on free open days, such as 24 April 2026, and the
   university gives a contact for arranging a visit at other times. It says it hopes to
-  turn the site into a botanical garden for the city. The pages read do not say who owns
-  the land or state a legal right of public access.
+  turn the site into a botanical garden for the city.

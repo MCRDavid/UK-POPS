@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/electric-park
 name: Electric Park, Pollard Street
 council: manchester
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s1
 sources:
   s1:
     kind: news
@@ -45,12 +49,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1457211229
     checked: 2026-12-22
+  s5:
+    kind: news
+    title: General Projects gives 350,000 sq ft Manchester office scheme a makeover
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/general-projects-gives-350000-sq-ft-manchester-office-scheme-a-makeover/
+    document_date: 2024-01-04
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Hawkins\Brown redesigns its all-electric offices proposal in Manchester
+    publisher: The Architects' Journal
+    url: https://www.architectsjournal.co.uk/news/hawkinsbrown-redesigns-its-all-electric-offices-proposal-in-manchester
+    document_date: 2024-01-23
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: General Projects - Electric Park
+    publisher: General Projects
+    url: https://www.generalprojects.com/projects/electric-park
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  Public space planned around five office buildings by the Ashton Canal, on the grassland
-  known as New Islington Green. The developer promised between two and two and a half acres
-  of public green space. Reports in autumn 2022 said ground works had begun. Whether the
-  buildings or the green space have been finished was not confirmed. The pages read do not
-  say who owns it or state a legal right of public access.
+  Public space planned around five office buildings by the Ashton Canal, on the
+  grassland known as New Islington Green. The offices got planning permission in 2020.
+  Reports in autumn 2022 said ground works had begun. In December 2023 the developer
+  asked for changes to the design, and in January 2024 it hoped to start building that
+  year. Its website describes over two acres of public space beside the canal. No later
+  news was found, so whether the space has been built is not known.

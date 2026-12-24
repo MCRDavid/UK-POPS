@@ -15,6 +15,9 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: other
@@ -32,7 +35,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Planted space between three blocks of flats at New Bailey, near Salford Central station.
-  The architects say it was made for the community to spend time outdoors, and that people
-  on foot come first. Which parts anyone can use was not confirmed. The page read does not
-  say who owns it or state a legal right of public access.
+  Planted space between three blocks of flats at New Bailey, near Salford Central
+  station. The architects say it was made for the community to spend time outdoors, and
+  that people on foot come first.

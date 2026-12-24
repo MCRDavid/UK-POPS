@@ -6,7 +6,7 @@ id: salford/barbadense-roof-top-play-park
 name: Barbadense roof top play park, Waterfront Quay
 council: salford
 status: approved
-space_type: other
+space_type: roof_garden
 level: rooftop
 location:
   osm_point: way/438309387
@@ -26,6 +26,10 @@ access:
   closures: >-
     May be closed temporarily for emergencies, maintenance, repair or cleaning (Schedule 3,
     paragraph 9.3)
+  step_free_note: >-
+    The section 106 agreement describes a lift inside the building and stairs outside.
+    Not checked on site
+  step_free_source: s1
   sources: [s1]
 features:
   - kind: play

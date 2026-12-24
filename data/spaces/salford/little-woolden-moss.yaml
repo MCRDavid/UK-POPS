@@ -3,7 +3,7 @@ id: salford/little-woolden-moss
 name: Cadishead and Little Woolden Moss nature reserve
 council: salford
 status: open
-space_type: other
+space_type: nature
 level: ground
 location:
   osm_point: way/711872413
@@ -23,8 +23,21 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
-  hours: Open at all times, on the marked paths only (s1)
+  hours_kind: always
+  hours: Open at all times, on the marked paths only
+  step_free: partly
+  step_free_note: >-
+    A surfaced path runs round three sides to a viewing area. Kissing gates may not
+    suit mobility scooters or larger wheelchairs
+  step_free_source: s2
   sources: [s1]
+features:
+  - kind: planting
+    note: Peat bog with bog plants
+    source: s1
+  - kind: seating
+    note: A bench at the viewing area
+    source: s2
 sources:
   s1:
     kind: other

@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/heath-farm-lane-open-space
 name: Open space at Heath Farm Lane, Partington
 council: trafford
-status: unknown
+status: partly_open
 space_type: park
 level: ground
 location:
@@ -12,8 +12,10 @@ location:
     Lane, Partington (way 77249154, read 23 December 2026), so this point is only a
     rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: Trustgreen, a managing agent (from early 2027)
+  sources: [s4, s5]
 access:
   basis: unknown
   sources: []
@@ -38,12 +40,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/77249154
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Heath Farm Phase 4 newsletter, issue 3, winter 2026
+    publisher: Bovis Homes
+    url: https://www.bovishomes.co.uk/developments/greater-manchester/heath-farm-bovis-partington/download-newsletter
+    clause: Pages 3 and 5
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Heath Farm service charge budget, public open space
+    publisher: Bovis Homes
+    url: https://www.bovishomes.co.uk/developments/greater-manchester/heath-farm-bovis-partington/download-management-company-details
+    clause: Page 1
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Four large areas of public open space planned with 600 homes on a former gas storage
-  site in Partington. The scheme was approved in 2019. By July 2024, 148 homes were
-  finished and more were being built. Whether any of the open space is ready, and who
-  looks after it, were not checked. The pages read do not state a legal right of public
-  access.
+  site in Partington, approved in 2019. By winter 2026 the fourth building stage was
+  under way. The housebuilder's newsletter says the open spaces can be reached from
+  every stage and that the play areas are being inspected. It also says a planning
+  agreement asked for two play areas, one for small children and a larger one with
+  equipment. Residents pay a service charge for the upkeep, and a managing agent is due
+  to take over in early 2027. The agreement itself was not read.

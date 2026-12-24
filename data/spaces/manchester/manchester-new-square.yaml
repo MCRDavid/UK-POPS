@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/manchester-new-square
 name: Manchester New Square
@@ -14,9 +14,14 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s3]
+  manager: An on-site team, as described in the application
+  sources: [s3, s2]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 20 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s1]
 sources:
   s1:
@@ -48,14 +53,20 @@ sources:
     planning_reference: CDN/20/0408
     clause: Applicant details (a company)
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Manchester New Square | SimpsonHaugh
+    publisher: SimpsonHaugh
+    url: https://www.simpsonhaugh.com/projects/manchester-new-square
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A public space among three blocks of flats on Princess Street and Whitworth Street,
   beside the Rochdale Canal. The council approved the homes and a new public space on 9
-  March 2017 (114585/FO/2016). Condition 10 asks for a strategy for looking after the
+  March 2017 (114585/FO/2016). The architects list the scheme, with its landscaped
+  square, as finished in 2021. Condition 10 asks for a strategy for looking after the
   space that stays in force for good, and the council approved the details on 11
   February 2021 (CDN/20/0408). The covering letter said an on-site team would manage the
-  area. The documents read do not set a legal right of public access or opening hours,
-  and whether the square is finished was not checked.
+  area. Condition 20 asks for full disabled access to the public realm.

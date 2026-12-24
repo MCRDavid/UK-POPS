@@ -4,7 +4,7 @@ id: salford/salford-quays-community-garden
 name: Community garden, Salford Quays
 council: salford
 status: unknown
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/877685214

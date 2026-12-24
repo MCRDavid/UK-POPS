@@ -4,7 +4,7 @@ id: salford/new-bailey-trinity-way-garden
 name: Street garden planned by Trinity Way, New Bailey
 council: salford
 status: under_construction
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/1280233312

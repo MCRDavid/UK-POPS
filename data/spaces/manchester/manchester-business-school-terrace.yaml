@@ -22,6 +22,10 @@ access:
     the business school
   step_free: unknown
   sources: [s1]
+features:
+  - kind: events
+    note: Private events at some times
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -46,5 +50,4 @@ summary: >-
   permission granted on 30 November 2026 lets it be used as an events space, but
   condition 3 says that when no event is on it stays public realm and any temporary
   barrier must be removed so the public can use it. Opening hours for the outside space
-  are to be set in a later scheme under condition 6, and are not known yet. Which part of
-  the building the terrace sits on, and who owns it, are not stated in the decision notice.
+  are to be set in a later scheme under condition 6, and are not known yet.

@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/digital-campus-canal-plaza
-name: Manchester Digital Campus canal plaza and boulevard (approved)
+name: Manchester Digital Campus canal plaza and boulevard
 council: manchester
-status: approved
+status: under_construction
 space_type: square
 level: ground
 location:
@@ -17,7 +17,7 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  sources: [s6]
 sources:
   s1:
     kind: decision_notice
@@ -59,16 +59,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1341944715
     checked: 2026-12-22
+  s6:
+    kind: news
+    title: Works begin at site of cutting-edge Civil Service campus
+    publisher: Government Property Agency (GOV.UK)
+    url: https://www.gov.uk/government/news/works-begin-at-site-of-cutting-edge-civil-service-campus
+    document_date: 2026-06-24
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: Groundworks phase kicks off at Manchester Digital Campus
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/groundworks-phase-kicks-off-at-manchester-digital-campus/
+    document_date: 2026-06-18
+    checked: 2026-12-24
+  s8:
+    kind: news
+    title: Land deal paves way for cutting edge government hub in Manchester
+    publisher: GOV.UK
+    url: https://www.gov.uk/government/news/land-deal-paves-way-for-cutting-edge-government-hub-in-manchester
+    document_date: 2024-05-15
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   Two public spaces planned with a government office campus on the former Central Retail
   Park, Great Ancoats Street: a plaza beside the Rochdale Canal, and a boulevard between
   the two office buildings that the planning statement calls publicly accessible. The
-  council approved the scheme on 21 February 2025 (141607/FO/2024). The section 106
-  agreement (a legal agreement tied to the permission) says the council owned the site
-  and that a government department had a contract to buy it. Ownership may have changed
-  since then. A planting area next to the north building is for building users only. A
-  new public park next door is a separate application. The documents read do not set a
-  legal right of public access, and whether building has started was not checked.
+  council approved the scheme on 21 February 2025 (141607/FO/2024). Contractors began
+  preparing the ground in June 2026. The main building work is due to start in 2028, and
+  the aim is to finish in 2032. The council owned the site and agreed in 2024 to sell it
+  to a government property agency. A planting area next to the north building is for
+  building users only. A new public park next door is a separate application.
