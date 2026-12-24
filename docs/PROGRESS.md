@@ -4,6 +4,13 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): access basis for Woodford Garden Village extension
+
+- The planned open space at the Woodford Garden Village extension, Stockport, now shows a
+  planning obligation as its access basis. The source is the signed section 106 agreement
+  of 13 February 2026, Schedule 4, paragraphs 1 to 3.
+- The agreement gives no opening hours, so none are shown. The space is not built yet.
+
 ## 2026-12-24 (afternoon): missing facts for Salford, part 1
 
 - 44 Salford space files filled in from planning documents, the council's own public maps
