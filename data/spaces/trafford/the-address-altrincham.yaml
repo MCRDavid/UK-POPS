@@ -6,11 +6,15 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1174789706
+  osm_point: way/1375538881
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent
-    Road, Altrincham (way 1174789706, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the paved area mapped between the blocks of flats (OpenStreetMap way
+    1375538881)
+  accuracy: exact
+  outline:
+    osm: [way/1375538881]
+    source: s2
+    how_drawn: The paved area mapped in OpenStreetMap between the blocks of flats
 ownership:
   type: unknown
   sources: []
@@ -26,10 +30,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Regent Road, Altrincham (OpenStreetMap way 1174789706)
+    title: Square at The Address, Altrincham (OpenStreetMap way 1375538881)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1174789706
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1375538881
+    checked: 2026-12-24
   s3:
     kind: other
     title: Trafford Council's public map of adopted highways

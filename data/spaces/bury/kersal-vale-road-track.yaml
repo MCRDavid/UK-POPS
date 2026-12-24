@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: relation/14273618
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the homes
-    at Kersal Vale Road (relation 14273618, read 23 December 2026), so this point is
-    only a rough guide
+    Placed on the homes mapped at Kersal Vale Road (OpenStreetMap relation 14273618). The
+    track itself is not mapped, and may not have been built
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

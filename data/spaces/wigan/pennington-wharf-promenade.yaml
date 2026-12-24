@@ -6,10 +6,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/148848114
+  osm_point: way/1195889648
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pennington
-    Wharf Marina (way 148848114, read 23 December 2026), the marina
+    Placed on Marina Walk (OpenStreetMap way 1195889648), the path along the east side of
+    the marina
+  accuracy: exact
+  outline:
+    osm: [way/1195889648, way/1195670553, way/1373456669]
+    source: s2
+    how_drawn: >-
+      The paths mapped in OpenStreetMap around the marina, two of them named Marina Walk.
+      The village green is not included
 ownership:
   type: unknown
   sources: []
@@ -29,10 +36,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Pennington Wharf Marina (OpenStreetMap way 148848114)
+    title: Map of Pennington Wharf promenade and village green (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/148848114
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.49225/-2.55591
+    checked: 2026-12-24
   s3:
     kind: other
     title: Pennington Waterside & Marina

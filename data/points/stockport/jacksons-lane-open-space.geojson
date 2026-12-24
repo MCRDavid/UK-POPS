@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "stockport/jacksons-lane-open-space",
-  "osm": "way/27808438",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1137639274",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.14739,
-   53.37168
+   -2.1451252,
+   53.3711898
   ]
  }
 }

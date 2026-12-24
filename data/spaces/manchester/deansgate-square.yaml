@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Deansgate Square, postcode M15 4YA (way 1220977548, read 17
     December 2026)
+  accuracy: exact
   outline:
     osm: [way/1220977548]
     source: s3

@@ -6,11 +6,11 @@ status: partly_open
 space_type: park
 level: ground
 location:
-  osm_point: way/77249154
+  osm_point: way/1150259118
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Heath Farm
-    Lane, Partington (way 77249154, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on a playground mapped on the new estate (OpenStreetMap way 1150259118). The
+    other open spaces are not mapped
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -36,10 +36,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Heath Farm Lane, Partington (OpenStreetMap way 77249154)
+    title: Playground, Heath Farm Lane (OpenStreetMap way 1150259118)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/77249154
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1150259118
+    checked: 2026-12-24
   s4:
     kind: other
     title: Heath Farm Phase 4 newsletter, issue 3, winter 2026

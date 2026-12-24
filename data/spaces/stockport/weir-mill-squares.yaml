@@ -6,10 +6,23 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/951660317
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Weir Mill
-    (way 951660317, read 23 December 2026), the mill beside the squares
+  osm_point: way/1557912527
+  how_placed: Placed under the viaduct between the mill buildings, where Weaver's Square is
+  accuracy: exact
+  outline:
+    osm:
+      - way/1557912524
+      - way/1557912525
+      - way/1557912514
+      - way/1557912515
+      - way/1557912526
+      - way/1557912527
+      - way/1557912521
+      - way/1557912517
+    source: s2
+    how_drawn: >-
+      The paths mapped in OpenStreetMap between the mill buildings, under the viaduct and
+      along the river. The squares themselves are not mapped yet
 ownership:
   type: private
   how_known: document
@@ -37,10 +50,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Weir Mill (OpenStreetMap way 951660317)
+    title: Map of Weir Mill squares (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/951660317
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.40880/-2.16600
+    checked: 2026-12-24
   s3:
     kind: news
     title: First commercial operators open at Weir Mill

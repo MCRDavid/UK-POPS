@@ -8,8 +8,9 @@ level: ground
 location:
   osm_point: way/1369217197
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Plank Lane,
-    Leigh (way 1369217197, read 23 December 2026), so this point is only a rough guide
+    Placed between Plank Lane and the canal, where the new homes and open space are being
+    built
+  accuracy: nearby
 ownership:
   type: private
   how_known: document

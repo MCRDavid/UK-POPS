@@ -6,11 +6,9 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/729693529
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Kingsway,
-    Stretford (way 729693529, read 23 December 2026), so this point is only a rough
-    guide
+  osm_point: way/1302505436
+  how_placed: Placed on the shopping mall site south of Kingsway where the park is planned
+  accuracy: nearby
 ownership:
   type: public_private_partnership
   how_known: document
@@ -28,10 +26,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Kingsway, Stretford (OpenStreetMap way 729693529)
+    title: Stretford Mall (OpenStreetMap way 1302505436)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/729693529
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1302505436
+    checked: 2026-12-24
   s3:
     kind: news
     title: Trafford signs off 251 Stretford Mall apartments

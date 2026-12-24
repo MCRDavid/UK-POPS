@@ -6,11 +6,11 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: way/888960004
+  osm_point: way/637441488
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Peel Brow,
-    Ramsbottom (way 888960004, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the river side of the Willow Bank building site (OpenStreetMap way 637441488).
+    The open space is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -36,10 +36,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Peel Brow, Ramsbottom (OpenStreetMap way 888960004)
+    title: Willow Bank (OpenStreetMap way 637441488)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/888960004
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/637441488
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: >-

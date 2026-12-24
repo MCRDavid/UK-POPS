@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "bury/the-rock-squares",
-  "osm": "way/264106157",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/264106175",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.29523,
-   53.59416
+   -2.2934961,
+   53.5947107
   ]
  }
 }

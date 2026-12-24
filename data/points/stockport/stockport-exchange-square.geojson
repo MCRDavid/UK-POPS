@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "stockport/stockport-exchange-square",
-  "osm": "way/1258441382",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/976414970",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.16144,
-   53.40603
+   -2.1622452,
+   53.405992
   ]
  }
 }

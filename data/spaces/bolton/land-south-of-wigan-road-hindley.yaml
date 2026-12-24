@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/1082199296
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wigan Road,
-    Hindley Green (way 1082199296, read 23 December 2026), so this point is only a rough
-    guide
+    Placed in the fields south of Wigan Road, on the Bolton side of Marsh Brook, where the
+    homes and green space are proposed
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
