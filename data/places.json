@@ -377,6 +377,16 @@
     "metres": 100
    }
   },
+  "manchester/boulton-house-courtyard": {
+   "point": 2057437867,
+   "postcode": "M1 3HY",
+   "ward": "Piccadilly",
+   "stop": {
+    "kind": "tram",
+    "name": "Piccadilly Gardens",
+    "metres": 220
+   }
+  },
   "manchester/bramfield-walk-central-square": {
    "point": 4259853220,
    "postcode": "M15 4HJ",
@@ -1315,6 +1325,16 @@
     "kind": "rail",
     "name": "Salford Central",
     "metres": 320
+   }
+  },
+  "manchester/paxton-place-open-space-beswick": {
+   "point": 3076922616,
+   "postcode": "M12 6NE",
+   "ward": "Ancoats & Beswick",
+   "stop": {
+    "kind": "rail",
+    "name": "Ardwick",
+    "metres": 510
    }
   },
   "manchester/phoenix-house-square-spinners-way": {

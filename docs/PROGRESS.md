@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (late): more of the Manchester planning register, part 3
+
+- New: the courtyard planned at Boulton House (city centre) and the open space at Paxton
+  Place (Beswick).
+- Added facts from planning documents: Mulberry Square, the square by the cathedral and the
+  river, River Street at First Street, Sadler's Yard, Cutting Room Square, the Birley campus
+  gardens, Medlock Square and MIX Manchester.
+
+Next: the saved list of Manchester leads is finished. Undecided applications can be read
+again once the council decides them.
+
 ## 2026-12-24 (late): more of the Manchester planning register, part 2
 
 - New: the Green Quarter open space (Cheetham Hill), Goulden Street courtyard (New Cross,
