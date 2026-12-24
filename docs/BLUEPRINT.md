@@ -351,7 +351,8 @@ filters and the map; without it the site still works.
   text label, so colour is never the only cue.
 - Zoom buttons and pan buttons (up, down, left, right), so the map works without dragging
   (WCAG 2.2, 2.5.7).
-- No geolocation in version 1.
+- "Near me" uses the person's position only when they press it, and only in the page (ADR
+  0015, 24 December 2026; the plan first left geolocation out of version 1).
 - MapLibre popups are not used; details open in a panel built with `textContent`, or the
   space's own page.
 

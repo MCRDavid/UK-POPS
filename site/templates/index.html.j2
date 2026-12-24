@@ -57,6 +57,7 @@
       <button type="button" data-map="zoom-in">{{ icon("plus") }}<span class="visually-hidden">Zoom in</span></button>
       <button type="button" data-map="zoom-out">{{ icon("minus") }}<span class="visually-hidden">Zoom out</span></button>
     </div>
+    <button type="button" class="map-here" data-map="near-me">{{ icon("here") }}Near me</button>
     <div id="map" class="map" data-config="{{ root }}assets/config.json" data-index="{{ root }}assets/space-index.json" data-osm="{{ root }}data/osm-geometry.geojson"></div>
     <dialog id="space-details" class="space-card" aria-labelledby="space-details-name">
       <button type="button" id="space-details-close" class="space-card-close">{{ icon("close") }}<span class="visually-hidden">Close</span></button>
