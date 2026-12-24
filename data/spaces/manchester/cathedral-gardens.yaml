@@ -1,9 +1,9 @@
-# Sources read on 14 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/cathedral-gardens
 name: Cathedral Gardens
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -22,7 +22,14 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    An ice rink and market stalls take up part of the gardens each winter. In 2026 they
+    run from 6 November to 3 January 2027
+  step_free: "yes"
+  step_free_note: >-
+    A 2025 council report says level access through the gardens is kept during markets
+  step_free_source: s2
+  sources: [s4, s2]
 sources:
   s1:
     kind: decision_notice
@@ -46,13 +53,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/135978254
     checked: 2026-12-14
+  s4:
+    kind: news
+    title: >-
+      Manchester Christmas Markets to return across 10 city centre locations for 2026
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/christmas/manchester-christmas-markets-to-return-across-10-city-centre-locations-for-2026/
+    document_date: 2026-09-11
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-14
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped green space in the city centre with stone paving, lawns and mature trees,
   made in the 1990s after the 1996 bomb. The officer report describes it as bounded by
   Long Millgate, Chetham's School of Music, the National Football Museum and Fennel
   Street, and calls it public open space. The council has applied each winter to use it
-  for a Christmas market; the 2025 permission ran until 4 January 2026. The documents
-  read do not say who owns the land or state a legal right of public access.
+  for a Christmas market. The 2025 permission ran until 4 January 2026, and in winter
+  2026 the gardens have a covered ice rink and stalls. The documents read do not say who
+  owns the land, set opening hours or state a legal right of public access.

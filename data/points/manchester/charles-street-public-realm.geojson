@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/charles-street-public-realm",
-  "osm": "way/1423253106",
-  "read": "2026-12-23",
+  "osm": "way/135912656",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2351791,
-   53.4745221
+   -2.235614,
+   53.4741959
   ]
  }
 }

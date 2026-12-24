@@ -1,4 +1,4 @@
-# Sources read on 18 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/hotspur-press-public-square
 name: Hotspur Press public square (approved)
@@ -62,16 +62,31 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-20
+  s6:
+    kind: news
+    title: Post-fire Hotspur Press plans sail through Manchester committee
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/post-fire-hotspur-press-plans-sail-through-manchester-committee/
+    document_date: 2026-03-12
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Manner aims for 2026 start for 35-storey Hotspur Press tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manner-aims-for-2026-start-for-35-storey-hotspur-press-tower/
+    document_date: 2026-01-08
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-20
+  last_reviewed: 2026-12-24
 summary: >-
-  A new public square planned as part of the redevelopment of the former Hotspur Press
-  on Gloucester Street, by the River Medlock. Permission 138805/FO/2023, granted on 29
-  October 2026, allows student housing above ground-floor commercial or community uses,
-  with public realm including a new public square. Condition 27 asks for full disabled
-  access to the publicly accessible public realm during the hours it is open to the
-  public, and condition 57 asks for final public realm details, including a management
-  and maintenance strategy saying who is responsible. The section 106 agreement read
-  covers other matters and sets no public access terms; it names the freehold owner of
-  part of the site.
+  A new public square of about 10,000 square feet planned on the site of the former
+  Hotspur Press on Gloucester Street, by the River Medlock. The plans were redrawn after
+  a fire in June 2025. Permission 138805/FO/2023, granted on 29 October 2026, allows
+  student housing above ground-floor commercial or community uses, with the square as
+  part of the public realm. No report that work has started was found. Condition 27 asks
+  for full disabled access to the publicly accessible public realm during the hours it
+  is open to the public, and condition 57 asks for final public realm details, including
+  a management and maintenance strategy saying who is responsible. The section 106
+  agreement read covers other matters and sets no public access terms; it names the
+  freehold owner of part of the site.

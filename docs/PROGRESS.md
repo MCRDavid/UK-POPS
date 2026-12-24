@@ -4,6 +4,30 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (early): missing facts for Manchester, part 1
+
+- 74 Manchester space files filled in from planning documents and recent web pages: whether
+  the space is open or built, the type of owner, who looks after it, hours and closures,
+  step-free access and visitor rules. Areas: Piccadilly, Mayfield, First Street, St John's,
+  Castlefield, Spinningfields, the city centre squares, NOMA, Oxford Road and the
+  universities.
+- One new access basis from a planning document: the riverside walkway approved on
+  Blackfriars Street (condition 8(h) of 132088/FO/2021). It is not built yet.
+- Two entries removed: a First Street square from a 2016 scheme that was replaced and never
+  built, and a second entry for the two squares approved at Upper Brook Street.
+- Pall Mall Court piazza now has its new name, Pollen Square.
+
+Next: the same for the Northern Quarter, Ancoats and north, east and south Manchester.
+
+## 2026-12-24: places and outlines, Manchester part 1
+
+- Checked where 33 Manchester spaces are against OpenStreetMap and aerial photographs.
+  18 now have an outline (8 of them approximate) and 15 have a point close by, on or next
+  to the right site.
+- The first line outlines are in, for steps and a riverside walkway.
+
+Next: the rest of Manchester, then Salford and the other eight councils.
+
 ## 2026-12-23 (night): ready-made outlines, and room for approximate ones
 
 - 41 more spaces now have an outline: parks and squares that OpenStreetMap maps as one
@@ -14,6 +38,32 @@ the owner. Keep entries short and factual.
 
 Next: go through every other space, move its point onto the space where it can be found,
 and draw an approximate outline.
+
+## 2026-12-24 (early): space pages that answer first
+
+- Space pages start with the answers a visitor wants, each with the number of its source.
+  What is not known is one line. Links open the space on the map, in Google Maps or in
+  OpenStreetMap, and up to four spaces close by are listed (ADR 0013).
+- Rules for a whole council area live once in the council's file. Salford has two (dogs and
+  alcohol).
+- New optional fields: a kind of opening hours, step-free notes with a source, and what is
+  there (seats, play area and so on), with filters that appear once spaces have them. New
+  kinds of space: community garden, waterside, and woodland or nature site.
+
+Next: where a space is in words (nearest postcode and stop), then the about page.
+
+## 2026-12-24 (early): a map page and lists for hundreds of spaces
+
+- Map page: dots that become symbols and names, a list beside the map that follows it, a card
+  for the chosen space, search with matches, quick filters with counts, and a map that moves
+  to what a search or filter finds (ADR 0012).
+- List of all spaces and council pages: shorter rows, two columns on wide screens, links to
+  each area. The list is 42% shorter on a phone.
+- New symbol fill for "not known if open". Lines for routes. Names from zoom 15.
+- Browser tests cover the new behaviour, and axe also runs with the key, the filters and a
+  card open, in both themes.
+
+Next: space pages with known facts first, then rules that cover a whole council area.
 
 ## 2026-12-23 (midday): first spaces in the other eight Greater Manchester councils
 

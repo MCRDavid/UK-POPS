@@ -1,83 +1,107 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker, tags with context %}
+{% from "macros.html.j2" import icon, marker, tags, space_row, area_rules with context %}
+{% macro refs(ids) %}{% for id in ids %} <a class="ref" href="#source-{{ id }}"><span class="visually-hidden">Source </span>{{ source_numbers[id] }}</a>{% endfor %}{% endmacro %}
 {% block main %}
-<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></li></ol></nav>
+{% set short = council_short(council.name) %}
+{% set group = group_of(status_groups, space.status) %}
+{% set owner = owner_group(space.ownership) %}
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li><li><a href="{{ root }}{{ council_path(council.id) }}">{{ short }}</a></li></ol></nav>
 <h1>{{ space.name }}</h1>
-{% if space.other_names %}<p>Also known as: {{ space.other_names | join(", ") }}.</p>{% endif %}
-
-<p class="basis">{{ marker(root, marker_name(space), 24) }} {{ tags(space) }}</p>
+<p class="space-place">{{ marker(root, marker_name(space), 28) }} {{ labels.type[space.space_type] }} in {{ short }}{% if space.level not in ("ground", "unknown") %}. {{ labels.level[space.level] }}{% endif %}{% if space.other_names %}. Also known as {{ space.other_names | join(", ") }}{% endif %}</p>
 {% if out_of_date %}
 <p class="notice">This page was last reviewed on {{ space.verification.last_reviewed | long_date }}, more than 18 months ago, so it may be out of date.</p>
 {% endif %}
-<p>{{ space.summary }}</p>
 
-<h2>Access</h2>
-<dl class="facts">
-  <dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}{% if space.access.sources %} (sources: {% for id in space.access.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}){% endif %}</dd>
-  <dt>Status</dt><dd>{{ labels.status[space.status] }}</dd>
-  <dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}</dd>
-  <dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}</dd>
-  <dt>Hours</dt><dd>{{ space.access.hours or "Not known" }}</dd>
-  {% if space.access.closures %}<dt>Closures</dt><dd>{{ space.access.closures }}</dd>{% endif %}
-  <dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}</dd>
+<dl class="glance">
+  <div class="tag-status-{{ group }}"><dt>Can you visit?</dt><dd>{{ visit_answer(space) }}</dd></div>
+  {% if space.access.hours or space.access.hours_kind != "unknown" %}<div><dt>Hours</dt><dd>{% if space.access.hours %}{{ space.access.hours }}{% if not space.access.hours.endswith(".") %}.{% endif %}{% else %}{{ labels.hours[space.access.hours_kind] }}.{% endif %}{{ refs(space.access.sources) }}</dd></div>{% endif %}
+  {% if space.access.closures %}<div><dt>Closures</dt><dd>{{ space.access.closures }}{% if not space.access.closures.endswith(".") %}.{% endif %}{{ refs(space.access.sources) }}</dd></div>{% endif %}
+  <div class="tag-owner-{{ owner }}"><dt>Who owns it</dt><dd>
+    {%- if space.ownership.how_known == "applicant" %}{{ owner_groups[owner].label }}. An applicant does not have to own the land, and no document seen names the owner.
+    {%- elif space.ownership.type == "unknown" %}Not yet known.
+    {%- else %}{{ labels.ownership[space.ownership.type] }}.{% endif %}
+    {{- refs(space.ownership.sources) }}</dd></div>
+  <div class="tag-{{ basis_group(space.access.basis) }}"><dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}.
+    {%- if space.access.basis == "unknown" %} A reason is shown only once a document that sets one has been read.{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
+  {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
+  {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+  {% if space.access.step_free != "unknown" %}<div><dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}.{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
+  {% if space.access.free_to_enter != "unknown" %}<div><dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}.</dd></div>{% endif %}
+  {% if space.access.booking not in ("unknown", "none") %}<div><dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}.</dd></div>{% endif %}
 </dl>
+
+<p class="page-actions"><a class="button" href="{{ root }}?space={{ space.id }}">{{ icon("pin") }}See it on the map</a></p>
+{% if group in ("open", "unknown") %}
+<p>Find your way there with {% for name, link in directions(point).items() %}<a href="{{ link }}">{{ name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.</p>
+{% endif %}
+{% if space.location.accuracy in location_notes %}
+<p class="space-unknown">{{ location_notes[space.location.accuracy] }}</p>
+{% endif %}
+
+<h2>About this space</h2>
+{% for part in paragraphs(space.summary) %}
+<p>{{ part }}</p>
+{% endfor %}
+
 {% if space.access.rules %}
-<h3>Stated rules</h3>
+<h2>Rules</h2>
 <ul>
   {% for rule in space.access.rules %}
-  <li>{{ rule.text }} (source <a href="#source-{{ rule.source }}">{{ rule.source }}</a>)</li>
+  <li>{{ rule.text }}{{ refs([rule.source]) }}</li>
   {% endfor %}
 </ul>
 {% endif %}
+{% if council.area_rules and group != "not_yet" %}
+<details class="more">
+  <summary>Rules across {{ short }}: {{ council.area_rules | map(attribute="title") | map("lower") | join(" and ") }}</summary>
+  {{ area_rules(council) }}
+</details>
+{% endif %}
+{% if group != "not_yet" %}
 <p>Always follow the signs and rules on site.</p>
+{% endif %}
 
-<h2>The space</h2>
-<dl class="facts">
-  <dt>Type</dt><dd>{{ labels.type[space.space_type] }}</dd>
-  <dt>Level</dt><dd>{{ labels.level[space.level] }}</dd>
-  <dt>Council</dt><dd><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></dd>
-  <dt>Location</dt><dd>Latitude {{ "%.5f" | format(point[1]) }}, longitude {{ "%.5f" | format(point[0]) }}{% if space.location.osm_point %}, from OpenStreetMap (<a href="https://www.openstreetmap.org/{{ space.location.osm_point }}">{{ space.location.osm_point | replace("/", " ") }}</a>), {{ osm_credit }}{% endif %}. <a href="{{ root }}#17/{{ "%.5f" | format(point[1]) }}/{{ "%.5f" | format(point[0]) }}">Show on the map</a>.</dd>
-  <dt>How the point was placed</dt><dd>{{ space.location.how_placed }}</dd>
-  {% set outline = space.location.outline %}
-  <dt>Outline</dt>
-  {% if outline %}
-  <dd>Shaded on the map. {{ outline.how_drawn }}. {% if outline.osm %}Drawn from OpenStreetMap ({% for element in outline.osm %}<a href="https://www.openstreetmap.org/{{ element }}">{{ element | replace("/", " ") }}</a>{% if not loop.last %}, {% endif %}{% endfor %}), {{ osm_credit }}. Source <a href="#source-{{ outline.source }}">{{ outline.source }}</a>.{% else %}Drawn by hand on an open base map after a visit (source <a href="#source-{{ outline.source }}">{{ outline.source }}</a>), never traced from a council plan.{% endif %}</dd>
-  {% else %}
-  <dd>Not yet known, so the map shows only the point.</dd>
-  {% endif %}
-</dl>
-
-<h2>Ownership</h2>
-<dl class="facts">
-  {% if space.ownership.how_known == "applicant" %}
-  <dt>Type of owner</dt><dd>{{ owner_groups[owner_group(space.ownership)].label }}. This is a likely owner type, taken from who applied for planning permission. An applicant does not have to own the land, and no document seen names the owner.</dd>
-  {% else %}
-  <dt>Type of owner</dt><dd>{{ labels.ownership[space.ownership.type] }}</dd>
-  {% endif %}
-  {% if space.ownership.manager %}<dt>Manager</dt><dd>{{ space.ownership.manager }}</dd>{% endif %}
-  {% if space.ownership.sources %}<dt>Sources</dt><dd>{% for id in space.ownership.sources %}<a href="#source-{{ id }}">{{ id }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
-</dl>
+{% set missing = not_yet_known(space) %}
+{% if missing %}
+<p class="missing"><strong>Not yet known:</strong> {{ missing | join(", ") }}. Do you know of a document or web page that says? <a href="{{ correction_link(site_url ~ path, space.name) }}">Tell us on GitHub</a>.</p>
+{% endif %}
 
 <h2>Sources</h2>
+<p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed | long_date }}.</p>
 <ol class="sources">
   {% for id, source in space.sources.items() %}
   <li id="source-{{ id }}">
-    <p><strong>{{ id }}: {{ source.title }}</strong></p>
-    <ul>
-      <li>Kind: {{ labels.kind[source.kind] }}</li>
-      {% if source.publisher %}<li>Published by: {{ source.publisher }}</li>{% endif %}
-      {% if source.planning_reference %}<li>Planning reference: {{ source.planning_reference }}</li>{% endif %}
-      {% if source.clause %}<li>Clause or condition: {{ source.clause }}</li>{% endif %}
-      {% if source.document_date %}<li>Document dated: {{ source.document_date | long_date }}</li>{% endif %}
-      <li>Checked: {{ source.checked | long_date }}</li>
-      {% if source.kind == "land_registry" %}<li>Used to check the owner type only; nothing from it is shown here. Information produced by HM Land Registry. © Crown copyright {{ source.checked[:4] }}.</li>{% endif %}
-      {% if source.url %}<li><a href="{{ source.url }}">Open the source on the publisher's site</a></li>{% endif %}
-    </ul>
+    {% if source.url %}<a href="{{ source.url }}">{{ source.title }}</a>{% else %}<strong>{{ source.title }}</strong>{% endif %}
+    <span class="source-facts">{{ labels.kind[source.kind] }}{% if source.publisher %}, {{ source.publisher }}{% endif %}{% if source.document_date %}, {{ source.document_date | long_date }}{% endif %}.
+    {%- if source.planning_reference %} Planning reference {{ source.planning_reference }}.{% endif %}
+    {%- if source.clause %} See: {{ source.clause }}.{% endif %} Checked {{ source.checked | long_date }}.
+    {%- if source.kind == "land_registry" %} Used to check the owner type only; nothing from it is shown here. Information produced by HM Land Registry. © Crown copyright {{ source.checked[:4] }}.{% endif %}</span>
   </li>
   {% endfor %}
 </ol>
 
-<h2>How this was checked</h2>
-<p>{{ labels.verification[space.verification.level] }}. Last reviewed on {{ space.verification.last_reviewed | long_date }}.</p>
+{% if nearby %}
+<h2>Close by</h2>
+<ul class="space-list space-columns">
+  {% for other, away in nearby %}
+  {{ space_row(root, other, away) }}
+  {% endfor %}
+</ul>
+{% endif %}
+
+<details class="more">
+  <summary>How this space was placed on the map</summary>
+  <dl class="facts">
+    <dt>Point</dt><dd>Latitude {{ "%.5f" | format(point[1]) }}, longitude {{ "%.5f" | format(point[0]) }}{% if space.location.osm_point %}, from OpenStreetMap (<a href="https://www.openstreetmap.org/{{ space.location.osm_point }}">{{ space.location.osm_point | replace("/", " ") }}</a>), {{ osm_credit }}{% endif %}. {{ space.location.how_placed }}{% if not space.location.how_placed.endswith(".") %}.{% endif %}</dd>
+    {% set outline = space.location.outline %}
+    <dt>Outline</dt>
+    {% if outline %}
+    <dd>{% if outline.approximate %}Shown on the map as a guide only: its edges are approximate. {{ outline.how_drawn }}. Worked out from OpenStreetMap{% else %}Shown on the map. {{ outline.how_drawn }}. {% if outline.osm %}Drawn from OpenStreetMap{% endif %}{% endif %}{% if outline.osm %} ({% for element in outline.osm %}<a href="https://www.openstreetmap.org/{{ element }}">{{ element | replace("/", " ") }}</a>{% if not loop.last %}, {% endif %}{% endfor %}), {{ osm_credit }}.{% else %}Drawn by hand on an open base map after a visit, never traced from a council plan.{% endif %}{{ refs([outline.source]) }}</dd>
+    {% else %}
+    <dd>Not yet known, so the map shows only the point.</dd>
+    {% endif %}
+  </dl>
+</details>
+
 <p>Something wrong or out of date? <a href="{{ correction_link(site_url ~ path, space.name) }}">Report a correction on GitHub</a>. Issues on GitHub are public, so please do not include personal details.</p>
 {% endblock %}

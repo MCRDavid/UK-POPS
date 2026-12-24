@@ -7,10 +7,17 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/611644140
+  osm_point: way/609617711
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bramfield
-    Walk (way 611644140, read 23 December 2026)
+    Placed in the middle of the small play area mapped between the homes on Bramfield Walk
+    (OpenStreetMap way 609617711)
+  accuracy: exact
+  outline:
+    osm: [way/609617711]
+    source: s3
+    how_drawn: >-
+      The small play area mapped in OpenStreetMap in the middle of the homes on Bramfield
+      Walk
 ownership:
   type: private
   how_known: applicant
@@ -41,10 +48,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Bramfield Walk (OpenStreetMap way 611644140)
+    title: Central Square, Bramfield Walk, Hulme (OpenStreetMap way 609617711)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/611644140
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/609617711
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

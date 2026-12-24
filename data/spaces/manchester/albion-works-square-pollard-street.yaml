@@ -7,10 +7,17 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1136435586
+  osm_point: way/1156599352
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Albion
-    Works (way 1136435586, read 23 December 2026)
+    Placed in the middle of the paved area and garden mapped between the Albion Works flats
+    (OpenStreetMap ways 1156599352 and 1156599353)
+  accuracy: exact
+  outline:
+    osm: [way/1156599352, way/1156599353]
+    source: s2
+    how_drawn: >-
+      The paved area and garden mapped in OpenStreetMap in the middle of the Albion Works
+      flats
 ownership:
   type: private
   how_known: applicant
@@ -30,10 +37,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Albion Works (OpenStreetMap way 1136435586)
+    title: Map of Albion Works square, Pollard Street (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1136435586
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47969/-2.22011
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

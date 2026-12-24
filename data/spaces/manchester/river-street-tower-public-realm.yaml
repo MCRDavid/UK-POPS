@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/river-street-tower-public-realm
 name: Public space at River Street Tower
 council: manchester
@@ -34,11 +34,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/682060630
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: River Street Reaches Completion
+    publisher: SimpsonHaugh
+    url: https://simpsonhaugh.com/stories/river-street-reaches-completion
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Downing's River Street Tower to change hands
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/downings-river-street-tower-to-change-hands/
+    document_date: 2021-11-11
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Paved and planted space around a tall block of student homes, along River Street and
   beside the Mancunian Way. The designers say it was made so that it could join a wider
-  network of public spaces and walking routes nearby. The state of the space today was not
-  checked. The pages read do not say who owns it or state a legal right of public access.
+  network of public spaces and walking routes nearby. The building took its first
+  residents in September 2020. In 2021 one company was reported to be selling it to
+  another. The pages read do not mention the outdoor space today, say who owns it or
+  state a legal right of public access.

@@ -23,6 +23,8 @@ import argparse
 import csv
 import io
 import json
+import math
+import re
 import shutil
 import sys
 from datetime import date
@@ -66,7 +68,7 @@ DISCLAIMER = (
     'not legal advice. Everything is provided "as is", with no warranty. Always follow '
     "the signs and rules on site."
 )
-PRIVACY_UPDATED = "13 December 2026"
+PRIVACY_UPDATED = "24 December 2026"
 # Our own facts (the space and council files, spaces.geojson, spaces.csv) are under CC BY-NC
 # 4.0 (address and name read on creativecommons.org, 21 December 2026). Points and outlines
 # from OpenStreetMap are kept apart, in osm-geometry.geojson, under ODbL 1.0 (address from
@@ -75,7 +77,7 @@ DATA_LICENCE = "Creative Commons Attribution-NonCommercial 4.0 International (CC
 DATA_LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
 OSM_LICENCE = "Open Database License (ODbL) 1.0"
 OSM_LICENCE_URL = "https://opendatacommons.org/licenses/odbl/1-0/"
-ACCESSIBILITY_TESTED = "18 December 2026"
+ACCESSIBILITY_TESTED = "24 December 2026"
 
 _PACKAGE_JSON = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
 MAPLIBRE_VERSION = _PACKAGE_JSON["dependencies"]["maplibre-gl"]
@@ -175,7 +177,7 @@ PAGES = [
         "pages/data.html.j2",
         "data/",
         "Download the data",
-        "Every space as GeoJSON and CSV, under the Open Database Licence 1.0.",
+        "Every space as GeoJSON and CSV, free to reuse for non-commercial purposes.",
     ),
 ]
 
@@ -187,12 +189,18 @@ PAGES = [
 BASIS_GROUPS = {
     "secured": {
         "label": "Public access secured by a legal duty (agreement, condition, highway, lease)",
+        "short": "Public access secured",
         "shape": "circle",
     },
-    "open": {"label": "Owned by a public body, or open by the owner's choice", "shape": "square"},
-    "customers": {"label": "Customers only", "shape": "triangle"},
+    "open": {
+        "label": "Owned by a public body, or open by the owner's choice",
+        "short": "Public land or open by choice",
+        "shape": "square",
+    },
+    "customers": {"label": "Customers only", "short": "Customers only", "shape": "triangle"},
     "unknown": {
         "label": "Described as public space in a document; what keeps it open not yet confirmed",
+        "short": "Not yet confirmed",
         "shape": "diamond",
     },
 }
@@ -201,6 +209,7 @@ BASIS_GROUPS = {
 OWNER_GROUPS = {
     "private": {
         "label": "Private owner, confirmed by a document",
+        "short": "Private owner",
         "letter": "P",
         "colour": "#6a1b9a",
         "types": frozenset({"private"}),
@@ -210,6 +219,7 @@ OWNER_GROUPS = {
     # own colour and a small letter, so a likely owner never reads as a confirmed one.
     "likely_private": {
         "label": "Likely private: the planning applicant is not a public body",
+        "short": "Likely private owner",
         "letter": "p",
         "colour": "#9c27b0",
         "types": frozenset({"private"}),
@@ -217,12 +227,14 @@ OWNER_GROUPS = {
     },
     "public": {
         "label": "Council or other public body, confirmed by a document",
+        "short": "Council or public owner",
         "letter": "C",
         "colour": "#1d4e89",
         "types": frozenset({"public_body"}),
     },
     "likely_public": {
         "label": "Likely council: the council applied for planning permission",
+        "short": "Likely council owner",
         "letter": "c",
         "colour": "#1565c0",
         "types": frozenset({"public_body"}),
@@ -230,18 +242,21 @@ OWNER_GROUPS = {
     },
     "mixed": {
         "label": "Public and private partnership",
+        "short": "Public and private partnership",
         "letter": "M",
         "colour": "#00695c",
         "types": frozenset({"public_private_partnership"}),
     },
     "nonprofit": {
         "label": "Charity or university",
+        "short": "Charity or university",
         "letter": "N",
         "colour": "#8a4b00",
         "types": frozenset({"charity", "university"}),
     },
     "unknown": {
         "label": "Owner not yet known",
+        "short": "Owner not yet known",
         "letter": "?",
         # Pink rather than grey (the owner asked on 18 December 2026 for more colour).
         "colour": "#c2185b",
@@ -270,11 +285,16 @@ LEVEL_GROUPS = {
 STATUS_GROUPS = {
     "open": ("Open or partly open", OPEN_STATUSES),
     "not_yet": (
-        "Not open yet (proposed, approved or being built)",
+        "Planned or being built",
         frozenset({"proposed", "approved", "under_construction"}),
     ),
     "closed": ("Closed", frozenset({"closed"})),
-    "unknown": ("Not known", frozenset({"unknown"})),
+    "unknown": ("Not known if open", frozenset({"unknown"})),
+}
+# Filter choices that join groups, so nobody has to pick "confirmed" and "likely" in turn.
+OWNER_SETS = {
+    "any_private": ("Private, confirmed or likely", ("private", "likely_private")),
+    "any_public": ("Council or public, confirmed or likely", ("public", "likely_public")),
 }
 SPACE_TYPE_LABELS = {
     "square": "Square or plaza",
@@ -285,16 +305,39 @@ SPACE_TYPE_LABELS = {
     "roof_garden": "Roof garden",
     "viewing_gallery": "Viewing gallery",
     "atrium": "Indoor atrium",
-    "other": "Other",
+    "community_garden": "Community garden",
+    "waterside": "Waterside space",
+    "nature": "Woodland or nature site",
+    "other": "Other open space",
 }
 STATUS_LABELS = {
     "open": "Open",
     "partly_open": "Partly open",
     "under_construction": "Under construction",
-    "approved": "Approved, not built yet",
-    "proposed": "Proposed",
+    "approved": "Approved plan, may not be built yet",
+    "proposed": "Proposed plan",
     "closed": "Closed",
     "unknown": "Not known",
+}
+# The short labels on lists and the map's summary card.
+STATUS_SHORT = {
+    "open": "Open",
+    "partly_open": "Partly open",
+    "under_construction": "Being built",
+    "approved": "Approved plan",
+    "proposed": "Proposed plan",
+    "closed": "Closed",
+    "unknown": "Not known if open",
+}
+BASIS_SHORT = {
+    "public_highway": "Public highway",
+    "planning_obligation": "Access secured by a planning agreement",
+    "planning_condition": "Access required by a planning condition",
+    "lease_or_licence": "Access set by a lease or licence",
+    "public_land": "Public land",
+    "permissive": "Open by the owner's choice",
+    "customers_only": "Customers only",
+    "unknown": "Not yet confirmed",
 }
 LEVEL_LABELS = {
     "ground": "Ground level",
@@ -334,6 +377,27 @@ SOURCE_KIND_LABELS = {
     "land_registry": "HM Land Registry data",
     "other": "Other",
 }
+HOURS_LABELS = {
+    "always": "Open at all times",
+    "daylight": "Open in daylight",
+    "set": "Open at set hours",
+    "unknown": "Not known",
+}
+FEATURE_LABELS = {
+    "seating": "Seating",
+    "lighting": "Lighting",
+    "toilets": "Toilets",
+    "play": "Play area",
+    "sport": "Sport",
+    "food_and_drink": "Food and drink",
+    "water": "Water",
+    "planting": "Trees and planting",
+    "art": "Art",
+    "events": "Events",
+    "cycle_parking": "Cycle parking",
+}
+# The choices of the "Has" filter: step-free access, then the features.
+HAS_LABELS = {"step_free": "Step-free access", **FEATURE_LABELS}
 ANSWER_LABELS = {"yes": "Yes", "no": "No", "partly": "Partly", "unknown": "Not known"}
 BOOKING_LABELS = {
     "none": "Not needed",
@@ -354,7 +418,10 @@ CSV_FIELDS = (
     "access_basis",
     "access_basis_label",
     "free_to_enter",
+    "hours_kind",
     "hours",
+    "step_free",
+    "features",
     "ownership_type",
     "ownership_how_known",
     "manager",
@@ -390,29 +457,38 @@ def owner_group(ownership: Ownership) -> str:
     )
 
 
-# How strongly a hollow symbol is tinted with its owner's colour.
-HOLLOW_TINT = 0.15
+# How a symbol is filled: solid when the space is open, pale with a solid edge when it is
+# not known whether it is open, white with a dashed edge when it is planned, being built or
+# closed.
+FILLS = ("", "-pale", "-hollow")
+PALE_TINT = 0.18
 
 # Where the letter sits inside each shape (the triangle's centre is low).
 LETTER_Y = {"circle": 16, "square": 16, "triangle": 18.5, "diamond": 16}
 
 
-def marker_svg(group: str, owner: str | None = "unknown", hollow: bool = False) -> str:
+def marker_fill(space: Space) -> str:
+    if space.status in OPEN_STATUSES:
+        return ""
+    return "-pale" if space.status == "unknown" else "-hollow"
+
+
+def marker_svg(group: str, owner: str | None = "unknown", fill: str = "") -> str:
     """One map symbol as SVG: the shape for the access basis group, the colour and letter
-    for the owner; filled for open spaces, hollow and dashed for the rest."""
+    for the owner, and one of FILLS for whether the space is open."""
     # owner None draws the shape alone, in the text colour, for the key.
     colour = OWNER_GROUPS[owner]["colour"] if owner else "#1b1f23"
     letter = OWNER_GROUPS[owner]["letter"] if owner else ""
     shape_name = BASIS_GROUPS[group]["shape"]
     shape = MARKER_SHAPES[shape_name]
     ring = f'<g fill="#ffffff" stroke="#ffffff" stroke-width="4">{shape}</g>'
-    if hollow:
-        # A light tint of the owner's colour inside a dashed edge, so a hollow symbol
-        # still shows its colour. The letter keeps a contrast of at least 4.5:1 on it.
+    if fill:
+        # The letter keeps a contrast of at least 4.5:1 on the pale tint.
+        tint = PALE_TINT if fill == "-pale" else 0
+        dash = "" if fill == "-pale" else ' stroke-dasharray="3 2"'
         body = (
-            f'<g fill="{colour}" fill-opacity="{HOLLOW_TINT}">{shape}</g>'
-            f'<g fill="none" stroke="{colour}" stroke-width="2" '
-            f'stroke-dasharray="3 2">{shape}</g>'
+            f'<g fill="{colour}" fill-opacity="{tint}">{shape}</g>'
+            f'<g fill="none" stroke="{colour}" stroke-width="2"{dash}>{shape}</g>'
         )
         ink = colour
     else:
@@ -429,12 +505,13 @@ def marker_svg(group: str, owner: str | None = "unknown", hollow: bool = False) 
     )
 
 
-# How a space's outline is drawn on the map: a see-through fill in the owner's colour,
-# under its symbol, with a solid edge for open spaces and a dashed edge for the rest (as
-# the symbols). The symbol stays in the middle, so shape and letter still say everything
+# How a space's outline is drawn on the map: a see-through fill in the owner's colour (or a
+# thick line for a route), under its symbol, with a solid edge for open spaces and a dashed
+# edge for the rest. The symbol stays in the middle, so shape and letter still say everything
 # in more than colour.
 OUTLINE_FILL_OPACITY = 0.25
 OUTLINE_EDGE_WIDTH = 2
+OUTLINE_ROUTE_WIDTH = 7  # a walkway drawn as a line
 
 
 def area_svg(hollow: bool = False) -> str:
@@ -449,18 +526,37 @@ def area_svg(hollow: bool = False) -> str:
     )
 
 
+def lighter(colour: str) -> str:
+    """The same colour half way to white, for lines on the dark map."""
+    parts = (int(colour[start : start + 2], 16) for start in (1, 3, 5))
+    return "#" + "".join(f"{(part + 255) // 2:02x}" for part in parts)
+
+
+def dots_svg() -> str:
+    """The key's sample of the dots shown when the map is zoomed out."""
+    colours = [OWNER_GROUPS[key]["colour"] for key in ("private", "public", "unknown")]
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="3.5" fill="{colour}" stroke="#ffffff"/>'
+        for colour, (x, y) in zip(colours, ((7, 8), (17, 9), (11, 17)), strict=True)
+    )
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24">'
+        f"{dots}</svg>\n"
+    )
+
+
 def marker_names() -> list[str]:
     return [
-        f"{group}-{owner}{suffix}"
+        f"{group}-{owner}{fill}"
         for group in BASIS_GROUPS
         for owner in OWNER_GROUPS
-        for suffix in ("", "-hollow")
+        for fill in FILLS
     ]
 
 
 def marker_name(space: Space) -> str:
-    name = f"{basis_group(space.access.basis)}-{owner_group(space.ownership)}"
-    return name if space.status in OPEN_STATUSES else f"{name}-hollow"
+    group = basis_group(space.access.basis)
+    return f"{group}-{owner_group(space.ownership)}{marker_fill(space)}"
 
 
 def spreadsheet_safe(value: str) -> str:
@@ -496,6 +592,9 @@ def space_properties(space: Space) -> dict:
         "owner_group": owner_group(space.ownership),
         "owner_label": OWNER_GROUPS[owner_group(space.ownership)]["label"],
         "free_to_enter": space.access.free_to_enter,
+        "hours_kind": space.access.hours_kind,
+        "step_free": space.access.step_free,
+        "features": [feature.kind for feature in space.features],
         "verification_level": space.verification.level,
         "last_reviewed": space.verification.last_reviewed.isoformat(),
         "has_outline": space.location.outline is not None,
@@ -503,18 +602,115 @@ def space_properties(space: Space) -> dict:
     }
 
 
-def filter_entry(space: Space) -> dict:
-    """What the filters need to know about a space: the same values as the data-
-    attributes of its item in the list of all spaces (filters.js reads either)."""
-    return {
+def council_short(name: str) -> str:
+    """Bolton for "Bolton Metropolitan Borough Council", for lists and the map."""
+    return re.sub(
+        r"\s+(?:(?:Metropolitan |London )?Borough |City |County |District )?Council$", "", name
+    )
+
+
+# The end of a sentence: a full stop after a word, a number or a closing bracket, then a
+# capital letter. Short forms such as "St. Peter's" are not an end.
+SENTENCE_END = re.compile(r"(?<=[a-z0-9)])(?<!\bSt)(?<!\bNo)(?<!\bapprox)\.\s+(?=[A-Z])")
+INTRO_LENGTH = 200
+
+
+def intro(summary: str) -> str:
+    """The first sentence of a summary, cut at a word if it is very long."""
+    first = SENTENCE_END.split(summary, maxsplit=1)[0].rstrip(".")
+    if len(first) <= INTRO_LENGTH:
+        return first + "."
+    return first[:INTRO_LENGTH].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+
+
+# Said on the map's card and the space's page when the point is not on the space itself.
+LOCATION_NOTES = {
+    "nearby": "The point on the map is beside this space, not on it.",
+    "rough": "The point on the map shows only the general area.",
+}
+
+
+def has(space: Space) -> list[str]:
+    """The keys of HAS_LABELS that a source says are true of a space."""
+    found = ["step_free"] if space.access.step_free == "yes" else []
+    return found + [feature.kind for feature in space.features]
+
+
+def index_entry(space: Space) -> dict:
+    """What the map, the filters and the lists beside them need to know about a space. A
+    point from OpenStreetMap is not here: it stays in osm-geometry.geojson (ODbL)."""
+    entry = {
         "id": space.id,
-        "name": " ".join([space.name, *space.other_names]),
+        "name": space.name,
+        "also": list(space.other_names),
         "council": space.council,
-        "basis": space.access.basis,
+        "type": space.space_type,
+        "status": space.status,
+        "status_group": group_of(STATUS_GROUPS, space.status),
+        "open": space.status in OPEN_STATUSES,
         "level": group_of(LEVEL_GROUPS, space.level),
-        "status": group_of(STATUS_GROUPS, space.status),
-        "free": space.access.free_to_enter,
+        "basis": space.access.basis,
+        "basis_group": basis_group(space.access.basis),
         "owner": owner_group(space.ownership),
+        "free": space.access.free_to_enter,
+        "hours": space.access.hours or "",
+        "marker": marker_name(space),
+        "page": space_path(space),
+        "intro": intro(space.summary),
+        "text": space.summary,
+    }
+    if space.access.hours_kind != "unknown":
+        entry["hours_kind"] = space.access.hours_kind
+    if has(space):
+        entry["has"] = has(space)
+    if space.location.accuracy in LOCATION_NOTES:
+        entry["where"] = LOCATION_NOTES[space.location.accuracy]
+    if space.location.point:
+        entry["point"] = list(space.location.point)
+    return entry
+
+
+def space_index(spaces: list[Space], councils: list) -> dict:
+    """assets/space-index.json: every space, and the words for the codes in it."""
+    return {
+        "labels": {
+            "council": {council.id: council_short(council.name) for council in councils},
+            "type": SPACE_TYPE_LABELS,
+            "status": STATUS_SHORT,
+            "basis": BASIS_SHORT,
+            "owner": {key: group["short"] for key, group in OWNER_GROUPS.items()},
+        },
+        "sets": {"owner": {key: list(groups) for key, (_, groups) in OWNER_SETS.items()}},
+        "spaces": [index_entry(space) for space in spaces],
+    }
+
+
+def filter_choices(spaces: list[Space]) -> dict:
+    """The filters worth showing: a filter that could not change anything is left out, and
+    comes back by itself once a space has the fact it looks for."""
+    bases = {space.access.basis for space in spaces}
+    levels = {group_of(LEVEL_GROUPS, space.level) for space in spaces}
+    owners = {owner_group(space.ownership) for space in spaces}
+    return {
+        "types": [key for key in SPACE_TYPE_LABELS if any(s.space_type == key for s in spaces)],
+        "bases": [key for key in BASIS_LABELS if key in bases],
+        "secured": len(bases & LEGAL_BASES) > 1,
+        "levels": [key for key in LEVEL_GROUPS if key in levels] if len(levels) > 1 else [],
+        "statuses": [
+            key
+            for key, (_, values) in STATUS_GROUPS.items()
+            if any(space.status in values for space in spaces)
+        ],
+        "owners": [key for key in OWNER_GROUPS if key in owners],
+        "owner_sets": [key for key, (_, groups) in OWNER_SETS.items() if owners >= set(groups)],
+        "hours": [
+            key
+            for key in HOURS_LABELS
+            if key != "unknown" and any(space.access.hours_kind == key for space in spaces)
+        ],
+        "has": [key for key in HAS_LABELS if any(key in has(space) for space in spaces)],
+        "customers": "customers_only" in bases,
+        "free": any(space.access.free_to_enter == "yes" for space in spaces),
     }
 
 
@@ -614,7 +810,10 @@ def spaces_csv(spaces: list[Space]) -> str:
             "access_basis": space.access.basis,
             "access_basis_label": BASIS_LABELS[space.access.basis],
             "free_to_enter": space.access.free_to_enter,
+            "hours_kind": space.access.hours_kind,
             "hours": space.access.hours or "",
+            "step_free": space.access.step_free,
+            "features": "; ".join(feature.kind for feature in space.features),
             "ownership_type": space.ownership.type,
             "ownership_how_known": space.ownership.how_known,
             "manager": space.ownership.manager or "",
@@ -628,6 +827,101 @@ def spaces_csv(spaces: list[Space]) -> str:
             {k: spreadsheet_safe(v) if isinstance(v, str) else v for k, v in row.items()}
         )
     return buffer.getvalue()
+
+
+PARAGRAPH_LENGTH = 260
+
+
+def paragraphs(summary: str) -> list[str]:
+    """A summary split between sentences into short paragraphs, which are easier to read on
+    a phone. No words change."""
+    found: list[str] = []
+    start = 0
+    ends = [match.end() for match in SENTENCE_END.finditer(summary)] + [len(summary)]
+    sentences = []
+    for end in ends:
+        sentences.append(summary[start:end].strip())
+        start = end
+    for sentence in sentences:
+        if found and len(found[-1]) + len(sentence) <= PARAGRAPH_LENGTH:
+            found[-1] += f" {sentence}"
+        else:
+            found.append(sentence)
+    return found
+
+
+def visit_answer(space: Space) -> str:
+    """Whether someone can visit, in a sentence that claims no more than the sources do."""
+    return {
+        "open": "Yes, as far as the sources show.",
+        "partly_open": "In part. The sources show some of it is open.",
+        "under_construction": "Not yet. The sources show it is being built.",
+        "approved": "Perhaps not yet. It is an approved plan and may not be built.",
+        "proposed": "Not yet. It is a proposed plan.",
+        "closed": "No. The sources show it is closed.",
+        "unknown": "Not known. The sources read do not show if it is open.",
+    }[space.status]
+
+
+def not_yet_known(space: Space) -> list[str]:
+    """The facts still missing that matter to a visitor. A space that is not there yet has no
+    hours or step-free route to look up, so those are left out for it."""
+    here = space.status in OPEN_STATUSES or space.status == "unknown"
+    access = space.access
+    missing = [
+        ("whether it is open", space.status == "unknown"),
+        ("who owns it", space.ownership.type == "unknown"),
+        ("what keeps it open", access.basis == "unknown"),
+        ("its opening hours", here and not access.hours and access.hours_kind == "unknown"),
+        ("whether it is step-free", here and access.step_free == "unknown"),
+        ("who looks after it", here and not space.ownership.manager),
+    ]
+    return [words for words, is_missing in missing if is_missing]
+
+
+EARTH_RADIUS = 6371000  # metres
+NEARBY_LIMIT = 1000  # metres
+NEARBY_COUNT = 4
+
+
+def distance(a: tuple[float, float], b: tuple[float, float]) -> float:
+    """Metres between two [longitude, latitude] points, near enough over a city."""
+    across = math.radians(b[0] - a[0]) * math.cos(math.radians((a[1] + b[1]) / 2))
+    return math.hypot(across, math.radians(b[1] - a[1])) * EARTH_RADIUS
+
+
+def about_distance(metres: float) -> str:
+    """A distance as people say it: points are rarely exact, so it is rounded."""
+    if metres < 75:
+        return "next to it"
+    if metres < 975:
+        return f"about {round(metres / 50) * 50} metres away"
+    return "about 1 kilometre away"
+
+
+def nearby(
+    space: Space, spaces: list[Space], points: dict[str, tuple[float, float]]
+) -> list[tuple[Space, str]]:
+    """The closest other spaces, with how far away each is in a straight line."""
+    here = points[space.id]
+    found = sorted(
+        ((distance(here, points[other.id]), other) for other in spaces if other.id != space.id),
+        key=lambda pair: pair[0],
+    )
+    close = [(metres, other) for metres, other in found if metres <= NEARBY_LIMIT]
+    return [(other, about_distance(metres)) for metres, other in close[:NEARBY_COUNT]]
+
+
+def directions(point: tuple[float, float]) -> dict[str, str]:
+    """Links that open a point in other maps. The address forms were read on Google's "Maps
+    URLs" page and OpenStreetMap's wiki on 24 December 2026."""
+    longitude, latitude = (f"{value:.5f}" for value in point)
+    google = urlencode({"api": 1, "destination": f"{latitude},{longitude}"})
+    marker = urlencode({"mlat": latitude, "mlon": longitude})
+    return {
+        "Google Maps": f"https://www.google.com/maps/dir/?{google}",
+        "OpenStreetMap": f"https://www.openstreetmap.org/?{marker}#map=18/{latitude}/{longitude}",
+    }
 
 
 def correction_link(page_url: str, name: str) -> str:
@@ -729,19 +1023,17 @@ def build(
     markers = out / "assets" / "markers"
     markers.mkdir(parents=True, exist_ok=True)
     for group in BASIS_GROUPS:
-        for owner in OWNER_GROUPS:
-            for hollow in (False, True):
-                name = f"{group}-{owner}{'-hollow' if hollow else ''}"
-                svg = marker_svg(group, owner, hollow)
-                (markers / f"{name}.svg").write_text(svg, encoding="utf-8")
-        # Shapes without a letter, for the key.
-        for hollow in (False, True):
-            name = f"{group}-plain{'-hollow' if hollow else ''}"
-            svg = marker_svg(group, None, hollow)
-            (markers / f"{name}.svg").write_text(svg, encoding="utf-8")
+        for fill in FILLS:
+            for owner in OWNER_GROUPS:
+                svg = marker_svg(group, owner, fill)
+                (markers / f"{group}-{owner}{fill}.svg").write_text(svg, encoding="utf-8")
+            # Shapes without a letter, for the key.
+            svg = marker_svg(group, None, fill)
+            (markers / f"{group}-plain{fill}.svg").write_text(svg, encoding="utf-8")
     for hollow in (False, True):
         name = f"area{'-hollow' if hollow else ''}"
         (markers / f"{name}.svg").write_text(area_svg(hollow), encoding="utf-8")
+    (markers / "dots.svg").write_text(dots_svg(), encoding="utf-8")
 
     vendor = out / "vendor" / "maplibre-gl"
     vendor.mkdir(parents=True, exist_ok=True)
@@ -759,11 +1051,12 @@ def build(
         "zoom": ZOOM,
         "maxBounds": MAX_BOUNDS,
         "maplibre": MAPLIBRE_VERSION,
-        "markers": marker_names(),
         "outlines": {
             "colours": {key: group["colour"] for key, group in OWNER_GROUPS.items()},
+            "darkColours": {key: lighter(group["colour"]) for key, group in OWNER_GROUPS.items()},
             "fillOpacity": OUTLINE_FILL_OPACITY,
             "edgeWidth": OUTLINE_EDGE_WIDTH,
+            "routeWidth": OUTLINE_ROUTE_WIDTH,
         },
     }
     if offline_style:
@@ -799,10 +1092,24 @@ def build(
             "kind": SOURCE_KIND_LABELS,
             "answer": ANSWER_LABELS,
             "booking": BOOKING_LABELS,
+            "hours": HOURS_LABELS,
+            "feature": FEATURE_LABELS,
+            "has": HAS_LABELS,
+            "status_short": STATUS_SHORT,
+            "basis_short": BASIS_SHORT,
         },
         "groups": BASIS_GROUPS,
         "owner_groups": OWNER_GROUPS,
         "owner_group": owner_group,
+        "owner_sets": OWNER_SETS,
+        "filters": filter_choices(spaces),
+        "council_short": council_short,
+        "intro": intro,
+        "location_notes": LOCATION_NOTES,
+        "paragraphs": paragraphs,
+        "visit_answer": visit_answer,
+        "not_yet_known": not_yet_known,
+        "directions": directions,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
         "basis_group": basis_group,
@@ -834,10 +1141,10 @@ def build(
     (out / "data" / "spaces.geojson").write_text(data_files["geojson"], encoding="utf-8")
     (out / "data" / "osm-geometry.geojson").write_text(data_files["osm"], encoding="utf-8")
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
-    # The map page has no list, so its filters read the same facts from this file.
-    (out / "assets" / "space-filters.json").write_text(
-        json.dumps([filter_entry(space) for space in spaces], indent=1, ensure_ascii=False) + "\n",
-        encoding="utf-8",
+    # The map, the filters and the search read this file.
+    index = space_index(spaces, [council for council, _ in by_council])
+    (out / "assets" / "space-index.json").write_text(
+        json.dumps(index, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
     written = []
@@ -851,7 +1158,6 @@ def build(
             description=description,
             spaces=spaces,
             by_council=by_council,
-            bases_used=sorted({s.access.basis for s in spaces}, key=list(BASIS_LABELS).index),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
@@ -864,11 +1170,12 @@ def build(
             path=path,
             root="../" * path.count("/"),
             title=space.name,
-            description=f"{space.name}: {BASIS_LABELS[space.access.basis]}. "
-            f"Who owns it, what keeps it open and the documents that say so.",
+            description=intro(space.summary),
             space=space,
             point=checked.points[space.id],
+            source_numbers={name: number for number, name in enumerate(space.sources, start=1)},
             council=councils[space.council],
+            nearby=nearby(space, spaces, checked.points),
             out_of_date=space.may_be_out_of_date(today),
         )
         (out / path).mkdir(parents=True, exist_ok=True)

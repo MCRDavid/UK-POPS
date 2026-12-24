@@ -1,31 +1,34 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker, tags with context %}
+{% from "macros.html.j2" import space_row with context %}
 {% block head %}
 <script type="module" src="{{ root }}assets/js/filters.js"></script>
 {% endblock %}
 {% block main %}
 <h1>All spaces</h1>
 {% if spaces %}
-<p>{{ site_name }} lists {{ spaces | length }} spaces so far, grouped by council. Each one has its own page with who owns it, what keeps it open and the documents that say so. The labels say what keeps each space open, who owns it and whether it is open now.</p>
-{% set filters_heading = "Filter the list" %}
+<p>{{ spaces | length }} spaces so far, by council area. Each has its own page with the documents behind it. A label shows only what a source says: no label for the owner, or for what keeps a space open, means that is not yet known.</p>
+{% set finder_page = "list" %}
 {% set switch_href = root %}
-{% set switch_text = "Show these spaces on the map" %}
-{% set filter_index = None %}
+{% set switch_text = "See on the map" %}
 {% include "_filters.html.j2" %}
+<nav aria-label="Areas">
+  <ul class="area-list">
+    {% for council, council_spaces in by_council if council_spaces %}
+    <li><a href="#council-{{ council.id }}">{{ council_short(council.name) }}</a> {{ council_spaces | length }}</li>
+    {% endfor %}
+  </ul>
+</nav>
 {% for council, council_spaces in by_council if council_spaces %}
-<h2 id="council-{{ council.id }}"><a href="{{ root }}{{ council_path(council.id) }}">{{ council.name }}</a></h2>
-<ul class="space-list">
-  {% for space in council_spaces %}
-  <li class="space-item" data-id="{{ space.id }}" data-name="{{ space.name }}{% for other in space.other_names %} {{ other }}{% endfor %}" data-council="{{ space.council }}" data-basis="{{ space.access.basis }}" data-level="{{ group_of(level_groups, space.level) }}" data-status="{{ group_of(status_groups, space.status) }}" data-free="{{ space.access.free_to_enter }}" data-owner="{{ owner_group(space.ownership) }}">
-    {{ marker(root, marker_name(space)) }}
-    <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
-    {{ tags(space) }}
-    <span class="space-meta">{{ labels.type[space.space_type] }}, {{ labels.level[space.level] | lower }}.</span>
-  </li>
-  {% endfor %}
-</ul>
+<section class="space-group" id="council-{{ council.id }}" aria-labelledby="council-{{ council.id }}-heading">
+  <h2 id="council-{{ council.id }}-heading"><a href="{{ root }}{{ council_path(council.id) }}">{{ council_short(council.name) }}</a> <span class="group-count" data-group-count>{{ council_spaces | length }}</span></h2>
+  <ul class="space-list space-columns">
+    {% for space in council_spaces %}
+    {{ space_row(root, space) }}
+    {% endfor %}
+  </ul>
+</section>
 {% endfor %}
-<p id="no-matches" class="no-matches" hidden>No spaces match these filters.</p>
+<p id="no-matches" class="no-matches" hidden>No spaces match. Try fewer words or clear the filters.</p>
 {% else %}
 <p>No spaces are listed yet. Each space is added only after its documents have been read, and each will have its own page here, so the map is never the only way to find one.</p>
 {% endif %}

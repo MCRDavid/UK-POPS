@@ -1,0 +1,38 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/castle-wharf-steps-castlefield",
+  "osm": [
+   "way/1241634057",
+   "way/1241634056"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2542591,
+     53.4734052
+    ],
+    [
+     -2.2543309,
+     53.4736171
+    ]
+   ],
+   [
+    [
+     -2.2542101,
+     53.4732315
+    ],
+    [
+     -2.2542591,
+     53.4734052
+    ]
+   ]
+  ]
+ }
+}

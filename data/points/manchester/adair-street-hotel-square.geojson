@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/adair-street-hotel-square",
-  "osm": "way/1193781507",
-  "read": "2026-12-23",
+  "osm": "way/1581220786",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2224487,
-   53.4788511
+   -2.2228851,
+   53.4789125
   ]
  }
 }

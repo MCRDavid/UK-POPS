@@ -1,0 +1,39 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/bramfield-walk-central-square",
+  "osm": [
+   "way/609617711"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2595945,
+     53.470755
+    ],
+    [
+     -2.2594742,
+     53.4706507
+    ],
+    [
+     -2.2593185,
+     53.470715
+    ],
+    [
+     -2.259437,
+     53.470815
+    ],
+    [
+     -2.2595945,
+     53.470755
+    ]
+   ]
+  ]
+ }
+}

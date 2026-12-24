@@ -1,16 +1,16 @@
 {
  "type": "Feature",
  "properties": {
-  "id": "manchester/upper-brook-street-squares",
-  "osm": "way/154979768",
-  "read": "2026-12-22",
+  "id": "manchester/blackfriars-riverside-terrace",
+  "osm": "way/1004787143",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2327142,
-   53.4699056
+   -2.2462096,
+   53.4845262
   ]
  }
 }

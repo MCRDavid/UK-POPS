@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/2-and-3-angel-square-public-realm",
-  "osm": "way/163383623",
-  "read": "2026-12-23",
+  "osm": "way/1249638742",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2383597,
-   53.4877512
+   -2.2372216,
+   53.4875029
   ]
  }
 }
