@@ -16,10 +16,25 @@ location:
 ownership:
   type: private
   how_known: document
-  sources: [s2]
+  manager: A management company, in the plan approved in 2025
+  sources: [s2, s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The plan approved in 2025 describes a ramp through the terrace steps to the river.
+    Not checked on site
+  step_free_source: s4
   sources: [s6, s7]
+features:
+  - kind: seating
+    note: Formal and informal seating, in the plan approved in 2025
+    source: s4
+  - kind: planting
+    note: Lawns, trees and borders, in the plan approved in 2025
+    source: s4
+  - kind: play
+    note: A children's play park, says the developer
+    source: s6
 sources:
   s1:
     kind: decision_notice

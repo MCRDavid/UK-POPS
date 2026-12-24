@@ -31,6 +31,10 @@ access:
   hours: >-
     Open 24 hours, says a city guide listing last changed in 2022. The estate itself
     gives no hours
+  step_free_note: >-
+    A 2019 report shows steps at the Dantzic Street entrance. It does not describe the
+    other ways in
+  step_free_source: s12
   rules:
     - text: Dogs must be on a lead (the estate's rule for its gardens)
       source: s8
@@ -42,6 +46,9 @@ features:
   - kind: events
     note: Events and markets
     source: s3
+  - kind: food_and_drink
+    note: A coffee hatch on the link to Miller Street, approved in 2022
+    source: s5
 sources:
   s1:
     kind: decision_notice
@@ -125,6 +132,14 @@ sources:
     url: https://hardscape.co.uk/?p=10255
     document_date: 2016-01-27
     checked: 2026-12-23
+  s12:
+    kind: planning_application
+    title: Crime impact statement for application 124348/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pv78MIAR
+    planning_reference: 124348/FO/2019
+    clause: Photograph 3 (entrance from Dantzic Street)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

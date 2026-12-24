@@ -24,6 +24,19 @@ access:
     Not checked on site
   step_free_source: s1
   sources: [s1, s5]
+features:
+  - kind: seating
+    note: Timber benches, as planned in 2019
+    source: s7
+  - kind: planting
+    note: Raised planters with trees, as planned in 2019
+    source: s7
+  - kind: lighting
+    note: Feature lighting columns, as planned in 2019
+    source: s7
+  - kind: events
+    note: Room for pop-up events, as planned in 2019
+    source: s7
 sources:
   s1:
     kind: decision_notice
@@ -70,6 +83,14 @@ sources:
     url: https://murraywood.com/noma
     document_date: 2025-02-12
     checked: 2026-12-23
+  s7:
+    kind: planning_application
+    title: Planning statement for application 123437/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PvT0UIAV
+    planning_reference: 123437/FO/2019
+    clause: Paragraphs 4.69 and 4.70 (public realm)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

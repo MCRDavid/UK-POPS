@@ -13,9 +13,9 @@ location:
     the museum site (OpenStreetMap way 590377952). The edges of the yard were not worked out
   accuracy: nearby
 ownership:
-  type: unknown
+  type: public_body
   manager: The Science and Industry Museum, part of the Science Museum Group
-  sources: [s3]
+  sources: [s3, s10, s11]
 access:
   basis: unknown
   free_to_enter: "yes"
@@ -31,7 +31,7 @@ access:
   sources: [s4, s5, s6, s7, s8]
 features:
   - kind: seating
-    note: Fixed seats, in the plans approved in 2024
+    note: Fixed seats, picnic benches and deck chairs, in the plans approved in 2024
     source: s2
   - kind: planting
     note: Planters, in the plans approved in 2024
@@ -98,6 +98,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/590377952
     checked: 2026-12-24
+  s10:
+    kind: planning_application
+    title: Planning statement for application 140203/FO/2024
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMNSDIA5
+    planning_reference: 140203/FO/2024
+    clause: Paragraph 3.6 (the site is within the museum estate and ownership)
+    checked: 2026-12-24
+  s11:
+    kind: other
+    title: Science Museum Group
+    publisher: GOV.UK
+    url: https://www.gov.uk/government/organisations/science-museum-group
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -110,5 +124,6 @@ summary: >-
   2025, and the museum says some of its outdoor space there is open every day. The 1830
   station and viaduct were still closed for repairs when the page was read in December
   2026. The museum says the yard is the first step towards a 1 km accessible walking
-  loop through its site. Entry to the museum is free. Condition 11 asks for a landscape
-  management plan before each phase is used.
+  loop through its site. The 2024 planning statement says the yards belong to the
+  museum. Its parent group is a public body, says GOV.UK. Entry to the museum is free.
+  Condition 11 asks for a landscape management plan before each phase is used.

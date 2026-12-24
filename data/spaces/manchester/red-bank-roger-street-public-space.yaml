@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/red-bank-roger-street-public-space
 name: Public space at Red Bank and Roger Street
@@ -19,6 +19,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Sandstone blocks and movable chairs, as proposed in 2026
+    source: s4
+  - kind: play
+    note: Informal play among the stone blocks, as proposed in 2026
+    source: s4
+  - kind: planting
+    note: Trees and wild planting, as proposed in 2026
+    source: s4
 sources:
   s1:
     kind: planning_application
@@ -46,9 +56,17 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1079144627
     checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Landscape design and access statement for application PLA-2026-002005
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000cnQVcIAM
+    planning_reference: PLA-2026-002005
+    document_date: 2026-01-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A new public space proposed at the corner of Red Bank and Roger Street, in the
   Victoria North area. The covering letter for application PLA-2026-002005 describes
