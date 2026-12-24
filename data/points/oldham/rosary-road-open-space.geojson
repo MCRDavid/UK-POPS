@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "oldham/rosary-road-open-space",
-  "osm": "way/64028148",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1374462501",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.10704,
-   53.51749
+   -2.1023467,
+   53.5169069
   ]
  }
 }

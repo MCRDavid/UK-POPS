@@ -6,12 +6,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: node/30877197
+  osm_point: way/5008020
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the suburb
-    of Trub, Castleton (node 30877197, read 23 December 2026), so this point is only a
-    rough guide
-  accuracy: rough
+    Placed on the fields west of the Rochdale Canal, reached by the farm bridge over it
+    (OpenStreetMap way 5008020), where the decision notice puts the new homes. The open
+    space is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -35,10 +35,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: the suburb of Trub, Castleton (OpenStreetMap node 30877197)
+    title: Farm bridge over the Rochdale Canal, Trub (OpenStreetMap way 5008020)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/30877197
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/5008020
+    checked: 2026-12-24
   s3:
     kind: decision_notice
     title: >-

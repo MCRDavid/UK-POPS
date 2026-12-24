@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): one square, one entry, and six better points
+
+- The square between the Leonardo Hotel, Victoria House and The Castings had three entries.
+  They are now one, Portugal Street East square, with the sources from all three.
+- Every other pair of spaces within 70 metres of each other, or sharing an outline shape,
+  was compared. All are different places, so they stay separate.
+- Six points that were only rough are now on or beside the space: Riverbank View (which
+  also has an outline), Burgess Farm and the Whitehead landfill in Salford, the former Shaw
+  Distribution Centre and Rosary Road in Oldham, and Trub Farm in Rochdale.
+- 25 points are still rough. Most are plans that do not yet show where the space will be.
+- All 337 spaces now say how good their map point is, and 168 have an outline.
+
+Next: nothing left on locations. New spaces need a point quality and an outline when added.
+
 ## 2026-12-24 (afternoon): "What is there" put back on seven Manchester pages
 
 - A merge earlier today dropped the list of what is there from seven Manchester spaces: All
@@ -28,7 +42,7 @@ Next: nothing left over from this fix.
 - Where nothing is built yet, the point sits on the site itself, not on a nearby street.
 - Piccadilly Gardens: the point moved from its postcode centre onto the gardens.
 
-Next: duplicate entries.
+Next: duplicate entries (done, see above).
 
 ## 2026-12-24 (afternoon): map points and outlines, Salford
 

@@ -6,12 +6,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/64028148
+  osm_point: way/1374462501
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Rosary
-    Road, Oldham (way 64028148, read 23 December 2026), so this point is only a rough
-    guide
-  accuracy: rough
+    Placed on the field mapped south of Rosary Road and east of Mills Farm Close
+    (OpenStreetMap way 1374462501), which fits the site the officer report describes. The
+    open space is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -30,10 +30,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Rosary Road, Oldham (OpenStreetMap way 64028148)
+    title: Field south of Rosary Road (OpenStreetMap way 1374462501)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/64028148
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1374462501
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: >-

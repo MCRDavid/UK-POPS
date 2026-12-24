@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "rochdale/trub-farm-open-space",
-  "osm": "node/30877197",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/5008020",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.17442,
-   53.58442
+   -2.1791566,
+   53.5828322
   ]
  }
 }

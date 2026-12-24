@@ -22,13 +22,6 @@
    "read": "2026-12-24",
    "shows": []
   },
-  "manchester/adair-street-hotel-square": {
-   "outline": 2673215756,
-   "read": "2026-12-24",
-   "shows": [
-    "cycle_parking"
-   ]
-  },
   "manchester/alan-gilbert-square": {
    "outline": 1395116672,
    "read": "2026-12-24",
@@ -543,6 +536,13 @@
    "read": "2026-12-24",
    "shows": [
     "seats",
+    "cycle_parking"
+   ]
+  },
+  "manchester/portugal-street-east-square": {
+   "outline": 3205903443,
+   "read": "2026-12-24",
+   "shows": [
     "cycle_parking"
    ]
   },
@@ -1063,6 +1063,15 @@
     "lit",
     "paved",
     "steps"
+   ]
+  },
+  "salford/riverbank-view-green-space": {
+   "outline": 89295083,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "narrow_gates",
+    "exercise"
    ]
   },
   "salford/rolling-street": {

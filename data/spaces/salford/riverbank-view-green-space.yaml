@@ -6,12 +6,18 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/83808974
+  osm_point: way/1050524939
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Balfour Street
-    (way 83808974, read 23 December 2026), the street at the western end of the estate. The
-    exact position of the play park was not found
-  accuracy: rough
+    Placed on the riverside green where outdoor gym equipment is mapped (OpenStreetMap way
+    1050524939)
+  accuracy: exact
+  outline:
+    osm: [way/1050524939, way/1077393029, way/1077393030]
+    source: s4
+    how_drawn: >-
+      The green beside the river, where the outdoor gym equipment is mapped, and two narrow
+      greens that lead south from it. The play park is not included, because its exact place
+      was not confirmed
 ownership:
   type: unknown
 access:
@@ -51,10 +57,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Balfour Street (OpenStreetMap way 83808974)
+    title: Map of Play park and green space, Riverbank View, Charlestown (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/83808974
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.50053/-2.28235
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

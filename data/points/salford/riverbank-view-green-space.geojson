@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/riverbank-view-green-space",
-  "osm": "way/83808974",
-  "read": "2026-12-23",
+  "osm": "way/1050524939",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.287892,
-   53.5021079
+   -2.2823482,
+   53.5005265
   ]
  }
 }

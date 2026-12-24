@@ -8,10 +8,9 @@ level: ground
 location:
   osm_point: node/1965786635
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the former
-    Shaw distribution centre (node 1965786635, read 23 December 2026), so this point is
-    only a rough guide
-  accuracy: rough
+    Placed among the new homes being built on the northern part of the former distribution
+    centre, off Linney Lane. The open space is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

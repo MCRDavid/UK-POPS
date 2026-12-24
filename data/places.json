@@ -147,16 +147,6 @@
     "metres": 330
    }
   },
-  "manchester/adair-street-hotel-square": {
-   "point": 1954956706,
-   "postcode": "M4 7BT",
-   "ward": "Piccadilly",
-   "stop": {
-    "kind": "tram",
-    "name": "New Islington",
-    "metres": 310
-   }
-  },
   "manchester/alan-gilbert-square": {
    "point": 1661252265,
    "postcode": "M13 9PP",
@@ -425,16 +415,6 @@
     "kind": "rail",
     "name": "Manchester Piccadilly",
     "metres": 330
-   }
-  },
-  "manchester/castings-square-piccadilly-east": {
-   "point": 3668100018,
-   "postcode": "M1 2NQ",
-   "ward": "Piccadilly",
-   "stop": {
-    "kind": "tram",
-    "name": "New Islington",
-    "metres": 390
    }
   },
   "manchester/castle-wharf-steps-castlefield": {
@@ -1821,6 +1801,36 @@
    "point": 326314516,
    "ward": "Saddleworth South"
   },
+  "oldham/rosary-road-open-space": {
+   "point": 1127475614,
+   "postcode": "OL8 2RT",
+   "ward": "Medlock Vale",
+   "stop": {
+    "kind": "bus",
+    "name": "Wester Hill Road",
+    "metres": 150
+   }
+  },
+  "oldham/shaw-distribution-centre-open-space": {
+   "point": 782395761,
+   "postcode": "OL2 8BT",
+   "ward": "Shaw",
+   "stop": {
+    "kind": "tram",
+    "name": "Shaw and Crompton",
+    "metres": 510
+   }
+  },
+  "rochdale/trub-farm-open-space": {
+   "point": 1906179633,
+   "postcode": "OL11 2XH",
+   "ward": "Castleton",
+   "stop": {
+    "kind": "bus",
+    "name": "Thornham New Road",
+    "metres": 300
+   }
+  },
   "rochdale/watergrove-reservoir": {
    "point": 1319481639,
    "ward": "Wardle, Shore & West Littleborough"
@@ -1962,6 +1972,16 @@
     "kind": "bus",
     "name": "Boothstown Drive",
     "metres": 190
+   }
+  },
+  "salford/burgess-farm-nature-parks": {
+   "point": 513524438,
+   "postcode": "M28 3YE",
+   "ward": "Walkden South",
+   "stop": {
+    "kind": "bus",
+    "name": "Primrose Avenue",
+    "metres": 450
    }
   },
   "salford/castle-irwell-public-realm": {
@@ -2514,6 +2534,16 @@
     "metres": 750
    }
   },
+  "salford/riverbank-view-green-space": {
+   "point": 2614831839,
+   "postcode": "M6 6HN",
+   "ward": "Pendleton & Charlestown",
+   "stop": {
+    "kind": "bus",
+    "name": "Racecourse Hotel",
+    "metres": 300
+   }
+  },
   "salford/riverside-place-ordsall": {
    "point": 1961249052,
    "postcode": "M5 4SW",
@@ -2803,6 +2833,10 @@
     "name": "Salford Central",
     "metres": 160
    }
+  },
+  "salford/whitehead-restored-landfill-boothstown": {
+   "point": 2552311080,
+   "ward": "Boothstown & Ellenbrook"
   },
   "salford/wilburn-basin-riverside-walkway": {
    "point": 3466981080,

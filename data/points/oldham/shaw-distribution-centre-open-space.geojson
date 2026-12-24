@@ -3,14 +3,14 @@
  "properties": {
   "id": "oldham/shaw-distribution-centre-open-space",
   "osm": "node/1965786635",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.08817,
-   53.5795
+   -2.086694,
+   53.5804881
   ]
  }
 }
