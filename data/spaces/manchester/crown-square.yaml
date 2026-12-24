@@ -23,13 +23,6 @@ ownership:
 access:
   basis: unknown
   sources: [s5]
-features:
-  - kind: food_and_drink
-    note: Two pavilions, approved in 2017
-    source: s1
-  - kind: events
-    note: An events stage, approved in 2017
-    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -91,6 +84,16 @@ sources:
     url: https://bdaily.co.uk/articles/2017/08/15/confirmed-the-oast-house-to-remain-a-permanent-fixture-in-spinningfields
     document_date: 2017-08-15
     checked: 2026-12-23
+  s9:
+    kind: management_plan
+    title: >-
+      Operations Management Plan for Crown Square, February 2017 (sent with
+      115836/FO/2017)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxWNXIA3
+    planning_reference: 115836/FO/2017
+    clause: Sections 1 (introduction), 2 (hours of use) and 4 (outside seating)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -104,4 +107,6 @@ summary: >-
   lease covers the public space in front of it. Condition 4 describes the square's paved
   areas as pedestrian routes, and condition 8 asks for a management plan for the areas
   used with the licensed premises. On the application form the applicant company
-  certified that it was the only owner of the land.
+  certified that it was the only owner of the land. A management plan of 2017 calls the
+  square a public space that is used for events and as outdoor seating for the pub, with
+  the seating in use from 9am to midnight.

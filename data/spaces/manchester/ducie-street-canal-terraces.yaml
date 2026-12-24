@@ -16,7 +16,7 @@ location:
   accuracy: nearby
 ownership:
   type: private
-  manager: Town Centre Securities, which manages Piccadilly Basin
+  manager: The property company that runs Piccadilly Basin
   sources: [s1, s3]
 access:
   basis: unknown

@@ -216,6 +216,16 @@
     "metres": 150
    }
   },
+  "manchester/all-saints-campus-streets": {
+   "point": 2945153403,
+   "postcode": "M15 6BX",
+   "ward": "Hulme",
+   "stop": {
+    "kind": "rail",
+    "name": "Manchester Oxford Road",
+    "metres": 490
+   }
+  },
   "manchester/all-saints-library-public-realm": {
    "point": 4210983396,
    "postcode": "M15 6HB",
