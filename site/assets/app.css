@@ -1021,6 +1021,11 @@ button:disabled {
   margin: 0;
 }
 
+.glance ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
 @media (min-width: 40rem) {
   .glance > div {
     display: grid;
@@ -1114,6 +1119,18 @@ button:disabled {
 
 .maplibregl-ctrl-attrib a {
   color: #0b4f9c;
+}
+
+/* MapLibre's see-through white strip turns grey on the dark map, too dim to read. */
+@media (prefers-color-scheme: dark) {
+  .maplibregl-ctrl.maplibregl-ctrl-attrib {
+    color: var(--text);
+    background: rgb(18 21 24 / 85%);
+  }
+
+  .maplibregl-ctrl-attrib a {
+    color: var(--link);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

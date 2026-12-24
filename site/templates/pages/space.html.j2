@@ -25,7 +25,11 @@
   <div class="tag-{{ basis_group(space.access.basis) }}"><dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}.
     {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(basis_sources(space)) }}{% endif %}</dd></div>
   {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
-  {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+  {% if space.features %}
+  {% set found = space.features | map(attribute="source") | unique | list %}
+  {% set shared = found | length == 1 and space.features | length > 1 %}
+  <div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}{% if shared %}{{ refs(found) }}{% endif %}</dt><dd>{% if space.features | length == 1 %}{{ feature_text(space.features[0], group == "not_yet") }}.{{ refs(found) }}{% else %}<ul>{% for feature in space.features %}<li>{{ feature_text(feature, group == "not_yet") }}{% if not shared %}{{ refs([feature.source]) }}{% endif %}</li>{% endfor %}</ul>{% endif %}</dd></div>
+  {% endif %}
   {% if space.access.step_free != "unknown" or space.access.step_free_note %}<div><dt>Step-free access</dt><dd>{% if space.access.step_free != "unknown" %}{{ labels.answer[space.access.step_free] }}.{% endif %}{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
   {% if space.access.free_to_enter != "unknown" %}<div><dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}.</dd></div>{% endif %}
   {% if space.access.booking not in ("unknown", "none") %}<div><dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}.</dd></div>{% endif %}

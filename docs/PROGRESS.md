@@ -60,6 +60,19 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
 
+## 2026-12-24 (afternoon): pages that never pair with old files
+
+- After an update, a browser could show the new page with styles it had kept from the page
+  before (GitHub Pages lets browsers keep files for ten minutes). The "Near me" button then
+  sat above the map. The build now puts a fingerprint of the files' contents on the address
+  of every style, script and data file a page loads, so a new page asks for new files.
+- The map's credit line can be read on the dark map.
+
+## 2026-12-24 (afternoon): "What is there" without the repeats
+
+- On a space's page, what is there is a short list. A label is left out when the words
+  after it already say it, and a source that covers the whole list is cited once.
+
 ## 2026-12-24 (afternoon): "Near me", and buildings drawn flat
 
 - A "Near me" button on the map shows where you are and lists the nearest spaces first, with

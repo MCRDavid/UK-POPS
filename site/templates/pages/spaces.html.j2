@@ -1,7 +1,7 @@
 {% extends "base.html.j2" %}
 {% from "macros.html.j2" import space_row with context %}
 {% block head %}
-<script type="module" src="{{ root }}assets/js/filters.js"></script>
+<script type="module" src="{{ root }}assets/js/filters.js?v={{ fingerprint }}"></script>
 {% endblock %}
 {% block main %}
 <h1>All spaces</h1>
