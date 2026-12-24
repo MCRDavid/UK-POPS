@@ -23,7 +23,7 @@ access:
 features:
   - kind: planting
     note: A landscaped square
-    source: s3
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -43,13 +43,6 @@ sources:
     clause: Condition 5 (hard and soft landscaping)
     document_date: 2021-11-29
     checked: 2026-12-22
-  s3:
-    kind: news
-    title: Cleaner, greener and more affordable homes delivered in Salford
-    publisher: Salix Homes
-    url: https://www.salixhomes.co.uk/?p=6466
-    document_date: 2024-03-19
-    checked: 2026-12-24
   s4:
     kind: news
     title: ECF completes ambitious affordable Passivhaus resi in Salford

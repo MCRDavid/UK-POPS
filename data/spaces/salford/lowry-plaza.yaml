@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/lowry-plaza
 name: The Lowry Plaza, Salford Quays
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -17,14 +18,14 @@ location:
     how_drawn: The pedestrian area named Lowry Plaza in OpenStreetMap
 ownership:
   type: public_body
-  sources: [s1]
+  sources: [s1, s4]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s4]
 features:
   - kind: events
-    note: Events, in the 2003 report
-    source: s1
+    note: Makers markets are often held here, and a triathlon is planned for August 2027
+    source: s5
 sources:
   s1:
     kind: council_report
@@ -48,15 +49,38 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/151075201
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: The Plaza, Quays Road (open space)
+    checked: 2026-12-24
+  s5:
+    kind: regeneration_framework
+    title: MediaCity Phase 2 Regeneration Framework (February 2024)
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/static/mediacity/Media-City-Phase-2-SRF-Final-ISSUE-February-2024-LR.pdf
+    clause: Page 28 (public spaces)
+    document_date: 2024-02-01
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Salford Triathlon launches new route for 2027
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/11/19/salford-triathlon-launches-new-route-for-2027/
+    document_date: 2026-11-19
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  The open square beside The Lowry arts centre at Salford Quays. A September 2003 council
-  report asked for authority to sign a deed of covenant (a binding promise) with the
-  Millennium Commission, which helped pay for the project. The proposed terms were to keep
-  the plaza and footbridge in the same use and allow public access at all times for up to
-  125 years, with closures allowed for events, maintenance and other reasonable purposes.
-  The committee gave that authority the same day. The report says the council could not
-  transfer the land without agreement, and names a development company as head lessee. The
-  signed deed has not been found, so the legal basis is not confirmed.
+  The open, paved square in front of The Lowry arts centre at Salford Quays. It is used
+  for makers markets and other events. The council's property map lists it as open space
+  that the council holds on a long lease. A September 2003 council report asked for
+  authority to sign a deed of covenant (a binding promise) with the Millennium
+  Commission, which helped pay for the project. The proposed terms were to allow public
+  access at all times for up to 125 years, with closures allowed for events, maintenance
+  and other reasonable purposes. The committee gave that authority the same day. The
+  signed deed has not been found, so that promise is not shown here as confirmed.

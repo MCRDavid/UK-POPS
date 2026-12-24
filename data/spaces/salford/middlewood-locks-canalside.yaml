@@ -1,5 +1,6 @@
 # Sources read on 21 and 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/middlewood-locks-canalside
 name: Middlewood Locks canalside
 council: salford
@@ -22,10 +23,13 @@ location:
     approximate: true
 ownership:
   type: private
-  how_known: applicant
-  sources: [s2]
+  manager: A management company (not named)
+  sources: [s5, s6]
 access:
   basis: unknown
+  rules:
+    - text: No barbecues or fire pits
+      source: s6
   sources: []
 features:
   - kind: water
@@ -73,15 +77,23 @@ sources:
     planning_reference: 13/64081/OUTEIA
     clause: Definition of Public Realm Areas; First Schedule, paragraphs 5 (public realm management scheme) and 6 (management company)
     checked: 2026-12-23
+  s6:
+    kind: other
+    title: Castlefield to Middlewood by boat
+    publisher: Manchester Bolton and Bury Canal Society
+    url: https://mbbcs.org.uk/castlefield-to-middlewood-by-boat/
+    document_date: 2025-06-30
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Paths and seating beside the restored Manchester, Bolton and Bury Canal at Middlewood
   Locks. The council's 2020 report on the third phase (20/75275/REM) says the first
   phase of the canalside public realm was complete, and describes a clear definition of
-  publicly accessible areas across the site. Rolling Street, in the same development,
-  has its own entry. A 2014 section 106 agreement (a legal agreement tied to the
-  planning permission) says a management company, paid for by a service charge on
-  occupiers, must look after the public realm for the life of the development, under a
-  scheme the council approves. That scheme was not found.
+  publicly accessible areas across the site. The canal society says the developer owns
+  the towpath and the land around it, while a charity owns the canal. Rolling Street, in
+  the same development, has its own entry. A 2014 section 106 agreement (a legal
+  agreement tied to the planning permission) says a management company, paid for by a
+  service charge on occupiers, must look after the public realm for the life of the
+  development, under a scheme the council approves.
