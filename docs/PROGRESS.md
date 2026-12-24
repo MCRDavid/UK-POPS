@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (night): 36 Manchester planning records read, 14 pages filled in
+
+- The last 36 planning applications linked to Manchester spaces were read. 14 pages have
+  something new. The rest added nothing to what the pages already say.
+- New on those pages: seats, planting, lights, play and events (13 pages), notes about
+  step-free routes (6), who looks after the space (3) and an owner type (1).
+- No planning condition was found that itself requires public access, so no legal basis
+  has changed.
+
+Next: 44 Manchester spaces still have no source that says whether they are open.
+
 ## 2026-12-24 (evening): missing facts for Salford, part 2
 
 - 25 more Salford spaces were researched: New Bailey, Chapel Street, Greengate, MediaCity,

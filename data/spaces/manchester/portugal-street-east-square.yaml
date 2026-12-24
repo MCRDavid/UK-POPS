@@ -25,11 +25,22 @@ ownership:
   sources: [s2, s4]
 access:
   basis: unknown
+  step_free_note: The 2018 design asks for step-free footpaths. Not checked on site
+  step_free_source: s12
   sources: [s1, s2, s4, s5]
 features:
   - kind: food_and_drink
     note: Shop and cafe units facing the square, 2024
     source: s6
+  - kind: seating
+    note: Timber seating blocks, as planned in 2018
+    source: s12
+  - kind: planting
+    note: Lawns, trees and shrubs, as planned in 2018
+    source: s12
+  - kind: lighting
+    note: Lights strung over the seating, as planned in 2018
+    source: s12
 sources:
   s1:
     kind: decision_notice
@@ -122,6 +133,14 @@ sources:
     url: https://www.placenorthwest.co.uk/singapore-investors-make-78m-deal-on-the-castings/
     document_date: 2021-08-31
     checked: 2026-12-23
+  s12:
+    kind: planning_application
+    title: Public realm design and access statement for application 121467/FO/2018
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pv2XWIAZ
+    planning_reference: 121467/FO/2018
+    clause: Design guide part 07 (The Square) and the notes on access
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

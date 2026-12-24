@@ -22,7 +22,27 @@ ownership:
   sources: []
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 32 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s1, s2]
+features:
+  - kind: seating
+    note: Timber seats in clusters, as planned in 2020
+    source: s2
+  - kind: planting
+    note: Lawns and 34 trees, as planned in 2020
+    source: s2
+  - kind: play
+    note: Informal natural play, as planned in 2020
+    source: s2
+  - kind: lighting
+    note: Along the main paths, as planned in 2020
+    source: s2
+  - kind: cycle_parking
+    note: Cycle hoops, as planned in 2020
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -31,8 +51,8 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsDHNIA3
     planning_reference: 121099/FO/2018
     clause: >-
-      Description (new public park) and condition 44 (homes not to be lived in until the
-      park is finished)
+      Description (new public park), condition 32 (disabled access) and condition 44
+      (homes not to be lived in until the park is finished)
     document_date: 2021-03-16
     checked: 2026-12-22
   s2:

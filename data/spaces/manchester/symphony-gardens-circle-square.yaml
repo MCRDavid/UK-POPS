@@ -21,10 +21,21 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s3]
+  manager: A joint venture management company (as planned in 2025)
+  sources: [s3, s6]
 access:
   basis: unknown
   sources: [s1, s2, s4]
+features:
+  - kind: seating
+    note: Seats set among the planting, as planned in 2022
+    source: s7
+  - kind: planting
+    note: Over 70% of the garden, with open lawns, as planned in 2022
+    source: s7
+  - kind: lighting
+    note: Bollard and column lights, as planned in 2022
+    source: s7
 sources:
   s1:
     kind: decision_notice
@@ -67,6 +78,22 @@ sources:
     title: Symphony Gardens, Circle Square (OpenStreetMap way 1581242735)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1581242735
+    checked: 2026-12-24
+  s6:
+    kind: management_plan
+    title: Landscape management and maintenance plan for application CDN/25/0811
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QOGr3IAH
+    planning_reference: CDN/25/0811
+    clause: Section 1.1 (roles and responsibilities)
+    document_date: 2025-07-21
+    checked: 2026-12-24
+  s7:
+    kind: planning_application
+    title: Landscape design and access statement for application 134288/FO/2022
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QO82nIAD
+    planning_reference: 134288/FO/2022
     checked: 2026-12-24
 verification:
   level: unverified

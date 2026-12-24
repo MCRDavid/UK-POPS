@@ -23,10 +23,14 @@ ownership:
   sources: [s2, s4]
 access:
   basis: planning_condition
-  hours_kind: set
   free_to_enter: "yes"
+  hours_kind: set
   hours: 7am to 10pm (condition 5 of the 2015 permission for the gates)
   closures: Gates approved in 2015 let the towpath be closed between 10pm and 7am
+  step_free_note: >-
+    Planning condition 7 asks for measures that aim to give full disabled access along
+    the undercroft. Not checked on site
+  step_free_source: s1
   sources: [s1, s4]
 features:
   - kind: water
@@ -40,8 +44,8 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3kndIAB
     planning_reference: 109253/VO/2015/C2
     clause: >-
-      Description, condition 5 (hours the undercroft must be open) and condition 6
-      (management plan)
+      Description, condition 5 (hours the undercroft must be open), condition 6
+      (management plan) and condition 7 (disabled access)
     document_date: 2015-09-29
     checked: 2026-12-23
   s2:
