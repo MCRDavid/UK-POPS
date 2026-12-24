@@ -1,0 +1,64 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/goulden-street-courtyard-new-cross
+name: Goulden Street courtyard, New Cross
+council: manchester
+status: unknown
+space_type: courtyard
+level: ground
+location:
+  osm_point: way/961668724
+  how_placed: >-
+    Placed on the walkway mapped between the two blocks of flats, on the old line of
+    Goulden Street (OpenStreetMap way 961668724, read 24 December 2026)
+  accuracy: exact
+ownership:
+  type: private
+  how_known: applicant
+  manager: The building management team (as planned in 2016)
+  sources: [s1, s2]
+access:
+  basis: unknown
+  hours_kind: set
+  hours: >-
+    Monday to Sunday, 08:00 to 20:00 (condition 12 of the 2016 permission, until the
+    council agrees longer hours)
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision notice for application 112015/FO/2016/N1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2r96IAB
+    planning_reference: 112015/FO/2016/N1
+    clause: Condition 12 (management and hours of the public realm)
+    document_date: 2016-07-29
+    checked: 2026-12-24
+  s2:
+    kind: management_plan
+    title: Management plan for the New Cross flats, application 112015/FO/2016/N1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q3aJLIAZ
+    planning_reference: 112015/FO/2016/N1
+    clause: Section 2.2.10 (management of the public realm)
+    checked: 2026-12-24
+  s3:
+    kind: openstreetmap
+    title: >-
+      the walkway between two blocks of flats off Oldham Road, New Cross (OpenStreetMap
+      way 961668724)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/961668724
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A paved courtyard and walkway between two blocks of flats in New Cross, where Goulden
+  Street used to run through to Oldham Road. The council approved it as public realm on
+  29 July 2016. Condition 12 says the space and its gates must be shut outside 8am to
+  8pm, until the council agrees another time. It also asks for a management plan that
+  covers the long-term aim for the public realm to be fully open to the public. The
+  managers said the courtyard would be fully accessible in the day and locked at night,
+  for security, until the land around it is developed. OpenStreetMap shows the walkway
+  with a gate at each end. No page was found that says how it is used today.
