@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Sadler's Yard (way 383129146, read 20 December 2026). The link
     to Miller Street beside New Century Hall was not checked against the approved plans.
+  accuracy: exact
   outline:
     osm: [way/383129146]
     source: s4

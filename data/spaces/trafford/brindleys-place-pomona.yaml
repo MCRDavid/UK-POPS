@@ -6,11 +6,11 @@ status: proposed
 space_type: square
 level: ground
 location:
-  osm_point: node/6355362619
+  osm_point: way/617568619
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cornbrook
-    tram stop (node 6355362619, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the empty site mapped beside the Cornbrook tram stop (OpenStreetMap way
+    617568619). The square is only planned
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -29,10 +29,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Cornbrook tram stop (OpenStreetMap node 6355362619)
+    title: Empty site, Cornbrook (OpenStreetMap way 617568619)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/6355362619
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/617568619
+    checked: 2026-12-24
   s3:
     kind: news
     title: >-

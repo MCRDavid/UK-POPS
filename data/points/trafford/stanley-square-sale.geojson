@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/stanley-square-sale",
-  "osm": "way/110895135",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/131568659",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.32292,
-   53.42525
+   -2.3222622,
+   53.4240011
   ]
  }
 }

@@ -6,11 +6,12 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/4945563
+  osm_point: way/680908770
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Salisbury
-    Road, Radcliffe (way 4945563, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the old railway land mapped between Leander Close and Station Close
+    (OpenStreetMap way 680908770), which lies between the two ends of the route the report
+    names. The route itself is not mapped
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -36,10 +37,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Salisbury Road, Radcliffe (OpenStreetMap way 4945563)
+    title: Old railway land, Radcliffe (OpenStreetMap way 680908770)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/4945563
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/680908770
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

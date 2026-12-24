@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "bury/spen-moor-track",
-  "osm": "way/1105481721",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/615485547",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.32875,
-   53.58243
+   -2.3268616,
+   53.581061
   ]
  }
 }

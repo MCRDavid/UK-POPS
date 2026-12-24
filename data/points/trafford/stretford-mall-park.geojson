@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/stretford-mall-park",
-  "osm": "way/729693529",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1302505436",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.30955,
-   53.44649
+   -2.3103012,
+   53.4453017
   ]
  }
 }

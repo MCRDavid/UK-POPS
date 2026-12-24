@@ -8,8 +8,8 @@ level: ground
 location:
   osm_point: way/35136616
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Winstanley
-    Hall (way 35136616, read 23 December 2026), the hall itself
+    Placed on Winstanley Hall (OpenStreetMap way 35136616), in the middle of its grounds
+  accuracy: nearby
 ownership:
   type: private
   how_known: document

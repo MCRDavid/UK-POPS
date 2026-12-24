@@ -17,6 +17,19 @@ the owner. Keep entries short and factual.
 
 Next: nothing left over from this fix.
 
+## 2026-12-24 (afternoon): map points and outlines, the other councils
+
+- Every space file but one now says how good its map point is. The last one is a duplicate
+  that will be joined to another entry next.
+- The other eight councils: 15 points are on the space itself, 24 are beside it
+  or on its site, and 12 are only rough.
+- 11 more spaces have an outline, one per named square, street, lake or promenade where
+  OpenStreetMap maps the ground. Two are approximate.
+- Where nothing is built yet, the point sits on the site itself, not on a nearby street.
+- Piccadilly Gardens: the point moved from its postcode centre onto the gardens.
+
+Next: duplicate entries.
+
 ## 2026-12-24 (afternoon): map points and outlines, Salford
 
 - 100 Salford space files now say how good their map point is. Of all 111 Salford spaces,

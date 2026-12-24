@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/trafford-wharfside-square",
-  "osm": "way/916578806",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/204804018",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.28912,
-   53.46506
+   -2.2874235,
+   53.4658347
   ]
  }
 }

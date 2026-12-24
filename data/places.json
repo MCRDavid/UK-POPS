@@ -4,86 +4,67 @@
  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (NaPTAN, Department for Transport). Contains Ordnance Survey data © Crown copyright and database right. Contains Royal Mail data © Royal Mail copyright and database right. Contains National Statistics data © Crown copyright and database right.",
  "places": {
   "bolton/central-street-river-croal": {
-   "point": 1176739230,
-   "postcode": "BL1 1BD",
+   "point": 1782934180,
+   "postcode": "BL1 2FT",
    "ward": "Queens Park & Central",
    "stop": {
     "kind": "rail",
     "name": "Bolton",
-    "metres": 710
+    "metres": 820
    }
   },
   "bolton/church-wharf-riverside": {
-   "point": 1746565345,
-   "postcode": "BL1 1TS",
+   "point": 2084131159,
+   "postcode": "BL1 1HX",
    "ward": "Queens Park & Central",
    "stop": {
     "kind": "rail",
     "name": "Bolton",
-    "metres": 660
+    "metres": 670
    }
   },
   "bolton/cutacre-country-park": {
    "point": 2524766943,
    "ward": "Hulton"
   },
-  "bolton/hulton-trail-hulton-park": {
-   "point": 3707232107,
-   "ward": "Hulton"
-  },
   "bolton/land-south-of-wigan-road-hindley": {
-   "point": 1535700790,
-   "postcode": "WN2 4DZ",
-   "ward": "Hindley",
+   "point": 26962567,
+   "postcode": "BL5 2QZ",
+   "ward": "Westhoughton South",
    "stop": {
-    "kind": "rail",
-    "name": "Hindley",
-    "metres": 870
+    "kind": "bus",
+    "name": "Martins Court",
+    "metres": 300
    }
   },
   "bolton/moor-lane-public-realm": {
-   "point": 2041558741,
-   "postcode": "BL1 1SX",
+   "point": 3104199868,
+   "postcode": "BL1 1AX",
    "ward": "Queens Park & Central",
    "stop": {
     "kind": "rail",
     "name": "Bolton",
-    "metres": 560
-   }
-  },
-  "bolton/rivington-chase-open-space": {
-   "point": 4170779515,
-   "postcode": "BL6 5QN",
-   "ward": "Horwich South & Blackrod",
-   "stop": {
-    "kind": "bus",
-    "name": "Mottram Street",
-    "metres": 40
+    "metres": 570
    }
   },
   "bury/ainsworth-road-railway-track": {
-   "point": 3533661391,
-   "postcode": "M26 4ES",
+   "point": 73578990,
+   "postcode": "M26 4FG",
    "ward": "Radcliffe East",
    "stop": {
     "kind": "bus",
-    "name": "Cemetery Road",
-    "metres": 70
+    "name": "Turks Road",
+    "metres": 160
    }
   },
-  "bury/elton-reservoir-parkland": {
-   "point": 4275824586,
-   "postcode": "M26 4FN",
-   "ward": "Radcliffe East"
-  },
   "bury/holcombe-mill-riverside": {
-   "point": 2921376913,
+   "point": 415440077,
    "postcode": "BL0 0AA",
    "ward": "Ramsbottom",
    "stop": {
     "kind": "bus",
     "name": "Kenyon Street",
-    "metres": 10
+    "metres": 90
    }
   },
   "bury/kersal-vale-road-track": {
@@ -107,43 +88,43 @@
    }
   },
   "bury/prestwich-village-square": {
-   "point": 490378409,
-   "postcode": "M25 3BB",
+   "point": 1719987044,
+   "postcode": "M25 1AY",
    "ward": "St. Mary's",
    "stop": {
     "kind": "tram",
     "name": "Prestwich",
-    "metres": 230
+    "metres": 140
    }
   },
   "bury/salisbury-road-route": {
-   "point": 3312645397,
-   "postcode": "M26 4QD",
+   "point": 3053190339,
+   "postcode": "M26 4JN",
    "ward": "Radcliffe North & Ainsworth",
    "stop": {
     "kind": "bus",
     "name": "Black Lane Post Office",
-    "metres": 230
+    "metres": 220
    }
   },
   "bury/spen-moor-track": {
-   "point": 3108961196,
-   "postcode": "M26 4JZ",
+   "point": 1055975589,
+   "postcode": "M26 4LX",
    "ward": "Bury West",
    "stop": {
     "kind": "bus",
     "name": "Spen Fold",
-    "metres": 220
+    "metres": 420
    }
   },
   "bury/the-rock-squares": {
-   "point": 2420269967,
-   "postcode": "BL9 0PB",
+   "point": 1968003786,
+   "postcode": "BL9 0PD",
    "ward": "Bury East",
    "stop": {
     "kind": "tram",
     "name": "Bury",
-    "metres": 400
+    "metres": 500
    }
   },
   "manchester/2-and-3-angel-square-public-realm": {
@@ -297,13 +278,13 @@
    }
   },
   "manchester/back-turner-street-pocket-park": {
-   "point": 111203517,
-   "postcode": "M4 1ER",
+   "point": 873624219,
+   "postcode": "M4 1EY",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
     "name": "Shudehill",
-    "metres": 190
+    "metres": 110
    }
   },
   "manchester/barbirolli-square": {
@@ -1327,13 +1308,13 @@
    }
   },
   "manchester/piccadilly-gardens": {
-   "point": 1127400412,
-   "postcode": "M1 1LS",
+   "point": 2409191009,
+   "postcode": "M1 1AF",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
-    "name": "Market Street",
-    "metres": 120
+    "name": "Piccadilly Gardens",
+    "metres": 90
    }
   },
   "manchester/piccadilly-place-plaza": {
@@ -1817,13 +1798,13 @@
    }
   },
   "oldham/broadway-green-linear-park": {
-   "point": 2358303724,
-   "postcode": "OL9 9QR",
+   "point": 963338716,
+   "postcode": "M24 1QN",
    "ward": "Chadderton South",
    "stop": {
     "kind": "bus",
     "name": "Foxdenton Hall Park",
-    "metres": 70
+    "metres": 100
    }
   },
   "oldham/butterworth-lane-open-space": {
@@ -2853,24 +2834,14 @@
     "metres": 170
    }
   },
-  "stockport/gatley-golf-course-open-space": {
-   "point": 3003933785,
-   "postcode": "SK8 3TW",
-   "ward": "Cheadle West & Gatley",
-   "stop": {
-    "kind": "bus",
-    "name": "Yew Tree Grove",
-    "metres": 380
-   }
-  },
   "stockport/jacksons-lane-open-space": {
-   "point": 1345653764,
-   "postcode": "SK7 3AP",
-   "ward": "Bramhall North",
+   "point": 3406175682,
+   "postcode": "SK7 5JW",
+   "ward": "Norbury & Woodsmoor",
    "stop": {
     "kind": "bus",
-    "name": "Wallbank Road",
-    "metres": 150
+    "name": "Bramhall Moor Lane",
+    "metres": 110
    }
   },
   "stockport/mirrlees-fields": {
@@ -2894,23 +2865,23 @@
    }
   },
   "stockport/stockport-exchange-square": {
-   "point": 3902869182,
-   "postcode": "SK1 3GG",
+   "point": 2870579517,
+   "postcode": "SK3 9JD",
    "ward": "Brinnington & Stockport Central",
    "stop": {
     "kind": "rail",
     "name": "Stockport",
-    "metres": 120
+    "metres": 70
    }
   },
   "stockport/stopford-park-art-park": {
-   "point": 339462417,
-   "postcode": "SK1 3UH",
+   "point": 911439189,
+   "postcode": "SK1 3UQ",
    "ward": "Brinnington & Stockport Central",
    "stop": {
     "kind": "rail",
     "name": "Stockport",
-    "metres": 270
+    "metres": 390
    }
   },
   "stockport/viaduct-square": {
@@ -2924,78 +2895,63 @@
    }
   },
   "stockport/weir-mill-squares": {
-   "point": 1605519905,
+   "point": 2118500977,
    "postcode": "SK3 0GR",
    "ward": "Edgeley",
    "stop": {
     "kind": "rail",
     "name": "Stockport",
-    "metres": 430
-   }
-  },
-  "stockport/woodford-garden-village-extension": {
-   "point": 492565776,
-   "postcode": "SK7 1SD",
-   "ward": "Bramhall South & Woodford",
-   "stop": {
-    "kind": "bus",
-    "name": "Richards Street",
-    "metres": 210
-   }
-  },
-  "tameside/godley-green-open-space": {
-   "point": 3530517880,
-   "postcode": "SK14 3BA",
-   "ward": "Hyde Werneth",
-   "stop": {
-    "kind": "bus",
-    "name": "Alder Community High School",
-    "metres": 70
+    "metres": 410
    }
   },
   "tameside/st-petersfield": {
-   "point": 3980994524,
+   "point": 4142002258,
    "postcode": "OL6 7FW",
    "ward": "St Peter's",
    "stop": {
     "kind": "tram",
     "name": "Ashton-under-Lyne",
-    "metres": 620
+    "metres": 630
    }
   },
   "tameside/water-street-riverside": {
-   "point": 2039658277,
-   "postcode": "SK15 2AH",
+   "point": 2029945798,
+   "postcode": "SK15 2AW",
    "ward": "Stalybridge North",
    "stop": {
     "kind": "rail",
     "name": "Stalybridge",
-    "metres": 190
+    "metres": 180
    }
   },
   "trafford/brindleys-place-pomona": {
-   "point": 2914849238,
+   "point": 1949439543,
    "postcode": "M15 4WB",
    "ward": "Gorse Hill & Cornbrook",
    "stop": {
     "kind": "tram",
     "name": "Cornbrook",
-    "metres": 10
+    "metres": 30
    }
   },
   "trafford/heath-farm-lane-open-space": {
-   "point": 4163569140,
-   "postcode": "M31 4RW",
-   "ward": "Bucklow-St Martins"
+   "point": 2713209601,
+   "postcode": "M31 4SA",
+   "ward": "Bucklow-St Martins",
+   "stop": {
+    "kind": "bus",
+    "name": "Hardwick Road",
+    "metres": 420
+   }
   },
   "trafford/king-street-stretford": {
-   "point": 1491201462,
-   "postcode": "M32 0AA",
+   "point": 3611734087,
+   "postcode": "M32 0LG",
    "ward": "Stretford & Humphrey Park",
    "stop": {
     "kind": "tram",
     "name": "Stretford",
-    "metres": 400
+    "metres": 260
    }
   },
   "trafford/stamford-square-altrincham": {
@@ -3009,53 +2965,43 @@
    }
   },
   "trafford/stanley-square-sale": {
-   "point": 192478800,
-   "postcode": "M33 7FB",
+   "point": 1647060308,
+   "postcode": "M33 7WZ",
    "ward": "Sale Central",
    "stop": {
     "kind": "tram",
     "name": "Sale",
-    "metres": 280
+    "metres": 210
    }
   },
   "trafford/stretford-mall-park": {
-   "point": 2326883459,
-   "postcode": "M32 0AA",
+   "point": 4039712426,
+   "postcode": "M32 9BB",
    "ward": "Stretford & Humphrey Park",
    "stop": {
     "kind": "tram",
     "name": "Stretford",
-    "metres": 390
+    "metres": 440
    }
   },
   "trafford/the-address-altrincham": {
-   "point": 3558987231,
-   "postcode": "WA14 1RP",
+   "point": 1313688840,
+   "postcode": "WA14 2YP",
    "ward": "Altrincham",
    "stop": {
     "kind": "tram",
     "name": "Altrincham",
-    "metres": 350
-   }
-  },
-  "trafford/trafford-waters-open-space": {
-   "point": 237100151,
-   "postcode": "M41 7GG",
-   "ward": "Lostock & Barton",
-   "stop": {
-    "kind": "tram",
-    "name": "The Trafford Centre",
-    "metres": 650
+    "metres": 370
    }
   },
   "trafford/trafford-wharfside-square": {
-   "point": 1126471716,
+   "point": 1676777983,
    "postcode": "M17 1WS",
    "ward": "Gorse Hill & Cornbrook",
    "stop": {
     "kind": "tram",
     "name": "Wharfside",
-    "metres": 160
+    "metres": 60
    }
   },
   "wigan/galleries-square": {
@@ -3068,44 +3014,34 @@
     "metres": 320
    }
   },
-  "wigan/gibfield-park-country-park": {
-   "point": 1019278902,
-   "postcode": "M46 0UP",
-   "ward": "Atherton North",
-   "stop": {
-    "kind": "rail",
-    "name": "Daisy Hill",
-    "metres": 930
-   }
-  },
   "wigan/mosley-common-parks": {
-   "point": 153018832,
-   "postcode": "M28 1EJ",
+   "point": 3081344656,
+   "postcode": "M28 1AD",
    "ward": "Tyldesley & Mosley Common",
    "stop": {
     "kind": "bus",
-    "name": "Common Side Road",
-    "metres": 120
+    "name": "East Moor",
+    "metres": 190
    }
   },
   "wigan/pennington-wharf-promenade": {
-   "point": 3501408731,
-   "postcode": "WN7 4EZ",
+   "point": 3274207414,
+   "postcode": "WN7 4EX",
    "ward": "Leigh West",
    "stop": {
     "kind": "bus",
     "name": "Tinsley Green Way",
-    "metres": 130
+    "metres": 160
    }
   },
   "wigan/westmere-gardens-canalside": {
-   "point": 1205622296,
-   "postcode": "WN7 4QF",
+   "point": 691309744,
+   "postcode": "WN7 4BP",
    "ward": "Leigh West",
    "stop": {
     "kind": "bus",
     "name": "Hayes Street",
-    "metres": 10
+    "metres": 160
    }
   },
   "wigan/winstanley-hall-grounds": {

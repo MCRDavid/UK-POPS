@@ -6,11 +6,15 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/110895135
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    pedestrian part of School Road, Sale (way 110895135, read 23 December 2026), so this
-    point is only a rough guide
+  osm_point: way/131568659
+  how_placed: Placed on the paved area named Stanley Square (OpenStreetMap way 131568659)
+  accuracy: exact
+  outline:
+    osm: [way/131568659, way/1010786428]
+    source: s3
+    how_drawn: >-
+      The two paved areas mapped in OpenStreetMap inside the shopping centre: Stanley Square
+      and the walkway that joins it to School Road
 ownership:
   type: private
   how_known: document
@@ -50,10 +54,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: the pedestrian part of School Road, Sale (OpenStreetMap way 110895135)
+    title: Map of Stanley Square, Sale (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/110895135
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.42400/-2.32226
+    checked: 2026-12-24
   s4:
     kind: other
     title: Trafford Council's public map of adopted highways

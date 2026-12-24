@@ -6,11 +6,16 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/1252312627
+  osm_point: way/992440492
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pinnington
-    Lane, Stretford, which joins the square (way 1252312627, read 23 December 2026), so
-    this point is only a rough guide
+    Placed on the paved area mapped along King Street (OpenStreetMap way 992440492)
+  accuracy: exact
+  outline:
+    osm: [way/992440492]
+    source: s3
+    how_drawn: >-
+      The paved area mapped in OpenStreetMap along King Street. The new square may reach
+      further west than this
 ownership:
   type: public_private_partnership
   how_known: document
@@ -43,11 +48,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: >-
-      Pinnington Lane, Stretford, which joins the square (OpenStreetMap way 1252312627)
+    title: King Street and its public square, Stretford (OpenStreetMap way 992440492)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1252312627
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/992440492
+    checked: 2026-12-24
   s4:
     kind: other
     title: Trafford Council's public map of adopted highways

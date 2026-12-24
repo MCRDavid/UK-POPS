@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the former
     Gatley Golf Club (way 219596263, read 23 December 2026), so this point is only a
     rough guide
+  accuracy: rough
 ownership:
   type: private
   how_known: document

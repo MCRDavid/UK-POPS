@@ -10,6 +10,18 @@
     "unpaved"
    ]
   },
+  "bolton/moor-lane-public-realm": {
+   "outline": 3474236725,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
+  "bury/the-rock-squares": {
+   "outline": 1283985003,
+   "read": "2026-12-24",
+   "shows": []
+  },
   "manchester/adair-street-hotel-square": {
    "outline": 2673215756,
    "read": "2026-12-24",
@@ -734,6 +746,11 @@
     "unpaved"
    ]
   },
+  "rochdale/watergrove-reservoir": {
+   "outline": 3778454203,
+   "read": "2026-12-24",
+   "shows": []
+  },
   "salford/adelphi-wharf-riverside-walk": {
    "outline": 894833448,
    "read": "2026-12-24",
@@ -1154,11 +1171,67 @@
     "seats"
    ]
   },
+  "stockport/stockport-exchange-square": {
+   "outline": 3807274558,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "steps",
+    "seats",
+    "cycle_parking"
+   ]
+  },
+  "stockport/weir-mill-squares": {
+   "outline": 2183088292,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "cycle_parking"
+   ]
+  },
+  "tameside/st-petersfield": {
+   "outline": 991567800,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "trafford/king-street-stretford": {
+   "outline": 3483289264,
+   "read": "2026-12-24",
+   "shows": [
+    "seats",
+    "cycle_parking"
+   ]
+  },
   "trafford/stamford-square-altrincham": {
    "outline": 757294494,
    "read": "2026-12-24",
    "shows": [
     "cycle_parking"
+   ]
+  },
+  "trafford/stanley-square-sale": {
+   "outline": 3239607774,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "seats"
+   ]
+  },
+  "trafford/the-address-altrincham": {
+   "outline": 123606442,
+   "read": "2026-12-24",
+   "shows": [
+    "toilets"
+   ]
+  },
+  "wigan/pennington-wharf-promenade": {
+   "outline": 2994154474,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "seats"
    ]
   }
  }

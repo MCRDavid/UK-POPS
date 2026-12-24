@@ -6,10 +6,9 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  point: [-2.237064, 53.481669]
-  how_placed: >-
-    Placed at the centre of postcode M1 1LS, the address on the decision notice
-    (postcodes.io, read 13 December 2026)
+  osm_point: relation/3485876
+  how_placed: Placed on Piccadilly Gardens as mapped in OpenStreetMap (relation 3485876)
+  accuracy: exact
   outline:
     osm: [relation/3485876]
     source: s3

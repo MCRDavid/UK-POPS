@@ -6,11 +6,11 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/198647720
+  osm_point: way/25491992
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Back Turner
-    Street (way 198647720, read 22 December 2026), the street the site is on, not at the
-    park itself
+    Placed on Back Turner Street near Shudehill (OpenStreetMap way 25491992), the street the
+    site is on, not at the park itself
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -28,10 +28,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Back Turner Street (OpenStreetMap way 198647720)
+    title: Back Turner Street (OpenStreetMap way 25491992)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/198647720
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/25491992
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: >-

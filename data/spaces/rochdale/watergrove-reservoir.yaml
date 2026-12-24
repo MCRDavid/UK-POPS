@@ -10,6 +10,13 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Watergrove
     Reservoir (way 4699555, read 23 December 2026), the reservoir itself
+  accuracy: exact
+  outline:
+    osm: [way/4699555]
+    source: s2
+    how_drawn: >-
+      The water of the reservoir as mapped in OpenStreetMap. The paths and land around it
+      are not included
 ownership:
   type: private
   how_known: document

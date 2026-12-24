@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/51458589
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Viaduct
-    Street, Stockport (way 51458589, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on Viaduct Street (OpenStreetMap way 51458589), beside the planned homes. The
+    square is not built yet
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []

@@ -6,11 +6,11 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/156958849
+  osm_point: way/1237638181
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Foxdenton
-    Lane, Chadderton (way 156958849, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the playground mapped among the new homes (OpenStreetMap way 1237638181). The
+    edges of the park are not mapped
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -57,10 +57,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Foxdenton Lane, Chadderton (OpenStreetMap way 156958849)
+    title: Playground, Broadway Green (OpenStreetMap way 1237638181)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/156958849
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1237638181
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

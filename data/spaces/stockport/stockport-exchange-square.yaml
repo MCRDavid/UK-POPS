@@ -6,11 +6,26 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/1258441382
+  osm_point: way/976414970
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Stockport
-    Exchange (way 1258441382, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the lawn mapped in front of the offices (OpenStreetMap way 976414970)
+  accuracy: exact
+  outline:
+    osm:
+      - way/976414970
+      - way/976414971
+      - way/976414972
+      - way/829309957
+      - way/829309959
+      - way/976414974
+      - way/829309956
+      - way/829309958
+      - relation/17717259
+    source: s2
+    how_drawn: >-
+      Approximate: the lawn, planted beds and paths mapped in front of the offices, leaving
+      out the buildings and roads. The other outdoor spaces are not included
+    approximate: true
 ownership:
   type: public_private_partnership
   how_known: document
@@ -28,10 +43,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Stockport Exchange (OpenStreetMap way 1258441382)
+    title: Lawn, Stockport Exchange (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1258441382
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.40599/-2.16225
+    checked: 2026-12-24
   s3:
     kind: council_report
     title: Statement of Case, Stockport Exchange compulsory purchase order

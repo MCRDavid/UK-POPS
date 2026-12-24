@@ -6,11 +6,17 @@ status: partly_open
 space_type: other
 level: ground
 location:
-  osm_point: way/185171228
+  osm_point: way/1551679014
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Black Horse
-    Street, Bolton (way 185171228, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the green strip mapped between the new homes and Black Horse Street
+    (OpenStreetMap way 1551679014)
+  accuracy: exact
+  outline:
+    osm: [way/1551679015, way/1551679014]
+    source: s2
+    how_drawn: >-
+      The two green strips mapped in OpenStreetMap between the new homes and Black Horse
+      Street. The paths among the homes and the second stage are not included
 ownership:
   type: public_body
   how_known: document
@@ -28,10 +34,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Black Horse Street, Bolton (OpenStreetMap way 185171228)
+    title: Map of Moor Lane public realm (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/185171228
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.57718/-2.43270
+    checked: 2026-12-24
   s3:
     kind: other
     title: Moor Lane Phase 2 Moves Towards Construction

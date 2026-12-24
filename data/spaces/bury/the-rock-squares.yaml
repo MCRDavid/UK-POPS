@@ -6,11 +6,16 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/264106157
+  osm_point: way/264106175
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    pedestrian part of The Rock (way 264106157, read 23 December 2026), so this point is
-    only a rough guide
+    Placed on the paved square mapped among the newer shops (OpenStreetMap way 264106175)
+  accuracy: exact
+  outline:
+    osm: [way/264106175, way/1499692529]
+    source: s2
+    how_drawn: >-
+      The two paved areas mapped in OpenStreetMap among the newer shops: the square and the
+      street that leads east from it. The older street called The Rock is not included
 ownership:
   type: private
   how_known: document
@@ -48,10 +53,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: the pedestrian part of The Rock (OpenStreetMap way 264106157)
+    title: Map of Squares and streets at The Rock (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/264106157
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.59471/-2.29350
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: Supplementary report to the Planning Control Committee, 18 December 2006
