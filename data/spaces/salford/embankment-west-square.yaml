@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/embankment-west-square
 name: Embankment West Square
 council: salford
@@ -19,7 +20,9 @@ location:
       Approach. The map does not name it
     approximate: true
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -43,12 +46,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.48573/-2.24738
     checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Application form for 19/73572/NMA (changes to 17/70626/FUL)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SAShIAO
+    planning_reference: 19/73572/NMA
+    clause: Applicant details; people told about the application; description
+    document_date: 2019-05-29
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A square on three levels between Greengate and Blackfriars Street, with seating and
-  trees. A January 2022 article described it as part of a walking route away from
-  traffic, from Manchester Cathedral over the river footbridge and on to Blackfriars
-  Street. The article says most of the spaces it lists are privately owned and open to
-  all, but does not say which.
+  A square on three levels between Greengate and Blackfriars Street, with seating, trees
+  and a cafe. It was built with the Embankment West flats, which the council approved on
+  21 November 2017 (17/70626/FUL). A January 2022 article described it as part of a
+  walking route away from traffic, from Manchester Cathedral over the river footbridge
+  and on to Blackfriars Street. The article says most of the spaces it lists are
+  privately owned and open to all, but does not say which.

@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/local-blackfriars-courtyard
 name: Courtyard at Local Blackfriars, Trinity Way
 council: salford
@@ -16,10 +17,14 @@ location:
     source: s2
     how_drawn: The courtyard garden mapped in OpenStreetMap between the two blocks of flats
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  hours_kind: daylight
+  hours: In the day only, and closed at night, as reported when it was finished in 2019
+  sources: [s1]
 sources:
   s1:
     kind: news
@@ -34,10 +39,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1244238159
     checked: 2026-12-24
+  s3:
+    kind: other
+    title: Local Blackfriars (builder's project page)
+    publisher: Domis Construction
+    url: https://www.domisconstruction.co.uk/?p=763
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Application form for 14/65407/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000REJvIAO
+    planning_reference: 14/65407/FUL
+    document_date: 2014-10-02
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A central courtyard between two blocks of flats beside the restored Black Friar pub,
   finished in 2019. A report at the time said the public would be able to use it during
-  the day and that it would be closed at night.
+  the day and that it would be closed at night. The builder's own page calls the scheme
+  a gated community with a gated courtyard, and the council's planning report
+  (14/65407/FUL) describes the courtyard as shared space for residents. So it may not be
+  open to everyone.

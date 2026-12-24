@@ -28,10 +28,9 @@ access:
   closures: >-
     May be closed in an emergency, or for maintenance if the council has agreed
     beforehand (2022 section 106 agreement, Schedule 3, paragraph 8.2)
-  step_free: "yes"
   step_free_note: >-
     The approved 2025 plan shows a paved route with no steps, sloping about 1 in 21 at
-    the Worrall Street end. This is from a plan, not a visit
+    the Worrall Street end. Not checked on site
   step_free_source: s5
   rules:
     - text: The right of access does not cover mopeds, motorcycles or cars

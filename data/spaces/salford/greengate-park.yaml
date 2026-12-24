@@ -29,10 +29,9 @@ access:
     May be closed for a short time for emergencies, maintenance, repair or cleaning,
     public health and safety, or antisocial behaviour (2022 section 106 agreement,
     Schedule 4, paragraph 2.2)
-  step_free: "yes"
   step_free_note: >-
     The 2020 officer report says Queen Street would be raised to give level access for
-    all into the park. A plan, not checked on site
+    all into the park. Not checked on site
   step_free_source: s7
   sources: [s3, s7]
 features:

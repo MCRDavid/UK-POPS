@@ -1,9 +1,10 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/st-johns-place-chapel-street
 name: St John's Place, Chapel Street
 council: salford
-status: approved
+status: open
 space_type: square
 level: ground
 location:
@@ -19,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A landscaped square
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -38,14 +43,22 @@ sources:
     clause: Condition 5 (hard and soft landscaping)
     document_date: 2021-11-29
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: ECF completes ambitious affordable Passivhaus resi in Salford
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/ecf-completes-ambitious-affordable-passivhaus-resi-in-salford/
+    document_date: 2024-03-19
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square approved on 29 November 2021 on Chapel Street, Salford, opposite the
-  Cathedral of St John, as part of a block of 96 affordable apartments (21/78164/FUL).
-  The council's planning report calls it St John's Place. It describes a place to sit
-  and look at the listed cathedral, with paving, planting and paths, and says most of
-  the spaces around the building are for the public as well as residents. An area at the
-  back corner is only for residents. Condition 5 asks for full landscaping details
-  before the homes are occupied.
+  A landscaped public square on Chapel Street, opposite the Cathedral of St John, in
+  front of Greenhaus, a block of 96 affordable flats. The flats were finished in March
+  2024, and the housing association that runs them and an article that month both
+  describe the public square as part of the finished scheme. The council approved it on
+  29 November 2021 (21/78164/FUL). Its planning report calls the square St John's Place,
+  a place to sit and look at the listed cathedral, with paving, planting and paths. It
+  says most of the spaces around the building are for the public as well as residents.
+  An area at the back corner is only for residents.

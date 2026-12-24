@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/upper-wharf-street-linear-park
 name: Linear park planned at Upper Wharf Street
 council: salford
-status: proposed
+status: approved
 space_type: park
 level: ground
 location:
@@ -12,10 +13,22 @@ location:
     209385174)
   accuracy: nearby
 ownership:
-  type: unknown
+  type: charity
+  sources: [s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The design statement says the site is fairly flat, with step-free ways in from the
+    north and east. This is a plan. Not checked on site.
+  step_free_source: s4
   sources: []
+features:
+  - kind: play
+    note: A natural play area is planned
+    source: s4
+  - kind: planting
+    note: Woodland and wetland planting with boardwalks is planned
+    source: s4
 sources:
   s1:
     kind: news
@@ -30,10 +43,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/209385174
     checked: 2026-12-24
+  s3:
+    kind: decision_notice
+    title: Decision notice for application 23/82372/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000kyaJ3IAI
+    planning_reference: 23/82372/FUL
+    clause: Conditions 22 (site history) and 25 (linear park and landscaping)
+    document_date: 2026-04-30
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Design and access statement for application 23/82372/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000004nr2XIAQ
+    planning_reference: 23/82372/FUL
+    clause: Sections 1.3 and 9 (land ownership; public realm and landscape)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A long, narrow park planned along the line of the old Manchester, Bolton and Bury
-  Canal, which has been filled in here. It was part of plans for 204 flats off Oldfield
-  Road, submitted in 2023. The report does not say who would be able to use the park.
+  A long, narrow park approved along the line of the old Manchester, Bolton and Bury
+  Canal, which has been filled in here. It is part of a scheme for 204 flats off
+  Oldfield Road, which the council approved on 30 April 2026 (23/82372/FUL). The design
+  shows a walking and cycling route, a natural play area, woodland planting and
+  boardwalks over a sunken wetland. It is meant to be the first part of a longer green
+  route through Salford Crescent. Condition 25 says the park must be ready before anyone
+  moves in and must then be kept and looked after. Condition 22 asks for something in
+  the park that marks the site's history. Neither condition says who may use it.

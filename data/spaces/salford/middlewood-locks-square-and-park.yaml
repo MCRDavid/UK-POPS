@@ -1,4 +1,5 @@
 # Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/middlewood-locks-square-and-park
 name: Public square and canalside park, Middlewood Locks (planned)
 council: salford
@@ -58,18 +59,25 @@ sources:
     planning_reference: 21/78212/OUTEIA
     clause: Public realm (civic square and canalside park)
     checked: 2026-12-23
+  s6:
+    kind: news
+    title: National Housing Bank loans £14m for Middlewood Locks
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/national-housing-bank-loans-14m-for-middlewood-locks/
+    document_date: 2026-07-09
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square and a canalside park planned for the next phase of Middlewood Locks, with
-  homes, offices, shops and a car park. Outline permission was given in September 2024
-  (21/78212/OUTEIA). The planning report says a civic square, and a planted park of about
-  1,500 square metres beside the canal, already had approval under earlier applications. The section 106 agreement (a legal
-  agreement tied to the permission) says the square must be finished before the buildings
-  around it are first used, and that a walking route must run from the crossing at East
-  Ordsall Lane along the north side of the canal to the square. It shows a private company
-  as the freeholder of the site. The parts read say when the spaces must be built, not
-  that the public must be let in, so the legal basis for access is not yet confirmed. An
-  April 2026 news report said the phase was going ahead. The canalside paths already
+  A public square and a canalside park planned for the next phase of Middlewood Locks,
+  with homes, offices, shops and a car park. Outline permission was given in September
+  2024 (21/78212/OUTEIA). The planning report says a civic square, and a planted park of
+  about 1,500 square metres beside the canal, already had approval under earlier
+  applications. The section 106 agreement (a legal agreement tied to the permission)
+  says the square must be finished before the buildings around it are first used, and
+  that a walking route must run from the crossing at East Ordsall Lane along the north
+  side of the canal to the square. It shows a private company as the freeholder of the
+  site. A July 2026 report said the developer hoped to start building early in 2027,
+  with a half-acre public park beside one of the blocks. The canalside paths already
   finished have their own entry.

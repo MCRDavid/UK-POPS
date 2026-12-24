@@ -25,10 +25,9 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  step_free: partly
   step_free_note: >-
     The 2014 design statement says steps link the space with the subway, and wheelchair
-    users go round by the street called Clippers Quay
+    users go round by the street called Clippers Quay. Not checked on site
   step_free_source: s7
   sources: []
 features:
