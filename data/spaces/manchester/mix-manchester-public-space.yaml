@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/mix-manchester-public-space
 name: Public spaces planned at MIX Manchester, Manchester Airport
 council: manchester
@@ -36,12 +36,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/727824969
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Plans go in for first phase of 1.6m sq ft Mix Manchester
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2026/04/09/plans-go-in-for-first-phase-of-1-6m-sq-ft-mix-manchester/
+    document_date: 2026-04-09
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Airport employment cluster ready for lift off
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/airport-employment-cluster-ready-for-lift-off/
+    document_date: 2026-04-09
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Public spaces planned on a 60-acre campus of laboratories, workshops, offices and hotels
-  beside the airport. The council approved a framework, which guides later planning
-  applications, in November 2024. The campus website promises extensive public realm and
-  green spaces, but describes them mainly as a benefit for people who work there. The pages
-  read do not say who owns it or state a legal right of public access.
+  Public spaces planned on a 60 acre campus of laboratories, workshops, offices and
+  hotels beside the airport. The council approved a framework, which guides later
+  planning applications, in November 2024. An application for the first part was
+  submitted in spring 2026 (145543/OO/2026), and no decision was found. The developers
+  are a partnership of the airport group, the City Council, a public pension fund and a
+  construction company. The campus website promises extensive public realm and green
+  spaces, but describes them mainly as a benefit for people who work there.

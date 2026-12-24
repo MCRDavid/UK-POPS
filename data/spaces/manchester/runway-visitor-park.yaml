@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/runway-visitor-park
 name: Runway Visitor Park, Manchester Airport
 council: manchester
@@ -12,9 +12,31 @@ location:
     Park (node 11546637690, read 22 December 2026)
 ownership:
   type: unknown
+  manager: The airport
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  free_to_enter: "yes"
+  hours_kind: set
+  hours: >-
+    Opens at 8am. Closes at 4pm from November to February, 5pm in March and October, 6pm
+    in April and September, 7pm in May and 8pm from June to August
+  closures: Sometimes closed to general visitors, such as on 4 December 2026
+  step_free: "yes"
+  step_free_note: >-
+    An access guide says it is step free around the park and up to the viewing area. The
+    aircraft have steps
+  step_free_source: s6
+  rules:
+    - text: No dogs, except guide and assistance dogs.
+      source: s5
+  sources: [s5]
+features:
+  - kind: play
+    source: s1
+  - kind: seating
+    note: A picnic area
+    source: s1
 sources:
   s1:
     kind: other
@@ -35,12 +57,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/11546637690
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Terms & Conditions
+    publisher: Runway Visitor Park
+    url: https://www.runwayvisitorpark.co.uk/help/rvp-terms-and-conditions/
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Opening Times & Prices
+    publisher: Runway Visitor Park
+    url: https://www.runwayvisitorpark.co.uk/visit-us/opening-times-and-prices/
+    checked: 2026-12-24
+  s6:
+    kind: listing
+    title: "AccessAble access guide: Runway Visitor Park"
+    publisher: AccessAble
+    url: https://www.accessable.co.uk/runway-visitor-park-manchester-airport/access-guides/manchester-airport-runway-visitor-park
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A visitor park beside the runways at Manchester Airport, with a raised viewing area, a
-  picnic area, a play area and retired aircraft. A local guide says it is free to enter,
-  with a charge for parking; tours cost extra. It sometimes closes to general visitors, as
-  it did for a day in December 2026. The pages read do not say who owns the park or state a
-  legal right of public access.
+  picnic area, a play area and retired aircraft. Entry is free for people who come on
+  foot, by bicycle or by public transport. Drivers pay to park, and tours cost extra.

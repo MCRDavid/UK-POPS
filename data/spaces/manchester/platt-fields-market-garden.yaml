@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/platt-fields-market-garden
 name: Platt Fields Market Garden, Fallowfield
 council: manchester
 status: partly_open
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/912939661
@@ -17,9 +17,29 @@ location:
     how_drawn: The community garden as mapped in OpenStreetMap
 ownership:
   type: unknown
+  manager: Manchester Urban Diggers, a local growing group, with volunteers
+  sources: [s1]
 access:
   basis: unknown
-  sources: []
+  hours_kind: set
+  hours: >-
+    Friday 10am to 4pm, Saturday 9.30am to 4pm and Sunday 10am to 4pm, says a listing
+    updated in May 2026. The hours may change with the seasons
+  closures: The cafe was closed for the winter when the page was read in December 2026
+  sources: [s3, s1]
+features:
+  - kind: play
+    note: A sandpit and a trail for children
+    source: s1
+  - kind: food_and_drink
+    note: A cafe, closed in winter
+    source: s1
+  - kind: events
+    note: A market on the first Sunday of the month, and free events
+    source: s1
+  - kind: planting
+    note: Growing beds
+    source: s1
 sources:
   s1:
     kind: other
@@ -33,13 +53,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/912939661
     checked: 2026-12-23
+  s3:
+    kind: listing
+    title: Platt Fields Market Garden
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/places/platt-fields-market-garden/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A fenced community market garden on an old bowling green in Platt Fields Park, run by a
-  local growing group. The group's page describes a sandpit, a trail for children, volunteer
-  days, free events and a market on the first Sunday of the month. Its cafe is closed for
-  the winter. It can also be hired for private events. The garden has its own opening times,
-  which may differ from the park's. The page read does not say who owns it or state a legal
-  right of public access.
+  A fenced community market garden on an old bowling green in Platt Fields Park, run by
+  a local growing group. The group's page describes a sandpit, a trail for children,
+  volunteer days, free events and a market on the first Sunday of the month. It can also
+  be hired for private events. The garden has its own opening times, which may differ
+  from the park's.

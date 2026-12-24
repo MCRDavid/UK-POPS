@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/university-green
 name: University Green
 council: manchester
@@ -20,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: food_and_drink
+    note: Cafes and bars around it, some with outdoor seats
+    source: s3
 sources:
   s1:
     kind: other
@@ -33,11 +37,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1069063535
     checked: 2026-12-22
+  s3:
+    kind: other
+    title: Bruntwood Works secures outdoor seating expansion at University Green
+    publisher: Bruntwood
+    url: https://bruntwood.co.uk/news/bruntwood-works-secures-outdoor-seating-expansion-at-university-green/
+    document_date: 2021-04-19
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A green on Oxford Road, on the site of the old precinct, lined with cafes, bars and shops.
-  The University of Manchester lists it among the campus outdoor spaces that it says are
-  open to the general public as well as staff and students. The page read does not say who
-  owns it, set opening hours or state a legal right of public access.
+  A green on Oxford Road, on the site of the old precinct, lined with cafes, bars and
+  shops. The University of Manchester lists it among the campus outdoor spaces that it
+  says are open to the general public as well as staff and students. The shops and the
+  green were developed by the university in a partnership with a property company, which
+  in 2021 got permission for more outdoor seating.

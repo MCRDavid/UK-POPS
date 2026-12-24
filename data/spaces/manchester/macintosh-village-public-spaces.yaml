@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/macintosh-village-public-spaces
 name: Macintosh Village public spaces, Hulme Street
@@ -36,9 +36,16 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/155998759
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: City Living Goes Green
+    publisher: Flat Living
+    url: https://www.flat-living.co.uk/?p=10798
+    document_date: 2015-01-01
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Public spaces approved as part of redeveloping Macintosh Mill and the land around it,
   between Hulme Street, Cambridge Street and Gloucester Street. The permission of 12
@@ -46,7 +53,7 @@ summary: >-
   its description includes the creation of public spaces. Condition 7 asks for a scheme
   for all open areas, including how they would be looked after. Condition 15 asks for
   details of a Gateway Square across Cambridge Street and mentions new pedestrian
-  routes. The notice does not set opening hours or state a legal right of public access.
-  Companies made the application, so the owner is likely private. Which spaces were
-  built, and which are open to everyone today, was not checked. The legal basis for
-  public access is not yet confirmed.
+  routes. An article from about 2015 says one management company covers the homes in the
+  village as a whole. It does not mention the outdoor spaces. Companies made the
+  application, so the owner is likely private. No page was found that shows which spaces
+  were built or are open to everyone.

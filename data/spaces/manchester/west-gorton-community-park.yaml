@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/west-gorton-community-park
 name: West Gorton Community Park
 council: manchester
@@ -17,9 +17,17 @@ location:
     how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: unknown
+  manager: The council's parks department, with help from a friends' group
+  sources: [s1]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    source: s1
+  - kind: planting
+    note: Woodland, meadow and gardens that soak up rainwater
+    source: s1
 sources:
   s1:
     kind: research
@@ -40,12 +48,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1293459224
     checked: 2026-12-22
+  s4:
+    kind: research
+    title: >-
+      Long-term study shows Manchester sponge park is still boosting health and
+      wellbeing five years on
+    publisher: The University of Manchester
+    url: https://www.manchester.ac.uk/about/news/sponge-park-is-still-boosting-health-and-wellbeing/
+    document_date: 2026-05-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A park designed to soak up rainwater, with woodland, meadow and garden areas, play
   features and a growing space. It opened in 2020 as part of the rebuilding of the West
-  Gorton estate. Manchester City Council, a housing association and the University of
-  Manchester were among the partners. The pages read do not say who owns it or state a legal
-  right of public access.
+  Gorton estate. The City Council, a housing association and the University of
+  Manchester were among the partners. The council has formally adopted the park, and its
+  parks department maintains it. A friends' group runs events and helps with light
+  upkeep. In May 2026 the university said the park was still leading people to walk,
+  meet and spend time outdoors more.
