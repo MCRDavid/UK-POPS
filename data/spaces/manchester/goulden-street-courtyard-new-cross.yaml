@@ -21,9 +21,9 @@ access:
   basis: unknown
   hours_kind: set
   hours: >-
-    Monday to Sunday, 08:00 to 20:00 (condition 12 of the 2016 permission, until the
-    council agrees longer hours)
-  sources: [s1, s2]
+    Monday to Sunday, 08:00 to 20:00 (condition 11 of the 2019 permission, until the
+    council agrees another time)
+  sources: [s1, s2, s4]
 sources:
   s1:
     kind: decision_notice
@@ -50,6 +50,15 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/961668724
     checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 124947/JO/2019 (changes to the 2016 permission)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PutlZIAR
+    planning_reference: 124947/JO/2019
+    clause: Condition 11 (management and hours of the public realm)
+    document_date: 2019-11-11
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -57,7 +66,8 @@ summary: >-
   A paved courtyard and walkway between two blocks of flats in New Cross, where Goulden
   Street used to run through to Oldham Road. The council approved it as public realm on
   29 July 2016. Condition 12 says the space and its gates must be shut outside 8am to
-  8pm, until the council agrees another time. It also asks for a management plan that
+  8pm, until the council agrees another time. A changed permission of 11 November 2019
+  keeps the same hours as condition 11. It also asks for a management plan that
   covers the long-term aim for the public realm to be fully open to the public. The
   managers said the courtyard would be fully accessible in the day and locked at night,
   for security, until the land around it is developed. OpenStreetMap shows the walkway

@@ -807,6 +807,16 @@
     "metres": 480
    }
   },
+  "manchester/goulden-street-courtyard-new-cross": {
+   "point": 4294041732,
+   "postcode": "M4 5FL",
+   "ward": "Piccadilly",
+   "stop": {
+    "kind": "tram",
+    "name": "Shudehill",
+    "metres": 520
+   }
+  },
   "manchester/great-ancoats-street-city-park": {
    "point": 1469353367,
    "postcode": "M4 6NB",
