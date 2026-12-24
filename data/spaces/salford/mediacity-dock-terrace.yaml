@@ -25,10 +25,8 @@ ownership:
   sources: [s3, s6]
 access:
   basis: unknown
-  step_free: partly
   step_free_note: >-
-    The 2008 plans say the terraces are reached by steps and a ramp. This was not
-    checked on site
+    The 2008 plans say the terraces are reached by steps and a ramp. Not checked on site
   step_free_source: s3
   rules:
     - text: >-

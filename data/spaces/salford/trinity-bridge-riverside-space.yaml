@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/trinity-bridge-riverside-space
 name: Riverside space at Trinity Bridge, by the Lowry Hotel
 council: salford
@@ -18,7 +19,8 @@ location:
       The paved area mapped in OpenStreetMap as Clermont-Ferrand Square, at the Salford end
       of Trinity Bridge
 ownership:
-  type: unknown
+  type: private
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -47,13 +49,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/13450827
     checked: 2026-12-24
+  s4:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Trinity Bridge permissive footpath layer: Dearmans Place, Trinity Bridge
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A paved space beside the River Irwell, where the Trinity Bridge footbridge lands in
-  Salford. The City Council's 2022 plan for Chapel Wharf calls it one of the biggest
-  areas of open space on this part of the river. The plan suggests turning much of it
-  green, with terraces stepping down to the water. The council's river strategy also
-  marks it as a public space. The plan says most land in the wider area is privately
-  held, but not who owns this space.
+  Salford. OpenStreetMap names it Clermont-Ferrand Square. The council's highway map
+  describes the paths here as crossing a company's land. The council's 2022 plan for
+  Chapel Wharf calls it one of the biggest areas of open space on this part of the
+  river, and suggests turning much of it green, with terraces stepping down to the
+  water. The council's river strategy also marks it as a public space.

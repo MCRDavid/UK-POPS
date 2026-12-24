@@ -1,5 +1,6 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied.
+# More facts read and added on 24 December 2026.
 id: salford/erie-basin-dockside-walkway
 name: Erie Basin dockside walkway
 council: salford
@@ -16,7 +17,8 @@ location:
     source: s2
     how_drawn: The dockside path mapped in OpenStreetMap beside the Duet flats
 ownership:
-  type: unknown
+  type: private
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -57,15 +59,30 @@ sources:
     planning_reference: 16/69216/FUL
     clause: Description of the proposal; planning obligations (dockside walkway)
     checked: 2026-12-23
+  s5:
+    kind: planning_application
+    title: Application form for 16/69216/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RTbPIAW
+    planning_reference: 16/69216/FUL
+    clause: Section 25 (ownership certificate B)
+    document_date: 2016-12-22
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Salford Quays BtR scheme changes hands in £74m deal
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salford-quays-btr-scheme-changes-hands-in-74m-deal/
+    document_date: 2022-04-01
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A dockside walkway at Erie Basin, Salford Quays, part of a scheme of 270 apartments
-  (planning permission 16/69216/FUL). Condition 10(b) says the landscaping, including
-  the dockside walkway, must be provided before the building is first occupied.
-  Condition 6(xii) asks for the walkway to stay passable during building where
-  practicable, for the members of the public who use the route. The planning report says
-  the scheme completes the walkway along a stretch that was unmade, to match the rest of
-  Salford Quays, and that the developer builds it in place of part of a payment for
-  public realm.
+  A dockside walkway at Erie Basin, Salford Quays, in front of the 270 flats called Duet
+  (planning permission 16/69216/FUL). The flats were finished in 2019. Condition 10(b)
+  says the landscaping, including the dockside walkway, must be provided before the
+  building is first occupied. The planning report says the scheme completes the walkway
+  along a stretch that was unmade, at least 9 metres wide, to match the rest of Salford
+  Quays. The developer built it in place of part of a payment for public realm. A route
+  beside the building joins the walkway to the road called The Quays.

@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/anaconda-cut-walkway
 name: Walkway through Anaconda Cut, Greengate
 council: salford
@@ -17,10 +18,15 @@ location:
       The footpath and steps mapped in OpenStreetMap beside Anaconda Cut, from Greengate
       towards the river
 ownership:
-  type: unknown
+  type: private
+  sources: [s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Trees and planting beside the route, as approved in 2016
+    source: s4
 sources:
   s1:
     kind: other
@@ -34,10 +40,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.48781/-2.24918
     checked: 2026-12-24
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for 16/67809/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RJx4IAG
+    planning_reference: 16/67809/FUL
+    clause: Background B (freehold ownership)
+    document_date: 2016-12-22
+    checked: 2026-12-24
+  s4:
+    kind: committee_report
+    title: Officer report on application 16/67809/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RFfTIAW
+    planning_reference: 16/67809/FUL
+    clause: Description of the proposal; planning obligations
+    document_date: 2016-05-04
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A walkway through the site of a tower of flats, designed to link the old street of
-  Greengate with the River Irwell. The architects call it public realm (outdoor space
-  meant for everyone) and say the building was completed in 2018.
+  A walkway through the site of a 44-storey tower of flats, from the old street of
+  Greengate to the path by the River Irwell. The architects call it public realm
+  (outdoor space meant for everyone) and say the building was completed in 2018. The
+  council's planning report says the new public route takes up 15% of the site. It
+  counted £200,000 of the developer's planning contribution as met by the route, because
+  of its benefit to the public. The section 106 agreement (a legal agreement tied to the
+  permission) does not mention public use of the route.

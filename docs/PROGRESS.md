@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (evening): missing facts for Salford, part 2
+
+- 25 more Salford spaces were researched: New Bailey, Chapel Street, Greengate, MediaCity,
+  Ordsall and Middlewood.
+- 10 now show as open, with a source for each. One went from proposed to approved: the linear
+  park at Upper Wharf Street, approved on 30 April 2026.
+- 13 more show the kind of owner. No owner is named.
+- Seven step-free entries that rested only on plans now say so in a note instead.
+- Facts that could not be found are left blank, and the page lists them.
+
+Next: the last 41 Salford spaces, in the Crescent, the north and the west of the city.
+
 ## 2026-12-24 (afternoon): one square, one entry, and six better points
 
 - The square between the Leonardo Hotel, Victoria House and The Castings had three entries.

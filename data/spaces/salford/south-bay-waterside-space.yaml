@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/south-bay-waterside-space
 name: South Bay waterside space, Salford Quays
 council: salford
@@ -12,7 +13,8 @@ location:
     way 122044849)
   accuracy: nearby
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -40,11 +42,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/122044849
     checked: 2026-12-24
+  s4:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: South Bay, Dock 6
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Open space at the water's edge next to the Copthorne Hotel. The City Council's river
   strategy, approved in April 2025, suggests better lighting, seats and planting, so
-  that people walking through the Quays have a place to stop. The state of the space
-  today was not checked.
+  that people walking through the Quays have a place to stop. The council's property map
+  lists the strip along the dock edge as council land let on a long lease.

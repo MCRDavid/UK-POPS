@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/slate-yard-public-realm
 name: Public space at the Slate Yard, New Bailey
 council: salford
-status: unknown
+status: open
 space_type: other
 level: ground
 location:
@@ -19,7 +20,8 @@ location:
       buildings and roads. Parts may be for residents only
     approximate: true
 ownership:
-  type: unknown
+  type: private
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -39,10 +41,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.48018/-2.25750
     checked: 2026-12-24
+  s3:
+    kind: other
+    title: New Bailey Zone A/C Masterplan (architect's project page)
+    publisher: AHR
+    url: https://ahr.co.uk/projects/new-bailey-masterplan
+    document_date: 2022-08-17
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Select's latest Manchester tower in for planning
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/selects-latest-manchester-tower-in-for-planning/
+    document_date: 2026-11-20
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  Planted space between three blocks of flats at New Bailey, near Salford Central
-  station. The architects say it was made for the community to spend time outdoors, and
-  that people on foot come first.
+  Green, planted space between three blocks of flats at New Bailey, beside the River
+  Irwell and near Salford Central station. The architects say people on foot come first,
+  with views down the river and places to be close to nature. They say it was made for
+  the community to spend time outdoors. The last of the three blocks was finished in
+  2019. The flats also have shared outdoor seating for residents.
