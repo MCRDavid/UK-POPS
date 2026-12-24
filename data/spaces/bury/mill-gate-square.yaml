@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/253097389
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Mill Gate
-    Shopping Centre (way 253097389, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the Mill Gate Shopping Centre (OpenStreetMap way 253097389). The square is
+    only proposed, and its exact place was not checked
+  accuracy: nearby
 ownership:
   type: public_private_partnership
   how_known: document

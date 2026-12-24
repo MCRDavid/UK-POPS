@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/heath-farm-lane-open-space",
-  "osm": "way/77249154",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1150259118",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.41532,
-   53.41702
+   -2.4165558,
+   53.4176138
   ]
  }
 }

@@ -6,11 +6,11 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/27808438
+  osm_point: way/1137639274
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wallbank
-    Road, Bramhall (way 27808438, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the fields south of Jacksons Lane where the homes and open space are proposed
+    (OpenStreetMap way 1137639274)
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -27,10 +27,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Wallbank Road, Bramhall (OpenStreetMap way 27808438)
+    title: Fields south of Jacksons Lane (OpenStreetMap way 1137639274)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27808438
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1137639274
+    checked: 2026-12-24
   s3:
     kind: news
     title: Taylor Wimpey seeks Stockport success

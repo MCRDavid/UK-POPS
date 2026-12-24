@@ -6,11 +6,11 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/1105481721
+  osm_point: way/615485547
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Middle Spen
-    Moor, Radcliffe (way 1105481721, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the cycleway mapped on the old railway beside the homes at Middle Spen Moor
+    (OpenStreetMap way 615485547). The reports do not show which track the agreement means
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -36,10 +36,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Middle Spen Moor, Radcliffe (OpenStreetMap way 1105481721)
+    title: Bolton-Bury Cycleway (OpenStreetMap way 615485547)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1105481721
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/615485547
+    checked: 2026-12-24
   s4:
     kind: council_report
     title: Infrastructure Funding Statement 2020/2021

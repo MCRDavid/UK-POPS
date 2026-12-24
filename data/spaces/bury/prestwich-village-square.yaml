@@ -6,11 +6,11 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: node/7734919354
+  osm_point: way/1560038598
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    Longfield Centre bus stop on Bury New Road (node 7734919354, read 23 December 2026),
-    so this point is only a rough guide
+    Placed on the building site mapped at the former Longfield Centre (OpenStreetMap way
+    1560038598). The square is not built yet
+  accuracy: nearby
 ownership:
   type: public_private_partnership
   how_known: document
@@ -28,11 +28,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: >-
-      the Longfield Centre bus stop on Bury New Road (OpenStreetMap node 7734919354)
+    title: Prestwich Redevelopment (OpenStreetMap way 1560038598)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/7734919354
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1560038598
+    checked: 2026-12-24
   s3:
     kind: other
     title: Prestwich Village regeneration

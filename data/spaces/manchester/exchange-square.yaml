@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Exchange Square (relation 8119224, read 14 December 2026). The
     council documents give no postcode
+  accuracy: exact
   outline:
     osm: [relation/8119224]
     source: s3

@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named St Peter's Square, postcode M2 3EY (relation 8876397, read 17
     December 2026)
+  accuracy: exact
   outline:
     osm: [relation/8876397]
     source: s3

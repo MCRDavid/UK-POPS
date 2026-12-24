@@ -3,14 +3,14 @@
  "properties": {
   "id": "wigan/westmere-gardens-canalside",
   "osm": "way/1369217197",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.55243,
-   53.49409
+   -2.5506228,
+   53.4927425
   ]
  }
 }

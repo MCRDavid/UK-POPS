@@ -6,11 +6,11 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: way/239086714
+  osm_point: way/442232064
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Greek
-    Street, Stockport (way 239086714, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the college site off Greek Street (OpenStreetMap way 442232064), part of which
+    is being rebuilt as Stopford Park. The park is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -28,10 +28,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Greek Street, Stockport (OpenStreetMap way 239086714)
+    title: Stockport College (OpenStreetMap way 442232064)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/239086714
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/442232064
+    checked: 2026-12-24
   s3:
     kind: news
     title: Cityheart completes first 62 flats of £145m Stopford Park

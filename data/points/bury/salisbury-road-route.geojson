@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "bury/salisbury-road-route",
-  "osm": "way/4945563",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/680908770",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.34063,
-   53.57189
+   -2.3414519,
+   53.5725539
   ]
  }
 }

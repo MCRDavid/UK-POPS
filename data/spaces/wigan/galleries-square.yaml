@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/1184810207
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    Galleries site (way 1184810207, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the Galleries building site (OpenStreetMap way 1184810207). The square is not
+    mapped yet
+  accuracy: nearby
 ownership:
   type: public_body
   how_known: document

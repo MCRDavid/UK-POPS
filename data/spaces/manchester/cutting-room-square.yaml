@@ -11,6 +11,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     square named Cutting Room Square in Ancoats (way 198725251, read 17 December 2026)
+  accuracy: exact
   outline:
     osm: [way/198725251]
     source: s3

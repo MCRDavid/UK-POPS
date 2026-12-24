@@ -6,11 +6,11 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: node/30416813
+  osm_point: way/1594670796
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the village
-    of Mosley Common (node 30416813, read 23 December 2026), so this point is only a
-    rough guide
+    Placed on the building site mapped at Mosley Common (OpenStreetMap way 1594670796). The
+    parks are not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -38,10 +38,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: the village of Mosley Common (OpenStreetMap node 30416813)
+    title: Building site, Mosley Common (OpenStreetMap way 1594670796)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/30416813
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1594670796
+    checked: 2026-12-24
   s4:
     kind: other
     title: Bridgewater Place, Tyldesley

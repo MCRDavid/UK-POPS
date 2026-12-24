@@ -1,0 +1,48 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "tameside/st-petersfield",
+  "osm": [
+   "way/206367805",
+   "way/206367811",
+   "way/206367803",
+   "way/206367814",
+   "way/90440874"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.102527,
+     53.48511
+    ],
+    [
+     -2.102301,
+     53.484922
+    ],
+    [
+     -2.101789,
+     53.485056
+    ],
+    [
+     -2.101247,
+     53.485218
+    ],
+    [
+     -2.101398,
+     53.485416
+    ],
+    [
+     -2.102527,
+     53.48511
+    ]
+   ]
+  ]
+ }
+}

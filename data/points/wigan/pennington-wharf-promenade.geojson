@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "wigan/pennington-wharf-promenade",
-  "osm": "way/148848114",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1195889648",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.55657,
-   53.49261
+   -2.5559111,
+   53.4922508
   ]
  }
 }
