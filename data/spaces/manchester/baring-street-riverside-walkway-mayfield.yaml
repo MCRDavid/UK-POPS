@@ -7,11 +7,12 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/441988186
+  osm_point: way/1586513071
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    southern part of Baring Street (way 441988186, read 23 December 2026), beside the
-    site, not at the walkway itself
+    Placed on the riverside path mapped between Baring Street and Mayfield Park
+    (OpenStreetMap way 1586513071), at the edge of the office site. The approved walkway
+    itself is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -50,10 +51,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Baring Street (OpenStreetMap way 441988186)
+    title: Map of the area (OpenStreetMap way 1586513071)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/441988186
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1586513071
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

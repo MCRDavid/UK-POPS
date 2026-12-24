@@ -6,10 +6,12 @@ status: proposed
 space_type: other
 level: ground
 location:
-  osm_point: way/1006536034
+  osm_point: way/136104915
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Greenheys Lane
-    West in Hulme (way 1006536034, read 23 December 2026), a street beside the site
+    Placed in the middle of the open land mapped between Old Birley Street and Greenheys
+    Lane West (OpenStreetMap way 136104915), which matches the size of the site in the
+    report. The green space would take up part of it
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +34,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Greenheys Lane West (OpenStreetMap way 1006536034)
+    title: Map of the area (OpenStreetMap way 136104915)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1006536034
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/136104915
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

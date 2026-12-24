@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/aspin-lane-green-link-angel-meadow",
-  "osm": "way/1157439999",
-  "read": "2026-12-23",
+  "osm": "way/232842264",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2360792,
-   53.4896462
+   -2.236973,
+   53.4889008
   ]
  }
 }

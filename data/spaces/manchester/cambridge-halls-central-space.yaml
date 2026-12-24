@@ -7,10 +7,11 @@ status: approved
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/746502333
+  osm_point: relation/1839029
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Higher
-    Chatham Street (way 746502333, read 23 December 2026)
+    Placed between the two parts of Cambridge Hall, on the line of Cavendish Street
+    (OpenStreetMap relation 1839029), where the documents describe the central space
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -39,10 +40,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Higher Chatham Street (OpenStreetMap way 746502333)
+    title: Cambridge Hall (OpenStreetMap relation 1839029)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/746502333
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/relation/1839029
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

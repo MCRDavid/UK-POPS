@@ -8,8 +8,16 @@ level: ground
 location:
   osm_point: way/29449838
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
-    House (way 29449838, read 23 December 2026), the building beside the space
+    Placed on the car park between Castlefield House and Liverpool Road, where the public
+    space is planned
+  accuracy: exact
+  outline:
+    osm: [way/29449838, way/616643053]
+    source: s2
+    how_drawn: >-
+      Approximate: the open ground between Castlefield House and Liverpool Road that is used
+      as a car park
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -25,10 +33,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Castlefield House (OpenStreetMap way 29449838)
+    title: Map of Public space planned at Castlefield House, Liverpool Road (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/29449838
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47628/-2.25277
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -3,13 +3,13 @@
  "properties": {
   "id": "manchester/castlefield-house-public-realm",
   "osm": "way/29449838",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2523667,
+   -2.2527668,
    53.4762837
   ]
  }

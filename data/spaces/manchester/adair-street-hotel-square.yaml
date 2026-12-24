@@ -6,11 +6,17 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1193781507
+  osm_point: way/1581220786
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Leonardo
-    Hotel Manchester Piccadilly (way 1193781507, read 23 December 2026), the hotel beside
-    the square
+    Placed in the middle of the paved square mapped between the Leonardo Hotel, Victoria
+    House and The Castings (OpenStreetMap way 1581220786)
+  accuracy: exact
+  outline:
+    osm: [way/1581220786]
+    source: s3
+    how_drawn: >-
+      The paved area mapped in OpenStreetMap between the Leonardo Hotel, Victoria House and
+      The Castings
 ownership:
   type: unknown
 access:
@@ -33,10 +39,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Leonardo Hotel Manchester Piccadilly (OpenStreetMap way 1193781507)
+    title: Square by the Leonardo Hotel, Adair Street (OpenStreetMap way 1581220786)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1193781507
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1581220786
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23
