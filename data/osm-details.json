@@ -233,6 +233,14 @@
     "picnic_tables"
    ]
   },
+  "manchester/crown-square": {
+   "outline": 2732832569,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
   "manchester/cutting-room-square": {
    "outline": 3098662896,
    "read": "2026-12-24",
@@ -243,11 +251,34 @@
     "cycle_parking"
    ]
   },
+  "manchester/dakota-hotel-canal-link-ducie-street": {
+   "outline": 474073551,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats"
+   ]
+  },
+  "manchester/davies-square-moss-side": {
+   "outline": 4255161449,
+   "read": "2026-12-24",
+   "shows": []
+  },
   "manchester/deansgate-square": {
    "outline": 1383354890,
    "read": "2026-12-24",
    "shows": [
     "lit",
+    "paved",
+    "steps",
+    "cycle_parking"
+   ]
+  },
+  "manchester/engineering-campus-events-square": {
+   "outline": 3787698519,
+   "read": "2026-12-24",
+   "shows": [
     "paved",
     "steps",
     "cycle_parking"
@@ -269,6 +300,33 @@
    "read": "2026-12-24",
    "shows": []
   },
+  "manchester/firs-botanical-grounds": {
+   "outline": 1620735576,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "manchester/gorton-curve-path-fallowfield-loop": {
+   "outline": 618967211,
+   "read": "2026-12-24",
+   "shows": [
+    "unlit",
+    "paved",
+    "narrow_gates",
+    "seats"
+   ]
+  },
+  "manchester/gorton-monastery-gardens": {
+   "outline": 752993653,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "manchester/gorton-public-square": {
+   "outline": 4235302485,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
   "manchester/great-northern-square": {
    "outline": 2421467121,
    "read": "2026-12-24",
@@ -276,8 +334,37 @@
     "steps"
    ]
   },
+  "manchester/hardman-square": {
+   "outline": 652160091,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "manchester/holland-street-community-garden": {
+   "outline": 2275647812,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "manchester/hulme-campus-walkway": {
+   "outline": 2309790992,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
   "manchester/hulme-community-garden-centre": {
    "outline": 607759722,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "manchester/islington-wharf-canalside": {
+   "outline": 3728854456,
    "read": "2026-12-24",
    "shows": [
     "lit",
@@ -292,8 +379,33 @@
     "paved"
    ]
   },
+  "manchester/john-dalton-building-public-realm": {
+   "outline": 680302470,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "art"
+   ]
+  },
+  "manchester/kampus-garden": {
+   "outline": 1109755503,
+   "read": "2026-12-24",
+   "shows": [
+    "seats",
+    "cycle_parking"
+   ]
+  },
   "manchester/kampus-square-little-david-street": {
    "outline": 2342471675,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "manchester/leftbank-riverside-walkway": {
+   "outline": 966473684,
    "read": "2026-12-24",
    "shows": [
     "lit",
@@ -308,6 +420,15 @@
     "paved",
     "seats",
     "art"
+   ]
+  },
+  "manchester/manchester-new-square": {
+   "outline": 962179616,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats"
    ]
   },
   "manchester/mayfield-park": {
@@ -345,12 +466,56 @@
     "cycle_parking"
    ]
   },
+  "manchester/murrays-mills-courtyard-ancoats": {
+   "outline": 2854414743,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "manchester/new-islington-marina": {
+   "outline": 90735026,
+   "read": "2026-12-24",
+   "shows": [
+    "steps",
+    "seats",
+    "cycle_parking"
+   ]
+  },
+  "manchester/new-jackson-park": {
+   "outline": 959263254,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "play",
+    "cycle_parking"
+   ]
+  },
+  "manchester/old-moat-lane-huntington-avenue-green": {
+   "outline": 3327604742,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "manchester/old-quadrangle": {
+   "outline": 1320245948,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
   "manchester/pall-mall-court-piazza": {
    "outline": 3033714427,
    "read": "2026-12-24",
    "shows": [
     "lit",
     "paved"
+   ]
+  },
+  "manchester/piccadilly-place-plaza": {
+   "outline": 1180850357,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats"
    ]
   },
   "manchester/pigeon-triangle": {
@@ -366,6 +531,30 @@
    "read": "2026-12-24",
    "shows": [
     "seats",
+    "cycle_parking"
+   ]
+  },
+  "manchester/potato-wharf-pocket-park": {
+   "outline": 2389657186,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
+  "manchester/river-street-tower-public-realm": {
+   "outline": 679916461,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "manchester/rochdale-canal-undercroft-piccadilly": {
+   "outline": 629757841,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
     "cycle_parking"
    ]
   },
@@ -388,12 +577,41 @@
     "steps"
    ]
   },
+  "manchester/sampson-square-moss-side": {
+   "outline": 4090339370,
+   "read": "2026-12-24",
+   "shows": [
+    "play"
+   ]
+  },
+  "manchester/soda-pedestrian-route-boundary-street-west": {
+   "outline": 1911618499,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
+  "manchester/spinningfields-square": {
+   "outline": 3358295113,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats",
+    "cycle_parking"
+   ]
+  },
   "manchester/st-catherines-wood": {
    "outline": 1628731779,
    "read": "2026-12-24",
    "shows": [
     "steps"
    ]
+  },
+  "manchester/st-peters-house-forecourt": {
+   "outline": 3894274217,
+   "read": "2026-12-24",
+   "shows": []
   },
   "manchester/st-peters-square": {
    "outline": 2476996404,
@@ -405,6 +623,11 @@
     "art"
    ]
   },
+  "manchester/symphony-gardens-circle-square": {
+   "outline": 2435902118,
+   "read": "2026-12-24",
+   "shows": []
+  },
   "manchester/symphony-park": {
    "outline": 1086742642,
    "read": "2026-12-24",
@@ -412,6 +635,30 @@
     "paved",
     "steps"
    ]
+  },
+  "manchester/the-green-st-johns": {
+   "outline": 821987885,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "steps"
+   ]
+  },
+  "manchester/tony-wilson-place": {
+   "outline": 3847533514,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats",
+    "cycle_parking",
+    "art"
+   ]
+  },
+  "manchester/tootal-buildings-courtyard": {
+   "outline": 2404313676,
+   "read": "2026-12-24",
+   "shows": []
   },
   "manchester/trinity-square-bridge-street": {
    "outline": 2117416278,
@@ -452,6 +699,14 @@
     "paved"
    ]
   },
+  "manchester/whitworth-art-garden": {
+   "outline": 3203830011,
+   "read": "2026-12-24",
+   "shows": [
+    "unpaved",
+    "art"
+   ]
+  },
   "manchester/whitworth-park": {
    "outline": 3389274441,
    "read": "2026-12-24",
@@ -462,6 +717,21 @@
     "picnic_tables",
     "play",
     "art"
+   ]
+  },
+  "manchester/withington-library-square": {
+   "outline": 3349518144,
+   "read": "2026-12-24",
+   "shows": [
+    "seats"
+   ]
+  },
+  "oldham/dovestone-reservoir": {
+   "outline": 1099115870,
+   "read": "2026-12-24",
+   "shows": [
+    "unlit",
+    "unpaved"
    ]
   },
   "salford/ashtons-field": {
