@@ -19,6 +19,15 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s2
+  - kind: planting
+    note: Raised planters, approved in 2017
+    source: s1
+  - kind: lighting
+    note: Built into the seats and planters, approved in 2017
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -81,5 +90,4 @@ summary: >-
   planning statement calls the plaza a key area of public realm and says the company
   manages it. The statement also says no public rights of way affect the site. The
   offices changed hands in 2021, and a more recent letting advert calls the plaza a
-  privately managed outdoor space for the people who work there. The documents read do
-  not set a legal right of public access.
+  privately managed outdoor space for the people who work there.

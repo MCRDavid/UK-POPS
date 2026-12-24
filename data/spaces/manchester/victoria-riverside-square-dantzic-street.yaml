@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/victoria-riverside-square-dantzic-street
 name: Victoria Riverside square, Dantzic Street
@@ -15,7 +15,8 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s3]
+  manager: The developer's property management team, for the scheme as a whole
+  sources: [s3, s6]
 access:
   basis: unknown
   sources: [s1, s2]
@@ -65,14 +66,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1220473034
     checked: 2026-12-23
+  s6:
+    kind: news
+    title: FEC completes 37-storey Manchester tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/fec-completes-37-storey-manchester-tower/
+    document_date: 2026-08-17
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A public square at the junction of Dantzic Street and Gould Street, in front of the
-  tallest of three towers of flats at Victoria Riverside. The committee report for the
-  January 2021 permission (126944/FO/2020) says the square would be created there, with
-  new paving, street trees and planting along Dantzic Street. The permission also brings
-  back Bromley Street as part of the public realm. The section 106 agreement (a legal
-  agreement made with the permission) says a company owns part of the site and holds a
-  lease on another part.
+  tallest of three towers of flats at Victoria Riverside. The tallest tower, the last of
+  the three, was finished in August 2026. The report on it does not say whether the
+  square is open. The committee report for the January 2021 permission (126944/FO/2020)
+  says the square would have new paving, street trees and planting along Dantzic Street.
+  The permission also brings back Bromley Street as part of the public realm. The
+  section 106 agreement (a legal agreement made with the permission) says a company owns
+  part of the site and holds a lease on another part.

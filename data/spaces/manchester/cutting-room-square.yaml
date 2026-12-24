@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/cutting-room-square
 name: Cutting Room Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -75,16 +75,31 @@ sources:
     clause: Options 1 and 2 (who would own and look after the square)
     document_date: 2007-04-24
     checked: 2026-12-23
+  s6:
+    kind: listing
+    title: Go vintage mad at the ReMarket Flea Market this weekend
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/events/remarket-flea-market/
+    document_date: 2026-07-03
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: Cutting Room, Ancoats
+    publisher: Camlins Landscape Architects
+    url: https://camlins.com/?p=283
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   An area of landscaped public realm in Ancoats, south of Halle St Peter's, with shops,
-  restaurants and homes around it. A 2020 officer report says the square is part of the
-  public realm in Ancoats that the City Council manages and maintains, and that the
-  council wants enough space kept in it for visitors and residents. The council has let
-  nearby businesses put tables and chairs on small parts of the square for set periods.
-  The square was approved on 7 September 2007 as a sunken public square. A 2007
+  restaurants and homes around it. It is a sunken square paved with small stone blocks,
+  with five tall concrete frames that hold photographs on glass. Its designers date the
+  wider project to 2001 to 2010. Free events are held there, such as a flea market in
+  July 2026. A 2020 officer report says the square is part of the public realm in
+  Ancoats that the City Council manages and maintains. The council has let nearby
+  businesses put tables and chairs on small parts of it for set periods. A 2007
   statement says a regional public body owned the land then, and that it would pass
   either to the council, kept separate from the highway, or to a management company paid
-  for by local estate charges.
+  for by local estate charges. Which one happened was not found, so the owner today is
+  not known.

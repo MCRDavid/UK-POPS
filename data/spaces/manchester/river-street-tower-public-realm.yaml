@@ -15,6 +15,9 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: other
@@ -55,5 +58,4 @@ summary: >-
   beside the Mancunian Way. The designers say it was made so that it could join a wider
   network of public spaces and walking routes nearby. The building took its first
   residents in September 2020. In 2021 one company was reported to be selling it to
-  another. The pages read do not mention the outdoor space today, say who owns it or
-  state a legal right of public access.
+  another.

@@ -30,6 +30,16 @@ ownership:
 access:
   basis: unknown
   sources: [s6]
+features:
+  - kind: seating
+    note: As planned in 2018
+    source: s2
+  - kind: planting
+    note: Trees, as planned in 2018
+    source: s2
+  - kind: art
+    note: The Glade of Light memorial
+    source: s5
 sources:
   s1:
     kind: decision_notice
@@ -81,6 +91,4 @@ summary: >-
   Cathedral, in three phases, and approved on 25 January 2019 (121341/VO/2018). The
   first phase lies between the cathedral and Chetham's School of Music. The Glade of
   Light, a memorial garden there, opened to the public on 5 January 2022. Condition 16
-  asks for a plan for managing events before the space opens. The documents read do not
-  say whether the later phases were built, and do not set opening hours or a legal right
-  of public access.
+  asks for a plan for managing events before the space opens.

@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/ryebank-fields
 name: Ryebank Fields, Chorlton
 council: manchester
 status: closed
-space_type: park
+space_type: nature
 level: ground
 location:
   osm_point: way/59188622
@@ -16,7 +16,8 @@ location:
     source: s3
     how_drawn: The fields as mapped in OpenStreetMap
 ownership:
-  type: unknown
+  type: university
+  sources: [s4]
 access:
   basis: unknown
   closures: >-
@@ -44,12 +45,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/59188622
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Ryebank Fields development
+    publisher: Manchester Metropolitan University
+    url: https://mmu.ac.uk/ryebank-fields
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  About ten acres of former playing fields in Chorlton, owned by a university. A
-  September 2026 report said its owner closed the site to the public in 2020 after
-  asbestos was found near the surface. The council approved two different plans in 2026:
-  a community woodland and meadow in September, and 120 homes in December. The reports
-  say what happens is the landowner's decision.
+  About ten acres of former playing fields in Chorlton, owned by a university since the
+  1970s. Clay was dug there before the fields were made. A September 2026 report said
+  its owner closed the site to the public in 2020 after asbestos was found near the
+  surface. The council approved two different plans in 2026: a community woodland and
+  meadow in September, and 120 homes in December. The reports say what happens is the
+  landowner's decision.

@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (morning): missing facts for Manchester, part 2
+
+- 91 more Manchester space files filled in the same way: the Northern Quarter,
+  Ancoats, New Islington, north, east and south Manchester, and the rest of the
+  universities, Castlefield and First Street.
+- Where a page was looked for and not found, the summary now says so instead of "not
+  checked".
+- Step-free notes say where the claim comes from and whether it is a plan. Kinds of opening
+  hours, and what a visitor would find there, are filled in for some of them.
+- No new access basis in this part.
+
+Next: planning documents still in the queue (management plans, hours and owners), then a
+second look at what is still missing.
 ## 2026-12-24: missing facts for the other eight councils, part 1
 
 - 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
@@ -65,7 +78,7 @@ Next: where a space is in words (nearest postcode and stop), then the about page
 
 ## 2026-12-24 (early): tidier summaries, and what is there
 
-- 156 Manchester and Salford spaces: summaries no longer repeat that something is not known,
+- 228 Manchester and Salford spaces: summaries no longer repeat that something is not known,
   because each page now lists that once.
 - Added from sources already cited: what is there (seats, play areas, planting, water and so
   on), what a document says about step-free access, and a kind of opening hours. Notes say
@@ -73,7 +86,8 @@ Next: where a space is in words (nearest postcode and stop), then the about page
 - Woods, nature reserves, community gardens and waterside places now have their own kind.
 - A step-free note now shows even when the answer itself is not known.
 
-Next: the same for the other spaces once their new facts are merged.
+Next: the same for the rest of Salford and the other eight councils once their new facts are
+merged.
 
 ## 2026-12-24 (early): a map page and lists for hundreds of spaces
 

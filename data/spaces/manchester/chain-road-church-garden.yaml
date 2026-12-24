@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/chain-road-church-garden
 name: Church garden planned at Chain Road, Blackley
 council: manchester
 status: approved
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/353079317
@@ -12,10 +12,12 @@ location:
     (OpenStreetMap way 353079317). The site of the new church was not worked out
   accuracy: nearby
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -37,12 +39,24 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/353079317
     checked: 2026-12-24
+  s4:
+    kind: committee_report
+    title: >-
+      Committee report for application 141622/FO/2024 (place of worship, Chain Road)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000ZpzmrIAB
+    planning_reference: 141622/FO/2024
+    clause: Applicant, and the reply on managed access to the garden areas
+    document_date: 2026-08-27
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A large garden planned around a new church and community building on private land. A
-  September 2024 report said it would be open to everyone to enjoy. The council approved the
-  church in August 2026 (141622/FO/2024). Whether the approved plans still open the garden
-  to the public was not checked. The pages read do not say who owns it or state a legal
-  right of public access.
+  September 2024 report said it would be open to everyone to enjoy. The council's
+  committee considered the plans in August 2026, and the decision notice is dated 15
+  September 2026 (141622/FO/2024). The committee report gives gardens of about 1.1
+  hectares, keeping those of the former convent. It says access to the garden areas
+  would be managed, with security staff and cameras. It does not say whether people who
+  are not visiting the church could walk in.

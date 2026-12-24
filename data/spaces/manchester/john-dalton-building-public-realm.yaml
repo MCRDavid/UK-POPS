@@ -19,6 +19,13 @@ ownership:
 access:
   basis: unknown
   sources: [s1, s5]
+features:
+  - kind: seating
+    note: As approved in 2023
+    source: s2
+  - kind: planting
+    note: As approved in 2023
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -79,5 +86,4 @@ summary: >-
   The planning permission of 12 March 2020 (125799/FO/2019) calls this area public
   realm. Condition 26 asks for a maintenance strategy that stays in force for good, and
   the council approved the details on 1 November 2023 (CDN/23/0351). The university says
-  it looks after the area itself. The documents read do not say when the public may use
-  it or set a legal right of access.
+  it looks after the area itself.

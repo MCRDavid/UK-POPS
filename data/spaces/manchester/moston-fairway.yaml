@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/moston-fairway
 name: Moston Fairway nature reserve
 council: manchester
@@ -17,13 +17,21 @@ location:
     how_drawn: The nature reserve as mapped in OpenStreetMap
 ownership:
   type: unknown
+  manager: A wildlife charity
+  sources: [s1]
 access:
   basis: unknown
   hours_kind: always
   hours: Open at all times
   step_free: "no"
-  step_free_note: The charity says steep paths make access hard for wheelchair users
+  step_free_note: >-
+    Steep paths make access hard for wheelchair users, says the charity that runs it
   step_free_source: s1
+  rules:
+    - text: Dogs must be kept under effective control.
+      source: s1
+    - text: Visitors must not cross the safety fence along the edge of the reserve.
+      source: s1
   sources: [s1]
 features:
   - kind: planting
@@ -44,7 +52,7 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A nature reserve of about 3 hectares beside the railway in New Moston, run by a
   wildlife charity. It has marsh, grassland and trees. The charity says it is open at

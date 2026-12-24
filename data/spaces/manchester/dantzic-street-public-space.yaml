@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/dantzic-street-public-space
 name: Public space south of Dantzic Street
 council: manchester
-status: approved
+status: unknown
 space_type: square
 level: ground
 location:
@@ -44,15 +44,36 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PxjEWIAZ
     planning_reference: 114860/FO/2016
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Leftfield's 24-storey Manchester tower finally secures consent
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=466572
+    document_date: 2019-10-29
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: FEC adds to holdings at £4bn Victoria North
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/fec-adds-to-holdings-at-4bn-victoria-north/
+    document_date: 2022-01-11
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Meanwhile use planned for key Victoria North site
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/meanwhile-use-planned-for-key-victoria-north-site/
+    document_date: 2022-07-18
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  An area of public open space and landscaping planned beside a residential building on
-  land south of Dantzic Street, near the River Irk and the railway viaduct. Planning
-  permission 114860/FO/2016 was granted on 24 October 2019 with a section 106 agreement
-  (a legal agreement tied to the permission). The agreement defines the "Public Space"
-  as the public open space the owner is to provide, shown on its Plan 1 as about 2,766
-  square metres. The landscape statement sent with the application describes a plaza at
-  street level and a new walking and cycling link to the railway viaduct. The agreement
-  read does not set out access terms.
+  An area of public open space planned beside a residential building on land south of
+  Dantzic Street, near the River Irk and the railway viaduct. It may never be built.
+  Planning permission 114860/FO/2016 was granted on 24 October 2019, but the site was
+  sold, and a July 2022 report said the scheme was not going ahead and that new plans
+  were being drawn up. The section 106 agreement (a legal agreement tied to the
+  permission) defines a "Public Space" of about 2,766 square metres, shown on its Plan
+  1. The landscape statement describes a plaza at street level and a new walking and
+  cycling link to the railway viaduct.

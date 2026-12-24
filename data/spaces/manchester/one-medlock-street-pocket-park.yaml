@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/one-medlock-street-pocket-park
 name: Pocket park at One Medlock Street
 council: manchester
@@ -11,7 +11,8 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Medlock Street
     (way 4794840, read 23 December 2026), the road beside the site
 ownership:
-  type: unknown
+  type: private
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -43,12 +44,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/4794840
     checked: 2026-12-23
+  s5:
+    kind: news
+    title: Starting gun fired for 1,000-bed Manchester PBSA
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/starting-gun-fired-for-1000-bed-manchester-pbsa/
+    document_date: 2025-06-06
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: One Medlock Street
+    publisher: Jon Matthews Architects
+    url: https://www.jonmatthewsarchitects.com/?p=2257
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A small park planned with a tower of student homes and an office block on Medlock
   Street, near the Mancunian Way. The 2022 plans also showed a rain garden, where
   planting soaks up rainwater, and a green street. The council approved them on 1 June
-  2023. Work on the student tower had started by June 2025 and was due to finish in
-  2028.
+  2023. The architects describe a new public space facing River Street, as the way into
+  a community centre at the foot of the student block. Work on the student tower had
+  started by June 2025 and was due to finish in 2028. The company building the tower
+  bought its part of the site, but not the part planned for the offices. The reports do
+  not say which part the park is on.

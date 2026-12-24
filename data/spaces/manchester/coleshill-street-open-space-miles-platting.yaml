@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/coleshill-street-open-space-miles-platting
 name: Coleshill Street open space, Miles Platting
@@ -62,17 +62,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/629938633
     checked: 2026-12-24
+  s6:
+    kind: news
+    title: More than £1bn of Manchester development approved
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/more-than-1bn-of-manchester-development-approved/
+    document_date: 2020-09-25
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   New public open spaces planned among 410 homes on a former chemical works and the land
-  around it, south of the Rochdale Canal in Miles Platting. The committee report says
-  some of the land was already used as public open space, and that the new scheme
-  includes about 0.45 hectares of it. The open space assessment describes play areas,
-  green space and improvements to the canal towpath. The estate management plan says a
-  not for profit company, controlled by the two housing owners, would own and look after
-  the public open spaces, play areas, paths and roads that the council does not adopt.
-  Permission (125596/FO/2019) was granted on 10 November 2020. The documents read do not
-  set opening hours or state a legal right of public access. Whether the spaces have
-  been built was not checked. The legal basis for public access is not yet confirmed.
+  around it, south of the Rochdale Canal in Miles Platting. Permission (125596/FO/2019)
+  was granted on 10 November 2020. The committee report says some of the land was
+  already used as public open space, and that the new scheme includes about 0.45
+  hectares of it. The open space assessment describes play areas, green space and
+  improvements to the canal towpath. The estate management plan says a not for profit
+  company, controlled by the two housing owners, would own and look after the public
+  open spaces, play areas, paths and roads that the council does not adopt. No page was
+  found that says building has started.

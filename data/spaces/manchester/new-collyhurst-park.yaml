@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/new-collyhurst-park
-name: New Collyhurst Park (approved)
+name: New Collyhurst Park
 council: manchester
-status: approved
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -45,12 +45,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/84012688
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Collyhurst Village Phase 1
+    publisher: Collyhurst Regeneration (project website)
+    url: https://www.collyhurst-regeneration.co.uk/collyhurst-village-phase-1
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Your questions
+    publisher: Collyhurst Regeneration (project website)
+    url: https://www.collyhurst-regeneration.co.uk/home/your-questions
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Council launches consultation for Collyhurst regeneration project
+    publisher: Manchester Wire
+    url: https://manchesterwire.co.uk/council-launches-consultation-for-collyhurst-regeneration-project/
+    document_date: 2025-10-30
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A public park of 1.3 hectares approved on 21 June 2021 with new homes at Collyhurst
-  Village, off Rochdale Road (129393/VO/2021). It is a City Council development. The
+  Village, off Rochdale Road (129393/VO/2021). It is a City Council development. Work on
+  the wider first phase, which includes the park, began in early 2023 and has taken
+  longer than expected. An October 2025 report said the park would open in 2027. The
   officer report describes a play area, woodland, a wetland, walking and cycling paths
   and a boulevard along the line of Churnet Street, designed around the war memorial and
   cemetery. Condition 18 asks for a landscape management plan to stay in place as long

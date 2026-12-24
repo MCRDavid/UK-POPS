@@ -17,6 +17,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: New seats, planned in 2021
+    source: s1
+  - kind: planting
+    note: New planting, planned in 2021
+    source: s1
 sources:
   s1:
     kind: news
@@ -53,5 +60,3 @@ summary: >-
   2021 a planning application was made to replace its concrete benches with new seats
   and planting. The plans called it a green space for office workers and visitors alike,
   and the new courtyard was finished in July 2022. The buildings belong to companies.
-  The pages read do not say whether anyone may use the courtyard today, or state a legal
-  right of public access.

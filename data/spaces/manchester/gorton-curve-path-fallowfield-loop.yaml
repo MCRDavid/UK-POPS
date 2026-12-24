@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/gorton-curve-path-fallowfield-loop
 name: Gorton Curve path, Fallowfield Loop at Abbey Hey
 council: manchester
-status: unknown
+status: open
 space_type: route
 level: ground
 location:
@@ -13,10 +13,11 @@ location:
     Loop at Abbey Hey (way 150342014, read 22 December 2026)
 ownership:
   type: unknown
-  sources: []
+  manager: A walking and cycling charity, for the Fallowfield Loop as a whole
+  sources: [s4]
 access:
   basis: planning_obligation
-  sources: [s1]
+  sources: [s1, s5]
 sources:
   s1:
     kind: s106_agreement
@@ -44,14 +45,29 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/150342014
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: >-
+      Dozens of trees chopped down on popular south Manchester cycling and walking route
+    publisher: Yahoo News UK (Manchester Evening News report)
+    url: https://uk.news.yahoo.com/dozens-trees-chopped-down-popular-170611047.html
+    document_date: 2026-02-26
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: About
+    publisher: Friends of the Fallowfield Loop
+    url: https://fallowfieldloop.org/about/
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A walking, cycling and horse riding path on former railway land between Hyde Road,
-  Vine Street and the Tameside boundary at Abbey Hey. It is part of the Fallowfield Loop
-  on OpenStreetMap. Permission of 11 August 1997 allowed the railway cutting to be
-  filled to provide public open space and the path (048674/FO/CENTL2/95). The section
-  106 agreement of the same date (a legal agreement with the council) covers public use
-  of the path in clause 3.1.17, shown on its Plan 4. It also gave the council an option
-  to buy the land. The agreement names the owner in 1997.
+  Vine Street and the Tameside boundary at Abbey Hey. OpenStreetMap shows it as part of
+  the Fallowfield Loop, a route from Chorlton to Gorton and Fairfield. A friends' group
+  says a charity now owns most of the Loop, but no page read says who owns this part.
+  Permission of 11 August 1997 allowed the railway cutting to be filled to provide
+  public open space and the path (048674/FO/CENTL2/95). The section 106 agreement of the
+  same date (a legal agreement with the council) covers public use of the path in clause
+  3.1.17, shown on its Plan 4. It also gave the council an option to buy the land.

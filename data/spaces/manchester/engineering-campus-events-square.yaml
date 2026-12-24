@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/engineering-campus-events-square
 name: Events square, Manchester Engineering Campus
 council: manchester
@@ -12,16 +12,20 @@ location:
     East (way 1067005194, read 23 December 2026), a street beside the engineering buildings,
     not at the square itself
 ownership:
-  type: unknown
+  type: university
+  sources: [s3]
 access:
   basis: unknown
+  rules:
+    - text: No e-scooters. The university does not allow them anywhere on its campus.
+      source: s3
   sources: []
 features:
   - kind: planting
-    note: Trees
+    note: Trees and planting
     source: s1
   - kind: events
-    note: The designers call it an events space
+    note: Designed as an events square
     source: s1
 sources:
   s1:
@@ -36,10 +40,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1067005194
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: >-
+      Campus safety essentials: Laws and guidelines for bikes, e-bikes, and e-scooters
+    publisher: The University of Manchester (StaffNet)
+    url: https://www.staffnet.manchester.ac.uk/news/display/?id=33207
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A square with trees and planting, made as part of the University of Manchester's
   engineering buildings near Oxford Road. The designers describe it as public space for
-  events.
+  events. The university's list of outdoor spaces that the public can use does not
+  mention it. The university says its campus is private land. No page was found that
+  says whether anyone can use the square at any time.

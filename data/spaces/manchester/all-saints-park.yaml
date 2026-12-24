@@ -21,9 +21,17 @@ ownership:
   sources: [s4, s1]
 access:
   basis: unknown
+  hours_kind: daylight
   hours: Dawn to dusk every day, as given by Manchester Metropolitan University
   closures: The university says it may close the park without notice
   sources: [s1]
+features:
+  - kind: seating
+    note: Seats and outdoor work spaces
+    source: s1
+  - kind: events
+    note: An events space, in the improvement plans
+    source: s2
 sources:
   s1:
     kind: other
@@ -68,4 +76,4 @@ summary: >-
   and it reopened by September 2024 after about 18 months of work. The university's page
   says the park is meant for students, staff and the local community. It gives opening
   times of dawn to dusk each day and says the university may close the park without
-  notice. The pages read do not state a legal right of public access.
+  notice.

@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/manchester-velopark
 name: Velopark public space, Etihad Campus
 council: manchester
-status: unknown
+status: open
 space_type: other
 level: ground
 location:
@@ -15,10 +15,12 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free: partly
   step_free_note: >-
-    The 2009 plans have no slope steeper than 1 in 20. Not checked on site
+    Plans in 2009 asked for slopes no steeper than 1 in 20. The designers say the canal
+    bridge is fully accessible, but the space also steps down to the canal
   step_free_source: s3
-  sources: []
+  sources: [s1, s3]
 features:
   - kind: sport
     note: Made for wheeled sports
@@ -64,12 +66,14 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Paved and planted space beside the National Cycling Centre in Clayton, stepping down
   to the Ashton Canal. The landscape designers call it an urban park and a place for
-  wheeled sports and events through the year. The council approved this public realm on
-  11 September 2009, with a walking route from Ashton New Road and a new footbridge over
-  the canal. The officer report says the aim was a large open space for the community to
-  use, with the areas south of the buildings staying open to the public. The permission
-  asks for a long term management plan and says the bridge must be kept.
+  wheeled sports and events through the year. They say its canal bridge gives a fully
+  accessible route from the neighbourhoods to the north. The council approved this
+  public realm on 11 September 2009, with a walking route from Ashton New Road. The
+  officer report says the aim was a large open space for the community to use, with the
+  areas south of the buildings staying open to the public, and with slopes no steeper
+  than 1 in 20. The permission asks for a long term management plan and says the bridge
+  must be kept.

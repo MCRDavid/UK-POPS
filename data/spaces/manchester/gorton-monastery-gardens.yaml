@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/gorton-monastery-gardens
 name: Healing Garden and Peace Garden, Gorton Monastery
 council: manchester
@@ -11,9 +11,12 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Monastery
     (way 79819345, read 22 December 2026), the building the gardens belong to
 ownership:
-  type: unknown
+  type: charity
+  manager: The charity that runs the former friary
+  sources: [s5]
 access:
   basis: unknown
+  free_to_enter: "yes"
   hours_kind: set
   hours: Sunday to Thursday, 10am to 4pm
   closures: Some days for private events, and a festive break
@@ -52,11 +55,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/79819345
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: Our Charitable Trust and Partners
+    publisher: The Monastery
+    url: https://themonastery.co.uk/our-story-2/our-charitable-trust-partners/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   Two gardens at a former friary in Gorton that is now a visitor attraction and events
-  venue. Its pages invite local people to come and wander, and say the Healing Garden
-  has welcomed visitors for many years. The gardens follow the opening days of the
-  building, which closes for some private events.
+  venue. A charity owns and runs the site. Its pages invite local people to come and
+  wander, and say the Healing Garden has welcomed visitors for many years. Entry is
+  free. The building opens to visitors from Sunday to Thursday, 10am to 4pm, and closes
+  on Fridays and Saturdays for weddings and private events. The gardens follow the
+  building's opening days. The venue says it is fully accessible for wheelchairs and
+  buggies.

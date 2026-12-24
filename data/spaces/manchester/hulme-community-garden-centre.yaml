@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/hulme-community-garden-centre
 name: Hulme Community Garden Centre
 council: manchester
@@ -17,22 +17,21 @@ location:
     how_drawn: The garden centre as mapped in OpenStreetMap
 ownership:
   type: public_body
+  manager: The community benefit society that runs the garden centre
   sources: [s1, s4]
 access:
   basis: unknown
   hours_kind: set
   hours: Monday to Saturday 10am to 5pm, Sunday 10.30am to 4.30pm
+  step_free_note: >-
+    One directory answers no to whether the site is accessible. Check with the centre
+    before going
+  step_free_source: s2
   sources: [s2]
 features:
-  - kind: play
-    note: A wild playground
-    source: s1
-  - kind: water
-    note: A wildlife pond
-    source: s1
-  - kind: planting
-    note: A garden, woodland and plant nursery
-    source: s1
+  - kind: events
+    note: Workshops, such as one in November 2026
+    source: s6
 sources:
   s1:
     kind: other
@@ -62,12 +61,24 @@ sources:
       Description of the current use (site is leased) and ownership certificate B
       (council named as owner)
     checked: 2026-12-23
+  s5:
+    kind: listing
+    title: Hulme Community Garden Centre
+    publisher: Manchester Community Central
+    url: https://manchestercommunitycentral.org/contacts/view/236092
+    checked: 2026-12-24
+  s6:
+    kind: listing
+    title: Microgreens, Sprouting Workshop Hulme Garden Centre
+    publisher: Action Network (event hosted by a vegan organic organisation)
+    url: https://actionnetwork.org/events/microgreens-sprouting-workshop-hulme-garden-centre?source=direct_link
+    document_date: 2026-11-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A community garden and plant nursery on about two acres in Hulme, run as a community
   benefit society. A profile of the project says the council owns the site and leases it
-  to the garden for a very low rent. A membership directory says it is open to the
-  public during opening times. The lease has not been read, and the pages do not state a
-  legal right of public access.
+  to the garden for a very low rent. Two directories say it is open to the public during
+  its opening times, seven days a week. The lease has not been read.

@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/boddington-brewery-pocket-park
 name: Former Boddingtons Brewery courtyard pocket park
 council: manchester
-status: approved
+status: under_construction
 space_type: courtyard
 level: ground
 location:
@@ -14,11 +14,17 @@ location:
     worked out
   accuracy: nearby
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: applicant
+  sources: [s2]
 access:
   basis: unknown
-  sources: []
+  hours: >-
+    Planned to be closed outside 7am to 8pm every day, unless the council agrees other
+    times (condition 20)
+  step_free_note: Condition 48 requires full disabled access to the courtyard
+  step_free_source: s1
+  sources: [s1]
 sources:
   s1:
     kind: decision_notice
@@ -41,16 +47,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/991520618
     checked: 2026-12-24
+  s4:
+    kind: other
+    title: GRAHAM breaks ground at Boddingtons in Manchester
+    publisher: GRAHAM
+    url: https://www.graham.co.uk/news/graham-breaks-ground-at-boddingtons-in-manchester/
+    document_date: 2025-09-15
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped courtyard planned as a pocket park between two new residential buildings
-  on the former Boddingtons Brewery site off Great Ducie Street, with a pedestrian route
+  on the former Boddingtons Brewery site off Great Ducie Street, with a walking route
   from Great Ducie Street through to the planned Old Brewery Gardens development.
-  Planning permission 137941/FO/2023 was granted on 12 March 2024. The officer report
-  describes a space where residents and visitors can walk, cycle and sit. Condition 20
-  says that, until the council agrees otherwise, the public realm and its gates are not
-  to be open outside 07:00 to 20:00, Monday to Sunday. In 2024 the site was a temporary
-  car park; whether building has started was not checked. The legal basis for public
-  access is not yet confirmed.
+  Planning permission 137941/FO/2023 was granted on 12 March 2024, and work on the 505
+  homes started in September 2025. The officer report describes a space where residents
+  and visitors can walk, cycle and sit. Condition 20 says that, until the council agrees
+  otherwise, the public realm and its gates are not to be open outside 07:00 to 20:00,
+  Monday to Sunday. The section 106 agreement, a legal agreement linked to the
+  permission, says companies and the council each own parts of the site.
