@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Planned beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -40,5 +44,4 @@ summary: >-
   Open space planned beside the River Irwell with new homes at the former Holcombe Mill
   in Ramsbottom. The officer report describes public open space in two places: by the
   river, and by the main access road and existing buildings. Comments in the report
-  asked who would look after it and whether everyone could use it. Whether it has been
-  built was not checked. The pages read do not state a legal right of public access.
+  asked who would look after it and whether everyone could use it.

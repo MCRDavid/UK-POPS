@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: wigan/mosley-common-parks
 name: Parks planned at Mosley Common
 council: wigan
-status: approved
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -14,7 +14,10 @@ location:
 ownership:
   type: private
   how_known: document
-  sources: [s2]
+  manager: >-
+    A residents' management company set up in June 2026 for one part of the site
+    (Bridgewater Place)
+  sources: [s2, s5]
 access:
   basis: unknown
   sources: []
@@ -39,12 +42,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/30416813
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Bridgewater Place, Tyldesley
+    publisher: Taylor Wimpey
+    url: https://www.taylorwimpey.co.uk/new-homes/tyldesley/bridgewater-place
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: >-
+      Articles of association, Bridgewater Place (Mosley Common) Residents Management
+      Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/17251538/filing-history
+    clause: Article 1, Common Parts and Estate
+    document_date: 2026-06-01
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Three parks planned within about 1,000 homes at Mosley Common, Tyldesley. One building
   stage alone includes 4.5 acres of public green space, with a tree-lined avenue, a
   pocket park by the water and a park linking the stages. A housebuilder bought most of
-  the land in April 2025. Who will look after the parks was not stated. The pages read
-  do not state a legal right of public access.
+  the land in April 2025. The first homes, at Bridgewater Place, are on sale with people
+  due to move in during 2027. That part will have a play area and walking and cycling
+  paths, and a residents' management company to look after its shared green areas. Who
+  will look after the other parks was not stated.
