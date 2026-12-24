@@ -13,6 +13,15 @@ the owner. Keep entries short and factual.
 
 Next: the hours for the High Street courtyard, which have not been found.
 
+## 2026-12-24 (afternoon): two access bases, Salford
+
+- Ashtons Field: planning obligation, from the 2004 section 106 agreement (Schedule 2,
+  paragraph 6). The management plan it asks for was not found.
+- Bexley Square: public highway, from the adopted highways layer of the council's highway
+  status map.
+
+Next: the other 66 Salford spaces.
+
 ## 2026-12-24 (afternoon): missing facts for Salford, part 1
 
 - 44 Salford space files filled in from planning documents, the council's own public maps
