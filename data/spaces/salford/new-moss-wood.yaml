@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/new-moss-wood
 name: New Moss Wood, Cadishead
 council: salford
@@ -21,6 +22,9 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  step_free: partly
+  step_free_note: Flat, with open entrances for walkers, but the grass paths can become muddy in winter
+  step_free_source: s1
   sources: []
 features:
   - kind: planting
@@ -47,11 +51,12 @@ sources:
     url: https://www.openstreetmap.org/way/272116527
     checked: 2026-12-23
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A wood of about 30 hectares, planted in 1998 and 1999 on the edge of Chat Moss and owned
-  by a woodland charity. Its management plan for 2019 to 2024 describes nearly 4 km of
-  permissive paths, which are paths the landowner chooses to allow, and two public entrances
-  on Moss Road. The plan aimed to keep public access at that level. It says there was no
-  public access to the land before the charity owned it.
+  A wood of about 30 hectares, planted in 1998 and 1999 on the edge of Chat Moss and
+  owned by a woodland charity. Its management plan for 2019 to 2024 describes nearly 4
+  km of permissive paths, which are paths the landowner chooses to allow, and two public
+  entrances on Moss Road. One has a small car park. The paths are grass, with
+  footbridges over the ditches. The plan aimed to keep public access at that level. It
+  says there was no public access to the land before the charity owned it.

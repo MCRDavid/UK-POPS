@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/bridgewater-canal-towpath
 name: Bridgewater Canal towpath, Worsley to Boothstown
 council: salford
@@ -19,11 +20,19 @@ location:
       The parts of the Bridgewater Way mapped in OpenStreetMap from Boothstown to Worsley
 ownership:
   type: private
-  how_known: document
-  sources: [s1]
+  manager: The private company that runs the canal
+  sources: [s1, s5]
 access:
   basis: unknown
-  sources: []
+  closures: Parts of the towpath may close from time to time for repairs
+  step_free_note: >-
+    The council says the surface was improved so wheelchair users can use the route,
+    with the last parts done in 2016. Not checked on site.
+  step_free_source: s5
+  rules:
+    - text: Keep dogs under control
+      source: s2
+  sources: [s2]
 features:
   - kind: water
     note: Beside the Bridgewater Canal
@@ -54,9 +63,15 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.49571/-2.40294
     checked: 2026-12-24
+  s5:
+    kind: other
+    title: Bridgewater Way
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/parking-roads-and-travel/cycling-and-walking/traffic-free-cycling-and-walking-routes/bridgewater-way
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A walking and cycling path along the canal, part of a longer route called the
   Bridgewater Way. A 2010 plan made for the council said a private company owned the

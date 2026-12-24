@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/pendlebury-road-pocket-park
 name: Pocket park planned off Pendlebury Road, Swinton
 council: salford
@@ -12,7 +13,9 @@ location:
     railway (OpenStreetMap way 561898160), which matches the site described in the reports
   accuracy: nearby
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -30,10 +33,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/561898160
     checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Planning statement for application PA/2026/1165
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000ttfkWIAQ
+    planning_reference: PA/2026/1165
+    clause: Open Space (page 36)
+    document_date: 2026-08-14
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A small park planned in the middle of 218 affordable homes on the site of an old toy
-  warehouse. A September 2026 report said a planning application had been made. It does
-  not say whether the park would be open to everyone.
+  warehouse. The planning application (PA/2026/1165) was made in August 2026 and had not
+  been decided when checked on 24 December 2026. The planning statement calls the space
+  public open space, of about 0.24 hectares, for recreation and informal play.

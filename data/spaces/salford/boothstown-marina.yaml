@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/boothstown-marina
 name: Boothstown Marina
 council: salford
@@ -17,7 +18,8 @@ location:
     how_drawn: >-
       The marina water as mapped in OpenStreetMap. The paths around it are not included
 ownership:
-  type: unknown
+  type: private
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -26,8 +28,8 @@ features:
     note: A marina on the Bridgewater Canal
     source: s1
   - kind: food_and_drink
-    note: A pub
-    source: s1
+    note: A pub with an outdoor area
+    source: s4
 sources:
   s1:
     kind: other
@@ -41,10 +43,25 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/148831622
     checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: >-
+      Bridgewater Canal: vision and masterplan for a regional tourist attraction
+    publisher: Urbed and Landscape Projects for Salford City Council
+    url: https://urbed.coop/sites/default/files/100817%20Bridgewater%20Canal%20Rep%20V4%20lite.pdf
+    clause: Page 35, Boothstown
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Moorings
+    publisher: Salford CAMRA
+    url: https://www.salford.camra.org.uk/viewnode.php?id=6345
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A marina on the Bridgewater Canal at Boothstown, with moorings, a pub and a walk of
   about 30 minutes along the canal to Worsley. The visitor website recommends it as a
-  place to spend time by the water.
+  place to spend time by the water. A 2010 plan made for the council said a private
+  company owned and ran the marina.

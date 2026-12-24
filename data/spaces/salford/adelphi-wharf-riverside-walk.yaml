@@ -1,9 +1,10 @@
 # Sources read on 22 and 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/adelphi-wharf-riverside-walk
 name: Adelphi Wharf riverside walkway and central route
 council: salford
-status: unknown
+status: open
 space_type: route
 level: ground
 location:
@@ -20,8 +21,7 @@ location:
       through the middle of the site to Adelphi Street
 ownership:
   type: private
-  how_known: applicant
-  sources: [s2]
+  sources: [s7]
 access:
   basis: unknown
   step_free_note: >-
@@ -88,19 +88,25 @@ sources:
     planning_reference: 15/66520/FUL
     clause: Contribution towards the Meadows Bridge and its public square
     checked: 2026-12-23
+  s8:
+    kind: other
+    title: >-
+      Salford walks, map 8: Crescent Meadow to Salford Quays
+    publisher: Salford City Council and GM Walking
+    url: https://gmwalking.co.uk/wp-content/uploads/2022/10/salfordwalks_map-8-crescent-meadow-to-salford-quays.pdf
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A new riverside walkway along the River Irwell at Adelphi Wharf, Salford, with a
-  public route through the middle of the site joining it to Adelphi Street. The
-  council's planning report on the scheme (15/66520/FUL, 383 apartments) says the two
-  buildings stand either side of a central public route, that a ramp joins the public
-  courtyard to the walkway, and that two other courtyards are private. It describes the
-  walkway as part of a longer walking and cycling route by the river. Condition 13 of
-  the permission (decided on 3 December 2015 and issued on 22 April 2016) asked for a
-  scheme for the strip beside the river, showing the new walkway and how it would be
-  looked after. The approved plans were changed in September 2018. The section 106
-  agreement (a legal agreement tied to the permission) read covers money towards the
-  Meadows Bridge, not access to the walkway. No document read sets a legal right of
-  public access, and whether the walkway is finished was not checked.
+  A riverside walkway along the River Irwell at Adelphi Wharf, Salford, with a public
+  route through the middle of the site joining it to Adelphi Street. A free walking map
+  from the council's ranger team, with 2021 mapping, sends walkers under the building
+  between blocks A and B and then along the river. The council's planning report on the
+  scheme (15/66520/FUL, 383 apartments) says the two buildings stand either side of a
+  central public route, that a ramp joins the public courtyard to the walkway, and that
+  two other courtyards are private. Condition 13 of the permission asked for a scheme
+  for the strip beside the river, showing the new walkway and how it would be looked
+  after. The section 106 agreement (a legal agreement tied to the permission) covers
+  money towards the Meadows Bridge, not access to the walkway. No document read sets a
+  legal right of public access.
