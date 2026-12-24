@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/spen-moor-track
 name: Spen Moor public access track
 council: bury
@@ -40,12 +40,29 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1105481721
     checked: 2026-12-23
+  s4:
+    kind: council_report
+    title: Infrastructure Funding Statement 2020/2021
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/infrastructure-funding-statement-2020-21.pdf
+    planning_reference: "58810"
+    clause: Entry for 58810, page 27
+    checked: 2026-12-24
+  s5:
+    kind: council_report
+    title: >-
+      Public rights of way: definitive statements, Radcliffe
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/public-rights-of-way-definitive-statements-radcliffe.pdf
+    clause: Footpaths St Andrew's 12, 15 and 16
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A track by the homes at Spen Moor, off Bury and Bolton Road in Radcliffe. The
   council's lists of section 106 agreements (legal agreements made with planning
   permission) say the council may build a public access track here, and that the owner
-  must make sure public access is kept. The 2021/22 list marks the development as
-  complete. The agreement itself has not been read, so what it requires needs checking.
+  must make sure public access is kept. The 2020/21 list says the track was finished.
+  Several public footpaths also cross Spen Moor. The agreement itself has not been read,
+  so what it requires needs checking.

@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/kersal-vale-road-track
 name: Kersal Vale Road access track
 council: bury
@@ -12,8 +12,9 @@ location:
     at Kersal Vale Road (relation 14273618, read 23 December 2026), so this point is
     only a rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -40,11 +41,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/14273618
     checked: 2026-12-23
+  s4:
+    kind: committee_report
+    title: >-
+      Officer report on 61474: land at Kersal Vale Road, Prestwich
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s13894/Big%20Agenda.pdf
+    planning_reference: "61474"
+    clause: Item 04, Access, page 46
+    checked: 2026-12-24
+  s5:
+    kind: council_report
+    title: >-
+      Public rights of way: definitive statements, Prestwich
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/public-rights-of-way-definitive-statements-prestwich.pdf
+    clause: Footpath Prestwich 11
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A track linked to new homes on Kersal Vale Road, Prestwich. The council's 2021/22 list
   of planning obligations includes providing a public access track. The 2023/24 list
   words it as keeping access for a possible track, and says the homes were finished in
-  April 2023. The track may not have been built. The agreement itself has not been read.
+  April 2023. The officer report on the first plans mentioned a possible cycle link
+  along the western edge, joining a path by the River Irwell. The track may not have
+  been built. A public footpath, Prestwich 11, runs beside the old works to Moor Lane.
+  The agreement itself has not been read.

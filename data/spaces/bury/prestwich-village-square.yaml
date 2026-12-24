@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/prestwich-village-square
 name: Prestwich village square
 council: bury
-status: proposed
+status: approved
 space_type: square
 level: ground
 location:
@@ -12,8 +12,9 @@ location:
     Longfield Centre bus stop on Bury New Road (node 7734919354, read 23 December 2026),
     so this point is only a rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s3, s5]
 access:
   basis: unknown
   sources: []
@@ -32,11 +33,37 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/7734919354
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: Prestwich Village regeneration
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/planning-building-control/regeneration/prestwich-village-regeneration
+    checked: 2026-12-24
+  s4:
+    kind: committee_report
+    title: >-
+      Officer report on 70449: Longfield Centre, Prestwich
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s40581/Item+01.pdf
+    planning_reference: "70449"
+    clause: Pages 2, 3 and 35
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Bury to confirm £3.5m to kickstart Prestwich regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bury-to-confirm-3-5m-to-kickstart-prestwich-regen/
+    document_date: 2025-12-02
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A public square planned at the Longfield Centre site in Prestwich, with homes, a
-  market hall and a library. Updated plans sent in during March 2026 made the square
-  5,000 square feet bigger. A developer and the council are working on the scheme
-  together.
+  market hall and a library. The council approved the scheme in July 2024. The officer
+  report describes a square 52 metres long and about 29 metres wide, for markets, food
+  festivals, art and live performances. Updated plans sent in during March 2026 would
+  make it 5,000 square feet bigger. The council bought the site in 2021 and is working
+  on it in a joint venture with a developer. The first stage, a car park called the
+  Travel Hub, opened on 24 November 2026. The old shopping centre has to be knocked down
+  before the square can be built.

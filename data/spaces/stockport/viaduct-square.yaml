@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/viaduct-square
 name: Viaduct Square, Stockport 8
 council: stockport
@@ -38,11 +38,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/51458589
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Stockport in stand-off with Stagecoach over land for £350m regen scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/stockport-in-stand-off-with-stagecoach-over-land-for-350m-regen-scheme/
+    document_date: 2026-08-26
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A public square planned near the railway viaduct, as the main outdoor space of a
   scheme for up to 1,328 homes. The consultation document describes a place to meet and
-  relax, with cafes and shops around it. The council approved the scheme in August 2025.
-  A partnership that includes the council is developing it.
+  relax, with cafes and shops around it. The council approved the scheme in August 2025,
+  and a partnership that includes the council is developing it. In August 2026 the first
+  stage was held up, because the council and a bus company that leases part of the land
+  had not agreed terms. The council was preparing to use its powers to buy the land.
+  Building had not started.
