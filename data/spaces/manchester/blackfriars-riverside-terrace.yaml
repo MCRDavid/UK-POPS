@@ -7,10 +7,11 @@ status: approved
 space_type: terrace
 level: ground
 location:
-  point: [-2.2463, 53.484077]
+  osm_point: way/1004787143
   how_placed: >-
-    Centre of postcode M3 2EQ (postcodes.io, read 22 December 2026), the address of the
-    application site, not the exact position of the terrace
+    Placed on the river side of the site, between the hotel and Victoria Bridge Street
+    (OpenStreetMap way 1004787143). The exact edges of the terrace were not worked out
+  accuracy: nearby
 ownership:
   type: private
   sources: [s3]
@@ -49,6 +50,12 @@ sources:
     planning_reference: 132088/FO/2021
     clause: Recital 2 (who holds the land)
     checked: 2026-12-22
+  s4:
+    kind: openstreetmap
+    title: Map of the area (OpenStreetMap way 1004787143)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1004787143
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

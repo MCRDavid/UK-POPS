@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24: places and outlines, Manchester part 1
+
+- Checked where 33 Manchester spaces are against OpenStreetMap and aerial photographs.
+  18 now have an outline (8 of them approximate) and 15 have a point close by, on or next
+  to the right site.
+- The first line outlines are in, for steps and a riverside walkway.
+
+Next: the rest of Manchester, then Salford and the other eight councils.
+
 ## 2026-12-23 (night): ready-made outlines, and room for approximate ones
 
 - 41 more spaces now have an outline: parks and squares that OpenStreetMap maps as one

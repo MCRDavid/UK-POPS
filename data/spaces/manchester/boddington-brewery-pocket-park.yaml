@@ -7,11 +7,12 @@ status: approved
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/1093214690
+  osm_point: way/991520618
   how_placed: >-
-    Placed on Great Ducie Street beside the site, at the point OpenStreetMap's search
-    service (Nominatim) gives for that stretch of the street (way 1093214690, read 22
-    December 2026). The courtyard itself is east of the street and was not placed exactly
+    Placed in the middle of the building site mapped as Brewery Gardens, east of Great Ducie
+    Street (OpenStreetMap way 991520618). The position of the courtyard on the site was not
+    worked out
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -36,10 +37,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Great Ducie Street (OpenStreetMap way 1093214690)
+    title: Brewery Gardens (OpenStreetMap way 991520618)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1093214690
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/991520618
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

@@ -7,10 +7,12 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/163383623
+  osm_point: way/1249638742
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Angel
-    Square (way 163383623, read 23 December 2026)
+    Placed on the open land between Miller Street and Angel Street, beside the park called
+    Angel Square, where the two buildings are planned (OpenStreetMap way 1249638742). Where
+    the public space will be on this land was not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -66,10 +68,10 @@ sources:
     checked: 2026-12-23
   s6:
     kind: openstreetmap
-    title: Angel Square (OpenStreetMap way 163383623)
+    title: Map of the area (OpenStreetMap way 1249638742)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/163383623
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1249638742
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

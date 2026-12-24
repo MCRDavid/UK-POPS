@@ -6,10 +6,11 @@ status: approved
 space_type: other
 level: ground
 location:
-  osm_point: way/4957517
+  osm_point: way/353079317
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chain Road in
-    Blackley (way 4957517, read 23 December 2026), the street the site is off
+    Placed at the existing church building on Victoria Avenue, close to Chain Road
+    (OpenStreetMap way 353079317). The site of the new church was not worked out
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +33,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Chain Road (OpenStreetMap way 4957517)
+    title: Life Change Community Church (OpenStreetMap way 353079317)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/4957517
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/353079317
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/circle-square-steps-charles-street",
-  "osm": "way/975708406",
-  "read": "2026-12-23",
+  "osm": "way/1434024209",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2385397,
-   53.473799
+   -2.2386525,
+   53.4735936
   ]
  }
 }

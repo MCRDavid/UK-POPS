@@ -6,10 +6,17 @@ status: open
 space_type: other
 level: ground
 location:
-  osm_point: way/200510781
+  osm_point: way/693554801
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester
-    Metropolitan University's Birley Fields campus (way 200510781, read 22 December 2026)
+    Placed on the plaza mapped in the middle of the Birley campus (OpenStreetMap way
+    693554801)
+  accuracy: exact
+  outline:
+    osm: [way/693554801, way/693554803, way/693554802, way/1252874138]
+    source: s4
+    how_drawn: >-
+      The plaza and the two large lawns mapped in OpenStreetMap at the middle of the campus.
+      The smaller gardens around it are not included
 ownership:
   type: unknown
 access:
@@ -36,10 +43,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Manchester Metropolitan University's Birley Fields campus (OpenStreetMap way 200510781)
+    title: Map of Birley campus plaza and gardens, Hulme (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/200510781
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.46674/-2.24739
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22
