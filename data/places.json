@@ -2079,6 +2079,16 @@
     "metres": 210
    }
   },
+  "salford/brackley-open-space-and-play-areas": {
+   "point": 1371065340,
+   "postcode": "M38 9TR",
+   "ward": "Little Hulton",
+   "stop": {
+    "kind": "bus",
+    "name": "Bullows Road",
+    "metres": 40
+   }
+  },
   "salford/bridgewater-canal-towpath": {
    "point": 3864510358,
    "ward": "Boothstown & Ellenbrook",

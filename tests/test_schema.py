@@ -194,6 +194,7 @@ def test_site_checked_needs_a_site_visit():
     data["verification"]["level"] = "site_checked"
     del data["sources"]["s2"]
     data["access"]["rules"] = []
+    data["access"]["sources"] = ["s1"]
     data["features"] = []
     refused(data, "site_checked needs a site_visit")
 

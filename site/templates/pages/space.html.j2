@@ -23,7 +23,7 @@
     {%- else %}{{ labels.owner_answer[space.ownership.type] }}.{% endif %}
     {{- refs(space.ownership.sources) }}</dd></div>
   <div class="tag-{{ basis_group(space.access.basis) }}"><dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}.
-    {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
+    {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(basis_sources(space)) }}{% endif %}</dd></div>
   {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
   {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
   {% if space.access.step_free != "unknown" or space.access.step_free_note %}<div><dt>Step-free access</dt><dd>{% if space.access.step_free != "unknown" %}{{ labels.answer[space.access.step_free] }}.{% endif %}{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
@@ -70,8 +70,8 @@
   {% for id, source in space.sources.items() %}
   <li id="source-{{ id }}">
     {% if source.url %}<a href="{{ source.url }}">{{ source.title }}</a>{% else %}<strong>{{ source.title }}</strong>{% endif %}
-    <span class="source-facts">{{ labels.kind[source.kind] }}{% if source.publisher %}, {{ source.publisher }}{% endif %}{% if source.document_date %}, {{ source.document_date | long_date }}{% endif %}.
-    {%- if source.planning_reference %} Planning reference {{ source.planning_reference }}.{% endif %}
+    <span class="source-facts">{% if source.kind == "other" and source.url %}Web page{% else %}{{ labels.kind[source.kind] }}{% endif %}{% if source.publisher %}, {{ source.publisher }}{% endif %}{% if source.document_date %}, {{ source.document_date | long_date }}{% endif %}.
+    {%- if source.planning_reference and source.planning_reference not in source.title %} Planning reference {{ source.planning_reference }}.{% endif %}
     {%- if source.clause %} See: {{ source.clause }}.{% endif %} Checked {{ source.checked | long_date }}.
     {%- if source.kind == "land_registry" %} Used to check the owner type only; nothing from it is shown here. Information produced by HM Land Registry. © Crown copyright {{ source.checked[:4] }}.{% endif %}</span>
   </li>
