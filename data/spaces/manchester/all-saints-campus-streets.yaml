@@ -19,7 +19,7 @@ ownership:
   type: unknown
   sources: [s2]
 access:
-  basis: unknown
+  basis: planning_condition
   step_free: "yes"
   step_free_note: >-
     Planned in 2020 with every route no steeper than 1 in 21, so that no ramps are
@@ -92,7 +92,7 @@ sources:
     document_date: 2026-02-09
     checked: 2026-12-24
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-24
 summary: >-
   Streets beside All Saints Park, in the middle of Manchester Metropolitan University's
@@ -104,7 +104,8 @@ summary: >-
   ownership. After comments from footpath societies it offered to keep routes open
   instead. Condition 25 says these publicly accessible routes will be kept in
   perpetuity, which means for good, to keep the right of public access across the site.
-  The plan it names shows the routes on Cavendish Street west of Oxford Road, Lower
-  Ormond Street and Higher Ormond Street. No page was found that shows whether the
-  change of ownership has been completed. The part of Cavendish Street west of Lower
-  Ormond Street is a different stretch, closed until September 2030 for building work.
+  The access basis shown is that condition. The plan it names shows the routes on
+  Cavendish Street west of Oxford Road, Lower Ormond Street and Higher Ormond Street. No
+  page was found that shows whether the change of ownership has been completed. The part
+  of Cavendish Street west of Lower Ormond Street is a different stretch, closed until
+  September 2030 for building work.

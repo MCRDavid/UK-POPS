@@ -411,6 +411,26 @@ button:disabled {
   box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
 }
 
+.map-here {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 2.4rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0.3rem 0.8rem 0.3rem 0.6rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--button);
+  background: var(--background);
+  border: 2px solid var(--button);
+  border-radius: 0.4rem;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 35%);
+  cursor: pointer;
+}
+
 .map-tools {
   display: flex;
   flex-wrap: wrap;

@@ -1,10 +1,10 @@
 // The list beside the map: the spaces on the part of the map now on screen, open ones
-// first and then nearest the middle. It gives keyboard and screen reader users what the
+// first and then nearest the middle, or nearest the person after "Near me". It gives keyboard and screen reader users what the
 // map's symbols give everyone else. filters.js says which spaces match, map.js which of
 // those are on screen. The full list of every space has its own page.
 
 import { loadIndex } from "./space-index.js";
-import { item } from "./space-label.js";
+import { distance, item } from "./space-label.js";
 
 const PAGE = 12;
 const list = document.getElementById("results");
@@ -15,6 +15,7 @@ const root = new URL("../../", import.meta.url);
 let index = null;
 let matching = null; // ids that match the filters, best first
 let onScreen; // ids on the map; null when there is no map, undefined until it is known
+let away = null; // metres from the person to each space, after "Near me"
 let size = PAGE;
 let drawn = "";
 
@@ -26,6 +27,7 @@ function rows() {
     const rank = new Map(matching.ids.map((id, place) => [id, place]));
     return found.sort((a, b) => rank.get(a.id) - rank.get(b.id));
   }
+  if (away) return found;
   // The sort is stable, so within each group the nearest stay first.
   return found.sort((a, b) => b.open - a.open);
 }
@@ -36,17 +38,30 @@ function draw() {
   if (onScreen === undefined && matching.all && !drawn) return;
   const found = rows();
   const some = found.slice(0, size);
-  const key = some.map((space) => space.id).join();
+  const key = some.map((space) => space.id + (away?.get(space.id) ?? "")).join();
   if (key !== drawn) {
     drawn = key;
-    list.replaceChildren(...some.map((space) => item(space, index.labels, root)));
+    list.replaceChildren(
+      ...some.map((space) => {
+        const row = item(space, index.labels, root);
+        if (away) {
+          const far = document.createElement("span");
+          far.className = "space-meta";
+          far.textContent = `${distance(away.get(space.id), "A")} from you`;
+          if (space.rough) far.textContent += ", but we know only its general area";
+          row.lastElementChild.append(far);
+        }
+        return row;
+      }),
+    );
   }
   const total = matching.ids.length;
   if (!total) count.textContent = "Nothing matches. Try fewer words or clear the filters.";
   else if (!onScreen) count.textContent = `${total} spaces match.`;
   else if (!found.length) count.textContent = `None in this part of the map; ${total} elsewhere.`;
   else {
-    const order = matching.searching ? "Best match first" : "Open ones first";
+    let order = away ? "Nearest to you first" : "Open ones first";
+    if (matching.searching) order = "Best match first";
     count.textContent = `${found.length} on this part of the map. ${order}.`;
   }
   more.hidden = found.length <= size;
@@ -61,6 +76,7 @@ document.addEventListener("spaces-filtered", (event) => {
 });
 document.addEventListener("map-view", (event) => {
   onScreen = event.detail.ids;
+  away = event.detail.away;
   size = PAGE;
   draw();
 });

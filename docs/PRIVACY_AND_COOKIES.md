@@ -21,7 +21,10 @@ blueprint) must be read before any storage is added. It was not re-read for this
    notice first.
 4. Settings live in the page address only. That is the map position
    after the #, and the search, filters and open space after the ?. Searches run in the browser.
-5. Every page links to the privacy notice.
+5. The person's position is used only after they press "Near me", and only in the page
+   (ADR 0015). It is not stored, sent or written in the page address, and from then on the
+   address leaves the map's position out.
+6. Every page links to the privacy notice.
 
 ## How the rules are enforced
 
@@ -33,6 +36,8 @@ blueprint) must be read before any storage is added. It was not re-read for this
 - `tests/test_site_e2e.py` loads every page in Chromium with every outside host blocked
   and fails on any cookie, any stored item, any service worker or any request to another
   host.
+- The same file checks that "Near me" makes no request to another host, stores nothing and
+  leaves the address without a position.
 - `tests/test_build_site.py` fails if the site's JavaScript or the copied MapLibre files
   mention a storage interface. With MapLibre GL JS 6.22.0 (13 December 2026) they do not.
 

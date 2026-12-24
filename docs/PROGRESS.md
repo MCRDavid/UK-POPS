@@ -4,12 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-24 (afternoon): access basis for Woodford Garden Village extension
+## 2026-12-24 (afternoon): two Manchester spaces show a planning condition
 
-- The planned open space at the Woodford Garden Village extension, Stockport, now shows a
-  planning obligation as its access basis. The source is the signed section 106 agreement
-  of 13 February 2026, Schedule 4, paragraphs 1 to 3.
-- The agreement gives no opening hours, so none are shown. The space is not built yet.
+- Cavendish Street and Ormond Street, All Saints campus: condition 25 of the permission of
+  2 June 2021 (128485/FO/2020), which keeps the routes open to the public for good.
+- The courtyard planned at 20 to 36 High Street: condition 7(e) of the permission of
+  2 October 2020 (121375/FO/2018), which asks for the hours when it would be open.
+
+Next: the hours for the High Street courtyard, which have not been found.
 
 ## 2026-12-24 (afternoon): two access bases, Salford
 
@@ -35,6 +37,13 @@ Next: the other 66 Salford spaces.
 
 Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 
+## 2026-12-24 (afternoon): access basis for Woodford Garden Village extension
+
+- The planned open space at the Woodford Garden Village extension, Stockport, now shows a
+  planning obligation as its access basis. The source is the signed section 106 agreement
+  of 13 February 2026, Schedule 4, paragraphs 1 to 3.
+- The agreement gives no opening hours, so none are shown. The space is not built yet.
+
 ## 2026-12-24 (afternoon): missing facts for Manchester, part 3
 
 - 17 Manchester space files improved from planning documents read overnight: who owns or
@@ -57,6 +66,15 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 - No new access basis in this part. Several planning agreements could not be found.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
+
+## 2026-12-24 (afternoon): "Near me", and buildings drawn flat
+
+- A "Near me" button on the map shows where you are and lists the nearest spaces first, with
+  distances. The position is used only in the page and is kept out of the address (ADR
+  0015). The privacy notice explains it.
+- Buildings on the light map are drawn flat, so the squares and lanes between them show.
+
+Next: a fresh look at the pages once the missing facts are in.
 
 ## 2026-12-24 (afternoon): what proves each answer
 

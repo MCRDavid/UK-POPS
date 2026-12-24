@@ -575,6 +575,56 @@ def test_the_list_beside_the_map_follows_the_map(visit, site):
     assert v.errors == []
 
 
+def test_near_me_lists_the_nearest_first_and_keeps_the_position_private(visit, site):
+    v = visit(
+        reduced_motion="reduce",
+        geolocation={"latitude": 53.4801, "longitude": -2.2401, "accuracy": 10},
+        permissions=["geolocation"],
+    )
+    v.page.goto(site + "#13/53.48/-2.24")
+    _wait_for_map(v.page)
+    v.page.get_by_role("button", name="Near me").click()
+    expect(v.page.locator("#results-count")).to_contain_text("Nearest to you first.")
+    first = v.page.locator("#results .space-item").first
+    expect(first).to_contain_text("Example Square")
+    expect(first).to_contain_text("About 50 metres from you")
+    expect(v.page.locator("#map-status")).to_contain_text("The map shows where you are.")
+    # The address would say where the person is, so the map's position leaves it for good.
+    expect(v.page).to_have_url(site)
+    v.page.get_by_role("button", name="Zoom out").click()
+    v.page.wait_for_timeout(500)
+    expect(v.page).to_have_url(site)
+    stored = v.page.evaluate(STORAGE_SCRIPT)
+    assert not any(stored.values()), stored
+    assert not [url for url in v.requests if "53.48" in url.split("#")[0]]
+    assert v.outside() == []
+    assert v.errors == []
+
+
+def test_near_me_says_so_when_it_cannot_help(visit, site):
+    refused = visit(reduced_motion="reduce")
+    refused.page.goto(site)
+    _wait_for_map(refused.page)
+    refused.page.get_by_role("button", name="Near me").click()
+    status = refused.page.locator("#map-status")
+    expect(status).to_have_text(
+        "Your browser did not share where you are. Search for a postcode instead."
+    )
+    expect(status).to_be_visible()
+    # In London, more than 50 miles from every fictional space.
+    far = visit(
+        reduced_motion="reduce",
+        geolocation={"latitude": 51.5, "longitude": -0.12},
+        permissions=["geolocation"],
+    )
+    far.page.goto(site)
+    _wait_for_map(far.page)
+    far.page.get_by_role("button", name="Near me").click()
+    expect(far.page.locator("#map-status")).to_contain_text("miles from you, so the map has not")
+    expect(far.page.locator("#results-count")).to_contain_text("5 on this part of the map")
+    assert refused.errors == [] and far.errors == []
+
+
 def test_choosing_an_area_moves_the_map_to_it(visit, site):
     v = visit(reduced_motion="reduce")
     v.page.goto(site + "#14/53.9/-2.9")

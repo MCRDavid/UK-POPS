@@ -19,6 +19,14 @@ export function place(space, words) {
   return `${words.type[space.type]}, ${words.council[space.council]}`;
 }
 
+// A distance in words: metres for a walk, miles beyond that, as on British signs.
+export function distance(metres, first = "a") {
+  const near = Math.max(50, Math.round(metres / 50) * 50);
+  if (near < 1000) return `${first}bout ${near} metres`;
+  const miles = metres / 1609.344;
+  return `${first}bout ${miles < 10 ? miles.toFixed(1) : Math.round(miles)} miles`;
+}
+
 // base is the address of the assets folder's parent (the site's own root).
 export function item(space, words, base) {
   const element = document.createElement("li");
