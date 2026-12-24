@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "stockport/stopford-park-art-park",
-  "osm": "way/239086714",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/442232064",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.15899,
-   53.40509
+   -2.1585708,
+   53.403286
   ]
  }
 }

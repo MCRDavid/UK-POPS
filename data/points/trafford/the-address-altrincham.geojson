@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/the-address-altrincham",
-  "osm": "way/1174789706",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1375538881",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.35236,
-   53.38594
+   -2.3525483,
+   53.3856957
   ]
  }
 }

@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "trafford/brindleys-place-pomona",
-  "osm": "node/6355362619",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/617568619",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2675,
-   53.47014
+   -2.2678946,
+   53.4701613
   ]
  }
 }

@@ -3,14 +3,14 @@
  "properties": {
   "id": "bolton/central-street-river-croal",
   "osm": "way/56244460",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.43189,
-   53.57947
+   -2.4321912,
+   53.5804581
   ]
  }
 }

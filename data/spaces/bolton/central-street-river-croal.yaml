@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/56244460
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Central
-    Street, Bolton (way 56244460, read 23 December 2026), so this point is only a rough
-    guide
+    Placed beside the River Croal at the river end of Central Street, where the new homes
+    and spaces are. They are not mapped yet
+  accuracy: nearby
 ownership:
   type: unknown
   manager: The developer, which stays on site as landlord (as described in 2023)

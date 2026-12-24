@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "bolton/church-wharf-riverside",
-  "osm": "way/740419843",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/508675846",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.42658,
-   53.58008
+   -2.4243827,
+   53.580138
   ]
  }
 }

@@ -8,9 +8,16 @@ level: ground
 location:
   osm_point: way/206367805
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Henry
-    Square, Ashton-under-Lyne (way 206367805, read 23 December 2026), so this point is
-    only a rough guide
+    Placed on Henry Square (OpenStreetMap way 206367805), the main square in the office
+    quarter
+  accuracy: exact
+  outline:
+    osm: [way/206367805, way/206367811, way/206367803, way/206367814, way/90440874]
+    source: s2
+    how_drawn: >-
+      Approximate: Henry Square, the ground between the paths and streets mapped around it,
+      up to the edge of Stamford Street West
+    approximate: true
 ownership:
   type: unknown
   sources: []
@@ -32,10 +39,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Henry Square, Ashton-under-Lyne (OpenStreetMap way 206367805)
+    title: Map of St Petersfield public realm (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/206367805
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48516/-2.10188
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

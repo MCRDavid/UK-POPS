@@ -6,11 +6,12 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: way/506702155
+  osm_point: way/1293006706
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chorley New
-    Road, Horwich (way 506702155, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on a large building site mapped at the former locomotive works (OpenStreetMap way
+    1293006706). The open spaces are spread across the site and are not mapped, so this
+    point is only a rough guide
+  accuracy: rough
 ownership:
   type: unknown
   sources: []
@@ -26,10 +27,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Chorley New Road, Horwich (OpenStreetMap way 506702155)
+    title: Building site, Rivington Chase (OpenStreetMap way 1293006706)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/506702155
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1293006706
+    checked: 2026-12-24
   s3:
     kind: news
     title: Bellway lodges plans for 458 homes at Horwich Loco Works

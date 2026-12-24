@@ -6,11 +6,11 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/740419843
+  osm_point: way/508675846
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bank
-    Street, Bolton (way 740419843, read 23 December 2026), so this point is only a rough
-    guide
+    Placed on the wooded river bank mapped at Church Wharf (OpenStreetMap way 508675846).
+    The new riverside space is not built yet
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []
@@ -35,10 +35,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Bank Street, Bolton (OpenStreetMap way 740419843)
+    title: River bank, Church Wharf (OpenStreetMap way 508675846)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/740419843
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/508675846
+    checked: 2026-12-24
   s4:
     kind: other
     title: Bolton Council's public map of council land and highways

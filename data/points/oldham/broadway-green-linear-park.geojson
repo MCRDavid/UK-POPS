@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "oldham/broadway-green-linear-park",
-  "osm": "way/156958849",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1237638181",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.15813,
-   53.53719
+   -2.1600179,
+   53.5382905
   ]
  }
 }

@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     area named Angel Square (way 232841959, read 14 December 2026). The decision notice
     gives the address Angel Square, Manchester, M60 0AG
+  accuracy: exact
   outline:
     osm: [way/232841959]
     source: s3

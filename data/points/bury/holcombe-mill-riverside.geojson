@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "bury/holcombe-mill-riverside",
-  "osm": "way/888960004",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/637441488",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.31171,
-   53.64767
+   -2.3120112,
+   53.6468615
   ]
  }
 }
