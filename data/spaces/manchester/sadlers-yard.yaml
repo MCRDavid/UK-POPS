@@ -140,12 +140,24 @@ sources:
     planning_reference: 124348/FO/2019
     clause: Photograph 3 (entrance from Dantzic Street)
     checked: 2026-12-24
+  s13:
+    kind: decision_notice
+    title: Decision notice for application 105522/FO/2014/C2 (the square itself)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q4FZfIAN
+    planning_reference: 105522/FO/2014/C2
+    clause: >-
+      Description (creation of new public open space), condition 15 (event management
+      strategy) and condition 20 (maintenance strategy)
+    document_date: 2014-06-25
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   A pedestrianised square in the NOMA area of Manchester city centre, with a newer
-  pedestrian link past New Century Hall to Miller Street. It opened on 3 December 2015.
+  pedestrian link past New Century Hall to Miller Street. The council approved it on 25
+  June 2014 as new public open space (105522/FO/2014/C2), and it opened on 3 December 2015.
   A 2021 council report describes it as a public square created in earlier phases of
   NOMA, used for events and markets, and the estate held a free event there on 10
   December 2026. Permission 124348/FO/2019 for New Century Hall included new public
