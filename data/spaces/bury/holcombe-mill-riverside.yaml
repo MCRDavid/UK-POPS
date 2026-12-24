@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/holcombe-mill-riverside
 name: Holcombe Mill riverside open space
 council: bury
-status: unknown
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -14,7 +14,10 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s1]
+  manager: >-
+    Willow Bank (Ramsbottom) Management Company Limited, once the shared land is handed
+    over to it
+  sources: [s1, s6]
 access:
   basis: unknown
   sources: []
@@ -37,11 +40,46 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/888960004
     checked: 2026-12-23
+  s3:
+    kind: committee_report
+    title: >-
+      Officer report on 70222: former Mondi/Holcombe Mill, Ramsbottom
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s40333/Final%20agenda%20090724%20-combined-compressed.pdf
+    planning_reference: "70222"
+    clause: Item 02
+    document_date: 2024-07-09
+    checked: 2026-12-24
+  s4:
+    kind: council_report
+    title: Infrastructure Funding Statement 2024/25
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/ifs-24-252.pdf
+    planning_reference: "70222"
+    clause: Entry for 70222, page 66
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Willow Bank, Ramsbottom
+    publisher: Eccleston Homes
+    url: https://www.ecclestonhomes.co.uk/developments/willow-bank-ramsbottom/
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Articles of association, Willow Bank (Ramsbottom) Management Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/16837064/filing-history
+    clause: Article 1, Transfer Date
+    document_date: 2025-11-06
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Open space planned beside the River Irwell with new homes at the former Holcombe Mill
-  in Ramsbottom. The officer report describes public open space in two places: by the
-  river, and by the main access road and existing buildings. Comments in the report
-  asked who would look after it and whether everyone could use it.
+  Public open space being made beside the River Irwell with 57 homes, called Willow
+  Bank, at the former Holcombe Mill in Ramsbottom. The 2024 officer report describes
+  open space in two places: by the river, and by the main access road and existing
+  buildings. It says the riverside part would be planted with native trees and
+  wildflowers. The council's 2024/25 list says the planning agreement covers recreation
+  space on the site and a public car park that passes to the council. The homes were
+  being built and sold in December 2026. The signed agreement has not been read.

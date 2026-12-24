@@ -17,8 +17,8 @@ OpenStreetMap object in `location.osm_point`; its point is in `points/`.
 
 ## Points and outlines from OpenStreetMap
 
-The files in `points/` and `outlines/`, and the download `osm-geometry.geojson`, are
-OpenStreetMap data, © OpenStreetMap contributors, under the Open Data Commons Open Database
+The files in `points/` and `outlines/`, `osm-details.json` (what OpenStreetMap shows inside
+the outlines) and the download `osm-geometry.geojson` are OpenStreetMap data, © OpenStreetMap contributors, under the Open Data Commons Open Database
 License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
 
 If you share an adapted version of this part in public, share it under ODbL 1.0 too.

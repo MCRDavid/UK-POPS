@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/mill-gate-square
 name: New square at Mill Gate
 council: bury
@@ -12,8 +12,9 @@ location:
     Shopping Centre (way 253097389, read 23 December 2026), so this point is only a
     rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -31,12 +32,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/253097389
     checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: >-
+      Mill Gate Shopping Centre and Estate: Joint Venture update and development
+      principles
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/documents/s36378/Mill%20Gate%20Shopping%20Centre%20Estate%20-%20Joint%20Venture%20update%20and%20development%20principles.pdf
+    clause: Paragraphs 1.1 and 5.1
+    document_date: 2023-07-12
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Bruntwood, Bury unveil plans for Mill Gate first phase
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bruntwood-bury-unveil-plans-for-mill-gate-first-phase/
+    document_date: 2026-11-06
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped public square proposed at the Mill Gate shopping centre in Bury, with
-  better walking routes to the market and the transport interchange. A joint venture
-  between a developer and the council held a consultation in November 2026 and planned
-  to apply for permission in December. The square did not have planning permission when
-  the page was written.
+  better walking routes to the market and the transport interchange. The council and a
+  private developer bought the centre together in April 2022, and run it as a joint
+  venture. They held a consultation in November 2026 and planned to apply for permission
+  by the end of the year. The square did not have planning permission when the pages
+  were written.
