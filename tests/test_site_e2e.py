@@ -142,7 +142,7 @@ def visit(browser, site):
 
 def _wait_for_map(page):
     expect(page.locator("#map-status")).to_have_text(
-        "Map loaded. Its symbols and shaded areas match the list of all spaces.", timeout=20_000
+        "Map loaded. The list beside it shows the spaces on screen.", timeout=20_000
     )
 
 
@@ -316,37 +316,50 @@ def _shown(page) -> list[str]:
     )
 
 
+def _filters(page):
+    """Open the panel that holds the filters without a chip."""
+    button = page.get_by_role("button", name=re.compile("^Filters"))
+    if button.get_attribute("aria-expanded") == "false":
+        button.click()
+
+
 def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
     v = visit()
     v.page.goto(site + "spaces/")
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
     assert len(_shown(v.page)) == 5
+    _filters(v.page)
     v.page.get_by_label('Hide "Customers only" places').check()
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 4 of 5 spaces.")
+    expect(v.page.locator("#filter-count")).to_have_text("4 of 5 spaces")
     assert "example/example-cafe-terrace" not in _shown(v.page)
     expect(v.page).to_have_url(re.compile(r"spaces/\?hide=customers_only$"))
     # The link to the map keeps the filters.
-    link = v.page.get_by_role("link", name="Show these spaces on the map")
+    link = v.page.get_by_role("link", name="See on the map")
     assert link.get_attribute("href") == "../?hide=customers_only"
     # The address keeps the filter, so a shared link opens the same view.
     v.page.reload()
+    expect(v.page.locator("#filter-count")).to_have_text("4 of 5 spaces")
+    _filters(v.page)
     expect(v.page.get_by_label('Hide "Customers only" places')).to_be_checked()
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 4 of 5 spaces.")
-    v.page.get_by_role("button", name="Clear filters").click()
-    expect(v.page.locator("#filter-count")).to_have_text("Showing all 5 spaces.")
+    v.page.get_by_role("button", name="Clear all").click()
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
+    expect(v.page.get_by_role("button", name="Clear all")).to_be_hidden()
     assert v.errors == []
 
 
 def test_search_and_select_filters(visit, site):
     v = visit()
     v.page.goto(site + "spaces/")
-    v.page.get_by_label("Search by name").fill("sky park")
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 1 of 5 spaces.")
+    search = v.page.get_by_label("Search name, street or area")
+    search.fill("sky park")
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
     assert _shown(v.page) == ["example/example-gardens"]
-    v.page.get_by_label("Search by name").fill("")
-    v.page.get_by_label("Council").select_option("sample")
+    search.fill("")
+    _filters(v.page)
+    v.page.get_by_label("Council area").select_option("sample")
     assert _shown(v.page) == ["sample/sample-yard"]
     expect(v.page.locator("#council-example")).to_be_hidden()
-    v.page.get_by_label("Council").select_option("")
+    v.page.get_by_label("Council area").select_option("")
     v.page.get_by_label("Level").select_option("raised")
     assert sorted(_shown(v.page)) == [
         "example/example-cafe-terrace",
@@ -357,12 +370,45 @@ def test_search_and_select_filters(visit, site):
     assert _shown(v.page) == ["example/example-walk"]
     expect(v.page).to_have_url(re.compile(r"owner=unknown"))
     v.page.get_by_label("Who owns it", exact=True).select_option("")
-    v.page.get_by_label("Status").select_option("open")
+    v.page.get_by_label("Can you visit?").select_option("open")
     v.page.get_by_label("Only places recorded as free to enter").check()
     assert _shown(v.page) == ["example/example-walk"]
     v.page.get_by_label("What keeps it open", exact=True).select_option("customers_only")
-    expect(v.page.get_by_text("No spaces match these filters.")).to_be_visible()
+    expect(v.page.locator("#no-matches")).to_be_visible()
     expect(v.page).to_have_url(re.compile(r"basis=customers_only"))
+    assert v.errors == []
+
+
+def test_owner_choices_that_join_confirmed_and_likely(visit, site):
+    v = visit()
+    v.page.goto(site + "spaces/?owner=any_private")
+    expect(v.page.locator("#filter-count")).to_have_text("3 of 5 spaces")
+    assert sorted(_shown(v.page)) == [
+        "example/example-cafe-terrace",
+        "example/example-gardens",
+        "example/example-square",
+    ]
+
+
+def test_quick_filters_and_the_chips_for_other_choices(visit, site):
+    v = visit()
+    v.page.goto(site + "spaces/")
+    chips = v.page.get_by_role("group", name="Quick filters")
+    chip = chips.get_by_role("button", name=re.compile(r"^Open"))
+    expect(chip).to_have_text("Open 4")
+    chip.click()
+    expect(chip).to_have_attribute("aria-pressed", "true")
+    expect(v.page.locator("#filter-count")).to_have_text("4 of 5 spaces")
+    # The panel and the chip are the same filter.
+    assert v.page.locator("#filter-status").input_value() == "open"
+    chip.click()
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
+    # A choice made in the panel shows as a chip, and pressing it takes it off.
+    _filters(v.page)
+    v.page.get_by_label("Council area").select_option("sample")
+    chips.get_by_role("button", name="Sample", exact=True).click()
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
+    expect(v.page).to_have_url(re.compile(r"spaces/$"))
     assert v.errors == []
 
 
@@ -370,14 +416,130 @@ def test_the_map_page_filters_the_map_and_links_to_the_list(visit, site):
     v = visit()
     v.page.goto(site + "?owner=unknown")
     _wait_for_map(v.page)
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 1 of 5 spaces.")
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    _filters(v.page)
     v.page.get_by_label("Who owns it", exact=True).select_option("private")
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 2 of 5 spaces.")
-    link = v.page.get_by_role("link", name="Show these spaces as a list")
-    link.click()
+    expect(v.page.locator("#filter-count")).to_have_text("2 of 5 spaces")
+    v.page.get_by_role("link", name="See as a list", exact=True).click()
     expect(v.page).to_have_url(re.compile(r"spaces/\?owner=private$"))
-    expect(v.page.locator("#filter-count")).to_have_text("Showing 2 of 5 spaces.")
+    expect(v.page.locator("#filter-count")).to_have_text("2 of 5 spaces")
     assert v.errors == []
+
+
+def _results(page) -> list[str]:
+    return page.locator("#results .space-item").evaluate_all(
+        "items => items.map(item => item.dataset.id)"
+    )
+
+
+def test_the_list_beside_the_map_follows_the_map(visit, site):
+    v = visit(reduced_motion="reduce")
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
+    # Open spaces come first; the only planned one is last.
+    assert _results(v.page)[-1] == "example/example-gardens"
+    # A place far from every space.
+    v.page.goto(site + "#14/53.9/-2.9")
+    v.page.reload()
+    _wait_for_map(v.page)
+    expect(v.page.locator("#results-count")).to_have_text(
+        "None in this part of the map; 5 elsewhere."
+    )
+    v.page.get_by_role("button", name="Show every space").click()
+    expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
+    v.page.locator("#results").get_by_role("link", name="Example Square").click()
+    expect(v.page).to_have_url(site + SPACE_PAGE)
+    assert v.outside() == []
+    assert v.errors == []
+
+
+def test_choosing_an_area_moves_the_map_to_it(visit, site):
+    v = visit(reduced_motion="reduce")
+    v.page.goto(site + "#14/53.9/-2.9")
+    _wait_for_map(v.page)
+    _filters(v.page)
+    v.page.get_by_label("Council area").select_option("sample")
+    expect(v.page.locator("#results-count")).to_contain_text("1 on this part of the map")
+    assert _results(v.page) == ["sample/sample-yard"]
+    # A link with a filter and no place opens on what it found.
+    v.page.goto(site + "?council=sample")
+    _wait_for_map(v.page)
+    expect(v.page.locator("#results-count")).to_contain_text("1 on this part of the map")
+
+
+def test_search_offers_matches_that_open_on_the_map(visit, site):
+    v = visit(viewport=PHONE, reduced_motion="reduce")
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    v.page.get_by_label("Search name, street or area").fill("example")
+    matches = v.page.get_by_role("list", name="Best matches")
+    expect(matches.get_by_role("button")).to_have_count(4)
+    v.page.keyboard.press("Escape")
+    expect(matches).to_be_hidden()
+    v.page.get_by_label("Search name, street or area").fill("sky")
+    matches.get_by_role("button", name="Example Podium Gardens").click()
+    card = v.page.get_by_role("dialog", name="Example Podium Gardens")
+    expect(card).to_be_visible()
+    expect(card).to_contain_text("Approved plan")
+    expect(matches).to_be_hidden()
+    expect(v.page).to_have_url(re.compile(r"space=example/example-gardens"))
+    assert v.outside() == []
+    assert v.errors == []
+
+
+def test_a_link_to_a_space_opens_its_card(visit, site):
+    v = visit(reduced_motion="reduce")
+    v.page.goto(site + "?space=example/example-square")
+    _wait_for_map(v.page)
+    card = v.page.get_by_role("dialog", name="Example Square")
+    expect(card).to_be_visible()
+    expect(v.page).to_have_url(re.compile(r"#16(\.\d+)?/53\.48"))
+    card.get_by_role("button", name="Close").click()
+    expect(card).to_be_hidden()
+    expect(v.page).not_to_have_url(re.compile(r"space="))
+    # An id that does not exist is ignored.
+    v.page.goto(site + "?space=example/nowhere")
+    _wait_for_map(v.page)
+    expect(v.page.get_by_role("dialog")).to_be_hidden()
+    assert v.errors == []
+
+
+def test_a_route_drawn_as_a_line_can_be_selected(visit, site):
+    v = visit(reduced_motion="reduce")
+
+    def with_line(route):
+        data = route.fetch().json()
+        for feature in data["features"]:
+            if feature["id"] == "outline:example/example-walk":
+                line = [[-2.2450, 53.4700], [-2.2350, 53.4700]]
+                feature["geometry"] = {"type": "LineString", "coordinates": line}
+        route.fulfill(json=data)
+
+    v.page.route("**/osm-geometry.geojson", with_line)
+    v.page.goto(site + "#17/53.4700/-2.2400")
+    _wait_for_map(v.page)
+    v.page.wait_for_timeout(500)
+    _click_middle(v.page)
+    expect(v.page.get_by_role("dialog", name="Example Riverside Walk")).to_be_visible()
+    assert v.errors == []
+
+
+def test_without_a_map_the_list_shows_every_match(visit, site):
+    v = visit()
+    v.page.route("**/maplibre-gl.mjs", lambda route: route.abort())
+    v.page.goto(site)
+    expect(v.page.locator("#map-status")).to_have_text("The map could not be loaded.")
+    expect(v.page.locator("#results-count")).to_have_text("5 spaces match.")
+    assert len(_results(v.page)) == 5
+    expect(v.page.locator(".map-frame")).to_be_hidden()
+
+
+def _click_middle(page):
+    canvas = page.locator("#map canvas")
+    canvas.scroll_into_view_if_needed()
+    box = canvas.bounding_box()
+    page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
 
 
 def test_the_key_opens_over_the_map(visit, site):
@@ -386,38 +548,57 @@ def test_the_key_opens_over_the_map(visit, site):
     _wait_for_map(v.page)
     key = v.page.get_by_role("region", name="Key to the map symbols")
     expect(key).to_be_hidden()
-    v.page.get_by_text("Key to the map", exact=True).click()
+    v.page.get_by_text("Key", exact=True).click()
     expect(key).to_be_visible()
     expect(key).to_contain_text("Letter ?: Owner not yet known")
     # The panel sits inside the map's frame.
     frame = v.page.locator(".map-frame").bounding_box()
     box = key.bounding_box()
     assert frame["y"] <= box["y"] < frame["y"] + frame["height"]
-    v.page.get_by_text("Key to the map", exact=True).click()
+    v.page.get_by_text("Key", exact=True).click()
     expect(key).to_be_hidden()
 
 
-def test_selecting_a_symbol_opens_details_that_close_on_escape(visit, site):
+def test_selecting_a_symbol_opens_a_card_that_closes_on_escape(visit, site):
     v = visit(reduced_motion="reduce")
     # Example Square sits at the centre of the map at this position.
     v.page.goto(site + "#16/53.48/-2.24")
     _wait_for_map(v.page)
-    canvas = v.page.locator("#map canvas")
-    canvas.scroll_into_view_if_needed()
-    box = canvas.bounding_box()
     v.page.wait_for_timeout(500)  # let the symbols draw
-    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
-    dialog = v.page.get_by_role("dialog", name="Example Square")
-    expect(dialog).to_be_visible()
-    expect(dialog).to_contain_text("Public access secured by a planning agreement")
-    expect(dialog).to_contain_text("Private owner, confirmed by a document")
-    link = dialog.get_by_role("link", name="Read the full page about Example Square")
+    _click_middle(v.page)
+    card = v.page.get_by_role("dialog", name="Example Square")
+    expect(card).to_be_visible()
+    expect(card).to_contain_text("Access secured by a planning agreement")
+    expect(card).to_contain_text("Private owner")
+    link = card.get_by_role("link", name="Full details of Example Square")
     assert link.get_attribute("href").endswith(BASE + SPACE_PAGE)
+    # The card is not modal: the rest of the page stays in use.
+    v.page.get_by_role("button", name="Zoom out").click()
+    expect(card).to_be_visible()
     v.page.keyboard.press("Escape")
-    expect(dialog).to_be_hidden()
-    assert v.page.evaluate("() => document.activeElement.classList.contains('maplibregl-canvas')")
+    expect(card).to_be_hidden()
     assert v.outside() == []
     assert v.errors == []
+
+
+def test_focus_goes_into_the_card_and_back(visit, site):
+    v = visit(viewport=PHONE, reduced_motion="reduce")
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    search = v.page.get_by_label("Search name, street or area")
+    search.fill("square")
+    first = v.page.get_by_role("list", name="Best matches").get_by_role("button").first
+    v.page.keyboard.press("ArrowDown")
+    expect(first).to_be_focused()
+    v.page.keyboard.press("ArrowUp")
+    expect(search).to_be_focused()
+    v.page.keyboard.press("Tab")
+    expect(first).to_be_focused()
+    v.page.keyboard.press("Enter")
+    expect(v.page.get_by_role("dialog", name="Example Square")).to_be_visible()
+    assert v.page.evaluate("() => document.activeElement.closest('dialog') !== null")
+    v.page.keyboard.press("Escape")
+    assert v.page.evaluate("() => document.activeElement !== document.body")
 
 
 def test_the_map_hides_filtered_spaces(visit, site):
@@ -425,37 +606,31 @@ def test_the_map_hides_filtered_spaces(visit, site):
     v.page.goto(site + "?hide=customers_only#17/53.479/-2.238")
     _wait_for_map(v.page)
     v.page.wait_for_timeout(500)
-    v.page.locator("#map canvas").scroll_into_view_if_needed()
-    box = v.page.locator("#map canvas").bounding_box()
-    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    _click_middle(v.page)
     v.page.wait_for_timeout(300)
     expect(v.page.get_by_role("dialog")).to_be_hidden()
+    _filters(v.page)
     v.page.get_by_label('Hide "Customers only" places').uncheck()
-    v.page.locator("#map canvas").scroll_into_view_if_needed()
-    box = v.page.locator("#map canvas").bounding_box()
-    v.page.wait_for_timeout(300)
-    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    v.page.wait_for_timeout(500)
+    _click_middle(v.page)
     expect(v.page.get_by_role("dialog", name="Example Cafe Terrace")).to_be_visible()
 
 
-def test_selecting_a_shaded_area_opens_its_details(visit, site):
+def test_selecting_a_shaded_area_opens_its_card(visit, site):
     v = visit(reduced_motion="reduce")
     # The middle of the second, smaller part of Example Square's outline, away from its
     # symbol.
     v.page.goto(site + "#18/53.47985/-2.2395")
     _wait_for_map(v.page)
-    canvas = v.page.locator("#map canvas")
-    canvas.scroll_into_view_if_needed()
-    box = canvas.bounding_box()
     v.page.wait_for_timeout(500)
-    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
-    dialog = v.page.get_by_role("dialog", name="Example Square")
-    expect(dialog).to_be_visible()
+    _click_middle(v.page)
+    expect(v.page.get_by_role("dialog", name="Example Square")).to_be_visible()
     v.page.keyboard.press("Escape")
     # Filtering the space out hides its area too.
-    v.page.get_by_label("Who owns it", exact=True).select_option("unknown")
-    v.page.wait_for_timeout(300)
-    v.page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    v.page.goto(site + "?owner=unknown#18/53.47985/-2.2395")
+    _wait_for_map(v.page)
+    v.page.wait_for_timeout(500)
+    _click_middle(v.page)
     v.page.wait_for_timeout(300)
     expect(v.page.get_by_role("dialog")).to_be_hidden()
     assert v.outside() == []

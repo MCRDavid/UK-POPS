@@ -8,11 +8,11 @@
       <label for="filter-search">Search name, street or area</label>
       <input type="search" id="filter-search" name="q" autocomplete="off" enterkeyhint="search">
     </div>
+    {% if finder_page == "map" %}
+    <ul id="search-matches" class="search-matches" aria-label="Best matches" hidden></ul>
+    {% endif %}
     <button type="button" id="filter-toggle" class="button-secondary" aria-expanded="false" aria-controls="filter-panel">Filters<span id="filter-active"></span></button>
   </div>
-  {% if finder_page == "map" %}
-  <ul id="search-matches" class="search-matches" aria-label="Best matches" hidden></ul>
-  {% endif %}
   <div class="chips" id="filter-chips" role="group" aria-label="Quick filters">
     {% if "open" in filters.statuses %}
     <button type="button" class="chip" data-filter="status" data-value="open" aria-pressed="false">Open <span data-count></span></button>

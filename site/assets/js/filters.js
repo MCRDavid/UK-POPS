@@ -260,6 +260,13 @@ async function start() {
     field("q").addEventListener("focus", () => apply("search"));
     form.addEventListener("keydown", (event) => {
       if (event.key === "Escape") suggestions.hidden = true;
+      const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
+      if (!step || suggestions.hidden) return;
+      const stops = [field("q"), ...suggestions.querySelectorAll("button")];
+      const at = stops.indexOf(document.activeElement);
+      if (at < 0) return;
+      event.preventDefault();
+      stops[Math.min(Math.max(at + step, 0), stops.length - 1)].focus();
     });
     // Away from the box and its matches, put them away; the wait lets a tap land first.
     form.addEventListener("focusout", () => {

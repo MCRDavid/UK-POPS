@@ -564,14 +564,16 @@ button:disabled {
 }
 
 .finder-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: end;
-  gap: 0.5rem;
+  column-gap: 0.5rem;
 }
 
-.finder-search {
-  flex: 1;
-  min-width: 0;
+/* The best matches follow the box in reading order and lie under the whole row. */
+.search-matches {
+  grid-row: 2;
+  grid-column: 1 / -1;
 }
 
 .finder input[type="search"],
