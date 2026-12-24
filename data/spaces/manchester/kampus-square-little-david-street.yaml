@@ -1,9 +1,9 @@
-# Sources read on 18 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/kampus-square-little-david-street
 name: Kampus square and Little David Street
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -52,15 +52,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1027198235
     checked: 2026-12-18
+  s5:
+    kind: other
+    title: Visiting Kampus
+    publisher: Kampus
+    url: https://www.kampus-mcr.co.uk/visiting-kampus/
+    document_date: 2025-06-27
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Mecanoo has brought a topping of Dutchness to its Manchester housing towers
+    publisher: RIBA Journal
+    url: https://ribaj.com/buildings/student-revision-kampus-build-to-rent-housing-in-manchester-mecanoo-shedkm
+    document_date: 2022-03-07
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-18
+  last_reviewed: 2026-12-24
 summary: >-
   A square in front of Minshull House on Chorlton Street and a pedestrian route along
   Little David Street to the Kampus courtyard, part of the Kampus scheme on the former
-  Aytoun Street campus. Permission 115570/FO/2017 described both. Condition 13 asked for
-  a strategy saying who maintains the public realm, to stay in operation for good; the
-  council approved the Kampus Public Realm Maintenance Strategy on 7 January 2022. The
-  strategy says Native manages Kampus for its owner and maintains the public realm day to
-  day, while streets adopted as highway are kept by the City Council. The documents read
-  do not set opening hours or state a legal right of public access.
+  Aytoun Street campus. Little David Street had been closed off for decades before the
+  scheme reopened it, and Kampus's visitor page shows it in use, with food and drink
+  places along it. Permission 115570/FO/2017 described both the square and the route.
+  Condition 13 asked for a strategy saying who maintains the public realm, to stay in
+  operation for good; the council approved the Kampus Public Realm Maintenance Strategy
+  on 7 January 2022. The strategy says Native manages Kampus for its owner and maintains
+  the public realm day to day, while streets adopted as highway are kept by the City
+  Council. The documents read do not set opening hours or state a legal right of public
+  access.

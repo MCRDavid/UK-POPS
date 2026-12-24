@@ -1,4 +1,4 @@
-# Sources read on 14 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/mayfield-park
 name: Mayfield Park
@@ -18,14 +18,27 @@ location:
       The park mapped in OpenStreetMap as Mayfield Park
 ownership:
   type: public_private_partnership
-  sources: [s4]
+  manager: The Mayfield Partnership, with contractors for daily upkeep
+  sources: [s4, s6]
 access:
   basis: planning_condition
   hours: >-
-    Not open all night. The approved management strategy says guards open and close the
-    gates each day, typically in line with daylight, with times on a notice at the
-    entrances. The council's approval of 12 January 2023 ties the hours to dusk and dawn
-  sources: [s1, s2, s4]
+    Open every day, and closed after sundown each night, says the park's own page (read
+    23 December 2026). It says the hours change through the seasons. The council's
+    approval of 12 January 2023 ties the hours to dusk and dawn
+  step_free: "yes"
+  rules:
+    - text: No barbecues, alcohol, gazebos, tents or large structures
+      source: s6
+    - text: No smoking or vaping
+      source: s6
+    - text: Dogs must be under control at all times and are not allowed in the play yard
+      source: s6
+    - text: >-
+        Photos are for personal use only; commercial filming and photography needs to be
+        arranged with the estate team
+      source: s6
+  sources: [s1, s2, s4, s6, s7]
 sources:
   s1:
     kind: decision_notice
@@ -67,15 +80,37 @@ sources:
     planning_reference: 137263/FO/2023
     clause: Landscaping section (all park areas delivered)
     checked: 2026-12-22
+  s6:
+    kind: other
+    title: Mayfield Park
+    publisher: Mayfield Partnership
+    url: https://mayfieldpark.com/
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: Mayfield Park venue access information
+    publisher: Factory International
+    url: https://factoryinternational.org/mif-23-old/access-venue-information/mayfield-park/
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Consent for second Mayfield office ahead of 2027 start
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/consent-for-second-mayfield-office-ahead-of-2027-start/
+    document_date: 2026-12-18
+    checked: 2026-12-23
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A park of about 6.5 acres on the River Medlock, part of the first phase of the Mayfield
-  development. A 2023 council report says all the park areas have been delivered. The
-  management strategy the council approved on 12 January 2023 calls it a privately owned
-  public park. It says a partnership that includes the council, public transport bodies
-  and a developer holds the freehold, and that a management company would run the park.
-  The aim is to open for longer as the area is built, in the end for 24 hours a day. The
-  latest permission for the phase, of 10 September 2026, says in condition 67 that the park
-  must be operated in line with that strategy, including its events plan, and with a flood plan.
+  A park of 7.5 acres on the River Medlock, with a play yard, lawns and more than 100
+  trees. It is part of the first phase of the Mayfield development and grew by about an
+  acre in 2026. The management strategy the council approved on 12 January 2023 calls it
+  a privately owned public park. It says a partnership that includes the council, public
+  transport bodies and a developer holds the freehold. The latest permission for the
+  phase, of 10 September 2026, says in condition 67 that the park must be operated in
+  line with that strategy. The park's own page says it is private land with no public
+  rights of way over it, and that the owner currently allows people in on foot, on
+  routes and terms it may change. The aim in the strategy is to open for longer as the
+  area is built, in the end for 24 hours a day. A 2023 festival guide calls the park
+  wheelchair accessible, with paths of smooth concrete and metal slatted bridges.

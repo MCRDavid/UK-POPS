@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/castings-square-piccadilly-east
 name: Square at The Castings, Piccadilly East
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -12,7 +12,8 @@ location:
     at postcode M1 2WW (way 27994826, read 23 December 2026), a street beside the flats, not
     at the square itself
 ownership:
-  type: unknown
+  type: private
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -37,11 +38,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/27994826
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Singapore investors make £78m deal on The Castings
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/singapore-investors-make-78m-deal-on-the-castings/
+    document_date: 2021-08-31
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Manchester Build-to-Rent Project Reaches Practical Completion
+    publisher: Gardiner & Theobald
+    url: https://gardiner.com/stories/2024/manchester-build-to-rent-project-reaches-practical-completion
+    document_date: 2024-07-02
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A small square that is part of a scheme of 352 flats near Piccadilly station. The council
-  approved the scheme in early 2021, and the landscape designers list the public square
-  among their finished work of 2024. How it can be used today was not checked. The pages
-  read do not say who owns it or state a legal right of public access.
+  A small square that is part of The Castings, a scheme of 352 flats near Piccadilly
+  station. The council approved the scheme in early 2021. The building was finished in
+  2024, and a report by one of the firms that worked on it said a new public square had
+  been provided, with shop and cafe units facing it. A 2021 report says an investment
+  company bought the land. The pages read do not set opening hours or state a legal
+  right of public access.

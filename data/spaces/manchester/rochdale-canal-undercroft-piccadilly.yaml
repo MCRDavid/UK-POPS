@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/rochdale-canal-undercroft-piccadilly
 name: Rochdale Canal undercroft, Piccadilly
@@ -13,12 +13,14 @@ location:
     Canal Tow Path (way 179047351, read 23 December 2026)
 ownership:
   type: unknown
-  sources: [s2]
+  manager: Canal & River Trust
+  sources: [s2, s4]
 access:
   basis: planning_condition
+  free_to_enter: "yes"
   hours: 7am to 10pm (condition 5 of the 2015 permission for the gates)
   closures: Gates approved in 2015 let the towpath be closed between 10pm and 7am
-  sources: [s1]
+  sources: [s1, s4]
 sources:
   s1:
     kind: decision_notice
@@ -47,15 +49,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/179047351
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Work to be carried out to protect 'The Undercroft' in Manchester
+    publisher: Canal & River Trust
+    url: https://canalrivertrust.org.uk/news-and-views/news/work-to-be-carried-out-to-protect-the-undercroft-in-manchester
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Canal walk from Castlefield
+    publisher: Canal & River Trust
+    url: https://canalrivertrust.org.uk/things-to-do/walking/canal-and-river-walks-near-me/canal-walk-from-castlefield
+    document_date: 2024-05-08
+    checked: 2026-12-23
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   The covered stretch of Rochdale Canal towpath that runs under buildings near
-  Piccadilly, from the Dale Street bridge to Auburn Street and Minshull Street. On 29
-  September 2015 the council gave itself permission (109253/VO/2015/C2) to add gates,
-  railings and walls so that the towpath could be closed from 10pm to 7am. Condition 5
-  of that permission covers the hours it must be open to everyone, 7am to 10pm. The
-  application form says the night closure would rest on a public space protection order,
-  which is a council order that can restrict access to a place. The form lists a
-  waterways charity, a court and a company as owners of parts of the site. Whether the gates still follow these hours was not checked.
+  Piccadilly, from the Dale Street bridge to Auburn Street and Minshull Street. The
+  Canal & River Trust looks after the canal and its waterways are free to visit. It
+  includes this stretch in a walk from Castlefield, and warns that the roof is low in
+  places. On 29 September 2015 the council gave itself permission (109253/VO/2015/C2) to
+  add gates, railings and walls so that the towpath could be closed from 10pm to 7am.
+  Condition 5 of that permission covers the hours it must be open to everyone, 7am to
+  10pm. The application form says the night closure would rest on a public space
+  protection order, which is a council order that can restrict access to a place. The
+  form lists a waterways charity, a court and a company as owners of parts of the site.
+  Whether the gates still follow these hours was not checked.
