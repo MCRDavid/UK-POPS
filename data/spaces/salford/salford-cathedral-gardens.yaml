@@ -20,8 +20,8 @@ ownership:
   type: public_body
   sources: [s4]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s4]
 features:
   - kind: seating
     note: New street furniture, reported in 2010

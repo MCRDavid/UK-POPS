@@ -20,8 +20,8 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: public_highway
+  sources: [s5]
 features:
   - kind: water
     note: Beside the River Irwell
@@ -57,6 +57,14 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.47829/-2.26006
     checked: 2026-12-24
+  s5:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Adopted highways layer: Land at Princes Bridge
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24
@@ -64,5 +72,8 @@ summary: >-
   Paved spaces and steps on the banks of the River Irwell, by the 1830 Stephenson
   railway bridge. A footbridge joins the Salford side to Aviva Studios in Manchester.
   The bridge was finished in 2017 and opened to the public in June 2023, once work on
-  both banks was done. Panels on the Salford side tell the history of the older bridge.
-  Salford City Council's river strategy calls the Salford side a public space.
+  both banks was done. The council's highway status map lists the land at Princes Bridge
+  as adopted in February 2024, which means it is looked after as public highway. That is
+  about a third of the space on the Salford side. The legal reason for access to the
+  rest is not yet confirmed. Panels on the Salford side tell the history of the older
+  bridge. Salford City Council's river strategy calls the Salford side a public space.

@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (night): seven Salford spaces show why people can use them
+
+- Public highway, from the council's adopted highways map: Timekeepers Square, the street at
+  Greengate (not the square) and about a third of the Ordsall Chord riverside.
+- Lease or licence, from a note on the same map: the footpaths at the Trinity Bridge
+  riverside. The agreement behind the note was not found.
+- Public land, which is not a legal reason, from the council's property map: Cathedral
+  Gardens, The Lowry Plaza and the Quayside MediaCity walkway.
+- Each page says how much of the space the reason covers.
+
+Next: nothing waiting on these seven.
+
 ## 2026-12-24 (night): missing facts for Salford, part 3
 
 - The last 41 Salford spaces were researched: the Crescent and Pendleton, the north and the
