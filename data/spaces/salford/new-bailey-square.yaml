@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/new-bailey-square
 name: New Bailey Square
 council: salford
@@ -12,16 +13,19 @@ location:
     building Two New Bailey (way 893908557, read 22 December 2026), next to the square, not
     at the square itself
 ownership:
-  type: unknown
+  type: public_body
+  manager: The New Bailey estate management company (not named)
+  sources: [s4, s5]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  free_to_enter: "yes"
+  sources: [s1, s4]
 features:
   - kind: seating
     note: Timber seats
     source: s1
   - kind: planting
-    note: Planting and a small lawn
+    note: Planted beds and a small lawn
     source: s1
 sources:
   s1:
@@ -43,14 +47,43 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/893908557
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: New Bailey open space
+    checked: 2026-12-24
+  s5:
+    kind: planning_application
+    title: >-
+      Letter about who will own and look after the public space at Two New Bailey, sent
+      with application 20/76143/DISCON
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SV46IAG
+    planning_reference: 20/76143/DISCON
+    clause: Planning condition 79 (ownership and maintenance of the public realm)
+    document_date: 2020-07-16
+    checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: Planning officer's report on application 20/75262/NMA (changes to the landscaping)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SLZtIAO
+    planning_reference: 20/75262/NMA
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A square between the offices of the New Bailey development, across the river from
-  Spinningfields, with planting, a small lawn and timber seats. It leads to a walking route
-  under a railway arch to Gore Street and Chapel Street. A January 2022 article names New
-  Bailey among privately owned spaces that are open to all without having to spend money.
-  The public realm along Stanley Street, beside it, has its own entry. No planning document
-  for the square has been read, so the owner and the legal basis for access are not yet
-  confirmed.
+  A square between the offices One New Bailey and Two New Bailey, across the river from
+  Spinningfields, with planting, a small lawn and timber seats. Changes approved in
+  September 2020 added more seats, bigger lawns and an open paved area in the middle. It
+  leads to a walking route under a railway arch to Gore Street and Chapel Street. The
+  council's property map lists the square, with the streets around it, as public open
+  space that the council owns and holds itself. The offices on each side stand on
+  council land let on long leases. A council letter of 2020 says the parts of the public
+  space here that stay in private hands are looked after by the company that manages the
+  New Bailey estate. A January 2022 article says the square is open to all, with no need
+  to spend money. The public space along Stanley Street, beside it, has its own entry.

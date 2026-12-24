@@ -1,9 +1,10 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied. The decision notice is a scanned image, read by OCR in memory.
+# More facts read and added on 24 December 2026.
 id: salford/west-riverside-new-bailey
 name: West Riverside public space, New Bailey Street
 council: salford
-status: unknown
+status: open
 space_type: route
 level: ground
 location:
@@ -15,18 +16,25 @@ location:
     exact position is not yet known
 ownership:
   type: private
-  sources: [s4]
+  sources: [s4, s12]
 access:
   basis: unknown
+  step_free: partly
   step_free_note: >-
-    The 2016 plans show steps, ramps and terraces up from the riverside walkway. Not
-    checked on site
+    The 2016 plans show steps, ramps and terraces between the riverside walk and the
+    higher ground beside it. This is from a report on the plans, not a visit
   step_free_source: s7
-  sources: []
+  sources: [s7]
 features:
-  - kind: water
-    note: Beside the River Irwell
-    source: s5
+  - kind: seating
+    note: Stone seats behind the walkway, in the plans approved in 2011
+    source: s10
+  - kind: planting
+    note: Trees and a raised lawn, in the plans approved in 2011
+    source: s10
+  - kind: lighting
+    note: Lit bollards and columns, in the plans approved in 2011
+    source: s10
 sources:
   s1:
     kind: decision_notice
@@ -99,17 +107,48 @@ sources:
     clause: Condition 15 (management of the public realm)
     document_date: 2021-01-15
     checked: 2026-12-23
+  s10:
+    kind: committee_report
+    title: >-
+      Planning officer's report on application 10/59710/FUL (new public space and
+      riverside walkway)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000Q68eIAC
+    planning_reference: 10/59710/FUL
+    clause: Description of the site and the proposal
+    checked: 2026-12-24
+  s11:
+    kind: committee_report
+    title: Planning officer's update report on application 21/78277/FUL (Ralli Quays)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000OJLHIA4
+    planning_reference: 21/78277/FUL
+    clause: Site description and access (the walkway across New Bailey Street)
+    document_date: 2022-12-08
+    checked: 2026-12-24
+  s12:
+    kind: s106_agreement
+    title: >-
+      Section 106 agreement for application 20/75494/FULEIA (35-storey building at
+      Bridge Street and New Bailey Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SMXDIA4
+    planning_reference: 20/75494/FULEIA
+    clause: Background, recital C (who owns the land)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A public space and riverside walkway beside the River Irwell at West Riverside, New
-  Bailey Street, approved on 1 February 2011 (10/59710/FUL) together with a private car
-  park. Condition 4 says the public realm and landscaping are managed under an approved
-  management and maintenance document. It was finished in 2012, partly paid for by the
-  council and the regional development agency. The application's ownership certificate
-  names a company as an owner of part of the land. In 2016 the council approved two
-  residential buildings here (16/67780/FULEIA and 16/67779/FULEIA). The planning reports
-  call the walkway newly constructed and say the schemes add steps, ramps and terraces
-  and link New Bailey Street to the public space in front of the Lowry Hotel. Condition
-  20 of the second permission asks for a scheme to manage the public realm.
+  A public space and walkway beside the River Irwell, between New Bailey Street and the
+  space in front of the Lowry Hotel at Trinity Bridge. It was approved on 1 February
+  2011 (10/59710/FUL) and finished in 2012, partly paid for by the council and the
+  regional development agency. The plans had stone seats, trees and a raised lawn. Two
+  blocks of flats were approved beside it in 2016 (16/67780/FULEIA and 16/67779/FULEIA).
+  Their planning reports say they add steps, ramps and terraces leading down to the
+  walkway. A council planning report of December 2022 says this part of the walkway had
+  recently reopened and joins the walking route along Stanley Street. Condition 4 of the
+  2011 permission says the space is looked after under an approved management document.
+  Condition 20 of the 2016 permission asks for a scheme to manage the public space
+  around the taller block, and the council accepted a plan in January 2021. The
+  documents read do not set a legal right of public access.

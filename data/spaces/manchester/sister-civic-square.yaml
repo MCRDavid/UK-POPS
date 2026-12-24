@@ -78,6 +78,14 @@ sources:
     planning_reference: 143024/FO/2025
     clause: Cleaning (external public realm)
     checked: 2026-12-24
+  s9:
+    kind: planning_application
+    title: Placemaking strategy for Sister Plot C (143024/FO/2025)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKVwMIAX
+    planning_reference: 143024/FO/2025
+    clause: Phasing (early delivery of the civic square)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -86,9 +94,11 @@ summary: >-
   former university campus south of Piccadilly Station. The council approved the first
   offices and the square on 6 March 2026 (143024/FO/2025). The committee report expects
   the square and the first building to be finished by December 2029. The developer's
-  pages describe a square for large outdoor events. Condition 23 asks for a 30 year plan
-  for looking after the public realm, and condition 60 for a plan for managing events.
-  The section 106 agreement says the university holds the freehold of the site, with the
-  council holding the freehold of some of it, and that the university will grant the
-  joint venture developer a 250 year lease. An outline strategy says the landlord will
-  clean the outdoor public realm.
+  pages describe a square for large outdoor events. The placemaking strategy says it
+  will be open to the public at all hours, and the report says the public realm will be
+  step-free or have gentle slopes. Condition 23 asks for a 30 year plan for looking
+  after the public realm, and condition 60 for a plan for managing events. The section
+  106 agreement says the university holds the freehold of the site, with the council
+  holding the freehold of some of it, and that the university will grant the joint
+  venture developer a 250 year lease. An outline strategy says the landlord will clean
+  the outdoor public realm.

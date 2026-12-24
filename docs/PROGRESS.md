@@ -4,14 +4,31 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-24 (afternoon): what proves each answer
+## 2026-12-24 (afternoon): missing facts for Salford, part 1
 
-- On a space's page, "What keeps it open" now cites only the documents that can prove it.
-  Before, it also cited every source used for the hours and closures.
-- A source that is a web page is called "Web page" instead of "Other", and a planning
-  reference that is already in a document's title is not repeated.
+- 44 Salford space files filled in from planning documents, the council's own public maps
+  and recent web pages: all of Salford Quays, and part of New Bailey, Greengate, MediaCity,
+  Ordsall and north Salford. They now say more about whether each space is open or built,
+  the type of owner, who looks after it, step-free access, visitor rules and what is there.
+- Four spaces are shown as public land, from the council's land and property map: New
+  Bailey Square, the Salford Quays promenades, Mariners Canal and the pocket park planned at
+  Springfield Lane.
+- Closures now have their own line in every file that had them mixed in with the hours.
+- Two entries removed because each described the same place as another: the Cotton Quay
+  promenade (see Waterfront Quay) and the Trinity Way garden (see Stanley Street, Plot A1).
 
-Next: other ways of showing the map, kept as pictures to choose from.
+Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
+
+## 2026-12-24 (afternoon): missing facts for Manchester, part 3
+
+- 17 Manchester space files improved from planning documents read overnight: who owns or
+  looks after the space, step-free routes and what the plans say about opening.
+- One new space: the streets beside All Saints Park that were laid out for walking.
+- Managers are now given as a kind of organisation where naming one could point to the
+  owner.
+- No new access basis in this part.
+- Next: 36 planning records are still unread, and 45 Manchester spaces still have an
+  unknown status.
 
 ## 2026-12-24 (afternoon): missing facts for the other eight councils, part 2
 
@@ -24,6 +41,15 @@ Next: other ways of showing the map, kept as pictures to choose from.
 - No new access basis in this part. Several planning agreements could not be found.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
+
+## 2026-12-24 (afternoon): what proves each answer
+
+- On a space's page, "What keeps it open" now cites only the documents that can prove it.
+  Before, it also cited every source used for the hours and closures.
+- A source that is a web page is called "Web page" instead of "Other", and a planning
+  reference that is already in a document's title is not repeated.
+
+Next: other ways of showing the map, kept as pictures to choose from.
 
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
 
@@ -50,6 +76,7 @@ their sources, OpenStreetMap and aerial photographs (looked at only, never copie
 
 Next: planning documents still in the queue (management plans, hours and owners), then a
 second look at what is still missing.
+
 ## 2026-12-24: missing facts for the other eight councils, part 1
 
 - 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
@@ -938,6 +965,7 @@ keeps a space open and add a colour and letter for the owner group (private, cou
 public body, partnership, charity or university, not yet confirmed); a "Who owns it"
 filter; owner shown in the list, pages, map summary and downloads. Data and search
 keywords stay with the research thread.
+
 ## 2026-12-13 (midnight): wider scope and keywords (branch claude/widen-scope)
 
 - The owner checked condition 3 against the council's copy; PR 22 (first space) merged.
@@ -993,6 +1021,7 @@ tests refuse). OpenStreetMap outlines are designed in ADR 0006 but not built.
 
 Next: real spaces from the research thread show on the map as they land; task 8 (About
 page and glossary), task 9 (testing by hand).
+
 ## 2026-12-13: issue forms and corrections page (task 7, branch claude/project-thread-nx1yws)
 
 Done:

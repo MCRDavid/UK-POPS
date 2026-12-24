@@ -1,5 +1,6 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/ralli-quays-river-terrace
 name: Ralli Quays river terrace and riverside path
 council: salford
@@ -13,8 +14,8 @@ location:
     postcode the council gives for the site. The line of the path was not checked against
     the approved plans
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -36,15 +37,52 @@ sources:
     planning_reference: 21/78277/FUL
     clause: Section 1.0 (the updated proposal)
     checked: 2026-12-22
+  s3:
+    kind: decision_notice
+    title: Decision notice for application PA/2025/0731 (changes to the Ralli Quays permission)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000dwkKNIAY
+    planning_reference: PA/2025/0731
+    clause: Condition 1 (approved plans, including the permissive route and riverside access stair)
+    document_date: 2026-02-11
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Draft section 106 agreement sent with application PA/2025/0731 (not signed)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000cXC4bIAG
+    planning_reference: PA/2025/0731
+    clause: Recitals (who owns the site); Schedule 3, paragraphs 4 to 6 (towpath and hotel terrace)
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: B+K to build 200,000 sq ft Salford workspace
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bk-to-build-200000-sq-ft-salford-workspace/
+    document_date: 2026-09-17
+    checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: Planning officer's update report on application 21/78277/FUL (Ralli Quays)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000OJLHIA4
+    planning_reference: 21/78277/FUL
+    clause: Site description and access
+    document_date: 2022-12-08
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A riverside path beside the River Irwell and a new river terrace at Ralli Quays on
-  Stanley Street, part of a scheme for an office building and a hotel. Planning
-  permission 21/78277/FUL was decided on 8 December 2022. The applicant's public access
-  statement says the path at the river's edge, which has public access rights, would
-  stay open at all hours, with small parts realigned and replaced by new rights, and
-  that the river terrace could be reached during opening hours. The approved plans
-  include drawings of a permissive route. Whether the scheme has been built was not
-  checked, and the legal basis for public access is not yet confirmed.
+  A rebuilt riverside path beside the River Irwell and a new hotel terrace above it,
+  planned at Ralli Quays on Stanley Street with an office building and a hotel. The
+  scheme was approved in December 2022 (21/78277/FUL) and again with changes in February
+  2026 (PA/2025/0731). Place North West reported in September 2026 that early work could
+  start in October 2026 and the offices could be finished in summer 2029. The planning
+  report of December 2022 describes the old path here: steps lead down from Stanley
+  Street, and the path runs only as far as Riverside House. The applicant's 2022
+  statement says the path would stay open at all hours. A draft planning agreement sent
+  to the council in January 2026 would make the path a public highway for people on foot
+  from the day the hotel opens, and keep the hotel terrace open to the public free of
+  charge, apart from short closures. The signed agreement has not been found, so these
+  promises are not yet confirmed.

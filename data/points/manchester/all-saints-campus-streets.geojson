@@ -1,16 +1,16 @@
 {
  "type": "Feature",
  "properties": {
-  "id": "salford/cotton-quay-promenade",
-  "osm": "way/133217968",
-  "read": "2026-12-23",
+  "id": "manchester/all-saints-campus-streets",
+  "osm": "way/187813120",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2863735,
-   53.4695522
+   -2.239,
+   53.4700322
   ]
  }
 }

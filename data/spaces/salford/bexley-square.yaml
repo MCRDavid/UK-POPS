@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/bexley-square
 name: Bexley Square, Chapel Street
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -20,6 +21,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: art
+    note: A wooden sculpture, reported in 2010
+    source: s1
 sources:
   s1:
     kind: news
@@ -40,11 +45,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/263783852
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Adopted highways layer: Bexley Square
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A paved square in front of the old Salford Town Hall, off Chapel Street. A 2010 report
-  said walkways around it were improved with the cathedral gardens next door, as part of
-  public space works along Chapel Street. The state of the square today was not checked. The
-  pages read do not say who owns it or state a legal right of public access.
+  A paved square in front of the old Salford Town Hall, off Chapel Street. The council's
+  highway status map lists it as an adopted street, which means it is looked after as a
+  public highway. A 2010 report said walkways around it were improved with the cathedral
+  gardens next door, as part of public space works along Chapel Street. Who owns the land
+  under the street was not found.

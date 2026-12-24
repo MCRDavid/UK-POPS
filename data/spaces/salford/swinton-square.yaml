@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/swinton-square
 name: Swinton Square shopping precinct
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -13,17 +14,42 @@ location:
     nearest mapped point found, not at the precinct itself
 ownership:
   type: private
-  sources: [s1]
+  manager: An on-site centre management team (company not named)
+  sources: [s1, s3]
 access:
   basis: unknown
-  sources: []
+  hours_kind: set
+  hours: >-
+    Centre opening times: Monday to Saturday 9am to 5.30pm, Sundays and bank holidays
+    10am to 4pm
+  step_free: partly
+  step_free_note: >-
+    The centre says it is mainly on ground floor level and easy to reach by the main
+    entrance on Station Road. The Chorley Road entrance has steps
+  step_free_source: s3
+  rules:
+    - text: Smoking only in the open-air mall areas
+      source: s3
+  sources: [s3, s4]
+features:
+  - kind: toilets
+    note: Customer toilets near the kiosks
+    source: s3
+  - kind: lighting
+    note: Upgraded lighting on the malls and steps, as approved in 2014
+    source: s6
+  - kind: events
+    note: Christmas events on Saturdays in 2025
+    source: s5
 sources:
   s1:
     kind: other
     title: Swinton (council regeneration page)
     publisher: Salford City Council
     url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/salfords-towns/swinton/
-    checked: 2026-12-22
+    checked: 2026-12-24
+    clause: >-
+      Swinton town centre frequently asked questions: plans for the shopping centre
   s2:
     kind: news
     title: >-
@@ -34,16 +60,45 @@ sources:
     document_date: 2021-12-14
     checked: 2026-12-22
   s3:
-    kind: openstreetmap
-    title: Chorley Road/Swinton Civic Centre bus stop (OpenStreetMap node 533846072)
-    publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/533846072
-    checked: 2026-12-22
+    kind: other
+    title: Centre Information
+    publisher: Swinton Square
+    url: https://swintonsquare.co.uk/centre-information
+    checked: 2026-12-24
+    clause: Centre facilities; About us
+  s4:
+    kind: other
+    title: Swinton Square home page
+    publisher: Swinton Square
+    url: https://www.swintonsquare.co.uk/
+    clause: Opening times
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Salford gears up for Christmas with citywide markets and celebrations
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2025/11/25/salford-gears-up-for-christmas-with-citywide-markets-and-celebrations/
+    document_date: 2025-11-25
+    checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: Officer report on application 14/64283/FUL (mall upgrade works)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QyF1IAK
+    planning_reference: 14/64283/FUL
+    clause: Description of proposal
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  An outdoor shopping precinct and square in the centre of Swinton. The council's page
-  says it is in private ownership, so the council has no direct control over it, and
-  that a theatre event was held there in July 2024. A December 2021 report described a
-  project asking residents about adding more greenery.
+  An open-air shopping precinct with covered walkways in the centre of Swinton, opposite
+  the Civic Centre. It is lined with shops, cafes and services, and includes Fountain
+  Square beside Chorley Road. The council's page says the precinct is in private
+  ownership, so the council has no direct control over it. The centre publishes opening
+  times and has its own management office, security officers and CCTV. Events are held
+  here, such as Santa Saturdays in November and December 2025. Lighting and canopy
+  upgrades were approved in March 2014, and new landscaping at the Chorley Road entrance
+  in February 2014. A December 2021 report described a project asking residents about
+  adding more greenery. The council's vision for the town, drawn up after asking
+  residents in 2022, looks to redevelop the wider town centre in the long term.

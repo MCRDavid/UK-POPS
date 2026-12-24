@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/ordsall-hall-riverside-space
 name: Riverside space planned near Ordsall Hall
 council: salford
@@ -11,7 +12,8 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for The Foundry,
     Ordsall Lane (way 797574580, read 23 December 2026), the units the space would be beside
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -35,10 +37,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/797574580
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Manchester Ship Canal, Ordsall Lane (pedestrian
+      walkway)
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 12/62638/FUL (325 Ordsall Lane)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QzPoIAK
+    planning_reference: 12/62638/FUL
+    clause: Condition 11
+    document_date: 2013-09-26
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A new public space suggested on the riverside path opposite Ordsall Hall, with
   overgrown planting cleared and a more direct set of steps. It is an idea in the City
-  Council's river strategy, approved in April 2025.
+  Council's river strategy, approved in April 2025. The council's property map shows the
+  riverside walkway here as council land in its own hands. The business park between the
+  hall and the river was approved in 2013 (12/62638/FUL). Condition 11 of it says the
+  central boulevard must not be gated unless the council agrees, to keep a way through
+  on foot between Ordsall Lane and the water. That condition covers the boulevard, not
+  the new space.

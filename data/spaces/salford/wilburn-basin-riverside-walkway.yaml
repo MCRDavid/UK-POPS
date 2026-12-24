@@ -20,8 +20,11 @@ access:
   hours_kind: always
   hours: >-
     At all times once the path is finished, unless opening hours are later set with the
-    council's written agreement. Short closures are allowed for emergencies, repairs or
-    public safety (2015 section 106 agreement, Schedule 4, paragraphs 2.1 and 4)
+    council's written agreement (2015 section 106 agreement, Schedule 4, paragraphs 2.1
+    and 4)
+  closures: >-
+    Short closures are allowed for emergencies, repairs or public safety (same agreement
+    and schedule)
   sources: [s4]
 features:
   - kind: water

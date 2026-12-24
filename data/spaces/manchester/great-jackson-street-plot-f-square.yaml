@@ -14,7 +14,8 @@ location:
   accuracy: nearby
 ownership:
   type: private
-  sources: [s2]
+  manager: A management company (as planned in 2021)
+  sources: [s2, s3]
 access:
   basis: unknown
   sources: []

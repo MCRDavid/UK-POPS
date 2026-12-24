@@ -1,10 +1,11 @@
 # Sources read on 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied. Agreements are scans, read by OCR and checked by
 # eye where relied on.
+# More facts read and added on 24 December 2026.
 id: salford/one-greengate-riverside-footpath
 name: One Greengate riverside footpath
 council: salford
-status: unknown
+status: closed
 space_type: route
 level: ground
 location:
@@ -14,17 +15,18 @@ location:
     One Greengate (way 256474191, read 23 December 2026). The footpath runs along the river
     edge of the site
 ownership:
-  type: unknown
+  type: private
+  sources: [s1]
 access:
   basis: planning_obligation
   hours: >-
-    On foot at all times, but only from 21 working days after the council gives a written
-    notice. Until then the footpath stays gated and closed. No record of the notice was
-    found (2014 section 106 agreement, Schedule 4, paragraphs 1 to 2.1)
+    Gated and closed for now. On foot at all times from 21 working days after the
+    council gives a written notice (2014 section 106 agreement, Schedule 4, paragraphs 1
+    to 2.1)
   closures: >-
     May be closed for a time for emergencies, maintenance, repair or public health and
     safety (Schedule 4, paragraph 2.1)
-  sources: [s1]
+  sources: [s1, s4]
 features:
   - kind: water
     note: Beside the River Irwell
@@ -51,17 +53,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/256474191
     checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: Design and access statement for application 23/82208/FULEIA (Gorton Street), July 2024
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000009K8nSIAS
+    planning_reference: 23/82208/FULEIA
+    clause: Pages 9 and 78 (riverside walk in front of the neighbouring development)
+    document_date: 2024-07-15
+    checked: 2026-12-24
+  s5:
+    kind: committee_report
+    title: Officer report on application PA/2026/0425 (Gorton Street)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000nCEChIAO
+    planning_reference: PA/2026/0425
+    clause: Description of the site
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A footpath along the River Irwell at the edge of the One Greengate site, approved in June
-  2014 with 497 flats in two towers (13/63524/FUL). The section 106 agreement (a legal
-  agreement tied to the permission) says the footpath stays gated and closed until the
-  council gives a written notice. From 21 working days after that notice, the owner must
-  allow free public access on foot at all times and for good, apart from short closures for
-  emergencies, repairs or public safety. Signs must say that the path is privately owned
-  and used by permission. The council's report on the application
-  describes a riverside walkway open to the public and mentions that it could one day be
-  opened up to the neighbouring site and the railway arches. No record of the notice
-  was found, so whether the path is open is not known.
+  A footpath along the River Irwell at the edge of One Greengate, two towers approved in
+  June 2014 (13/63524/FUL). The path has been built, but planning papers for the site
+  next door said in July 2024 that it was gated. The section 106 agreement (a legal
+  agreement tied to the permission) says it stays closed until the council gives a
+  written notice. From 21 working days after that, the owner must allow free public
+  access on foot at all times and for good, apart from short closures for emergencies,
+  repairs or public safety. Signs must say that the path is privately owned and used by
+  permission. The same 2024 papers expect it to open once the tower planned at Gorton
+  Street is finished, so that the two paths join up beside the river. The council's
+  report of October 2026 says the walkway ends at the boundary between the two sites.

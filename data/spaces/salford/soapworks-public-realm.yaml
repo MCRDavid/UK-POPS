@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/soapworks-public-realm
 name: Soapworks square, routes and Green Link, Ordsall
 council: salford
-status: unknown
+status: partly_open
 space_type: route
 level: ground
 location:
@@ -18,9 +19,11 @@ access:
   basis: planning_obligation
   hours_kind: always
   hours: >-
-    At all times once each part is finished. Short closures are allowed for emergencies,
-    repairs, cleaning or safety, and for one day a year (2026 section 106 agreement,
-    Schedule 3, paragraph 31.1)
+    At all times once each new part is finished (2026 section 106 agreement, Schedule 3,
+    paragraph 31.1)
+  closures: >-
+    Short closures are allowed for emergencies, repairs, cleaning, or public health and
+    safety, and for one day a year (same paragraph)
   sources: [s6]
 features:
   - kind: events
@@ -38,20 +41,6 @@ sources:
     title: Soapworks, Manchester (developer's project page)
     publisher: Abstract Securities
     url: https://www.abstract.myzen.co.uk/projects/soapworks
-    checked: 2026-12-22
-  s2:
-    kind: news
-    title: GMPF's £200m Soapworks given go-ahead
-    publisher: Place North West
-    url: https://www.placenorthwest.co.uk/gmpfs-200m-soapworks-given-go-ahead/
-    document_date: 2025-05-16
-    checked: 2026-12-22
-  s3:
-    kind: news
-    title: GMPF plans £200m expansion of Salford’s Soapworks
-    publisher: Place North West
-    url: https://www.placenorthwest.co.uk/gmpf-plans-200m-expansion-of-salfords-soapworks/
-    document_date: 2023-09-08
     checked: 2026-12-22
   s4:
     kind: openstreetmap
@@ -83,18 +72,22 @@ sources:
     publisher: Salford City Council (planning register)
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000AfdngIAB
     planning_reference: PA/2023/0435
-    clause: Sections 7.3.6 and 7.3.14 (the square)
-    checked: 2026-12-22
+    clause: >-
+      Sections 2.6.3 (cycle routes), 5.13.1 (existing link to the river path), 7.3.6 and
+      7.3.14 (the square)
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Outdoor space around the former Colgate factory off Ordsall Lane. An earlier
   developer's page says its first phase made a public route through the site, the Green
-  Link, between the Ordsall estate and the Manchester Ship Canal. Planning permission
-  PA/2023/0435 was granted on 1 June 2026 for homes, workspace, a car park and more
-  public realm, including a new square described as a place to meet and for small
-  events. The section 106 agreement (a legal agreement tied to the permission) of the
-  same date counts the routes, park and square of the first phase as public area. It
-  covers access to them once each part is finished (Schedule 3, paragraph 31). The
-  planned park has its own entry.
+  Link, between the Ordsall estate and the Manchester Ship Canal. The 2024 design
+  statement for the next phase describes a landscaped walking and cycling link to the
+  riverside path on the north-east side of the site, and calls the cycle routes there
+  controlled. Planning permission PA/2023/0435 was granted on 1 June 2026 for homes,
+  workspace, a car park and more public realm, including a new square for meeting and
+  small events. These parts are planned, not built. The section 106 agreement (a legal
+  agreement tied to the permission) of the same date opens the new routes, square and
+  park to the public as each part is finished. Signs must say that the public area is
+  privately owned and used by permission. The planned park has its own entry.

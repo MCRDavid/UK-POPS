@@ -1,10 +1,11 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied. The section 106 agreement is a scan, read by OCR
 # and checked by eye.
+# More facts read and added on 24 December 2026.
 id: salford/michigan-walk
 name: Michigan Walk
 council: salford
-status: approved
+status: under_construction
 space_type: route
 level: ground
 location:
@@ -20,6 +21,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A linear park with trees and rain gardens (planned)
+    source: s2
+  - kind: seating
+    note: Three seats along the main route in the first phase (planned)
+    source: s7
+  - kind: play
+    note: An informal play area for young children in the courtyard of the first tower (planned)
+    source: s7
 sources:
   s1:
     kind: s106_agreement
@@ -60,16 +71,35 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/5813634101
     checked: 2026-12-22
+  s6:
+    kind: news
+    title: Starlight's 34-storey Spectra tops out in Salford
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/starlights-34-storey-spectra-tops-out-in-salford/
+    document_date: 2026-01-23
+    checked: 2026-12-24
+  s7:
+    kind: management_plan
+    title: Landscape management and maintenance plan, first phase (OTH/2026/0971)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000s2VBvIAM
+    planning_reference: OTH/2026/0971
+    clause: Sections 4 and 5 (furniture and play area)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A planned car-free route and linear park between new apartment buildings west of Michigan
-  Avenue, linking Broadway tram stop and MediaCity with land to the east. The council
-  approved the layout in August 2020 (19/74484/REM). Its report calls Michigan Walk the main
-  public route through the site for walking and cycling, with trees and places to sit. The
-  2019 section 106 agreement (a legal agreement tied to the planning permission) asks the
-  owners for a scheme for a permissive route through the site, open to the public on foot and
-  by cycle at all times, with closures only for emergencies, repairs or safety. The plan
-  showing that route has not been found, so its exact line is not yet confirmed. The council
-  accepted the landscape management plan for the first phase in September 2026.
+  A car-free route and linear park being built between new apartment buildings west of
+  Michigan Avenue. It will link Broadway tram stop and MediaCity with land to the east.
+  The council approved the layout in August 2020 (19/74484/REM). Its report calls
+  Michigan Walk the main public route through the site for walking and cycling, and says
+  much of it comes with the first phase. The first tower reached its full height in
+  January 2026 and was due to be finished near the end of the year. The 2019 section 106
+  agreement (a legal agreement tied to the planning permission) asks the owners for a
+  scheme for a permissive route through the site, open to the public on foot and by
+  cycle at all times, with closures only for emergencies, repairs or safety. The plan
+  showing that route has not been found, so its exact line is not yet confirmed. The
+  council accepted the first phase's landscape management plan in September 2026. The
+  builder looks after the planting for two years, then a private management company is
+  expected to take over.

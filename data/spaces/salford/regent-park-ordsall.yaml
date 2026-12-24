@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/regent-park-ordsall
-name: Regent Park public park, Ordsall (approved)
+name: Regent Park public park, Ordsall (planned)
 council: salford
-status: approved
+status: proposed
 space_type: park
 level: ground
 location:
@@ -17,6 +18,15 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: >-
+      Planned: play space for all ages across the outdoor spaces
+    source: s5
+  - kind: planting
+    note: >-
+      Planned: tree planting and landscaping
+    source: s5
 sources:
   s1:
     kind: news
@@ -37,12 +47,40 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/438307773
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Planning gateway review, record of decision for application PA/2024/0962
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000o2VpRIAU
+    planning_reference: PA/2024/0962
+    clause: Outcome
+    document_date: 2026-11-10
+    checked: 2026-12-24
+  s5:
+    kind: planning_application
+    title: Environmental Statement non-technical summary for application PA/2024/0962
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000opREHIA2
+    planning_reference: PA/2024/0962
+    clause: Public realm, amenity space and landscaping; alternatives (park area)
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Henley makes its case ahead of re-examination of £1.3bn Salford scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/henley-makes-its-case-ahead-of-re-examination-of-1-3bn-salford-scheme/
+    document_date: 2026-11-27
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A new public park planned at Regent Retail Park in Ordsall, as part of a scheme of
-  about 3,300 homes. The council's planning panel approved the application in November
-  2025. The council says the park would cover two and a half acres and that the council
-  owns the freehold of the site. The developer gives a larger figure and calls it West
-  Union Park, with play areas and a village square.
+  A new public park planned at Regent Retail Park in Ordsall, as part of a scheme of up
+  to 3,300 homes (PA/2024/0962). The plans call it West Union Park and give its size as
+  about one hectare, or two and a half acres, in the south-east of the site. They also
+  promise play space for all ages. The council says it owns the freehold of the site.
+  The council's planning panel backed the scheme in November 2025. In November 2026 the
+  council referred the application back to the panel for a decision, and no date had
+  been set. The site is still a retail park, and the design may change. The pages read
+  do not state a legal right of public access.
+other_names: [West Union Park]

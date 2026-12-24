@@ -1,5 +1,6 @@
 # Sources read on 22 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/dyer-street-link-worrall-street
 name: Dyer Street link, Worrall Street
 council: salford
@@ -14,16 +15,40 @@ location:
     the approved plans
 ownership:
   type: private
-  how_known: document
-  sources: [s2]
+  manager: A management company (not named)
+  sources: [s2, s4]
 access:
   basis: planning_obligation
+  free_to_enter: "yes"
   hours_kind: always
   hours: >-
-    Open to people on foot and on bikes once the link is substantially complete, except
-    in emergencies or for maintenance the council has approved (2022 section 106
-    agreement, Schedule 3, paragraph 8.2). Whether the link is complete was not checked
-  sources: [s2]
+    The 2022 section 106 agreement sets no closing times for people on foot or on bikes
+    once the link is finished
+  closures: >-
+    May be closed in an emergency, or for maintenance if the council has agreed
+    beforehand (2022 section 106 agreement, Schedule 3, paragraph 8.2)
+  step_free: "yes"
+  step_free_note: >-
+    The approved 2025 plan shows a paved route with no steps, sloping about 1 in 21 at
+    the Worrall Street end. This is from a plan, not a visit
+  step_free_source: s5
+  rules:
+    - text: The right of access does not cover mopeds, motorcycles or cars
+      source: s2
+  sources: [s2, s5]
+features:
+  - kind: seating
+    note: Benches on the approved plan
+    source: s5
+  - kind: planting
+    note: Trees, hedges and shrub beds on the approved plan
+    source: s5
+  - kind: cycle_parking
+    note: Cycle stands on the approved plan
+    source: s5
+  - kind: lighting
+    note: Lit bollards on the approved plan
+    source: s5
 sources:
   s1:
     kind: decision_notice
@@ -59,17 +84,39 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000J4IBWIA3
     planning_reference: 20/76684/FUL
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: Landscape general arrangement plan, revision C06, approved with OTH/2025/0198
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000J415sIAB
+    planning_reference: 20/76684/FUL
+    clause: Levels, gradients and key
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Trafford Waters scheme wriggles through Gateway 2 bottleneck
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/trafford-waters-scheme-wriggles-through-gateway-2-bottleneck/
+    document_date: 2026-09-29
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: Mayor of Salford visits flagship development
+    publisher: Great Places Housing Group
+    url: https://www.greatplaces.org.uk/?p=10602
+    document_date: 2024-11-07
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A public realm route through a scheme of two seven-storey blocks of flats on Worrall
-  Street, Ordsall, linking Worrall Street with the end of Dyer Street. Planning
-  permission 20/76684/FUL was granted with a section 106 agreement (a legal agreement
-  tied to the permission) dated 27 September 2022. The agreement names the route the
-  Dyer Street Link and covers when it is completed and access across it once it is. The
-  council approved the landscaping details and a landscape management plan on 4 April
-  2025; the plan expects a management company to look after the landscaping. Other
-  conditions were signed off up to March 2026. The agreement (Schedule 3, paragraph 8.2)
-  requires permissive rights of access for people on foot and on bikes once the link is
-  substantially complete.
+  A paved walking and cycling route between two seven-storey blocks of flats in Ordsall,
+  linking Worrall Street with the end of Dyer Street. The housing association describes
+  it as a landscaped promenade for pedestrians. The approved plan shows trees, planting,
+  benches, cycle stands and lit bollards. A section 106 agreement (a legal agreement
+  tied to the planning permission) dated 27 September 2022 names it the Dyer Street
+  Link. It says the link must be complete before the homes are, and that people on foot
+  and on bikes must be allowed across it from then on. Place North West described the
+  160-home scheme as recently completed in September 2026. No page read says whether the
+  link itself is open yet. The approved landscape plan says a management company looks
+  after the planting and paving.
