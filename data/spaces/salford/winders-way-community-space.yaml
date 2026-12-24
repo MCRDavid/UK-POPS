@@ -1,9 +1,10 @@
 # Sources read on 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/winders-way-community-space
 name: Winders Way community space (temporary)
 council: salford
-status: approved
+status: open
 space_type: other
 level: ground
 location:
@@ -13,12 +14,19 @@ location:
     1425790137), beside Winders Way
   accuracy: nearby
 ownership:
-  type: private
-  how_known: applicant
-  sources: [s1]
+  type: public_body
+  manager: Solid Ground
+  sources: [s5]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: events
+    note: Free open-air films in December 2026, with street food
+    source: s4
+  - kind: planting
+    note: Raised planters for community growing, as approved
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -43,12 +51,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1425790137
     checked: 2026-12-24
+  s4:
+    kind: news
+    title: Free festive films event offers Christmas screenings in Salford
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/12/01/festive-films-event-set-to-host-christmas-screenings-in-salford/
+    document_date: 2026-12-01
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Salford Science Park, Winders Way
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A temporary community space approved in August 2026 at the northern end of Salford
-  Rise, the planted bridge over Frederick Road. The planning report (PA/2026/0783)
-  describes two converted shipping containers, raised planters for community growing and
-  a path from Winders Way, with events for local people, students and workers. The use
-  may last three years, until the larger Crescent Innovation scheme is built there.
+  A temporary community and events space at the northern end of Salford Rise, the
+  planted bridge over Frederick Road. It is called Unit One. It held free film
+  screenings in December 2026. The council approved it in August 2026 (PA/2026/0783).
+  The planning report describes two converted shipping containers, raised planters for
+  community growing and a path from Winders Way, with events for local people, students
+  and workers. The use may last three years, until the larger Crescent Innovation scheme
+  is built there. The council's property map lists the land as its own, let on a long
+  lease.

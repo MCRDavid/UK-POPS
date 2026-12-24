@@ -24,12 +24,12 @@ ownership:
   type: public_body
   sources: [s2, s6]
 access:
-  basis: unknown
+  basis: public_land
   step_free_note: >-
     The 2022 plans added a lift by the main steps, to make it easier to get up from the
     dock edge. This is a plan. Not checked on site.
   step_free_source: s7
-  sources: []
+  sources: [s6]
 features:
   - kind: water
     note: Beside the Manchester Ship Canal
@@ -116,8 +116,8 @@ summary: >-
   on it in September 2023, using permission 22/79657/FUL (26 May 2022) for outdoor
   seating and for food and drink units in shipping containers. Condition 8 says the
   units' seating is not to be used after 21:00. It does not set hours for the walkway.
-  The council's property map lists the promenade along the water as its own walkway,
-  which it looks after itself. A 2019 legal agreement (18/72343/FUL) says a private
-  company holds the lease of the land next to the building and the council owns the
-  freehold of the rest. It covers payments only. The council's report that year calls
-  the area a key piece of public realm.
+  The council's property map lists the promenade along the water, about half of this
+  space, as its own walkway, which it looks after itself. A 2019 legal agreement
+  (18/72343/FUL) says a private company holds the lease of the land next to the building
+  and the council owns the freehold of the rest. It covers payments only. The council's
+  report that year calls the area a key piece of public realm.

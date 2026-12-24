@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/east-of-boothstown-open-space
 name: Open space planned east of Boothstown, Leigh Road
 council: salford
-status: approved
+status: proposed
 space_type: nature
 level: ground
 location:
@@ -13,7 +14,8 @@ location:
     rough guide
   accuracy: rough
 ownership:
-  type: unknown
+  type: private
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -38,11 +40,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/642984882
     checked: 2026-12-23
+  s4:
+    kind: planning_application
+    title: Draft section 106 agreement for application PA/2024/0749
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000jmoblIAA
+    planning_reference: PA/2024/0749
+    clause: Recital B (ownership); open space and public realm, paragraphs 8 to 10
+    document_date: 2026-09-10
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Woodland, wetland, play areas and fitness trails planned with up to 282 homes on 53
   acres beside RHS Garden Bridgewater. The developer also promises better access to the
-  canal and the garden. The council gave outline permission in July 2026 (PA/2024/0749),
-  so the details are still to be settled.
+  canal and the garden. Reports of 16 July 2026 said the council had approved the
+  outline plans (PA/2024/0749). On 24 December 2026 the council's register still showed
+  the application as under consultation. A draft legal agreement of September 2026 would
+  make the owner agree a plan for looking after the open space before work starts on
+  each phase.

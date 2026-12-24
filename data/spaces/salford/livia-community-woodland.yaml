@@ -1,5 +1,6 @@
 # Sources read on 23 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied. They are scans, read by OCR.
+# More facts read and added on 24 December 2026.
 id: salford/livia-community-woodland
 name: LIVIA community woodland, Pendlebury and Clifton
 council: salford
@@ -18,8 +19,8 @@ location:
     how_drawn: The park named LIVIA in OpenStreetMap
 ownership:
   type: public_body
-  how_known: applicant
-  sources: [s2]
+  manager: Forestry England
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -61,9 +62,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/271913407
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Lumns Lane, Silverdale and Carrington Street open
+      spaces
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Community woodland in the Irwell valley between Pendlebury and Clifton. The name is
   short for Lower Irwell Valley Improvement Area, which a 2007 council report says

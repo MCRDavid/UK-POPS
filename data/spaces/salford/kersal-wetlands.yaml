@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/kersal-wetlands
 name: Kersal Wetlands
 council: salford
@@ -19,11 +20,27 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free: partly
+  step_free_note: The council says some paths suit pushchairs and wheelchairs.
+  step_free_source: s1
+  rules:
+    - text: Keep to the marked paths around the wetland
+      source: s1
+    - text: >-
+        Keep dogs under control, above all from mid March to June when birds nest on the
+        ground
+      source: s1
   sources: []
 features:
   - kind: water
     note: A wetland by the River Irwell
     source: s1
+  - kind: planting
+    note: Ten hectares of wildflower habitat
+    source: s1
+  - kind: art
+    note: Two decorated kiosks
+    source: s2
 sources:
   s1:
     kind: other
@@ -45,9 +62,11 @@ sources:
     url: https://www.openstreetmap.org/way/886175742
     checked: 2026-12-23
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A wetland with about 2.5 km of paths around it, in a bend of the River Irwell. It is
-  also a flood basin, made by the Environment Agency and the City Council, so it can
-  fill with water after heavy rain. The council's page invites people to visit.
+  A wetland in a bend of the River Irwell, with about 2.5 km of paths around it for
+  walking, running and cycling. The council's page says the site is open and exposed on
+  all sides, with views of the city, the woods of Kersal Dale and the river. It is also
+  a flood basin, made by the Environment Agency and the City Council, so it can fill
+  with water after heavy rain.

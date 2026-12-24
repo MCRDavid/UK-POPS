@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/cleavley-community-forest-garden
 name: Cleavley Community Forest Garden, Winton
 council: salford
@@ -17,10 +18,15 @@ location:
     how_drawn: The garden mapped in OpenStreetMap as Cleaveley Community Forest Garden
 ownership:
   type: public_body
+  manager: A community organisation, on a lease from the council
   sources: [s5]
 access:
   basis: unknown
-  sources: []
+  hours_kind: set
+  hours: >-
+    At most 10am to 4pm on weekdays and 11am to 4pm at weekends, set by the planning
+    permission
+  sources: [s6]
 features:
   - kind: planting
     note: A garden and small wood
@@ -77,13 +83,12 @@ sources:
     document_date: 2021-09-22
     checked: 2026-12-23
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A garden and small woodland made on a former tree nursery off Blantyre Street, with a
   cafe that opened in 2021. The council's planning report says the council owns the land
   and has leased it to a community organisation, which grows food and holds workshops
   for schools and local people. A university page of June 2026 calls it a thriving
-  community hub. The permission of September 2021 (21/77586/FUL) says it may open only
-  from 10am to 4pm on weekdays and 11am to 4pm at weekends (condition 6). That limits
-  the hours but does not promise public access, so check before going.
+  community hub. The permission of September 2021 (21/77586/FUL) limits the opening
+  hours (condition 6) but does not promise public access, so check before going.

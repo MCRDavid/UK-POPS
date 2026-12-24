@@ -25,8 +25,8 @@ ownership:
   type: public_body
   sources: [s5]
 access:
-  basis: unknown
-  sources: []
+  basis: public_highway
+  sources: [s6]
 features:
   - kind: water
     note: 36 coloured fountains in the main square, reported in 2013; beside the River Irwell
@@ -72,6 +72,14 @@ sources:
       Property and estates layers: public open space, former Exchange bus station site,
       Victoria Bridge Street
     checked: 2026-12-24
+  s6:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Adopted highways layer: Greengate
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24
@@ -79,7 +87,9 @@ summary: >-
   The public spaces of Greengate, on the Salford bank of the River Irwell. Greengate
   Square, with its coloured fountains, opened in 2013 beside a new footbridge to
   Manchester. A wide walking street runs from it, under the old railway, along
-  Greengate. The £13 million scheme was publicly funded. The council's property map
-  lists the square as public open space that the council holds and runs itself, part
-  freehold and part leasehold. The first permission dates from 21 June 2007
-  (06/53597/FUL). It asked for a plan for looking after the spaces before work began.
+  Greengate. The council's highway status map lists that street as adopted, which means
+  it is looked after as public highway. This does not cover the square. The council's
+  property map lists the square as public open space that the council holds and runs
+  itself, part freehold and part leasehold. The £13 million scheme was publicly funded.
+  The first permission dates from 21 June 2007 (06/53597/FUL). It asked for a plan for
+  looking after the spaces before work began.

@@ -20,8 +20,8 @@ ownership:
   type: public_body
   sources: [s1, s4]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s4]
 features:
   - kind: events
     note: Makers markets are often held here, and a triathlon is planned for August 2027
@@ -77,10 +77,11 @@ verification:
   last_reviewed: 2026-12-24
 summary: >-
   The open, paved square in front of The Lowry arts centre at Salford Quays. It is used
-  for makers markets and other events. The council's property map lists it as open space
-  that the council holds on a long lease. A September 2003 council report asked for
-  authority to sign a deed of covenant (a binding promise) with the Millennium
-  Commission, which helped pay for the project. The proposed terms were to allow public
-  access at all times for up to 125 years, with closures allowed for events, maintenance
-  and other reasonable purposes. The committee gave that authority the same day. The
-  signed deed has not been found, so that promise is not shown here as confirmed.
+  for makers markets and other events. The council's property map lists about three
+  quarters of it as open space that the council holds on a long lease. A September 2003
+  council report asked for authority to sign a deed of covenant (a binding promise) with
+  the Millennium Commission, which helped pay for the project. The proposed terms were
+  to allow public access at all times for up to 125 years, with closures allowed for
+  events, maintenance and other reasonable purposes. The committee gave that authority
+  the same day. The signed deed has not been found, so that promise is not shown here as
+  confirmed.

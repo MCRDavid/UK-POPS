@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/castle-irwell-public-realm
 name: Paths and play areas, Castle Irwell
 council: salford
@@ -16,7 +17,8 @@ location:
       Castle Irwell Park, the largest open space on the estate, as mapped in OpenStreetMap.
       Smaller green areas and paths are not included
 ownership:
-  type: unknown
+  type: private
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -68,8 +70,8 @@ sources:
     clause: Contributions towards sports pitches and open space facilities
     checked: 2026-12-23
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Walking trails, planting, open space and play areas on a housing estate finished in
   2024, on the old Manchester Racecourse beside the River Irwell. The landscape

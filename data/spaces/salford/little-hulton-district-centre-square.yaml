@@ -1,8 +1,9 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/little-hulton-district-centre-square
 name: Square at Little Hulton District Centre
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -21,7 +22,7 @@ access:
   sources: []
 features:
   - kind: planting
-    note: New planting, planned in 2025
+    note: New planters
     source: s1
 sources:
   s1:
@@ -39,8 +40,9 @@ sources:
     checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A paved square among the shops in Little Hulton. A housing association and the City
-  Council have each paid for half of a £500,000 scheme to improve its layout, planting
-  and drainage. Work began in February 2025.
+  A paved square among the shops at Little Hulton District Centre. A housing association
+  and the City Council each paid for half of a £500,000 scheme to improve its layout,
+  planting and drainage. Work began in February 2025. By July 2025 new planters were in
+  place, and local people were to be invited to a planting day.

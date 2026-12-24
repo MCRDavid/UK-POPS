@@ -1,10 +1,11 @@
 # Sources read on 22 December 2026 from Salford City Council's own register; linked, never
 # copied. The section 106 agreement is a scanned document, read by OCR in memory; its site
 # plan was looked at by eye.
+# More facts read and added on 24 December 2026.
 id: salford/clarendon-park
 name: Clarendon Park, Pendleton
 council: salford
-status: approved
+status: open
 space_type: park
 level: ground
 location:
@@ -21,10 +22,18 @@ location:
       Clarendon Park as mapped in OpenStreetMap. The approved scheme changes its layout, so
       its future shape may differ
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s2, s5]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A large play area
+    source: s4
+  - kind: sport
+    note: A ball court and skate park, as planned
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -48,14 +57,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/289548690
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Clarendon Recreation Ground
+    publisher: Salford City Council
+    url: http://www.salford.gov.uk/clarendonrec
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Clarendon Park, Liverpool Street and Churchill Way
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Salford pupils create artwork for Pendleton regeneration project
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2026/03/27/salford-pupils-create-artwork-for-pendleton-regeneration-project/
+    document_date: 2026-03-27
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A park in Pendleton that is to be laid out again as part of a scheme for 485 homes,
-  approved on 14 January 2025 (planning permission 23/81788/FUL). The permission
-  describes the park as part of the scheme's public open space, with play areas, a ball
-  court and a skate park. The play areas, ball court and skate park must be kept
-  afterwards and looked after under an approved landscape management plan. The planning
-  agreement for the scheme says the council let the site, which includes the park, on a
-  990-year lease from 11 September 2025.
+  A neighbourhood park beside Liverpool Street in Pendleton. The council calls it
+  Clarendon Recreation Ground and says its main attraction is a large play area. It is
+  to be laid out again as part of a scheme for 485 homes, approved on 14 January 2025
+  (23/81788/FUL), with play areas, a ball court and a skate park. Building of the homes
+  was under way by March 2026, so parts of the park may close or change. The new play
+  areas, ball court and skate park must be kept afterwards and looked after under an
+  approved plan. The planning agreement says the council let the site, which includes
+  the park, on a 990-year lease from 11 September 2025.

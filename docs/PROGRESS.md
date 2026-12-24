@@ -15,6 +15,31 @@ the owner. Keep entries short and factual.
 
 Next: the last saved leads for Manchester.
 
+## 2026-12-24 (night): seven Salford spaces show why people can use them
+
+- Public highway, from the council's adopted highways map: Timekeepers Square, the street at
+  Greengate (not the square) and about a third of the Ordsall Chord riverside.
+- Lease or licence, from a note on the same map: the footpaths at the Trinity Bridge
+  riverside. The agreement behind the note was not found.
+- Public land, which is not a legal reason, from the council's property map: Cathedral
+  Gardens, The Lowry Plaza and the Quayside MediaCity walkway.
+- Each page says how much of the space the reason covers.
+
+Next: nothing waiting on these seven.
+
+## 2026-12-24 (night): missing facts for Salford, part 3
+
+- The last 41 Salford spaces were researched: the Crescent and Pendleton, the north and the
+  west of the city. 28 pages changed. For the other 13, nothing new could be shown.
+- Six now show as open and one as partly open, with a source for each. Salford Rise and the
+  Walkden boulevard now show as under construction.
+- The open space east of Boothstown went back from approved to proposed. News reports said it
+  was approved, but the council's register does not show a decision yet.
+- 13 more show the kind of owner. No owner is named.
+- Every Salford space has now been through this pass once.
+
+Next: nothing planned for Salford facts. Many hours, rules and step-free facts need a visit.
+
 ## 2026-12-24 (night): 36 Manchester planning records read, 14 pages filled in
 
 - The last 36 planning applications linked to Manchester spaces were read. 14 pages have
