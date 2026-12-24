@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/waters-edge-riverside-space
 name: Riverside space by Waters Edge, Ordsall Lane
 council: salford
@@ -35,12 +36,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/797035173
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Permissive footpaths layer: Modwen Road footpath, parallel and link to canal
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A wider part of the riverside path next to a business park in Ordsall. The City Council's
-  river strategy, approved in April 2025, calls it a waterside public space. It suggests
-  better lighting, seats, planting and places to play. The strategy says some of the
-  riverside route is in private ownership or has no known owner, but does not say who owns
-  this part. No legal right of public access is stated.
+  A wider part of the riverside path next to a business park in Ordsall. The City
+  Council's river strategy, approved in April 2025, calls it a waterside public space.
+  It suggests better lighting, seats, planting and places to play. The council's highway
+  map shows a permissive footpath, used by permission, beside Modwen Road that links
+  Ordsall Lane with the path by the canal. The strategy says some of the riverside route
+  is in private ownership or has no known owner, but does not say who owns this part.
+  The council's property map lists only the next stretch, to the north-east, as its own
+  walkway.

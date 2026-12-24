@@ -16,6 +16,7 @@ ownership:
   sources: [s5]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     At all hours: continuous unrestricted public access to the areas the agreement's
     plan marks as accessible at all hours (Schedule 3, paragraph 9.2)

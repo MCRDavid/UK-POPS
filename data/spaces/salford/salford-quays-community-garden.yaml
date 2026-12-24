@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/salford-quays-community-garden
 name: Community garden, Salford Quays
 council: salford
@@ -12,10 +13,15 @@ location:
     Watersports Centre (way 877685214, read 22 December 2026), which the garden was to be
     south of, not at the garden itself
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Four planting beds, as planned in January 2022
+    source: s1
 sources:
   s1:
     kind: news
@@ -30,12 +36,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/877685214
     checked: 2026-12-22
+  s3:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Pedestrian walkways / tree lined promenades; Salford
+      Quays Wharf Park
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A garden of four planting beds planned by the City Council on unused land south of Salford
-  Watersports Centre, to be looked after by council rangers and volunteers. A January 2022
-  report said work would start that month and take about eight weeks. Whether it was
-  finished was not confirmed. The page read does not say who owns it or state a legal right
-  of public access.
+  A garden of four planting beds planned by the City Council on unused land south of
+  Salford Watersports Centre, to be looked after by council rangers and volunteers. A
+  January 2022 report said work would start that month and take about eight weeks. No
+  page read since then shows whether it was finished. The council's property map lists
+  the land around the Watersports Centre as its own pedestrian walkways and a small
+  park.

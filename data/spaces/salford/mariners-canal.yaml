@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/mariners-canal
 name: Mariner's Canal, Salford Quays
 council: salford
@@ -12,10 +13,22 @@ location:
     Centre (way 133191061, read 22 December 2026), at the south end of the canal, not at the
     canal itself
 ownership:
-  type: unknown
+  type: public_body
+  manager: Salford City Council
+  sources: [s1, s6]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  rules:
+    - text: >-
+        In a mapped part of Salford Quays, a council order bans unauthorised swimming,
+        jumping from or climbing on bridges, moving lifesaving equipment and throwing
+        large objects into the water. It was extended for three years from 1 July 2025
+      source: s5
+  sources: [s6]
+features:
+  - kind: planting
+    note: New planting beds at the south-west end, finished in 2026
+    source: s1
 sources:
   s1:
     kind: other
@@ -42,12 +55,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/133191061
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: Salford Quays PSPO
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/crime-reduction-and-emergencies/anti-social-behaviour/public-spaces-protection-orders/salford-quays-pspo-extension/
+    clause: Points 1 to 3 and the list of prohibited activities
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Pedestrian walkways / tree lined promenades; Canals
+      and basins
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  Upper and lower paths beside a narrow canal that joins the enclosed docks at Salford
-  Quays. The City Council's page says the first phase of new planting was finished in 2026,
-  and invites anyone to join in with gardening there. A council plan marks the water as
-  council owned; it does not cover the paths. The pages read do not state a legal right of
-  public access.
+  Paths on two levels beside a narrow canal that joins the enclosed docks at Salford
+  Quays. The council's property map lists the canal as its own open space and the paths
+  beside it as its own pedestrian walkways, part of them held on a long lease. The first
+  phase of new planting was finished in 2026, near the Watersports Centre and on the
+  west side south of Grain Wharf Bridge. The council invites anyone to join in with
+  community gardening there. It hopes to improve the rest of the canal if it finds the
+  money.

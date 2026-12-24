@@ -1,9 +1,10 @@
 # Sources read on 21 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/clippers-quay-public-space
 name: Clippers Quay public space and canalside
 council: salford
-status: unknown
+status: open
 space_type: route
 level: ground
 location:
@@ -18,7 +19,16 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
+  step_free: partly
+  step_free_note: >-
+    The 2014 design statement says steps link the space with the subway, and wheelchair
+    users go round by the street called Clippers Quay
+  step_free_source: s7
   sources: []
+features:
+  - kind: food_and_drink
+    note: Coffee shop, food shop and a bar with outdoor seating
+    source: s6
 sources:
   s1:
     kind: decision_notice
@@ -51,13 +61,48 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s5:
+    kind: committee_report
+    title: Officer report on application 19/74572/FUL (Units 1 to 3, Clippers Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SJB0IAO
+    planning_reference: 19/74572/FUL
+    clause: Description of site and surrounding area
+    document_date: 2020-03-16
+    checked: 2026-12-24
+  s6:
+    kind: listing
+    title: Clippers Quay
+    publisher: Clippers Quay letting page
+    url: https://graingerplc.co.uk/developments/clippers-quay
+    checked: 2026-12-24
+  s7:
+    kind: planning_application
+    title: Design and access statement for application 14/65413/HYB (Clippers Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RC0lIAG
+    planning_reference: 14/65413/HYB
+    clause: Page 52 (access)
+    checked: 2026-12-24
+  s8:
+    kind: committee_report
+    title: Officer report on application 14/65413/HYB (Clippers Quay)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000B82EWIAZ
+    planning_reference: 14/65413/HYB
+    clause: Description of site (page 2); reply to objections (page 6); layout (page 20)
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-21
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A landscaped public space through the middle of the Clippers Quay flats, with a footpath
-  to the canalside, and a paved public space by Trafford Road. The council approved the
-  layout on 22 January 2016 (15/67396/REM). The council's report describes a wide paved
-  walkway beside the Manchester Ship Canal and stairs to the subway under Trafford Road.
-  The courtyards between the other blocks are for residents. The documents read do not set
-  a legal right of public access, and do not say what was finally built.
+  A landscaped public space through the middle of the Clippers Quay flats, with a
+  footpath to the canalside, and a paved space by Trafford Road. The plans show lawns,
+  trees and a wide paved walkway beside the Manchester Ship Canal, with stairs up to
+  Trafford Road and down to the subway that leads to Exchange Quay. The shops and cafes
+  on the ground floor were finished in April 2019, and the letting page lists a coffee
+  shop, a food shop and a bar with outdoor seating. The gardens between the other blocks
+  are private, for residents. The council's 2014 report on the plans says the canalside
+  walkway would stay open to the public, and that a public right of way across the site
+  would be kept and rerouted through the new space. The council's rights of way map
+  showed no such path here in December 2026.

@@ -19,6 +19,7 @@ ownership:
   sources: [s1]
 access:
   basis: planning_obligation
+  hours_kind: set
   hours: >-
     During the opening hours in its approved management plan (section 106 agreement,
     Schedule 3, paragraph 9.1)
