@@ -13,7 +13,8 @@ location:
     read 21 December 2026), not at the square itself
 ownership:
   type: private
-  sources: [s2]
+  manager: A management company (as planned in 2021)
+  sources: [s2, s3]
 access:
   basis: unknown
   sources: []

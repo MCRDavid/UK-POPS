@@ -23,7 +23,12 @@ access:
   basis: unknown
   hours: Dawn to dusk every day, as given by Manchester Metropolitan University
   closures: The university says it may close the park without notice
-  sources: [s1]
+  step_free: "yes"
+  step_free_note: >-
+    Planned in 2020 with every route no steeper than 1 in 21, so that no ramps are
+    needed
+  step_free_source: s6
+  sources: [s1, s7, s8]
 sources:
   s1:
     kind: other
@@ -56,6 +61,37 @@ sources:
     url: https://safersphere.co.uk/all-saints-park-reopens-at-manchester-metropolitan-university/
     document_date: 2024-09-03
     checked: 2026-12-23
+  s6:
+    kind: planning_application
+    title: >-
+      Design and access statement for 128485/FO/2020 (All Saints Park and nearby
+      streets)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrlV4IAJ
+    planning_reference: 128485/FO/2020
+    clause: Levels and accessibility
+    checked: 2026-12-24
+  s7:
+    kind: planning_application
+    title: >-
+      Public Accessible Routes plan (drawing 1958-PLA-01-XX-DR-L-0004) for
+      128485/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrvA3IAJ
+    planning_reference: 128485/FO/2020
+    clause: "Key: routes to be kept open by the university"
+    checked: 2026-12-24
+  s8:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 128485/FO/2020 (All Saints Park and nearby
+      streets)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Prq97IAB
+    planning_reference: 128485/FO/2020
+    clause: Condition 25 (publicly accessible routes)
+    document_date: 2021-06-02
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -68,4 +104,6 @@ summary: >-
   and it reopened by September 2024 after about 18 months of work. The university's page
   says the park is meant for students, staff and the local community. It gives opening
   times of dawn to dusk each day and says the university may close the park without
-  notice. The pages read do not state a legal right of public access.
+  notice. Condition 25 of the 2021 permission keeps walking routes beside the park open
+  to the public for good. The plan it names shows them on Cavendish Street, Lower Ormond
+  Street and Higher Ormond Street, not through the park itself.

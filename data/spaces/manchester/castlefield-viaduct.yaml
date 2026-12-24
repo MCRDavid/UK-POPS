@@ -19,7 +19,7 @@ location:
 ownership:
   type: public_body
   manager: >-
-    The National Trust runs the garden, and National Highways looks after the structure
+    The National Trust runs the garden, and a public body looks after the structure
   sources: [s3]
 access:
   basis: unknown

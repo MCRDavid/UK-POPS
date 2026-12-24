@@ -18,7 +18,8 @@ location:
       The park mapped in OpenStreetMap as Mayfield Park
 ownership:
   type: public_private_partnership
-  manager: The Mayfield Partnership, with contractors for daily upkeep
+  manager: >-
+    The partnership behind the Mayfield development, with contractors for daily upkeep
   sources: [s4, s6]
 access:
   basis: planning_condition

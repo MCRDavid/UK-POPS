@@ -13,8 +13,8 @@ location:
     (OpenStreetMap relation 1839029), where the documents describe the central space
   accuracy: nearby
 ownership:
-  type: unknown
-  sources: []
+  type: university
+  sources: [s8]
 access:
   basis: unknown
   closures: >-
@@ -77,6 +77,14 @@ sources:
     url: https://www.placenorthwest.co.uk/unite-mmu-secure-consent-for-400m-pbsa-revamp-after-access-battle/
     document_date: 2025-08-29
     checked: 2026-12-23
+  s8:
+    kind: s106_agreement
+    title: Section 106 agreement for application 142888/FO/2025 (Cambridge Halls)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000UxSAbIAN
+    planning_reference: 142888/FO/2025
+    clause: Background, paragraph B (freehold owner of the site)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -90,6 +98,5 @@ summary: >-
   planted edge around the buildings will be open to the public. It also says people will
   still be able to walk through on the line of Cavendish Street. Conditions ask for
   disabled access to the public realm and for a 30 year landscape management plan. The
-  site was the university's and is now being built by a joint venture. The documents
-  read do not say who owns the land today, set opening hours or state a legal right of
-  public access.
+  section 106 agreement of 2025 (a legal agreement made with the permission) names the
+  university as freehold owner of the site, and a joint venture is building the scheme.

@@ -16,6 +16,11 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
+  step_free: "yes"
+  step_free_note: >-
+    A ramp from Garratt Way was added to the plans so that everyone can reach the
+    square, says a 2025 report
+  step_free_source: s3
   sources: [s7]
 sources:
   s1:

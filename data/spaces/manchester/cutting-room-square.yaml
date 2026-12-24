@@ -22,7 +22,17 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  step_free: "yes"
+  step_free_note: >-
+    The 2007 plans show one broad slope, no steeper than 1 in 25, into the sunken
+    middle. Other sides have low steps
+  step_free_source: s8
   sources: []
+features:
+  - kind: seating
+    note: >-
+      Planned in 2007: seats for up to 20 people, and terraces to sit on
+    source: s8
 sources:
   s1:
     kind: council_report
@@ -76,6 +86,14 @@ sources:
     title: Cutting Room, Ancoats
     publisher: Camlins Landscape Architects
     url: https://camlins.com/?p=283
+    checked: 2026-12-24
+  s8:
+    kind: planning_application
+    title: Access statement for 082968/FO/2007/N1 (forming the square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1bMBIAZ
+    planning_reference: 082968/FO/2007/N1
+    clause: Sloped access into sunken square
     checked: 2026-12-24
 verification:
   level: unverified
