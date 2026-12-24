@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/albert-bridge-house-public-realm
 name: Public square and river walk, Albert Bridge House (approved)
 council: manchester
@@ -11,10 +11,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Albert Bridge
     House (way 30333756, read 22 December 2026), the building on the site today
 ownership:
-  type: unknown
+  type: private
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s5, s6]
 sources:
   s1:
     kind: news
@@ -36,13 +37,54 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/30333756
     checked: 2026-12-22
+  s4:
+    kind: s106_agreement
+    title: Section 106 agreement for Albert Bridge House (redacted copy on the register)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000cj7pJIAQ
+    planning_reference: 143164/FO/2025
+    clause: Background, paragraph B (freehold owner of part of the site)
+    document_date: 2026-10-14
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 143164/FO/2025 (Albert Bridge House)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000cjkbuIAA
+    planning_reference: 143164/FO/2025
+    clause: >-
+      Conditions 21 and 22 (landscape details and management) and 54 (full disabled
+      access to the public realm)
+    document_date: 2026-10-15
+    checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: Committee report for application 143164/FO/2025 (Albert Bridge House)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKLSrIAP
+    planning_reference: 143164/FO/2025
+    clause: Sections on the proposal and public realm
+    document_date: 2025-10-23
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: Oval shapes up for start on Manchester mixed-use scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/oval-shapes-up-for-start-on-manchester-mixed-use-scheme/
+    document_date: 2026-10-20
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  Public space planned with new towers and offices beside the River Irwell on Bridge Street.
-  An October 2025 report said the council had approved updated plans, application
-  143164/FO/2025, and that the developer told the committee they would open the gated site
-  to the public and keep half of it as public open space. The first version of the plans, in
-  2023, had a public square and a river walk. Whether work has started was not checked. The
-  pages read do not say who owns it or state a legal right of public access.
+  Public space planned with two residential towers and an office building beside the
+  River Irwell on Bridge Street. The council approved the scheme on 15 October 2026
+  (143164/FO/2025). Its committee report describes a central public area and a riverside
+  walkway, with 4,950 square metres of public realm, similar in size to Albert Square.
+  An October 2025 report said the developer told the committee they would open the gated
+  site to the public and keep half of it as public open space. Condition 54 asks for
+  full disabled access to the public realm, and conditions 21 and 22 cover landscape
+  details and management. The section 106 agreement of 14 October 2026 says a company
+  holds the freehold of part of the site; no public access terms were found in it. Work
+  had not started in October 2026, when the scheme still needed building safety
+  approval. The documents read do not state a legal right of public access.
