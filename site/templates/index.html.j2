@@ -1,5 +1,5 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker, icon %}
+{% from "macros.html.j2" import marker, icon, space_row with context %}
 {% block head %}
 <link rel="stylesheet" href="{{ root }}vendor/maplibre-gl/maplibre-gl.css">
 <script type="module" src="{{ root }}assets/js/filters.js"></script>
@@ -50,6 +50,7 @@
           <li>{{ marker(root, "area", 24) }}<span>A shaded area or thick line in the owner's colour shows the outline of a space, where one is known. A dashed edge means it is not open now, or not known to be. Some outlines are only a guide; the space's page says so.</span></li>
           <li>Every other space shows only its symbol, which may be near the space instead of on it. Each space's page says how its point was placed.</li>
         </ul>
+        <p><a href="{{ root }}about/#words">What these words mean</a></p>
       </div>
     </details>
     <div class="map-zoom" role="group" aria-label="Zoom the map">
@@ -80,14 +81,19 @@
       <button type="button" data-map="pan-right">{{ icon("right") }}<span class="visually-hidden">Move right</span></button>
     </div>
   </div>
-  <p id="map-status" class="map-status" role="status">The map needs JavaScript and a browser that supports WebGL2.</p>
+  <p id="map-status" class="map-status map-loading" role="status">Loading the map...</p>
+  <noscript><p>The map and the search need JavaScript. The <a href="{{ root }}spaces/">list of all {{ spaces | length }} spaces</a> does not.</p></noscript>
 </section>
 
 <section class="explore-results" aria-labelledby="results-heading">
-  <div id="results-panel" hidden>
+  <div id="results-panel">
     <h2 id="results-heading">Spaces on the map</h2>
-    <p id="results-count" class="results-count" role="status"></p>
-    <ul id="results" class="space-list"></ul>
+    <p id="results-count" class="results-count" role="status">Open ones first, nearest the middle of the map.</p>
+    <ul id="results" class="space-list">
+      {% for space in first_list %}
+      {{ space_row(root, space, area=True) }}
+      {% endfor %}
+    </ul>
     <button type="button" id="results-more" class="button-secondary" hidden>Show more</button>
   </div>
   <h2>By area</h2>
@@ -102,7 +108,7 @@
 
 <section aria-labelledby="about-heading" class="about-map">
   <h2 id="about-heading">About the map</h2>
-  <p>{{ site_name }} is a free, open map and directory of privately owned public spaces. For each space it records who owns and runs it, what keeps it open to the public (if anything), the stated rules and hours, and links to the documents that say so. Many facts are not yet known, and the site says so. <a href="{{ root }}about/">How facts are checked</a>.</p>
+  <p>{{ site_name }} is a free, open map and directory of privately owned public spaces. For each space it records who owns and runs it, what keeps it open to the public (if anything), the stated rules and hours, and links to the documents that say so. Many facts are not yet known, and the site says so. <a href="{{ root }}about/">What the words mean and how facts are checked</a>.</p>
   <p>You can also <a href="{{ root }}data/">download every space</a> or <a href="{{ root }}corrections/">suggest a space or a correction</a>.</p>
 </section>
 {% endblock %}

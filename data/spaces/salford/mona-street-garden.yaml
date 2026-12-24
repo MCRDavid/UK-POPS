@@ -3,7 +3,7 @@ id: salford/mona-street-garden
 name: Mona Street Garden
 council: salford
 status: unknown
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/173180766
@@ -15,8 +15,13 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  hours_kind: set
   hours: Tuesdays 1pm to 3pm, as reported in August 2021
   sources: [s1]
+features:
+  - kind: planting
+    note: A community garden
+    source: s1
 sources:
   s1:
     kind: news
@@ -35,7 +40,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A community garden on a former car park, set up by the social enterprise Manchester Urban
-  Diggers with other groups. An August 2021 report said it was open to the public every
-  Tuesday afternoon and that the City Council was involved. Its opening today was not
-  checked. The page read does not say who owns it or state a legal right of public access.
+  A community garden on a former car park, set up by the social enterprise Manchester
+  Urban Diggers with other groups. An August 2021 report said it was open to the public
+  every Tuesday afternoon and that the City Council was involved.

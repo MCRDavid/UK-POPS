@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: events
+    note: Made for markets and events
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,5 +41,4 @@ summary: >-
   The landscape designers say it was finished as the first phase of a scheme completed
   in 2008, and was made for markets and events, as part of a set of streets, squares and
   courtyards. No recent page about the square was found, so whether it is open to the
-  public today is not confirmed. The page read does not say who owns it or state a legal
-  right of public access.
+  public today is not confirmed.

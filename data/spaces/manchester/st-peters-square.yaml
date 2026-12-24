@@ -26,6 +26,10 @@ access:
   closures: >-
     Entry is controlled and numbers are limited at large events, such as New Year's Eve
   sources: [s4]
+features:
+  - kind: planting
+    note: Trees and a flower garden
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -74,5 +78,4 @@ summary: >-
   own application for security bollards and a wayfinding sign in the square
   (141671/VO/2024). The officer report describes it as a fully pedestrianised, open and
   accessible public square with trees and a flower garden. A New Year's Eve event with
-  controlled entry was planned there for 31 December 2026. The documents read do not say
-  who owns the square or state a legal right of public access to it.
+  controlled entry was planned there for 31 December 2026.

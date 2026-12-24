@@ -17,6 +17,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: art
+    note: The Sphere and Cone sculpture, approved in 2013
+    source: s1
 sources:
   s1:
     kind: decision_notice

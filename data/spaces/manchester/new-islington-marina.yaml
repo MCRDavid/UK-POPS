@@ -3,7 +3,7 @@ id: manchester/new-islington-marina
 name: New Islington Marina
 council: manchester
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: node/2286547171
@@ -19,6 +19,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Around a marina
+    source: s1
 sources:
   s1:
     kind: other
@@ -60,5 +64,4 @@ summary: >-
   separate operator manages the waterways and the moorings. The council approved a water
   park here on 2 September 2005, with new canal arms and public open space
   (075470/FO/2005/N1). Condition 18 of that permission covers access for disabled
-  people. The pages read do not say who owns the waterside, set opening hours or state a
-  legal right of public access.
+  people.

@@ -25,6 +25,16 @@ access:
   closures: >-
     Entry is controlled and numbers are limited at large events, such as New Year's Eve
   sources: [s5, s6]
+features:
+  - kind: events
+    note: Temporary events through the year
+    source: s4
+  - kind: lighting
+    note: New lighting, in the plans approved in 2019
+    source: s4
+  - kind: planting
+    note: New trees, in the plans approved in 2019
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -98,5 +108,4 @@ summary: >-
   2026 the council approved the details for disabled access, cycle parking, servicing
   and landscaping; servicing must follow a public realm management and maintenance
   strategy received in July 2025. The council plans Christmas attractions there for
-  three years from 2027. The documents read do not say who owns the square, set opening
-  hours or state a legal right of public access.
+  three years from 2027.

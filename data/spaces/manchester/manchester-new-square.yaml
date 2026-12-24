@@ -18,6 +18,10 @@ ownership:
   sources: [s3, s2]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 20 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s1]
 sources:
   s1:
@@ -65,6 +69,4 @@ summary: >-
   square, as finished in 2021. Condition 10 asks for a strategy for looking after the
   space that stays in force for good, and the council approved the details on 11
   February 2021 (CDN/20/0408). The covering letter said an on-site team would manage the
-  area. Condition 20 asks for full disabled access to the public realm. The documents
-  read do not say whether people who do not live there can walk in today, and do not set
-  a legal right of public access or opening hours.
+  area. Condition 20 asks for full disabled access to the public realm.

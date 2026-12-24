@@ -25,6 +25,10 @@ ownership:
 access:
   basis: unknown
   sources: [s4]
+features:
+  - kind: planting
+    note: A public garden
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -86,5 +90,4 @@ summary: >-
   to the paths, planting and heritage displays (136246/FO/2023). Castlefield Forum, the
   local group leading the project, says the work is being done in stages. Its minutes
   from February 2026 say the main works had not formally started. The council did
-  clearance work in late 2025. A National Trust walk goes through the gardens. The
-  documents read do not set opening hours or state a legal right of public access.
+  clearance work in late 2025. A National Trust walk goes through the gardens.

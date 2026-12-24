@@ -30,6 +30,13 @@ access:
     A 2025 council report says level access through the gardens is kept during markets
   step_free_source: s2
   sources: [s4, s2]
+features:
+  - kind: planting
+    note: Lawns and mature trees
+    source: s2
+  - kind: events
+    note: A Christmas market in some winters
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -70,5 +77,4 @@ summary: >-
   Long Millgate, Chetham's School of Music, the National Football Museum and Fennel
   Street, and calls it public open space. The council has applied each winter to use it
   for a Christmas market. The 2025 permission ran until 4 January 2026, and in winter
-  2026 the gardens have a covered ice rink and stalls. The documents read do not say who
-  owns the land, set opening hours or state a legal right of public access.
+  2026 the gardens have a covered ice rink and stalls.

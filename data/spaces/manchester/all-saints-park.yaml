@@ -21,6 +21,7 @@ ownership:
   sources: [s4, s1]
 access:
   basis: unknown
+  hours_kind: daylight
   hours: Dawn to dusk every day, as given by Manchester Metropolitan University
   closures: The university says it may close the park without notice
   step_free: "yes"

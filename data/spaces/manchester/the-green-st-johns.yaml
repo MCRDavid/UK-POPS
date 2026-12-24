@@ -15,6 +15,7 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
+  hours_kind: set
   hours: >-
     Noon to 10pm daily in the summer season (June to August 2026). Winter hours were not
     found
@@ -27,6 +28,13 @@ access:
         refuse admission
       source: s5
   sources: [s1, s3, s4]
+features:
+  - kind: events
+    note: A big screen and events
+    source: s1
+  - kind: food_and_drink
+    note: A bar
+    source: s1
 sources:
   s1:
     kind: other
@@ -78,5 +86,4 @@ summary: >-
   are for the summer season. In December 2026 a winter restaurant and bar under canvas
   was set up on the square, and the pages read do not say how much space is left for
   people who are not customers. A 2023 estate handbook calls St John's a privately owned
-  estate, and the estate's website says Form Property manages it. The pages read do not
-  state a legal right of public access.
+  estate, and the estate's website says Form Property manages it.

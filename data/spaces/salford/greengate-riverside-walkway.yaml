@@ -19,10 +19,15 @@ ownership:
   sources: [s4]
 access:
   basis: planning_condition
+  hours_kind: always
   hours: >-
     At all times once open: condition 6 says the walkway is then kept as a continuous
     public walkway at all times
   sources: [s1]
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: decision_notice

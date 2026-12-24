@@ -23,6 +23,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A riverside walkway, as approved in 2005
+    source: s1
 sources:
   s1:
     kind: decision_notice

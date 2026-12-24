@@ -19,6 +19,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Bridgewater Canal
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -47,11 +51,10 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Public open space beside the Bridgewater Canal, approved in February 2008 as part of 71
-  homes east of the boat yard in Worsley (07/55738/FUL). The council's decision describes
-  "public canal side open space" and asks for a plan for looking after the open space and
-  the canalside walkway in the long term (condition 22). That plan was not found, so it is
-  not known who manages the space or when it is open. A 2012 legal agreement for the site
-  names a private company as the freeholder at that time; who owns the open space now was not
-  checked. Whether it was built as planned was not checked either. The legal basis for
-  public access is not yet confirmed.
+  Public open space beside the Bridgewater Canal, approved in February 2008 as part of
+  71 homes east of the boat yard in Worsley (07/55738/FUL). The council's decision
+  describes "public canal side open space" and asks for a plan for looking after the
+  open space and the canalside walkway in the long term (condition 22). That plan was
+  not found, so it is not known who manages the space or when it is open. A 2012 legal
+  agreement for the site names a private company as the freeholder at that time; who
+  owns the open space now was not checked.

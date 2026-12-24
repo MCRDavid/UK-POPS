@@ -20,6 +20,10 @@ access:
     Condition 3 of the 2002 permission and the 2003 agreement both require locked gates
     at each end until the council asks for the walkway to open
   sources: [s1, s2]
+features:
+  - kind: water
+    note: Over the River Medlock, as planned
+    source: s1
 sources:
   s1:
     kind: decision_notice

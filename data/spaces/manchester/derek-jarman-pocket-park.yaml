@@ -22,6 +22,10 @@ access:
     Organisers of a 2025 walk said there is wheelchair access from Nicholas Street
   step_free_source: s5
   sources: [s5, s4]
+features:
+  - kind: planting
+    note: A small garden
+    source: s1
 sources:
   s1:
     kind: news
@@ -66,5 +70,4 @@ summary: >-
   Horticultural Society says anyone in Manchester can use it, and that the volunteers
   still look after it and hold community events there. A walk started from the garden in
   November 2025, and its organisers said there is wheelchair access from Nicholas
-  Street. The pages read do not say who owns it, set opening hours or state a legal
-  right of public access.
+  Street.

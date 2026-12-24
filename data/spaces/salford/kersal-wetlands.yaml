@@ -3,7 +3,7 @@ id: salford/kersal-wetlands
 name: Kersal Wetlands
 council: salford
 status: open
-space_type: park
+space_type: nature
 level: ground
 location:
   osm_point: way/886175742
@@ -20,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A wetland by the River Irwell
+    source: s1
 sources:
   s1:
     kind: other
@@ -44,7 +48,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A wetland with about 2.5 km of paths around it, in a bend of the River Irwell. It is also
-  a flood basin, made by the Environment Agency and the City Council, so it can fill with
-  water after heavy rain. The council's page invites people to visit. The pages read do not
-  say who owns it or state a legal right of public access.
+  A wetland with about 2.5 km of paths around it, in a bend of the River Irwell. It is
+  also a flood basin, made by the Environment Agency and the City Council, so it can
+  fill with water after heavy rain. The council's page invites people to visit.

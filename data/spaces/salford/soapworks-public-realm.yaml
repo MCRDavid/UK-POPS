@@ -16,11 +16,22 @@ ownership:
   sources: [s6]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     At all times once each part is finished. Short closures are allowed for emergencies,
     repairs, cleaning or safety, and for one day a year (2026 section 106 agreement,
     Schedule 3, paragraph 31.1)
   sources: [s6]
+features:
+  - kind: events
+    note: Small events in the new square, as planned
+    source: s7
+  - kind: lighting
+    note: As planned in 2023
+    source: s7
+  - kind: planting
+    note: As planned in 2023
+    source: s7
 sources:
   s1:
     kind: other
@@ -86,5 +97,4 @@ summary: >-
   events. The section 106 agreement (a legal agreement tied to the permission) of the
   same date counts the routes, park and square of the first phase as public area. It
   covers access to them once each part is finished (Schedule 3, paragraph 31). The
-  planned park has its own entry. Whether building has started, and the state of the
-  route today, were not checked.
+  planned park has its own entry.

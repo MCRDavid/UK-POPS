@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irk, as approved in 2003
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -44,7 +48,6 @@ summary: >-
   former bleach works off Blackley New Road (066411/FO/NORTH1/02). Condition 20 says no
   home may be lived in until the walkway is finished. Condition 19 asks for a plan to
   look after the walkway, its setting and a nearby reservoir. The notice does not set
-  opening hours or state a legal right of public access. A company made the application,
-  so the owner is likely private. The point on the map is on Blackley New Road, not on
-  the walkway itself. No page was found that shows whether the walkway was built or is
-  open to everyone. The legal basis for public access is not yet confirmed.
+  opening hours or state a legal right of public access. The point on the map is on
+  Blackley New Road, not on the walkway itself. No page was found that shows whether the
+  walkway was built or is open to everyone.

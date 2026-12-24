@@ -18,6 +18,10 @@ ownership:
 access:
   basis: planning_condition
   sources: [s1]
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -47,5 +51,4 @@ summary: >-
   hours they would be open for public use and how they would be managed. Its stated
   reason is to make sure public pedestrian access throughout the site is available at
   all times. The details later agreed were not found. OpenStreetMap maps the paths as
-  pedestrian areas. A company made the application, so the owner is likely private. The
-  garden at Leftbank has its own page.
+  pedestrian areas. The garden at Leftbank has its own page.

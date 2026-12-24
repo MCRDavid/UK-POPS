@@ -25,6 +25,10 @@ access:
     May be closed for a time for emergencies, maintenance, repair or public health and
     safety (Schedule 4, paragraph 2.1)
   sources: [s1]
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s2
 sources:
   s1:
     kind: s106_agreement

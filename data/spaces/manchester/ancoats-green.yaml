@@ -24,6 +24,16 @@ ownership:
 access:
   basis: unknown
   sources: [s6]
+features:
+  - kind: seating
+    note: More seats, in the plans approved in 2023
+    source: s1
+  - kind: play
+    note: Informal play equipment, in the plans approved in 2023
+    source: s1
+  - kind: planting
+    note: Wildflower lawn and planting, in the plans approved in 2023
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -90,5 +100,3 @@ summary: >-
   says the council would look after most of the site, including the lighting, play
   equipment and planting. It says the smooth paths and the play mound were designed for
   wheelchairs and prams. Landscape management details were approved on 14 April 2025.
-  The council made the application, so it is likely to own the land. The documents read
-  do not set opening hours or state a legal right of public access.

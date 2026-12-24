@@ -3,7 +3,7 @@ id: salford/swinton-park-golf-course-open-space
 name: Open space planned at the former Swinton Park golf course
 council: salford
 status: proposed
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/32774248
@@ -33,8 +33,7 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Public open space planned with about 700 homes on a 100-acre site off the East Lancashire
-  Road. The golf club closed in 2020. An August 2026 report said the site was not open to
-  the public at the time and that the plans were out for public comment. No planning
-  decision had been made. The page read does not say who owns it or state a legal right of
-  public access.
+  Public open space planned with about 700 homes on a 100-acre site off the East
+  Lancashire Road. The golf club closed in 2020. An August 2026 report said the site was
+  not open to the public at the time and that the plans were out for public comment. No
+  planning decision had been made.

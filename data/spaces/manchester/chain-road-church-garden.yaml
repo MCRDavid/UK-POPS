@@ -3,7 +3,7 @@ id: manchester/chain-road-church-garden
 name: Church garden planned at Chain Road, Blackley
 council: manchester
 status: approved
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/353079317
@@ -59,5 +59,4 @@ summary: >-
   September 2026 (141622/FO/2024). The committee report gives gardens of about 1.1
   hectares, keeping those of the former convent. It says access to the garden areas
   would be managed, with security staff and cameras. It does not say whether people who
-  are not visiting the church could walk in. The applicant is a church organisation, so
-  the owner is likely private.
+  are not visiting the church could walk in.

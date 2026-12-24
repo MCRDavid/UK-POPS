@@ -19,6 +19,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Planters
+    source: s3
 sources:
   s1:
     kind: committee_report
@@ -58,12 +62,12 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A pedestrian route and planted public realm through the Chapel Wharf apartment blocks in
-  Salford, from Chapel Street towards the River Irwell. The council's planning report on
-  application 14/65224/FUL describes a newly created boulevard and new public realm between
-  blocks B and C; a separate raised garden is for residents only. Permission was granted on
-  16 February 2016. Condition 20 asked for a scheme to manage and maintain the public realm
-  before homes were occupied. The management document says planters are laid out to leave a
-  clear footpath from Chapel Street through to the river, and that staff of the owner look
-  after the area. In August 2020 the council said the information sent for condition 20 was
-  enough. No document read sets a legal right of public access or opening hours.
+  A pedestrian route and planted public realm through the Chapel Wharf apartment blocks
+  in Salford, from Chapel Street towards the River Irwell. The council's planning report
+  on application 14/65224/FUL describes a newly created boulevard and new public realm
+  between blocks B and C; a separate raised garden is for residents only. Permission was
+  granted on 16 February 2016. Condition 20 asked for a scheme to manage and maintain
+  the public realm before homes were occupied. The management document says planters are
+  laid out to leave a clear footpath from Chapel Street through to the river, and that
+  staff of the owner look after the area. In August 2020 the council said the
+  information sent for condition 20 was enough.

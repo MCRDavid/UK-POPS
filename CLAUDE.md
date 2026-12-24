@@ -29,6 +29,7 @@ Keep these accurate as tasks add commands. Run them from the repository root.
 - Document reader (leads only; reads the register finder's flagged PDFs in memory, never keeps them; scanned pages need tesseract and pdftoppm for OCR): uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output (add --max-files N for a short test). The "Find leads" workflow runs it after the register finder
 - Register probe (how a register's pages look, names removed): uv run python -m leads.register_probe, or the "Probe council registers" workflow
 - S106 schedule reader (leads only): uv run python -m leads.s106_schedule --out leads/output (or --pdf FILE)
+- Nearest postcode, ward and stop for each space (data/places.json; run after adding spaces or moving points): uv run python -m pipeline.places --changed
 - Fetch outlines (OpenStreetMap shapes for spaces with location.outline.osm; needs Overpass, which the Claude cloud cannot reach): uv run python -m pipeline.outlines (add --space ID, or --out DIR), or the "Fetch outlines" workflow (run by hand, artifact to commit)
 - Browser, storage and accessibility tests: uv run pytest -q -m e2e (set CHROME_PATH if Playwright has no browser of its own; CI sets UKPOPS_REQUIRE_SITE_TESTS=1 so missing tools fail)
 

@@ -17,6 +17,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: As approved in 2000
+    source: s1
+  - kind: sport
+    note: A trail with exercise equipment, as approved in 2000
+    source: s1
+  - kind: water
+    note: Along the old River Irwell
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -39,9 +49,8 @@ verification:
 summary: >-
   Public open space along the old course of the River Irwell in Irlam, planned with 350
   homes on and around the former Ferry Hill Tip. The permission of 12 June 2000
-  (99/40056/FUL) asked for footpaths, a boardwalk, fishing pegs, seating and a trim trail
-  (a path with exercise equipment), and for the open space to be looked after under an
-  approved management plan (conditions 5 and 7). That plan was not found. A company applied
-  for the permission, but who owns and manages the space now was not checked. Whether
-  everything was built as planned was not checked either. The legal basis for public access
-  is not yet confirmed.
+  (99/40056/FUL) asked for footpaths, a boardwalk, fishing pegs, seating and a trim
+  trail (a path with exercise equipment), and for the open space to be looked after
+  under an approved management plan (conditions 5 and 7). That plan was not found. A
+  company applied for the permission, but who owns and manages the space now was not
+  checked.

@@ -18,6 +18,13 @@ ownership:
 access:
   basis: unknown
   sources: [s2]
+features:
+  - kind: planting
+    note: As planned in 2014
+    source: s2
+  - kind: lighting
+    note: At the entrances, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice

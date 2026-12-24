@@ -4,7 +4,7 @@ id: manchester/great-bridgewater-street-canalside
 name: 70 Great Bridgewater Street canalside public realm
 council: manchester
 status: approved
-space_type: other
+space_type: waterside
 level: ground
 location:
   point: [-2.24611, 53.474685]
@@ -46,4 +46,4 @@ summary: >-
   strategy that covers securing the lift and giving access to it, and says the lift is
   to be kept working. The office building, now called Havelock, was refitted by July
   2024 and was for sale in June 2026. No page was found that says whether the canalside
-  works are done. The applicant was a company, so the owner is likely private.
+  works are done.

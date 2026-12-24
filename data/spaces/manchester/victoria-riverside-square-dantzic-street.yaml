@@ -20,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: [s1, s2]
+features:
+  - kind: planting
+    note: Street trees, as planned in 2020
+    source: s1
 sources:
   s1:
     kind: committee_report

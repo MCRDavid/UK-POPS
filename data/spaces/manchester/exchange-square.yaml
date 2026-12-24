@@ -30,6 +30,10 @@ access:
   step_free_note: A council report describes level access across the square
   step_free_source: s2
   sources: [s4, s2]
+features:
+  - kind: events
+    note: A Christmas market in some winters
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -70,5 +74,4 @@ summary: >-
   the north, and the Metrolink stop and Arndale Centre to the east. In December 2023 the
   council approved its own application to use the square for a Christmas market for 43
   days, ending on 24 December 2023. The Christmas markets came back to the square in
-  November and December 2026. The documents read do not say who owns the square, set
-  opening hours or state a legal right of public access.
+  November and December 2026.

@@ -33,6 +33,12 @@ features:
     note: >-
       Planned in 2007: seats for up to 20 people, and terraces to sit on
     source: s8
+  - kind: food_and_drink
+    note: Restaurants around the square
+    source: s1
+  - kind: art
+    note: Public art, in the 2007 permission
+    source: s4
 sources:
   s1:
     kind: council_report
@@ -109,4 +115,4 @@ summary: >-
   statement says a regional public body owned the land then, and that it would pass
   either to the council, kept separate from the highway, or to a management company paid
   for by local estate charges. Which one happened was not found, so the owner today is
-  not known. The documents read do not state a legal right of public access.
+  not known.

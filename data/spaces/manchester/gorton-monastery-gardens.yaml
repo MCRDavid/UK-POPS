@@ -3,7 +3,7 @@ id: manchester/gorton-monastery-gardens
 name: Healing Garden and Peace Garden, Gorton Monastery
 council: manchester
 status: partly_open
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/79819345
@@ -24,6 +24,10 @@ access:
   step_free_note: The venue says it is fully accessible for wheelchairs and buggies
   step_free_source: s3
   sources: [s3]
+features:
+  - kind: planting
+    note: Two gardens
+    source: s1
 sources:
   s1:
     kind: other
@@ -67,4 +71,4 @@ summary: >-
   free. The building opens to visitors from Sunday to Thursday, 10am to 4pm, and closes
   on Fridays and Saturdays for weddings and private events. The gardens follow the
   building's opening days. The venue says it is fully accessible for wheelchairs and
-  buggies. The pages read do not state a legal right of public access.
+  buggies.

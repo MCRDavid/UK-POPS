@@ -23,6 +23,16 @@ access:
   basis: unknown
   closures: A Christmas market used part of the square in November and December 2026
   sources: [s6]
+features:
+  - kind: planting
+    note: New trees, in the 2018 permission
+    source: s4
+  - kind: lighting
+    note: New lighting, in the 2018 permission
+    source: s4
+  - kind: events
+    note: A Christmas market in 2026
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -100,5 +110,4 @@ summary: >-
   2026 it approved its own application to use the square, which the application
   describes as public open space, for a Christmas market for 47 days. A 2018 report says
   a developer applied on behalf of the landowner, but other reports differ, so the owner
-  is left as unknown. The documents read do not set opening hours or state a legal right
-  of public access to the square.
+  is left as unknown.

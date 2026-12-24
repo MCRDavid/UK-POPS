@@ -1,19 +1,62 @@
 {% extends "base.html.j2" %}
+{% from "macros.html.j2" import marker %}
 {% block main %}
 <h1>About {{ site_name }}</h1>
-<p>{{ site_name }} is a free, open map and directory of privately owned public spaces (POPS) in the UK. A privately owned public space is a place the public can use that is owned or run by a private organisation, often under rules set by the owner.</p>
-<p>It starts with Greater Manchester. Manchester and Salford are covered most fully, because their planning registers have been searched. The other eight councils have only a first set of spaces found on published pages.</p>
+<p>A privately owned public space (POPS) is a place the public can use that is owned or run by a private organisation: a square outside new offices, a path beside flats, a garden on a roof. It can look like any other street or park, but the owner may set the rules, close it or change it.</p>
+<p>{{ site_name }} is a free, open map and directory of these places. For each one it asks four questions, and links to the documents that answer them: can you visit, who owns it, what keeps it open, and what are the rules?</p>
 
-<h2>What it will show</h2>
-<ul>
-  <li>Who owns and runs each space, where a published source says so.</li>
-  <li>What keeps it open to the public, if anything: for example a planning agreement (a legal agreement between a council and a developer, made when planning permission is granted).</li>
-  <li>The rules and opening hours that a dated source states.</li>
-  <li>Links to the documents that say so, on the council's or publisher's own website.</li>
-</ul>
+<h2>Where it covers</h2>
+<p>Greater Manchester, to start with. Manchester and Salford are covered most fully, because their planning registers have been searched. The other eight councils have only a first set of spaces found on published pages.</p>
+<p>The list also holds some spaces owned by councils, charities and universities, where a planning document calls them public. That way you can see which is which.</p>
+
+<h2>What is known so far</h2>
+<p>{{ spaces | length }} spaces are listed. Many facts are still missing, and each space's page says which.</p>
+<table class="known">
+  <caption>How many of the {{ spaces | length }} spaces have each fact</caption>
+  <thead><tr><th scope="col">Fact</th><th scope="col">Spaces</th></tr></thead>
+  <tbody>
+    {% for words, number in facts_known(spaces) %}
+    <tr><th scope="row">{{ words }}</th><td>{{ number }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<h2 id="words">What the words mean</h2>
+<h3>What keeps a space open</h3>
+<dl class="meanings">
+  {% for basis, meaning in labels.basis_meaning.items() %}
+  <dt>{{ marker(root, basis_group(basis) ~ "-plain", 24) }} {{ labels.basis[basis] }}</dt>
+  <dd>{{ meaning }}</dd>
+  {% endfor %}
+</dl>
+<h3>Who owns it</h3>
+<p>The site gives the type of owner, never the owner's name.</p>
+<dl class="meanings">
+  <dt>{{ marker(root, "secured-private", 24) }} {{ marker(root, "secured-public", 24) }} Confirmed</dt>
+  <dd>A document names the owner or says what kind of owner it is.</dd>
+  <dt>{{ marker(root, "secured-likely_private", 24) }} {{ marker(root, "secured-likely_public", 24) }} Likely</dt>
+  <dd>Worked out from who asked for planning permission. An applicant does not have to own the land, so this can be wrong.</dd>
+  <dt>{{ marker(root, "secured-unknown", 24) }} Not yet known</dt>
+  <dd>No document read so far says.</dd>
+</dl>
+<h3>Planning words</h3>
+<dl class="meanings">
+  <dt>Planning permission</dt>
+  <dd>The council's approval for building work or a change of use.</dd>
+  <dt>Planning condition</dt>
+  <dd>A numbered rule attached to a planning permission.</dd>
+  <dt>Section 106 agreement</dt>
+  <dd>A legal agreement between a council and a landowner or developer, made with a planning permission and named after a section of the Town and Country Planning Act 1990. What it requires is called a planning obligation.</dd>
+  <dt>Approved plan</dt>
+  <dd>The council has given permission. The space may not be built yet, or ever.</dd>
+  <dt>Proposed plan</dt>
+  <dd>Someone has asked for permission or published a plan, and no approval has been found.</dd>
+</dl>
 
 <h2>How facts are checked</h2>
 <p>A legal reason for public access is shown only when the primary document has been read and its clause or condition number recorded, with the date it was checked. Until then the site says "Not yet confirmed". Nothing is assumed from how a place looks or from news coverage.</p>
+<p>Each fact on a space's page carries the number of its source. The link goes to the council's or publisher's own website. Pages say when they were last reviewed.</p>
+<p>There will be mistakes. If you spot one, or know a document that fills a gap, <a href="{{ root }}corrections/">please say</a>.</p>
 
 <h2>Who runs it</h2>
 <p>{{ site_name }} is a personal, experimental, non-commercial project run by one hobbyist, built with the help of an AI assistant. It is not connected to, or endorsed by, any council, landowner or public body. See the <a href="{{ root }}disclaimer/">disclaimer</a>.</p>

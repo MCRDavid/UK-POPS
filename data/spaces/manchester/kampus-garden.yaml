@@ -21,6 +21,18 @@ access:
     Can be used for ticketed events. A party on 29 August 2026 took over the gardens
     from 2pm to 11pm
   sources: [s5, s6]
+features:
+  - kind: planting
+    source: s1
+  - kind: water
+    note: Beside the canal
+    source: s1
+  - kind: events
+    note: Pop-up events
+    source: s1
+  - kind: food_and_drink
+    note: Pop-up food at the Bungalow
+    source: s1
 sources:
   s1:
     kind: news
@@ -80,5 +92,4 @@ summary: >-
   with tables where people can eat and drink from the bars and restaurants around it.
   Two reports from November 2020 said the garden was permanently open to the public. The
   roof terraces above are for residents. The garden is listed apart from the Kampus
-  square and Little David Street. The pages read do not say who owns it, set opening
-  hours or state a legal right of public access.
+  square and Little David Street.
