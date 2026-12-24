@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: oldham/dovestone-reservoir
 name: Dovestone Reservoir
 council: oldham
-status: unknown
+status: open
 space_type: nature
 level: ground
 location:
@@ -18,15 +18,39 @@ location:
       The reservoir itself, as mapped in OpenStreetMap. The paths and moorland around it are
       not included
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: RSPB, working with the water company that owns the land
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  hours_kind: always
+  hours: Open all day, every day
+  step_free: "partly"
+  step_free_note: >-
+    2.5 mile (4 km) route round the reservoir, part tarmac and part gravel. Fairly level
+    but steep in two places. A Radar key opens the gates
+  step_free_source: s5
+  rules:
+    - text: No barbecues, camp fires or fireworks.
+      source: s4
+    - text: Keep dogs on a lead from March to July.
+      source: s5
+    - text: No swimming, paddleboarding or kayaking.
+      source: s3
+  sources: [s3]
 features:
   - kind: water
     note: A reservoir
     source: s1
+  - kind: toilets
+    note: >-
+      Accessible toilets at the main car park: Monday to Saturday 8am to 5.15pm, Sunday
+      8am to 4pm. Radar key needed
+    source: s5
+  - kind: seating
+    note: Benches along the main path, and picnic tables at Ashway Gap
+    source: s5
 sources:
   s1:
     kind: news
@@ -41,10 +65,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/76145242
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: Dovestone
+    publisher: United Utilities
+    url: https://www.unitedutilities.com/about-us/recreation-sites/Dove-Stone/
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Dove Stone
+    publisher: RSPB
+    url: https://www.rspb.org.uk/days-out/reserves/dove-stone
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: What's here? at Dove Stone
+    publisher: RSPB
+    url: https://www.rspb.org.uk/days-out/reserves/dove-stone/facilities
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A reservoir and moorland on the edge of Saddleworth, run by a water company. In 2020
-  the company said the site is open countryside, with public rights of way and land that
-  has to stay open under the Countryside and Rights of Way Act.
+  A reservoir and moorland on the edge of Saddleworth, owned by a water company and
+  looked after with the RSPB as a nature reserve. The water company says the site is
+  open all day, every day. In 2020 it said the site is open countryside, with public
+  rights of way and land that has to stay open under the Countryside and Rights of Way
+  Act. The main path goes 2.5 miles round the reservoir. The water company planned to
+  close the footpath along Chew Road, up to Chew Reservoir, for about 16 months from May
+  2025. Check its page before you go that way.

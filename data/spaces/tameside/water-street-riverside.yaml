@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: tameside/water-street-riverside
 name: Water Street riverside, Stalybridge
 council: tameside
@@ -12,8 +12,9 @@ location:
     Street, Stalybridge (way 78145652, read 23 December 2026), so this point is only a
     rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_body
+  how_known: document
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -32,10 +33,44 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/78145652
     checked: 2026-12-23
+  s3:
+    kind: planning_application
+    title: Letter with an application about conditions 11, 27, 28 and 37 of 25/00972/FUL
+    publisher: docs.planning.org.uk, from the applicant
+    url: https://docs.planning.org.uk/20260708/153/THR874PUHGO00/ccq4pxjckoknd0bo.pdf
+    planning_reference: 25/00972/FUL
+    clause: Page 1
+    document_date: 2026-07-06
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: First phase of Stalybridge West resi comes forward
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/first-phase-of-stalybridge-west-resi-comes-forward/
+    planning_reference: 25/00972/FUL
+    document_date: 2025-12-09
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: >-
+      Planning submitted for major affordable housing-led regeneration in Stalybridge
+    publisher: Catella
+    url: https://www.catella.com/en/uk/news-and-press-releases/press-releases/2025/planning-submitted-for-major-affordable-housing-led-regeneration-in-stalybridge
+    document_date: 2025-12-10
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Momentum builds for Stalybridge resi
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/momentum-builds-for-stalybridge-resi/
+    document_date: 2026-08-21
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Public realm (paths and open space) planned beside the River Tame with 102 homes on
-  the former Rassbottom Mill site in Stalybridge. The council approved the scheme in
-  April 2026.
+  the former Rassbottom Mill site in Stalybridge. The land belongs to a local government
+  pension fund. The developer describes a new green corridor along the river with a loop
+  walk. Councillors approved the scheme in April 2026, and permission followed on 25
+  June 2026. In August 2026 a contractor had been chosen to clear the site.

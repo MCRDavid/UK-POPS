@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: tameside/godley-green-open-space
 name: Open space planned at Godley Green
 council: tameside
@@ -32,10 +32,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/370366763
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Uncertainty clouds Godley Green aspirations
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/uncertainty-clouds-godley-green-aspirations/
+    document_date: 2026-01-16
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Updated Godley Green proposals to be submitted for formal approval
+    publisher: Tameside Council
+    url: https://public.tameside.gov.uk/pressreleases/f1030pressreleasestory107.asp?story=5979
+    document_date: 2025-08-06
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Godley Green Garden Village
+    publisher: Tameside Council
+    url: https://www.godleygreen.co.uk/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Parks and formal gardens planned within a new neighbourhood of up to 2,150 homes north
-  of Mottram Old Road, Hyde. Councillors approved the scheme in March 2026, after
-  refusing a version of it in January. A developer is working with the council.
+  of Mottram Old Road, Hyde. Councillors backed the scheme on 18 March 2026, after
+  refusing a version of it in January. The council is the applicant, working with a
+  developer. In 2025 it said over 43% of the site would be green spaces, play areas and
+  places for wildlife. The land has several owners, and the council says it is working
+  with them on one plan for the whole site. Detailed plans for each part have to be
+  approved later.
