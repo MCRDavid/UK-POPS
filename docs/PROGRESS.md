@@ -44,6 +44,13 @@ Next: nothing left over from this fix.
 
 Next: duplicate entries (done, see above).
 
+## 2026-12-24 (evening): access basis for Trub Farm
+
+- The planned open space at Trub Farm, Rochdale, now shows a planning obligation as its
+  access basis. The source is the signed section 106 agreement of 28 May 2026, clause 7.3.
+- Its page gives the closures that the agreement allows. The agreement gives no opening
+  hours, so none are shown. Its status stays "approved".
+
 ## 2026-12-24 (afternoon): map points and outlines, Salford
 
 - 100 Salford space files now say how good their map point is. Of all 111 Salford spaces,
