@@ -1,6 +1,7 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/church-street-car-park-squares
-name: Church Street car park squares, Northern Quarter (planned)
+name: Church Street car park gardens, Northern Quarter (planned)
+other_names: [Church Street car park squares]
 council: manchester
 status: proposed
 space_type: square
@@ -12,10 +13,11 @@ location:
     (way 450777081, read 22 December 2026), a street near the site, not at the planned
     squares themselves
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s2]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -36,12 +38,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/450777081
     checked: 2026-12-22
+  s4:
+    kind: planning_application
+    title: Covering letter for PLA-2026-002526 (Church Street car park)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fjDkhIAE
+    planning_reference: PLA-2026-002526
+    clause: Description of the development (two publicly accessible gardens)
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Glenbrook completes Manchester resi submission hat-trick
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/glenbrook-completes-manchester-resi-submission-hat-trick/
+    document_date: 2026-12-17
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  Public squares and green spaces planned as part of about 300 homes on the site of the
-  Church Street multi-storey car park. The first announcement described four squares. A June
-  2026 report said the council owned the car park and that updated proposals were out for
-  comment. Whether a planning application has been made or decided was not checked, and the
-  plans may change.
+  Two public gardens planned as part of 301 homes on the site of the Church Street
+  multi-storey car park. The application was submitted in December 2026
+  (PLA-2026-002526) and had not been decided when read. Its covering letter describes
+  two publicly accessible gardens and a walking route between John Street and Tib
+  Street, with five trees kept and 14 planted. A news report puts the gardens on Tib
+  Street and Turner Street and says work could start in 2028. The first announcement had
+  described four squares. The council owns the car park now; the application comes from
+  a developer. The documents read do not say who would own or run the gardens, set
+  opening hours or state a legal right of public access.
