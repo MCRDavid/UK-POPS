@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/charles-street-public-realm
 name: Public space planned at Weston Hall, Charles Street
 council: manchester
@@ -11,10 +11,12 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles Street
     (way 1423253106, read 23 December 2026), the street the site is on
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -36,12 +38,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1423253106
     checked: 2026-12-23
+  s4:
+    kind: committee_report
+    title: >-
+      Committee report for application 144791/FO/2025 (Weston Hall and the Pendulum
+      Hotel), November 2026
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000ek5FNIAY
+    planning_reference: 144791/FO/2025
+    clause: Applicant, and the section on the proposal (landscaping)
+    document_date: 2026-11-19
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  About 0.8 acres of planted public realm planned with five student housing blocks on the
-  site of Weston Hall and the Pendulum Hotel. Councillors voted to approve the scheme in
-  November 2026 (144791/FO/2025). The reports do not say how much of the space would be open
-  to everyone. The pages read do not say who owns it or state a legal right of public
-  access.
+  Planted outdoor space planned with four student housing blocks on the site of Weston
+  Hall and the Pendulum Hotel, on Charles Street. Councillors voted to approve the
+  scheme in November 2026 (144791/FO/2025). The committee report says more than half of
+  the site would be planted, with 95 trees and seating, but that most of the outdoor
+  space would be for students only. It says a woodland edge could open to the public
+  once a raised deck next to it is taken down and the space joins the Sister
+  development. An earlier report put the public realm at about 0.8 acres. The applicant
+  is a company, so the owner is likely private. The documents read do not set opening
+  hours or state a legal right of public access.
