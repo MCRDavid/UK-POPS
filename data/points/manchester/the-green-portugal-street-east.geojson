@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/the-green-portugal-street-east",
-  "osm": "way/27928387",
-  "read": "2026-12-22",
+  "osm": "way/1581219579",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2251643,
-   53.4776697
+   -2.224063,
+   53.4778961
   ]
  }
 }

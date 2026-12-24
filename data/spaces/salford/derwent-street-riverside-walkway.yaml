@@ -24,7 +24,18 @@ access:
     Once half the homes in the second phase are lived in, for recreational use by the
     public by permission. It may be closed for up to three days a year, and for repairs,
     cleaning or public safety (2011 section 106 agreement, Schedule 2, paragraph 2.7)
+  step_free_note: >-
+    The approved plan shows steps from Derwent Street and a ramp through the open
+    space to the north. Not checked on site
+  step_free_source: s4
   sources: [s5]
+features:
+  - kind: seating
+    note: Along the riverside, in the approved plan
+    source: s4
+  - kind: water
+    note: Beside the River Irwell
+    source: s4
 sources:
   s1:
     kind: decision_notice

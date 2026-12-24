@@ -3,7 +3,7 @@ id: salford/ordsall-hall-riverside-space
 name: Riverside space planned near Ordsall Hall
 council: salford
 status: proposed
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/797574580
@@ -39,7 +39,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A new public space suggested on the riverside path opposite Ordsall Hall, with overgrown
-  planting cleared and a more direct set of steps. It is an idea in the City Council's river
-  strategy, approved in April 2025. No planning application was looked for. The pages read
-  do not say who owns it or state a legal right of public access.
+  A new public space suggested on the riverside path opposite Ordsall Hall, with
+  overgrown planting cleared and a more direct set of steps. It is an idea in the City
+  Council's river strategy, approved in April 2025.

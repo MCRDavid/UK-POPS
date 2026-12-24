@@ -6,15 +6,23 @@ status: unknown
 space_type: other
 level: ground
 location:
-  osm_point: way/682060630
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for River Street
-    Tower (way 682060630, read 23 December 2026), the building beside the space
+  osm_point: way/153214035
+  how_placed: Placed on the ground around River Street Tower
+  accuracy: exact
+  outline:
+    osm: [way/153214035, way/682060630, way/114490766]
+    source: s3
+    how_drawn: >-
+      Approximate: the ground around the tower, between the streets and the next building
+    approximate: true
 ownership:
   type: unknown
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: other
@@ -30,10 +38,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: River Street Tower (OpenStreetMap way 682060630)
+    title: Map of Public space at River Street Tower (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/682060630
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47107/-2.24949
+    checked: 2026-12-24
   s4:
     kind: other
     title: River Street Reaches Completion
@@ -55,5 +63,4 @@ summary: >-
   beside the Mancunian Way. The designers say it was made so that it could join a wider
   network of public spaces and walking routes nearby. The building took its first
   residents in September 2020. In 2021 one company was reported to be selling it to
-  another. The pages read do not mention the outdoor space today, say who owns it or
-  state a legal right of public access.
+  another.

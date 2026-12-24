@@ -3,14 +3,21 @@ id: manchester/whitworth-art-garden
 name: Art Garden, the Whitworth
 council: manchester
 status: open
-space_type: other
+space_type: park
 level: ground
 location:
-  osm_point: way/79713962
+  osm_point: way/1066990754
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Whitworth
-    (way 79713962, read 22 December 2026), the gallery the garden belongs to, not at the
-    garden itself
+    Placed on the green area mapped between the gallery and Whitworth Park (OpenStreetMap
+    way 1066990754)
+  accuracy: exact
+  outline:
+    osm: [way/1066990754]
+    source: s3
+    how_drawn: >-
+      Approximate: the green area mapped in OpenStreetMap between the gallery and Whitworth
+      Park. The map does not name the garden
+    approximate: true
 ownership:
   type: university
   manager: The Whitworth, part of the University of Manchester
@@ -18,6 +25,13 @@ ownership:
 access:
   basis: unknown
   sources: [s6]
+features:
+  - kind: art
+    note: An outdoor sculpture trail
+    source: s2
+  - kind: planting
+    note: A garden
+    source: s1
 sources:
   s1:
     kind: other
@@ -33,10 +47,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: The Whitworth (OpenStreetMap way 79713962)
+    title: Map of Art Garden, the Whitworth (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/79713962
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.45997/-2.22904
+    checked: 2026-12-24
   s4:
     kind: other
     title: Whitworth Park
@@ -72,5 +86,4 @@ summary: >-
   Whitworth Park next door, which has its own entry. A free family event used the garden
   on 31 May 2026. The gallery accepts assistance animals only on its site, though its
   page does not say whether that covers the garden. A local history website says the
-  gallery and the park belong to the university. The pages read do not set opening hours
-  or state a legal right of public access.
+  gallery and the park belong to the university.

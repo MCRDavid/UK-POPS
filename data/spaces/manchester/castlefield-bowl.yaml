@@ -24,6 +24,13 @@ access:
     Closed to the public on concert days, such as Sounds of the City each July, with
     less access while the stage is built and taken down
   sources: [s5, s1]
+features:
+  - kind: seating
+    note: Stepped seats
+    source: s1
+  - kind: events
+    note: Concerts and festivals, some ticketed
+    source: s1
 sources:
   s1:
     kind: news
@@ -75,5 +82,4 @@ summary: >-
   steps, when no event is on. It also hosts ticketed concerts and festivals, and the
   space is then closed to people without tickets. For the July 2026 concerts, the
   organiser told residents there would be no public access on show days. The council's
-  events team works with a local group on a strategy for events there. The pages read do
-  not say who owns it or state a legal right of public access.
+  events team works with a local group on a strategy for events there.

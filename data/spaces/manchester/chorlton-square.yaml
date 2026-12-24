@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/chorlton-square
 name: Chorlton Square, Chorlton precinct (approved)
 council: manchester
@@ -46,12 +46,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/60257548
     checked: 2026-12-24
+  s5:
+    kind: news
+    title: June start for Chorlton Cross demolition
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/june-start-inked-in-for-chorlton-cross-demolition/
+    document_date: 2026-05-27
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   About 3,500 square metres of public open space planned with 262 homes on the site of
   Chorlton Cross shopping centre, with outdoor seating and a walking route through to
-  Manchester Road. The council approved it in December 2025, and a May 2026 report said
-  demolition would start the next month. Whether building work has begun was not checked.
-  The pages read do not say who owns it or state a legal right of public access.
+  Manchester Road. The council approved it in December 2025. In May 2026 the developer
+  expected demolition to start in mid June and finish in August. No later page was found
+  that says whether building has begun.

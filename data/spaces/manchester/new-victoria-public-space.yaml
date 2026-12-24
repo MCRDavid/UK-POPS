@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/new-victoria-public-space
 name: Public space at New Victoria, Corporation Street
 council: manchester
@@ -6,10 +6,11 @@ status: unknown
 space_type: other
 level: ground
 location:
-  osm_point: way/333234114
+  osm_point: relation/19798418
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Corporation
-    Street (way 333234114, read 23 December 2026), the street beside the site
+    Placed in the middle of the New Victoria site beside Victoria station (OpenStreetMap
+    relation 19798418). Which parts are public space was not worked out
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -31,16 +32,23 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Corporation Street (OpenStreetMap way 333234114)
+    title: New Victoria (OpenStreetMap relation 19798418)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/333234114
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/relation/19798418
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: PIC completes first build-to-rent project
+    publisher: Professional Pensions
+    url: https://www.professionalpensions.com/news/4132825/pic-completes-build-rent-project
+    document_date: 2023-10-09
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Public space and landscaping made with 520 homes in two towers beside Victoria station.
-  The developer says it has delivered extensive public spaces there. The 2016 plans were for
-  land owned by the public body that runs the railways. The roof garden is for residents.
-  Who may use the space at street level today was not checked. The pages read do not say who
-  owns it or state a legal right of public access.
+  Public space and landscaping made with 520 homes in two towers beside Victoria
+  station. The homes were finished in October 2023. The developer says it has delivered
+  extensive public spaces there. The 2016 plans were for land owned by the public body
+  that runs the railways. The roof garden is for residents. No page was found that says
+  who may use the space at street level today.

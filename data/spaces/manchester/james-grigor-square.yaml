@@ -23,6 +23,16 @@ ownership:
 access:
   basis: unknown
   sources: [s5, s6]
+features:
+  - kind: planting
+    note: Lawns and trees
+    source: s2
+  - kind: events
+    note: Outdoor screenings and family events
+    source: s2
+  - kind: food_and_drink
+    note: A coffee kiosk opened in 2022
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -77,5 +87,4 @@ summary: >-
   2023 planning statement calls it public green space, well used at lunchtimes and for
   outdoor screenings and family events. In April 2023 the council gave permission until
   11 April 2025 for a marketing suite on part of it; the pages read do not say whether
-  that is still there. The documents read do not set opening hours or a legal right of
-  public access.
+  that is still there.

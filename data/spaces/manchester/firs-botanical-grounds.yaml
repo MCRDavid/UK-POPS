@@ -3,23 +3,34 @@ id: manchester/firs-botanical-grounds
 name: The Firs Botanical Grounds, Fallowfield
 council: manchester
 status: partly_open
-space_type: other
+space_type: park
 level: ground
 location:
-  osm_point: way/23014096
+  osm_point: way/958956810
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth Lane
-    at postcode M14 6HE (way 23014096, read 22 December 2026), the road the university gives
-    as the address, not at the garden itself
+    Placed in the middle of the area mapped as the Firs Environmental Research Station
+    (OpenStreetMap way 958956810)
+  accuracy: exact
+  outline:
+    osm: [way/958956810]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the Firs Environmental Research Station, which
+      holds the greenhouses. Other parts of the grounds may not be included
 ownership:
   type: unknown
   manager: The University of Manchester
   sources: [s4]
 access:
   basis: unknown
+  hours_kind: set
   free_to_enter: "yes"
   hours: Open days only, such as 24 April 2026, 10am to 3pm
   sources: [s1, s4, s5]
+features:
+  - kind: planting
+    note: An old plant collection and greenhouses
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,10 +48,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Whitworth Lane (OpenStreetMap way 23014096)
+    title: The Firs Botanical Grounds, Fallowfield (OpenStreetMap way 958956810)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/23014096
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/958956810
+    checked: 2026-12-24
   s4:
     kind: listing
     title: "Lost Gardens of Fallowfield: Botanical Grounds open days"
@@ -62,5 +73,4 @@ summary: >-
   A university research garden in Fallowfield with greenhouses and an old plant
   collection. The public can visit on free open days, such as 24 April 2026, and the
   university gives a contact for arranging a visit at other times. It says it hopes to
-  turn the site into a botanical garden for the city. The pages read do not say who owns
-  the land or state a legal right of public access.
+  turn the site into a botanical garden for the city.

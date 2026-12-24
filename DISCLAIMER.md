@@ -18,7 +18,7 @@ Use this wording at the top of the README and in the footer of every page of the
 - Much of its code and text is written with an AI assistant (Claude Code) and reviewed by a
   person who is still learning. Expect mistakes.
 - It is not affiliated with, endorsed by or connected to any council, landowner, estate
-  manager or public body. Names of organisations are used only to say who owns or runs a
+  manager or public body. Names of organisations are used only to say who looks after a
   space, or where information comes from.
 
 ## Not legal advice

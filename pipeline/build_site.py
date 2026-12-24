@@ -23,7 +23,6 @@ import argparse
 import csv
 import io
 import json
-import math
 import re
 import shutil
 import sys
@@ -33,7 +32,9 @@ from urllib.parse import quote, urlencode, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
+from pipeline import places
 from pipeline.outlines import CREDIT as OSM_CREDIT
+from pipeline.places import metres
 from pipeline.validate import DATA, validate
 from schema.models import BASIS_LABELS, LEGAL_BASES, Ownership, Space
 
@@ -204,6 +205,23 @@ BASIS_GROUPS = {
         "shape": "diamond",
     },
 }
+# What each reason means, for the about page. The evidence each one needs is in blueprint
+# section 3.3.
+BASIS_MEANINGS = {
+    "public_highway": "The council's record shows the route is a highway: a road or path that "
+    "everyone has the right to use.",
+    "planning_obligation": "A legal agreement made with planning permission, often called a "
+    "section 106 agreement, says the public must be able to use the space.",
+    "planning_condition": "A condition of a planning permission says the public must be able "
+    "to use the space.",
+    "lease_or_licence": "A lease or licence of the land says the public must be able to use it.",
+    "public_land": "A council or other public body owns the land.",
+    "permissive": "The space is open, and no legal duty to keep it open was found. The owner "
+    "could change that.",
+    "customers_only": "The place says it is for its customers.",
+    "unknown": "No document has been read that settles it. This does not mean the space is "
+    "closed, or that nobody has a right to use it.",
+}
 # Ownership groups. Each colour has a contrast of at least 4.5:1 with white (the letter
 # and the ring round each symbol) and at least 3:1 with the light map background.
 OWNER_GROUPS = {
@@ -351,6 +369,13 @@ VERIFICATION_LABELS = {
     "unverified": "Not yet checked against a primary document",
     "document_checked": "Checked against the documents listed below",
     "site_checked": "Checked against the documents below and on a site visit",
+}
+OWNERSHIP_ANSWERS = {
+    "private": "A private owner, confirmed by a document",
+    "public_private_partnership": "A public and private partnership, confirmed by a document",
+    "public_body": "A council or other public body, confirmed by a document",
+    "charity": "A charity, confirmed by a document",
+    "university": "A university, confirmed by a document",
 }
 OWNERSHIP_LABELS = {
     "private": "Private",
@@ -636,7 +661,7 @@ def has(space: Space) -> list[str]:
     return found + [feature.kind for feature in space.features]
 
 
-def index_entry(space: Space) -> dict:
+def index_entry(space: Space, place: dict | None = None) -> dict:
     """What the map, the filters and the lists beside them need to know about a space. A
     point from OpenStreetMap is not here: it stays in osm-geometry.geojson (ODbL)."""
     entry = {
@@ -663,6 +688,9 @@ def index_entry(space: Space) -> dict:
         entry["hours_kind"] = space.access.hours_kind
     if has(space):
         entry["has"] = has(space)
+    if place:
+        words = [place.get("postcode"), place.get("ward"), place.get("stop", {}).get("name")]
+        entry["near"] = " ".join(word for word in words if word)
     if space.location.accuracy in LOCATION_NOTES:
         entry["where"] = LOCATION_NOTES[space.location.accuracy]
     if space.location.point:
@@ -670,7 +698,7 @@ def index_entry(space: Space) -> dict:
     return entry
 
 
-def space_index(spaces: list[Space], councils: list) -> dict:
+def space_index(spaces: list[Space], councils: list, near: dict[str, dict]) -> dict:
     """assets/space-index.json: every space, and the words for the codes in it."""
     return {
         "labels": {
@@ -681,7 +709,7 @@ def space_index(spaces: list[Space], councils: list) -> dict:
             "owner": {key: group["short"] for key, group in OWNER_GROUPS.items()},
         },
         "sets": {"owner": {key: list(groups) for key, (_, groups) in OWNER_SETS.items()}},
-        "spaces": [index_entry(space) for space in spaces],
+        "spaces": [index_entry(space, near.get(space.id)) for space in spaces],
     }
 
 
@@ -829,6 +857,26 @@ def spaces_csv(spaces: list[Space]) -> str:
     return buffer.getvalue()
 
 
+def facts_known(spaces: list[Space]) -> list[tuple[str, int]]:
+    """How many spaces have each fact, for the about page."""
+    return [
+        (words, sum(1 for space in spaces if known(space)))
+        for words, known in (
+            ("Whether it is open, planned or closed", lambda s: s.status != "unknown"),
+            (
+                "Who owns it, from a document",
+                lambda s: s.ownership.type != "unknown" and s.ownership.how_known != "applicant",
+            ),
+            ("Who is likely to own it", lambda s: s.ownership.how_known == "applicant"),
+            ("What keeps it open", lambda s: s.access.basis != "unknown"),
+            ("Its opening hours", lambda s: s.access.hours or s.access.hours_kind != "unknown"),
+            ("Who looks after it", lambda s: s.ownership.manager),
+            ("Whether it is step-free", lambda s: s.access.step_free != "unknown"),
+            ("Its outline on the map", lambda s: s.location.outline is not None),
+        )
+    ]
+
+
 PARAGRAPH_LENGTH = 260
 
 
@@ -879,24 +927,17 @@ def not_yet_known(space: Space) -> list[str]:
     return [words for words, is_missing in missing if is_missing]
 
 
-EARTH_RADIUS = 6371000  # metres
 NEARBY_LIMIT = 1000  # metres
 NEARBY_COUNT = 4
 
 
-def distance(a: tuple[float, float], b: tuple[float, float]) -> float:
-    """Metres between two [longitude, latitude] points, near enough over a city."""
-    across = math.radians(b[0] - a[0]) * math.cos(math.radians((a[1] + b[1]) / 2))
-    return math.hypot(across, math.radians(b[1] - a[1])) * EARTH_RADIUS
-
-
-def about_distance(metres: float) -> str:
+def about_distance(away: float) -> str:
     """A distance as people say it: points are rarely exact, so it is rounded."""
-    if metres < 75:
-        return "next to it"
-    if metres < 975:
-        return f"about {round(metres / 50) * 50} metres away"
-    return "about 1 kilometre away"
+    if away < 75:
+        return "less than 100 metres"
+    if away < 975:
+        return f"about {round(away / 50) * 50} metres"
+    return "about 1 kilometre"
 
 
 def nearby(
@@ -905,11 +946,54 @@ def nearby(
     """The closest other spaces, with how far away each is in a straight line."""
     here = points[space.id]
     found = sorted(
-        ((distance(here, points[other.id]), other) for other in spaces if other.id != space.id),
+        ((metres(here, points[other.id]), other) for other in spaces if other.id != space.id),
         key=lambda pair: pair[0],
     )
-    close = [(metres, other) for metres, other in found if metres <= NEARBY_LIMIT]
-    return [(other, about_distance(metres)) for metres, other in close[:NEARBY_COUNT]]
+    close = [(away, other) for away, other in found if away <= NEARBY_LIMIT]
+    return [(other, f"{about_distance(away)} away") for away, other in close[:NEARBY_COUNT]]
+
+
+FIRST_LIST = 12  # as many as results.js shows at a time
+
+
+def first_list(spaces: list[Space], points: dict[str, tuple[float, float]]) -> list[Space]:
+    """What the list beside the map holds before the map has loaded: the open spaces nearest
+    the middle of it, in the order results.js will use, so nothing jumps when it takes over."""
+    return sorted(
+        spaces, key=lambda s: (s.status not in OPEN_STATUSES, metres(CENTRE, points[s.id]))
+    )[:FIRST_LIST]
+
+
+def choice_counts(spaces: list[Space]) -> dict[tuple[str, str], int]:
+    """How many spaces each quick filter finds, by (filter, value). filters.js keeps the
+    counts up to date once it runs."""
+    found: dict[tuple[str, str], int] = {}
+    for space in spaces:
+        for key in (
+            ("status", group_of(STATUS_GROUPS, space.status)),
+            ("type", space.space_type),
+            ("basis", basis_group(space.access.basis)),
+        ):
+            found[key] = found.get(key, 0) + 1
+    return found
+
+
+STOP_LABELS = {"tram": "{} tram stop", "rail": "{} station", "bus": "{} bus stop"}
+
+
+def where(space: Space, place: dict | None) -> str:
+    """Where a space is in words, from data/places.json: near which postcode and stop."""
+    if not place or space.location.accuracy == "rough":
+        return ""
+    parts = []
+    if "postcode" in place:
+        parts.append(f"Near {place['postcode']}, in {place['ward']} ward.")
+    else:
+        parts.append(f"In {place['ward']} ward.")
+    if stop := place.get("stop"):
+        name = STOP_LABELS[stop["kind"]].format(stop["name"])
+        parts.append(f"The nearest stop is {name}, {about_distance(stop['metres'])} away.")
+    return " ".join(parts)
 
 
 def directions(point: tuple[float, float]) -> dict[str, str]:
@@ -1010,6 +1094,7 @@ def build(
         )
     councils = checked.councils
     spaces = sorted(checked.spaces.values(), key=lambda s: (councils[s.council].name, s.name))
+    near = places.current(places.load(data), checked.points)
     version = _package("maplibre-gl")["version"]
     if version != MAPLIBRE_VERSION:
         raise BuildError(
@@ -1089,7 +1174,9 @@ def build(
             "level": LEVEL_LABELS,
             "verification": VERIFICATION_LABELS,
             "ownership": OWNERSHIP_LABELS,
+            "owner_answer": OWNERSHIP_ANSWERS,
             "kind": SOURCE_KIND_LABELS,
+            "basis_meaning": BASIS_MEANINGS,
             "answer": ANSWER_LABELS,
             "booking": BOOKING_LABELS,
             "hours": HOURS_LABELS,
@@ -1109,6 +1196,9 @@ def build(
         "paragraphs": paragraphs,
         "visit_answer": visit_answer,
         "not_yet_known": not_yet_known,
+        "facts_known": facts_known,
+        "counts": choice_counts(spaces),
+        "council_names": {council.id: council_short(council.name) for council in councils.values()},
         "directions": directions,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
@@ -1142,7 +1232,7 @@ def build(
     (out / "data" / "osm-geometry.geojson").write_text(data_files["osm"], encoding="utf-8")
     (out / "data" / "spaces.csv").write_text(data_files["csv"], encoding="utf-8")
     # The map, the filters and the search read this file.
-    index = space_index(spaces, [council for council, _ in by_council])
+    index = space_index(spaces, [council for council, _ in by_council], near)
     (out / "assets" / "space-index.json").write_text(
         json.dumps(index, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8"
     )
@@ -1158,6 +1248,7 @@ def build(
             description=description,
             spaces=spaces,
             by_council=by_council,
+            first_list=first_list(spaces, checked.points),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
@@ -1176,6 +1267,7 @@ def build(
             source_numbers={name: number for number, name in enumerate(space.sources, start=1)},
             council=councils[space.council],
             nearby=nearby(space, spaces, checked.points),
+            where=where(space, near.get(space.id)),
             out_of_date=space.may_be_out_of_date(today),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
@@ -1209,6 +1301,7 @@ def build(
         f"built {len(written)} pages ({len(spaces)} spaces, {len(councils)} councils) and 404.html",
         f"added MapLibre GL JS {version} to {vendor.relative_to(out)}",
         f"map style: {config['style']}",
+        f"{len(near)} spaces have a nearest postcode and stop (python -m pipeline.places)",
         f"wrote sitemap.xml listing {len(written)} pages ({date.today().isoformat()})",
     ]
 

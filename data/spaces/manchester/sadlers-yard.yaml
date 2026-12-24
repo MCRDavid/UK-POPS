@@ -34,6 +34,13 @@ access:
     - text: Dogs must be on a lead (the estate's rule for its gardens)
       source: s8
   sources: [s9, s10, s8]
+features:
+  - kind: seating
+    note: Benches, in the approved plans
+    source: s2
+  - kind: events
+    note: Events and markets
+    source: s3
 sources:
   s1:
     kind: decision_notice
@@ -130,5 +137,4 @@ summary: >-
   asked for details including a management and maintenance strategy. A 2022 variation
   replaced this with a condition to carry out the landscaping to approved drawings. A
   2022 officer report calls the link to Miller Street a public walkway. A company signed
-  that application as sole owner of the New Century Hall site. The documents read do not
-  say who owns the square or state a legal right of public access.
+  that application as sole owner of the New Century Hall site.

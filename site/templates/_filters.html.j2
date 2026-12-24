@@ -1,11 +1,12 @@
 {# Search and filters, shared by the map page and the list of all spaces (filters.js).
-   Hidden until JavaScript runs. Only filters that could change something are written
+   Written with its counts, so nothing moves when JavaScript takes over; without
+   JavaScript, no-script.css hides it. Only filters that could change something are written
    (filter_choices in pipeline/build_site.py). #}
-<form class="finder" id="filters" hidden aria-labelledby="filters-heading" data-index="{{ root }}assets/space-index.json" data-page="{{ finder_page }}">
+<form class="finder" id="filters" aria-labelledby="filters-heading" data-index="{{ root }}assets/space-index.json" data-page="{{ finder_page }}">
   <h2 id="filters-heading" class="visually-hidden">Find a space</h2>
   <div class="finder-row">
     <div class="finder-search">
-      <label for="filter-search">Search name, street or area</label>
+      <label for="filter-search">Search name, postcode or area</label>
       <input type="search" id="filter-search" name="q" autocomplete="off" enterkeyhint="search">
     </div>
     {% if finder_page == "map" %}
@@ -15,16 +16,16 @@
   </div>
   <div class="chips" id="filter-chips" role="group" aria-label="Quick filters">
     {% if "open" in filters.statuses %}
-    <button type="button" class="chip" data-filter="status" data-value="open" aria-pressed="false">Open <span data-count></span></button>
+    <button type="button" class="chip" data-filter="status" data-value="open" aria-pressed="false">Open <span data-count>{{ counts[("status", "open")] }}</span></button>
     {% endif %}
     {% if "not_yet" in filters.statuses %}
-    <button type="button" class="chip" data-filter="status" data-value="not_yet" aria-pressed="false">Planned <span data-count></span></button>
+    <button type="button" class="chip" data-filter="status" data-value="not_yet" aria-pressed="false">Planned <span data-count>{{ counts[("status", "not_yet")] }}</span></button>
     {% endif %}
     {% for type, text in (("park", "Parks"), ("square", "Squares"), ("route", "Walkways")) if type in filters.types %}
-    <button type="button" class="chip" data-filter="type" data-value="{{ type }}" aria-pressed="false">{{ text }} <span data-count></span></button>
+    <button type="button" class="chip" data-filter="type" data-value="{{ type }}" aria-pressed="false">{{ text }} <span data-count>{{ counts[("type", type)] }}</span></button>
     {% endfor %}
     {% if filters.secured %}
-    <button type="button" class="chip" data-filter="basis" data-value="secured" aria-pressed="false">Access secured <span data-count></span></button>
+    <button type="button" class="chip" data-filter="basis" data-value="secured" aria-pressed="false">Access secured <span data-count>{{ counts[("basis", "secured")] }}</span></button>
     {% endif %}
   </div>
   <div class="filter-panel" id="filter-panel" hidden>
@@ -124,9 +125,10 @@
       <label for="filter-free">Only places recorded as free to enter</label>
     </div>
     {% endif %}
+    <button type="button" id="filter-done" class="button">Show {{ spaces | length }} spaces</button>
   </div>
   <div class="finder-foot">
-    <p id="filter-count" class="filter-count" role="status"></p>
+    <p id="filter-count" class="filter-count" role="status">All {{ spaces | length }} spaces</p>
     <button type="reset" id="filter-clear" class="button-link" hidden>Clear all</button>
     <a id="filter-switch" href="{{ switch_href }}" data-base="{{ switch_href }}">{{ switch_text }}</a>
   </div>

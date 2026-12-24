@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/sampson-square-moss-side
 name: Sampson Square, Moss Side
@@ -11,12 +11,26 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Sampson
     Square footpath (way 1229989808, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1229989808, way/804679875]
+    source: s3
+    how_drawn: >-
+      Approximate: the grass and trees between the footpaths and the homes around the square
+    approximate: true
 ownership:
   type: private
   sources: [s2]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: As planned in 2010
+    source: s2
+  - kind: planting
+    note: Grass and trees
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -38,19 +52,18 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Sampson Square footpath (OpenStreetMap way 1229989808)
+    title: Map of Sampson Square, Moss Side (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1229989808
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.45926/-2.24013
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   An open square of grass, trees and paths in the Monton Street housing estate, there
   since the 1970s and used as a way through. In 2010 a housing trust, named as the
   landowner, planned to improve it with new surfaces, planting and play equipment. The
   design statement says the site will be open to the public, with railings to separate
   the front of the homes from the public part. The council gave planning permission on
-  22 July 2010 and asked for a maintenance plan to be followed from then on. Whether the
-  work was done as planned was not checked. The documents read do not set opening hours
-  or state a legal right of public access.
+  22 July 2010 and asked for a maintenance plan to be followed from then on. No page was
+  found that shows whether the work was done as planned.

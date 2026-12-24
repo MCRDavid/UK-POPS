@@ -7,10 +7,11 @@ status: partly_open
 space_type: courtyard
 level: ground
 location:
-  point: [-2.254759, 53.477247]
+  osm_point: way/590377952
   how_placed: >-
-    Placed at the centre of postcode M3 4JP (postcodes.io, read 22 December 2026), the
-    museum's postcode. The edges of the yard were not checked against the approved plans
+    Placed on the open ground between the Great Western Warehouse and the Power Hall, inside
+    the museum site (OpenStreetMap way 590377952). The edges of the yard were not worked out
+  accuracy: nearby
 ownership:
   type: unknown
   manager: The Science and Industry Museum, part of the Science Museum Group
@@ -28,6 +29,13 @@ access:
   step_free_note: An October 2025 report says the yard now gives accessible routes
   step_free_source: s6
   sources: [s4, s5, s6, s7, s8]
+features:
+  - kind: seating
+    note: Fixed seats, in the plans approved in 2024
+    source: s2
+  - kind: planting
+    note: Planters, in the plans approved in 2024
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -84,6 +92,12 @@ sources:
     url: https://architectsdatafile.co.uk/?p=381957
     document_date: 2026-07-08
     checked: 2026-12-23
+  s9:
+    kind: openstreetmap
+    title: Science and Industry Museum (OpenStreetMap way 590377952)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/590377952
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -97,5 +111,4 @@ summary: >-
   station and viaduct were still closed for repairs when the page was read in December
   2026. The museum says the yard is the first step towards a 1 km accessible walking
   loop through its site. Entry to the museum is free. Condition 11 asks for a landscape
-  management plan before each phase is used. The pages read do not say who owns the
-  land, and the legal basis for public access is not yet confirmed.
+  management plan before each phase is used.

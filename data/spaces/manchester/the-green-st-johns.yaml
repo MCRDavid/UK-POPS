@@ -6,15 +6,24 @@ status: open
 space_type: square
 level: ground
 location:
-  point: [-2.25642, 53.477953]
+  osm_point: way/1369685227
   how_placed: >-
-    Placed at the centre of postcode M3 4AP (postcodes.io, read 22 December 2026), the
-    postcode the square's own website gives
+    Placed in the middle of the paved square mapped beside Aviva Studios (OpenStreetMap way
+    1369685227)
+  accuracy: exact
+  outline:
+    osm: [way/1369685227]
+    source: s7
+    how_drawn: >-
+      Approximate: the paved square mapped in OpenStreetMap beside Aviva Studios and Goods
+      Yard Street. The map does not name it
+    approximate: true
 ownership:
   type: private
   sources: [s2]
 access:
   basis: unknown
+  hours_kind: set
   hours: >-
     Noon to 10pm daily in the summer season (June to August 2026). Winter hours were not
     found
@@ -27,6 +36,13 @@ access:
         refuse admission
       source: s5
   sources: [s1, s3, s4]
+features:
+  - kind: events
+    note: A big screen and events
+    source: s1
+  - kind: food_and_drink
+    note: A bar
+    source: s1
 sources:
   s1:
     kind: other
@@ -68,6 +84,12 @@ sources:
     publisher: St John's Estate Limited / Allied London
     url: https://www.stjohnsmanchester.com/
     checked: 2026-12-23
+  s7:
+    kind: openstreetmap
+    title: Map of The Green, St John's (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.47832/-2.25622
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -78,5 +100,4 @@ summary: >-
   are for the summer season. In December 2026 a winter restaurant and bar under canvas
   was set up on the square, and the pages read do not say how much space is left for
   people who are not customers. A 2023 estate handbook calls St John's a privately owned
-  estate, and the estate's website says Form Property manages it. The pages read do not
-  state a legal right of public access.
+  estate, and the estate's website says Form Property manages it.

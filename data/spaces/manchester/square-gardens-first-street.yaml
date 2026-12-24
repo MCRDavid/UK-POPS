@@ -8,17 +8,29 @@ status: partly_open
 space_type: square
 level: ground
 location:
-  point: [-2.244902, 53.471443]
+  osm_point: way/1217569813
   how_placed: >-
-    Placed at the centre of postcode M15 6AE, the address of a commercial unit in the
-    development (postcodes.io, read 21 December 2026), not at the square itself
+    Placed beside the Acer building, inside the Square Gardens site (OpenStreetMap way
+    1217569813). The edges of the square and park were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
   sources: [s1, s2, s3]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 28 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s10]
+features:
+  - kind: planting
+    note: Trees and open green space, as planned
+    source: s7
+  - kind: seating
+    note: As planned
+    source: s7
 sources:
   s1:
     kind: decision_notice
@@ -117,6 +129,12 @@ sources:
     url: https://www.placenorthwest.co.uk/?p=465363
     document_date: 2019-09-26
     checked: 2026-12-23
+  s14:
+    kind: openstreetmap
+    title: Acer, Square Gardens (OpenStreetMap way 1217569813)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1217569813
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -131,5 +149,4 @@ summary: >-
   as vacant that month. Condition 10 covers the public realm, including how its publicly
   accessible areas are managed, and the council approved those details for the first
   phase on 2 July 2025. The section 106 agreement says companies own or lease parts of
-  the site and the council owns the freehold of another part. The documents read do not
-  set a legal right of public access.
+  the site and the council owns the freehold of another part.

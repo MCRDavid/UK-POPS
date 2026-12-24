@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/darras-road-community-space
 name: Darras Road Community Space
@@ -9,14 +9,22 @@ level: ground
 location:
   osm_point: way/637034261
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Darras Road
-    (way 637034261, read 23 December 2026)
+    Placed at the corner of Darras Road and Levenshulme Road (OpenStreetMap way 637034261),
+    where the documents describe the site. The space itself is not mapped
+  accuracy: nearby
 ownership:
   type: private
   sources: [s2, s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A grassed mound, slide and sand pit, as planned in 2014
+    source: s2
+  - kind: planting
+    note: Raised beds and fruit trees, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -52,7 +60,7 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A small green space on the corner of Darras Road and Levenshulme Road in Gorton,
   planned on the site of old garages that had been closed off to the public. The design
@@ -61,5 +69,5 @@ summary: >-
   and a new path to Levenshulme Road. The council gave planning permission on 17
   November 2014 and asked for a long term management plan. The design statement says a
   housing association was the majority landowner. The point on the map is on Darras
-  Road, not on the space itself. Whether it was built as planned was not checked. The
-  documents read do not state a legal right of public access.
+  Road, not on the space itself. No page was found that shows whether it was built as
+  planned.

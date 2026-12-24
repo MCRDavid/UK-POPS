@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/back-turner-street-pocket-park
 name: Pocket park at Back Turner Street, Shudehill
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -12,10 +12,12 @@ location:
     Street (way 198647720, read 22 December 2026), the street the site is on, not at the
     park itself
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s3]
 access:
   basis: unknown
-  sources: []
+  sources: [s4, s5, s3]
 sources:
   s1:
     kind: news
@@ -30,12 +32,47 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/198647720
     checked: 2026-12-22
+  s3:
+    kind: committee_report
+    title: >-
+      Committee report for application 126638/FO/2020 (Back Turner Street and Shudehill)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuV2uIAF
+    planning_reference: 126638/FO/2020
+    clause: Applicant, and the section on the pocket park
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Glassworks | Projects - Domis Construction
+    publisher: Domis Construction
+    url: https://www.domisconstruction.co.uk/?p=674
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 126638/FO/2020 (Back Turner Street and Shudehill)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuQcbIAF
+    planning_reference: 126638/FO/2020
+    clause: >-
+      Conditions 5 (public realm details) and 32 (full disabled access to the public
+      realm)
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Salboy swaps residential for offices at long-running Shudehill site
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/salboy-swaps-residential-for-offices-at-long-running-shudehill-site/
+    document_date: 2020-04-06
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A small park that was part of plans for a 17-storey building and a restored warehouse
-  between Back Turner Street, High Street and Shudehill. A June 2019 report said the
-  council's planning committee had approved the plans, which also had a walkway through the
-  centre. Whether the park was built was not confirmed. The page read does not say who owns
-  it or state a legal right of public access.
+  A small park with a cherry tree on High Street, next to an office building called
+  Glassworks between Back Turner Street and Shudehill. The builder lists the scheme,
+  including the park, as complete in December 2022. Homes had been approved there in
+  2019, but the developer changed the plans to offices in 2020 (126638/FO/2020). The
+  council report for that application says the park would be an amenity space for local
+  residents and people using the area. Condition 5 covers the details of the public
+  realm, and condition 32 asks for full disabled access to all of it.

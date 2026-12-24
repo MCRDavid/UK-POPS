@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/adair-street-hotel-square
 name: Square by the Leonardo Hotel, Adair Street
 council: manchester
@@ -18,10 +18,16 @@ location:
       The paved area mapped in OpenStreetMap between the Leonardo Hotel, Victoria House and
       The Castings
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s5, s4]
+features:
+  - kind: food_and_drink
+    note: Cafe bar, planned in 2020
+    source: s1
 sources:
   s1:
     kind: news
@@ -43,12 +49,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1581220786
     checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Approval of details CDN/19/1042 (landscaping, Adair Street hotel)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PugrIIAR
+    planning_reference: CDN/19/1042
+    clause: Applicant (a company) and condition 11
+    document_date: 2020-03-11
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 122599/FO/2019 (Adair Street hotel)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Puu9aIAB
+    planning_reference: 122599/FO/2019
+    clause: >-
+      Conditions 11 (landscaping and management of the public realm) and 37 (when each
+      part must be finished)
+    document_date: 2019-09-23
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A planted square beside a hotel near Piccadilly station. In 2020 the developer said it was
-  creating a public square with a cafe bar, as outside space that anyone could enjoy. A
-  March 2022 report said the hotel and square were being built and due to open that spring.
-  The state of the square today was not checked. The pages read do not say who owns it or
-  state a legal right of public access.
+  A planted square beside a hotel near Piccadilly station. The council approved the
+  hotel and its public realm on 23 September 2019 (122599/FO/2019). Condition 37 says
+  the first part of the landscaping had to be finished before the hotel opened. The
+  second part had to follow within two years of the closure of Epworth Street to traffic
+  being approved, or of some land rights being released. The council approved the
+  landscaping and maintenance details on 11 March 2020 (CDN/19/1042). In 2020 the
+  developer said it was creating a public square with a cafe bar, as outside space that
+  anyone could enjoy. A March 2022 report said the hotel and square were due to open
+  that spring. No recent page about the square was found.

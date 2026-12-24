@@ -1,0 +1,45 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/sampson-square-moss-side",
+  "osm": [
+   "way/1229989808",
+   "way/804679875"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.240505,
+     53.459223
+    ],
+    [
+     -2.239888,
+     53.459106
+    ],
+    [
+     -2.239768,
+     53.459295
+    ],
+    [
+     -2.240129,
+     53.459376
+    ],
+    [
+     -2.2404,
+     53.45934
+    ],
+    [
+     -2.240505,
+     53.459223
+    ]
+   ]
+  ]
+ }
+}

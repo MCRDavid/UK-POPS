@@ -1,15 +1,16 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/phoenix-ironworks-courtyard
 name: Public courtyard at Phoenix Ironworks, Ancoats
 council: manchester
-status: approved
+status: under_construction
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/1246946581
+  osm_point: way/1348583311
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Radium Street
-    in Ancoats (way 1246946581, read 23 December 2026), a street beside the site
+    Placed in the middle of the site mapped off Radium Street (OpenStreetMap way
+    1348583311), not at the courtyard itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +33,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Radium Street (OpenStreetMap way 1246946581)
+    title: Phoenix Ironworks (OpenStreetMap way 1348583311)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1246946581
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1348583311
+    checked: 2026-12-24
   s4:
     kind: council_report
     title: Officer report for application 137346/FO/2023 (Phoenix Ironworks)
@@ -60,15 +61,22 @@ sources:
     planning_reference: 137346/FO/2023
     clause: Recitals (who holds the land)
     checked: 2026-12-23
+  s7:
+    kind: other
+    title: Pheonix Iron Works
+    publisher: Mayo Civil Engineering
+    url: https://mayocivils.com/projects/pheonix-iron-works
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A courtyard called the Makers' Yard, planned with 256 homes between Naval Street,
   Poland Street, Jersey Street and Radium Street. The council gave planning permission
-  on 12 December 2023. The officer report says independent craft makers would be its
-  main users. Public access would be managed, through the building off Jersey Street,
-  and a sunken square with seating could host events and pop-up stalls. Residents would
-  have a separate private garden. The planning agreement says a private company and the
-  council each held parts of the site. Whether building has started was not checked. The
-  documents read do not set opening hours or state a legal right of public access.
+  on 12 December 2023. A building contractor's page, read in December 2026, lists the
+  foundations and concrete frame as work in progress. The officer report says
+  independent craft makers would be the yard's main users. Public access would be
+  managed, through the building off Jersey Street, and a sunken square with seating
+  could host events and pop-up stalls. Residents would have a separate private garden.
+  The planning agreement says a private company and the council each held parts of the
+  site.

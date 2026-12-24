@@ -1,20 +1,34 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/new-islington-marina
 name: New Islington Marina
 council: manchester
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
-  osm_point: node/2286547171
+  osm_point: way/1585487641
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Islington
-    Marina (node 2286547171, read 22 December 2026)
+    Placed on the paved area mapped beside the marina (OpenStreetMap way 1585487641)
+  accuracy: exact
+  outline:
+    osm: [way/1585487641, way/1585487640, way/1585487645, way/1585487644]
+    source: s2
+    how_drawn: >-
+      The paved areas mapped in OpenStreetMap along the northern and eastern edges of the
+      marina
 ownership:
   type: unknown
+  manager: >-
+    Plumlife Management for the estate (contract to 2030). Waterpride manages the
+    moorings
+  sources: [s1]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Around a marina
+    source: s1
 sources:
   s1:
     kind: other
@@ -25,10 +39,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: New Islington Marina (OpenStreetMap node 2286547171)
+    title: Map of New Islington Marina (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/2286547171
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.48365/-2.22368
+    checked: 2026-12-24
   s3:
     kind: decision_notice
     title: Register record with the decision on application 075470/FO/2005/N1 (water park)
@@ -38,14 +52,22 @@ sources:
     clause: Proposal and condition 18 (access for disabled people to all areas)
     document_date: 2005-09-02
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: Management contract out for New Islington
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=477398
+    document_date: 2017-03-08
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  The waterside around a marina between the Rochdale and Ashton canals, next to Cotton Field
-  Park. The managing agent says the marina and the park make up the New Islington Estate,
-  which is open to the public, and that residents of about 1,000 nearby homes pay for its
-  upkeep, with other income. The moorings are managed separately. The page read does not say
-  who owns the waterside, set opening hours or state a legal right of public access.
-  The council approved a water park here on 2 September
-  2005, with new canal arms and public open space (075470/FO/2005/N1).
+  The waterside around a marina between the Rochdale and Ashton canals, next to Cotton
+  Field Park. The managing agent says the marina and the park make up the New Islington
+  Estate, which is open to the public, and that residents of about 1,000 nearby homes
+  pay for its upkeep, with other income. Its management contract runs until 2030. A
+  separate operator manages the waterways and the moorings. The council approved a water
+  park here on 2 September 2005, with new canal arms and public open space
+  (075470/FO/2005/N1). Condition 18 of that permission covers access for disabled
+  people.

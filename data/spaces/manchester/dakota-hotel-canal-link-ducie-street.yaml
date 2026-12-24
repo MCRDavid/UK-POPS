@@ -9,15 +9,32 @@ level: ground
 location:
   osm_point: way/770753616
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Dakota
-    Manchester hotel (way 770753616, read 23 December 2026). The route is beside the
-    hotel's eastern side, not at this point
+    Placed on the ground between the eastern side of the Dakota Hotel and the building site
+    next door
+  accuracy: exact
+  outline:
+    osm: [way/770753616, way/684732532, way/770753614]
+    source: s3
+    how_drawn: >-
+      Approximate: the ground between the eastern side of the Dakota Hotel and the building
+      site next door, from Ducie Street to the canal path
+    approximate: true
 ownership:
   type: private
   sources: [s6]
 access:
   basis: unknown
   sources: [s1]
+features:
+  - kind: seating
+    note: Terraced seating walls, in the landscape schedule
+    source: s1
+  - kind: planting
+    note: Trees and rain gardens, in the landscape schedule
+    source: s1
+  - kind: water
+    note: Beside the canal basin
+    source: s1
 sources:
   s1:
     kind: management_plan
@@ -41,10 +58,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Dakota Manchester (OpenStreetMap way 770753616)
+    title: Map of Ducie Street to canal basin link, Dakota Hotel (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/770753616
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48049/-2.22991
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision notice for application 114818/FO/2016 (Dakota Hotel)
@@ -81,6 +98,4 @@ summary: >-
   114818/FO/2016. The same decision lets the external seating areas run only between
   08:00 and midnight. A 2019 report says a company holds a long lease of the hotel site
   from another company. The 2016 application form also lists the council's highways
-  service among the owners who were told about the plans. The documents read do not say
-  when the route is open to walk through, or state a legal right of public access.
-  Whether it was built as shown was not checked.
+  service among the owners who were told about the plans.

@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/castle-wharf-steps-castlefield
 name: Castle Wharf steps, Chester Road to Castlefield Basin
@@ -23,6 +23,9 @@ ownership:
   sources: [s3]
 access:
   basis: unknown
+  step_free: "no"
+  step_free_note: The approved plan shows steps, not ramps
+  step_free_source: s2
   sources: [s1, s2]
 sources:
   s1:
@@ -67,15 +70,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.47360/-2.25432
     checked: 2026-12-24
+  s6:
+    kind: other
+    title: Castle Wharf, Manchester
+    publisher: Bailey Street Furniture Group
+    url: https://www.bsfg.co.uk/casestudy/castle-wharf-manchester
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Two sets of steps, one at each end of the Castle Wharf flats, linking Chester Road
   with the canalside at Castlefield Basin. The April 2017 permission (113870/FO/2016)
-  describes them as new pedestrian connections, along with new public realm. The
-  approved landscape plan shows gates on the steps. It does not say when the gates are
-  open. The section 106 agreement (a legal agreement made with the permission) says a
-  company owns the site. The council approved the public realm details on 28 June 2024.
-  The documents read do not set opening hours or state a legal right of public access.
-  The plan shows steps, not ramps.
+  describes them as new pedestrian connections, along with new public realm. The flats
+  were finished in August 2021. The approved landscape plan shows gates on the steps. It
+  does not say when the gates are open, and no page was found that does. The section 106
+  agreement (a legal agreement made with the permission) says a company owns the site.
+  The council approved the public realm details on 28 June 2024.

@@ -44,6 +44,13 @@ access:
         one
       source: s9
   sources: [s5, s8, s2, s10]
+features:
+  - kind: events
+    note: Music, events and markets
+    source: s5
+  - kind: water
+    note: River Square is beside the River Irwell
+    source: s5
 sources:
   s1:
     kind: other
@@ -137,5 +144,4 @@ summary: >-
   after the surfaces, lighting, planting and litter. The council made the planning
   applications for the venue and approved the public realm management details in October
   2024, under condition 21 of permission 130034/JO/2021. A 2026 guide says the squares
-  are often open to the public for free, even without a show ticket. The documents read
-  do not say who owns the squares or state a legal right of public access.
+  are often open to the public for free, even without a show ticket.

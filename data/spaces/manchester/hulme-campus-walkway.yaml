@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/hulme-campus-walkway
 name: Walkway between Boundary Lane and Higher Cambridge Street (approved 2014)
@@ -7,18 +7,31 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.240848, 53.468226]
+  osm_point: way/419461794
   how_placed: >-
-    Placed at the grid reference given on the planning application form (384109,
-    396859), converted to latitude and longitude
+    Placed on the walking street mapped between Boundary Lane and Higher Cambridge Street
+    (OpenStreetMap way 419461794)
+  accuracy: exact
+  outline:
+    osm: [way/419461794]
+    source: s4
+    how_drawn: >-
+      The walking street mapped in OpenStreetMap between Boundary Lane and Higher Cambridge
+      Street
 ownership:
   type: unknown
   manager: Manchester Metropolitan University (as planned in 2014)
   sources: [s2, s3]
 access:
   basis: unknown
-  hours: Gates at both ends; the times they are open were still to be agreed in 2014
   sources: [s2]
+features:
+  - kind: planting
+    note: As planned in 2014
+    source: s2
+  - kind: lighting
+    note: At the entrances, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -46,16 +59,23 @@ sources:
     planning_reference: 106482/FO/2014/S1
     clause: Section 30 (ownership certificate B)
     checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: >-
+      Walkway between Boundary Lane and Higher Cambridge Street (approved 2014)
+      (OpenStreetMap way 419461794)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/419461794
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped walking route between Boundary Lane and Higher Cambridge Street in Hulme,
   planned to join two parts of a university campus. Before it was approved, walls and
   fences closed the land to the public. The council gave planning permission on 21
   October 2014. The design statement says the walkway has gates at both ends, so that it
   can be closed at agreed times of day, and that university security staff look after
-  them. Cyclists may use it but it is mainly for walking. The opening times were still
-  to be settled with the council, and the permission does not set any. The application
-  form says that others owned at least part of the land in 2014. The documents read do
-  not confirm that the walkway was built or state a legal right of public access.
+  them. The times were still to be agreed with the council. Cyclists may use the route
+  but it is mainly for walking. The application form says that others owned at least
+  part of the land in 2014. No page was found that shows the walkway was built.

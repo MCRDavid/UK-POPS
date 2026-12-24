@@ -27,6 +27,15 @@ access:
     Events can take up part of the square. An indoor curling venue stood there in the
     winter of 2025 to 2026
   sources: [s6, s7, s8]
+features:
+  - kind: water
+    note: Beside the River Medlock
+    source: s1
+  - kind: lighting
+    source: s1
+  - kind: events
+    note: Temporary events, such as curling in winter 2025
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -107,6 +116,4 @@ summary: >-
   with vehicle access controlled by bollards. The ownership certificate for that
   application (143404/FO/2025, a temporary marquee) names a company as an owner of the
   marquee site. In a June 2021 article the developer said the square might be privately
-  managed but was definitely public realm, and very much open to the public. The
-  documents read do not set opening hours or state a legal right of public access to the
-  square.
+  managed but was definitely public realm, and very much open to the public.

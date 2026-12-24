@@ -10,11 +10,21 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
     route called Leftbank (way 30342931, read 22 December 2026), not at the garden itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s1
+  - kind: water
+    note: Beside the river
+    source: s1
+  - kind: events
+    note: Pop-up events, planned in 2015
+    source: s1
 sources:
   s1:
     kind: news
@@ -39,7 +49,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A garden by the river at Leftbank, on the edge of Spinningfields. Reports when it opened
-  in December 2015 called it a new public area, open all year. No recent page about it was
-  found, so whether it still exists was not confirmed. The pages read do not say who owns it
-  or state a legal right of public access.
+  A garden by the river at Leftbank, on the edge of Spinningfields. Reports when it
+  opened in December 2015 called it a new public area, open all year. No recent page
+  about it was found, so whether it still exists was not confirmed.

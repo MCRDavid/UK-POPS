@@ -3,14 +3,14 @@
  "properties": {
   "id": "oldham/dovestone-reservoir",
   "osm": "way/76145242",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -1.97638,
-   53.5318
+   -1.9763827,
+   53.5317983
   ]
  }
 }

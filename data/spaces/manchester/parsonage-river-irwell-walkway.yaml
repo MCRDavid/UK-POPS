@@ -6,10 +6,11 @@ status: proposed
 space_type: route
 level: ground
 location:
-  osm_point: way/170156790
+  osm_point: way/1579332688
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for St Mary's
-    Parsonage (way 170156790, read 23 December 2026), the street in front of the site
+    Placed on the building site mapped between St Mary's Parsonage and the River Irwell
+    (OpenStreetMap way 1579332688), close to where the walkway is planned
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -27,10 +28,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: St Mary's Parsonage (OpenStreetMap way 170156790)
+    title: Map of the area (OpenStreetMap way 1579332688)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/170156790
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1579332688
+    checked: 2026-12-24
   s3:
     kind: planning_application
     title: Application form for PLA-2026-002506 (Alberton House and Cardinal House)
@@ -56,6 +57,4 @@ summary: >-
   with it calls the space between the buildings a covered, landscaped walkway, with the
   main entrance to the flats opening onto it. The developer expected the first tower to
   finish in August 2031 and the second in April 2034. The applicant is a company, and
-  the application form says other owners were given notice. The documents read do not
-  say whether the walkway would be open at all times, and do not state a legal right of
-  public access.
+  the application form says other owners were given notice.

@@ -215,6 +215,43 @@ def test_without_javascript_every_page_still_works(visit, site):
         v.page.goto(site + path)
         expect(v.page.get_by_role("heading", level=1)).to_be_visible()
         expect(v.page.get_by_role("contentinfo")).to_contain_text("not legal advice")
+    v.page.goto(site)
+    for part in ("#filters", ".map-frame", "#map-status", "#results-panel"):
+        expect(v.page.locator(part)).to_be_hidden()
+    v.page.get_by_role("link", name="list of all 5 spaces").click()
+    expect(v.page.locator("#filters")).to_be_hidden()
+    assert len(_shown(v.page)) == 5
+
+
+@pytest.mark.parametrize("path", ["", "spaces/", "spaces/example/example-square/"])
+def test_nothing_jumps_while_a_page_loads(visit, site, path):
+    v = visit()
+    v.page.add_init_script(
+        "window.moved = 0; new PerformanceObserver((list) => { for (const e of list.getEntries())"
+        " if (!e.hadRecentInput) window.moved += e.value })"
+        ".observe({ type: 'layout-shift', buffered: true })"
+    )
+    v.page.goto(site + path)
+    if path == "":
+        _wait_for_map(v.page)
+        expect(v.page.locator("#results-count")).to_contain_text("on this part of the map")
+    v.page.wait_for_timeout(300)
+    assert v.page.evaluate("() => window.moved") < 0.02
+
+
+def test_what_is_typed_while_the_page_loads_is_not_lost(visit, site):
+    v = visit()
+    waiting = []
+    v.page.route("**/space-index.json", waiting.append)
+    v.page.goto(site + "spaces/", wait_until="commit")
+    v.page.get_by_label("Search name, postcode or area").fill("sky park")
+    v.page.wait_for_function("() => true")
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
+    while not waiting:
+        v.page.wait_for_timeout(20)
+    waiting[0].continue_()
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    assert _shown(v.page) == ["example/example-gardens"]
 
 
 def test_keyboard_skip_link_comes_first_and_every_control_is_reachable(visit, site):
@@ -229,7 +266,7 @@ def test_keyboard_skip_link_comes_first_and_every_control_is_reachable(visit, si
 
     expected = v.page.evaluate(
         "() => Array.from(document.querySelectorAll('a[href], button:not([disabled])'))"
-        ".filter(e => e.offsetParent !== null).length"
+        ".filter(e => e.checkVisibility()).length"  # not those inside the closed key
     )
     reached = set()
     v.page.keyboard.press("Home")
@@ -368,15 +405,77 @@ def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
     assert v.errors == []
 
 
+def test_a_search_of_the_list_shows_the_best_matches_first(visit, site):
+    v = visit()
+    filters = (ROOT / "site/assets/js/filters.js").read_text(encoding="utf-8")
+    v.page.route(
+        "**/filters.js",
+        lambda route: route.fulfill(
+            body=filters.replace("SUGGESTIONS = 6", "SUGGESTIONS = 2"),
+            content_type="text/javascript",
+        ),
+    )
+    v.page.goto(site + "spaces/")
+    best = v.page.locator("#best")
+    expect(best).to_be_hidden()
+    v.page.get_by_label("Search name, postcode or area").fill("example square")
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    expect(best).to_be_hidden()  # one match needs no list of its own
+    v.page.get_by_label("Search name, postcode or area").fill("example")
+    expect(best.get_by_role("link")).to_have_count(2)
+    expect(v.page.locator('.area-list a[href="#council-example"] + span')).to_have_text("4")
+    v.page.get_by_role("button", name="Clear all").click()
+    expect(best).to_be_hidden()
+    assert v.errors == []
+
+
+def test_the_filter_panel_ends_with_a_button_to_the_spaces_found(visit, site):
+    v = visit(viewport=PHONE)
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    _filters(v.page)
+    v.page.get_by_label("Council area").select_option("example")
+    v.page.get_by_role("button", name="Show 4 spaces").click()
+    expect(v.page.locator("#filter-panel")).to_be_hidden()
+    expect(v.page.locator("#filter-toggle")).to_be_focused()
+    expect(v.page.locator("#filter-count")).to_be_in_viewport()
+    expect(v.page.locator("#map")).to_be_in_viewport()
+
+
+def test_controls_the_card_would_cover_are_put_away(visit, site):
+    v = visit(viewport={"width": 320, "height": 480})
+    v.page.goto(site + "?space=example/example-square")
+    _wait_for_map(v.page)
+    expect(v.page.locator("#space-details")).to_be_visible()
+    card = v.page.locator("#space-details").bounding_box()
+    for part in (".map-key", ".map-zoom"):
+        box = v.page.locator(part).bounding_box()
+        touching = box["y"] + box["height"] > card["y"] and box["x"] < card["x"] + card["width"]
+        if touching:
+            expect(v.page.locator(part)).to_be_hidden()
+    v.page.locator("#space-details-close").click()
+    expect(v.page.locator(".map-key")).to_be_visible()
+    expect(v.page.locator(".map-zoom")).to_be_visible()
+
+
 def test_search_and_select_filters(visit, site):
     v = visit()
     v.page.goto(site + "spaces/")
-    search = v.page.get_by_label("Search name, street or area")
+    search = v.page.get_by_label("Search name, postcode or area")
     search.fill("sky park")
     expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
     assert _shown(v.page) == ["example/example-gardens"]
+    search.fill("ex1 1ex")
+    assert _shown(v.page) == ["example/example-square"]
     search.fill("")
     _filters(v.page)
+    v.page.get_by_label("When it is open").select_option("set")
+    assert sorted(_shown(v.page)) == ["example/example-cafe-terrace", "example/example-square"]
+    v.page.get_by_label("What is there").select_option("seating")
+    assert _shown(v.page) == ["example/example-square"]
+    expect(v.page).to_have_url(re.compile(r"hours=set&has=seating"))
+    v.page.get_by_label("What is there").select_option("")
+    v.page.get_by_label("When it is open").select_option("")
     v.page.get_by_label("Council area").select_option("sample")
     assert _shown(v.page) == ["sample/sample-yard"]
     expect(v.page.locator("#council-example")).to_be_hidden()
@@ -460,9 +559,10 @@ def test_the_list_beside_the_map_follows_the_map(visit, site):
     expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
     # Open spaces come first; the only planned one is last.
     assert _results(v.page)[-1] == "example/example-gardens"
-    # A place far from every space.
+    # A place far from every space. The blank page between them stops the first map writing
+    # its own position over the address.
+    v.page.goto("about:blank")
     v.page.goto(site + "#14/53.9/-2.9")
-    v.page.reload()
     _wait_for_map(v.page)
     expect(v.page.locator("#results-count")).to_have_text(
         "None in this part of the map; 5 elsewhere."
@@ -493,12 +593,12 @@ def test_search_offers_matches_that_open_on_the_map(visit, site):
     v = visit(viewport=PHONE, reduced_motion="reduce")
     v.page.goto(site)
     _wait_for_map(v.page)
-    v.page.get_by_label("Search name, street or area").fill("example")
+    v.page.get_by_label("Search name, postcode or area").fill("example")
     matches = v.page.get_by_role("list", name="Best matches")
     expect(matches.get_by_role("button")).to_have_count(4)
     v.page.keyboard.press("Escape")
     expect(matches).to_be_hidden()
-    v.page.get_by_label("Search name, street or area").fill("sky")
+    v.page.get_by_label("Search name, postcode or area").fill("sky")
     matches.get_by_role("button", name="Example Podium Gardens").click()
     card = v.page.get_by_role("dialog", name="Example Podium Gardens")
     expect(card).to_be_visible()
@@ -606,7 +706,7 @@ def test_focus_goes_into_the_card_and_back(visit, site):
     v = visit(viewport=PHONE, reduced_motion="reduce")
     v.page.goto(site)
     _wait_for_map(v.page)
-    search = v.page.get_by_label("Search name, street or area")
+    search = v.page.get_by_label("Search name, postcode or area")
     search.fill("square")
     first = v.page.get_by_role("list", name="Best matches").get_by_role("button").first
     v.page.keyboard.press("ArrowDown")

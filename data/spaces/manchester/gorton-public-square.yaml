@@ -1,4 +1,4 @@
-# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+# Sources read in December 2026 (each source gives its date).
 id: manchester/gorton-public-square
 name: Gorton public square
 council: manchester
@@ -6,17 +6,46 @@ status: open
 space_type: square
 level: ground
 location:
-  point: [-2.172478, 53.462419]
+  osm_point: way/1460249466
   how_placed: >-
-    Placed at the centre of postcode M18 8LD, the address on the decision notice
-    (postcodes.io, read 13 December 2026), not at the square itself
+    Placed on the northern part of the car park between the supermarket and Gorton Market,
+    off Garratt Way, where the documents put the square
+  accuracy: exact
+  outline:
+    osm: [way/244173554, way/1460249466, way/1344429206]
+    source: s8
+    how_drawn: >-
+      Approximate: the ground between the footpath beside the supermarket and the car park
+      lane to the west of Gorton Market, south of Garratt Way
+    approximate: true
 ownership:
   type: public_body
   how_known: applicant
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  step_free: "yes"
+  step_free_note: >-
+    The council's 2025 report says level and ramped access has been provided
+  step_free_source: s6
+  sources: [s7]
+features:
+  - kind: seating
+    source: s3
+  - kind: lighting
+    note: Lit walking routes, in the approved plans
+    source: s3
+  - kind: play
+    note: Play equipment, approved in 2025
+    source: s6
+  - kind: events
+    note: Pop-up events and market stalls, as planned
+    source: s2
+  - kind: planting
+    source: s2
+  - kind: cycle_parking
+    note: Short-stay stands, as planned
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -63,17 +92,28 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKJceIAH
     planning_reference: 143786/VO/2025
     checked: 2026-12-23
+  s7:
+    kind: news
+    title: First images as New public square unveiled in Gorton town centre
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/first-images-as-new-public-square-unveiled-in-gorton-town-centre/
+    document_date: 2025-04-22
+    checked: 2026-12-24
+  s8:
+    kind: openstreetmap
+    title: Map of Gorton public square (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.46227/-2.17330
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A new public square made from part of the Gorton Retail Market car park on Garratt
-  Way, approved on 16 October 2024 as a City Council development. A later change added a
-  ramp from Garratt Way and altered the planting. The permission requires lighting and
-  soil checks before the public uses the square, and management and maintenance
-  arrangements, but none of the documents read says who owns the square, sets opening
-  hours or states a legal right of public access. The officer report says Tesco owns the
-  land between its store and the square. A
-  further permission of 10 October 2025 allows the square to grow into part of the car
-  park, with play equipment, and its officer report describes the first part as recently
-  completed.
+  A public square on Garratt Way, made from part of the Gorton Retail Market car park
+  and opened in April 2025. It was approved on 16 October 2024 as a City Council
+  development. A later change added a ramp from Garratt Way and altered the planting.
+  The permission asks for management and maintenance arrangements, but none of the
+  documents read says who owns the square, sets opening hours or states a legal right of
+  public access. The officer report says Tesco owns the land between its store and the
+  square. A further permission of 10 October 2025 allows the square to grow into part of
+  the car park, with play equipment.

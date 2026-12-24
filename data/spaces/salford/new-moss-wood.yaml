@@ -3,7 +3,7 @@ id: salford/new-moss-wood
 name: New Moss Wood, Cadishead
 council: salford
 status: open
-space_type: other
+space_type: nature
 level: ground
 location:
   osm_point: way/272116527
@@ -22,6 +22,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A wood planted in 1998 and 1999
+    source: s1
 sources:
   s1:
     kind: management_plan

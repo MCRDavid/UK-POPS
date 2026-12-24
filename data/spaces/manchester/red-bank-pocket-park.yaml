@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/red-bank-pocket-park
 name: Pocket park at Red Bank, Cheetham Hill (planned)
 council: manchester
@@ -11,11 +11,14 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
     called Red Bank (way 156338946, read 22 December 2026), which the site is off, not at
     the park itself
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s3]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -30,11 +33,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/156338946
     checked: 2026-12-22
+  s3:
+    kind: planning_application
+    title: Application form for application PLA-2026-002004 (50 to 54 Red Bank)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000ckHb9IAE
+    planning_reference: PLA-2026-002004
+    clause: Applicant (a company) and ownership certificate B
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: Covering letter for application PLA-2026-002004 (50 to 54 Red Bank)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000cnVw4IAE
+    planning_reference: PLA-2026-002004
+    clause: The proposed development (pocket parks and access to the viaduct)
+    document_date: 2026-10-02
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A small park in a planning application for public space beside 509 planned flats off Red
-  Bank, in the Victoria North area. A November 2026 report said the application,
-  PLA-2026-002004, had been submitted. No decision was found. The page read does not say who
-  owns it or state a legal right of public access.
+  Small parks planned with 509 flats in two towers off Red Bank, in the Victoria North
+  area (PLA-2026-002004). The covering letter of October 2026 describes new public realm
+  with pocket parks, planters, trees, places to sit and a way up to the old railway
+  viaduct. A separate application covers the public space planned next door, at Red Bank
+  and Roger Street. The applicant is a company, so the owner is likely private, though
+  the form lists other owners too.

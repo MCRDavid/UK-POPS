@@ -14,26 +14,24 @@
 
 <dl class="glance">
   <div class="tag-status-{{ group }}"><dt>Can you visit?</dt><dd>{{ visit_answer(space) }}</dd></div>
+  {% if where or group in ("open", "unknown") %}<div><dt>Where it is</dt><dd>{{ where }}{% if group in ("open", "unknown") %} Find your way with {% for name, link in directions(point).items() %}<a href="{{ link }}">{{ name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.{% endif %}</dd></div>{% endif %}
   {% if space.access.hours or space.access.hours_kind != "unknown" %}<div><dt>Hours</dt><dd>{% if space.access.hours %}{{ space.access.hours }}{% if not space.access.hours.endswith(".") %}.{% endif %}{% else %}{{ labels.hours[space.access.hours_kind] }}.{% endif %}{{ refs(space.access.sources) }}</dd></div>{% endif %}
   {% if space.access.closures %}<div><dt>Closures</dt><dd>{{ space.access.closures }}{% if not space.access.closures.endswith(".") %}.{% endif %}{{ refs(space.access.sources) }}</dd></div>{% endif %}
   <div class="tag-owner-{{ owner }}"><dt>Who owns it</dt><dd>
     {%- if space.ownership.how_known == "applicant" %}{{ owner_groups[owner].label }}. An applicant does not have to own the land, and no document seen names the owner.
     {%- elif space.ownership.type == "unknown" %}Not yet known.
-    {%- else %}{{ labels.ownership[space.ownership.type] }}.{% endif %}
+    {%- else %}{{ labels.owner_answer[space.ownership.type] }}.{% endif %}
     {{- refs(space.ownership.sources) }}</dd></div>
   <div class="tag-{{ basis_group(space.access.basis) }}"><dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}.
-    {%- if space.access.basis == "unknown" %} A reason is shown only once a document that sets one has been read.{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
+    {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
   {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
   {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
-  {% if space.access.step_free != "unknown" %}<div><dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}.{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
+  {% if space.access.step_free != "unknown" or space.access.step_free_note %}<div><dt>Step-free access</dt><dd>{% if space.access.step_free != "unknown" %}{{ labels.answer[space.access.step_free] }}.{% endif %}{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
   {% if space.access.free_to_enter != "unknown" %}<div><dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}.</dd></div>{% endif %}
   {% if space.access.booking not in ("unknown", "none") %}<div><dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}.</dd></div>{% endif %}
 </dl>
 
 <p class="page-actions"><a class="button" href="{{ root }}?space={{ space.id }}">{{ icon("pin") }}See it on the map</a></p>
-{% if group in ("open", "unknown") %}
-<p>Find your way there with {% for name, link in directions(point).items() %}<a href="{{ link }}">{{ name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.</p>
-{% endif %}
 {% if space.location.accuracy in location_notes %}
 <p class="space-unknown">{{ location_notes[space.location.accuracy] }}</p>
 {% endif %}

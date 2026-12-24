@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/leftbank-riverside-walkway",
-  "osm": "way/30342931",
-  "read": "2026-12-23",
+  "osm": "way/29419154",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2541731,
-   53.480626
+   -2.2550806,
+   53.4807455
   ]
  }
 }

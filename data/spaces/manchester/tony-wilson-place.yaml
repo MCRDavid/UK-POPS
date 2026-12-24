@@ -7,16 +7,26 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/1281855669
+  osm_point: way/1001730527
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Tony Wilson
-    Place (way 1281855669, read 21 December 2026)
+    Placed on the paved area mapped in front of HOME (OpenStreetMap way 1001730527)
+  accuracy: exact
+  outline:
+    osm: [way/1001730527]
+    source: s3
+    how_drawn: >-
+      The paved area mapped in OpenStreetMap in front of HOME, including the walk towards
+      Whitworth Street West
 ownership:
   type: private
   sources: [s2]
 access:
   basis: unknown
   sources: [s5]
+features:
+  - kind: art
+    note: A statue, approved in 2017
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -36,10 +46,10 @@ sources:
     checked: 2026-12-21
   s3:
     kind: openstreetmap
-    title: Tony Wilson Place (OpenStreetMap way 1281855669)
+    title: Tony Wilson Place (OpenStreetMap way 1001730527)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1281855669
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/way/1001730527
+    checked: 2026-12-24
   s4:
     kind: land_registry
     title: >-
@@ -80,5 +90,4 @@ summary: >-
   application for a statue gives the existing use as "Public Square", and its ownership
   certificate says notice was given to a company as owner. The council approved the
   statue on 16 June 2017 (115937/FO/2017). Parts of the estate have been sold since, so
-  the owner may have changed. The pages and documents read do not set opening hours or a
-  legal right of public access.
+  the owner may have changed.

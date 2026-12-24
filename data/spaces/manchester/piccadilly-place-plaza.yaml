@@ -7,10 +7,14 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/450777090
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Piccadilly
-    Place (way 450777090, read 22 December 2026)
+  osm_point: way/355195247
+  how_placed: Placed on the paved ground between the Piccadilly Place buildings
+  accuracy: exact
+  outline:
+    osm: [way/355195247, way/355195248, way/355195246]
+    source: s5
+    how_drawn: "Approximate: the paved ground between the Piccadilly Place buildings"
+    approximate: true
 ownership:
   type: private
   how_known: applicant
@@ -19,6 +23,15 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s2
+  - kind: planting
+    note: Raised planters, approved in 2017
+    source: s1
+  - kind: lighting
+    note: Built into the seats and planters, approved in 2017
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -53,10 +66,10 @@ sources:
     checked: 2026-12-22
   s5:
     kind: openstreetmap
-    title: Piccadilly Place (OpenStreetMap way 450777090)
+    title: Map of Piccadilly Place plaza (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/450777090
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47806/-2.23314
+    checked: 2026-12-24
   s6:
     kind: news
     title: Ares finally offloads £143m Piccadilly Place
@@ -81,5 +94,4 @@ summary: >-
   planning statement calls the plaza a key area of public realm and says the company
   manages it. The statement also says no public rights of way affect the site. The
   offices changed hands in 2021, and a more recent letting advert calls the plaza a
-  privately managed outdoor space for the people who work there. The documents read do
-  not set a legal right of public access.
+  privately managed outdoor space for the people who work there.

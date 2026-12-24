@@ -1,17 +1,19 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/one-castlefield-gardens
 name: Green spaces planned at One Castlefield, Ellesmere Street
 council: manchester
 status: proposed
-space_type: other
+space_type: park
 level: ground
 location:
-  osm_point: way/121040347
+  osm_point: way/610249590
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ellesmere
-    Street (way 121040347, read 23 December 2026), one of the streets beside the site
+    Placed in the middle of the site mapped for the flats, off Ellesmere Street
+    (OpenStreetMap way 610249590), not at the gardens themselves
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: private
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -25,16 +27,23 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Ellesmere Street (OpenStreetMap way 121040347)
+    title: No1 Castlefield (OpenStreetMap way 610249590)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/121040347
+    url: https://www.openstreetmap.org/way/610249590
+    checked: 2026-12-24
+  s3:
+    kind: news
+    title: Chatha Capital lodges plans for 46-storey Manchester residential
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/chatha-capital-lodges-plans-for-46-storey-manchester-residential/
+    document_date: 2026-09-24
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Planted courtyards, play areas and walking routes planned with nearly 600 homes on an
-  empty site near Cornbrook tram stop. The developer said the new public realm would be for
-  residents and visitors alike. The report does not say which parts would be open to
-  everyone. What the council decided was not checked. The page read does not say who owns it
-  or state a legal right of public access.
+  Planted courtyards, play areas and walking routes planned with 592 homes on an empty
+  site near Cornbrook tram stop. The site's owner, an investment company, submitted the
+  plans in September 2026 (PLA-2026-001341), and no decision was found. In June 2026 the
+  developer said the new public realm would be for residents and visitors alike. The
+  reports do not say which parts would be open to everyone.

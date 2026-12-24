@@ -42,6 +42,7 @@ let selected = null;
 
 function say(text, { quiet = false } = {}) {
   status.textContent = text;
+  status.classList.remove("map-loading");
   status.classList.toggle("visually-hidden", quiet);
 }
 
@@ -166,6 +167,7 @@ async function start() {
   });
   document.addEventListener("space-point-at", (event) => ring("pointed", event.detail.id));
   map.on("moveend", sendView);
+  map.on("resize", putAway);
 
   map.on("load", async () => {
     try {
@@ -521,6 +523,8 @@ function openCard(id, { focus = true } = {}) {
   if (!card.open && focus) card.show();
   else if (!card.open) card.setAttribute("open", "");
   card.scrollTop = 0;
+  document.getElementById("map-key").open = false;
+  putAway();
   selected = id;
   ring("selected", id);
   writeAddress(id);
@@ -550,10 +554,24 @@ function writeNeighbours(box, space) {
   );
 }
 
+// On a small map the card can lie over the key or the zoom buttons. Those it touches are
+// put away until it closes, so nothing is half covered.
+function putAway() {
+  const box = card.open ? card.getBoundingClientRect() : null;
+  for (const control of container.parentElement.querySelectorAll(".map-key, .map-zoom")) {
+    control.classList.remove("covered");
+    const own = control.getBoundingClientRect();
+    const apart =
+      !box || own.right < box.left || own.left > box.right || own.bottom < box.top || own.top > box.bottom;
+    control.classList.toggle("covered", !apart);
+  }
+}
+
 function closeCard() {
   if (!card.open) return;
   const inside = card.contains(document.activeElement);
   card.close();
+  putAway();
   selected = null;
   ring("selected", null);
   writeAddress(null);

@@ -38,7 +38,7 @@ export function score(space, words, labels) {
   if (!words.length) return 1;
   space.words ??= {
     name: ` ${plain([space.name, ...space.also].join(" "))}`,
-    place: ` ${plain(labels.council[space.council])} ${plain(labels.type[space.type])}`,
+    place: ` ${plain([labels.council[space.council], labels.type[space.type], space.near ?? ""].join(" "))}`,
     text: ` ${plain(space.text)}`,
   };
   let total = 0;

@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/great-ancoats-street-city-park
 name: New city park, Great Ancoats Street (approved)
@@ -7,11 +7,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/1341944715
+  osm_point: way/1581208489
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    Manchester Digital Campus site next door (way 1341944715, read 22 December 2026),
-    not at the park itself
+    Placed on the open land next to the Manchester Digital Campus site, between Great
+    Ancoats Street and Cotton Field Park (OpenStreetMap way 1581208489). The park would take
+    up part of it
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s3]
@@ -52,18 +53,34 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Manchester Digital Campus (OpenStreetMap way 1341944715)
+    title: Open land off Great Ancoats Street (OpenStreetMap way 1581208489)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1341944715
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1581208489
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Manchester Digital Campus gets green light
+    publisher: GOV.UK
+    url: https://www.gov.uk/government/news/manchester-digital-campus-gets-green-light
+    document_date: 2025-02-20
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Consultation opens on proposals for former Manchester retail park
+    publisher: GOV.UK
+    url: https://www.gov.uk/government/news/consultation-opens-on-proposals-for-former-manchester-retail-park
+    document_date: 2024-08-28
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A public park of lawns, planting, seating and three play areas, planned on the former
   Central Retail Park between Great Ancoats Street and Cotton Field Park. It is a City
   Council development, approved on 20 February 2025 (141625/VO/2024), next to the
   Manchester Digital Campus offices. Paths would lead to Great Ancoats Street, Old Mill
   Street and the office campus, and gates to Cotton Field Park. Condition 32 limits the
-  hours of the links to Cotton Field Park. Whether building has started was not checked.
-  The documents read do not set a legal right of public access.
+  hours of the links to Cotton Field Park. A government page says the park has been
+  designed to be fully accessible and that the council will deliver it. Ground works for
+  the offices next door began in June 2026; no page found says work on the park has
+  started.

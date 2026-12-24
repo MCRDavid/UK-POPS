@@ -18,7 +18,15 @@ ownership:
   sources: [s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2016 plans show steps, ramps and terraces up from the riverside walkway. Not
+    checked on site
+  step_free_source: s7
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irwell
+    source: s5
 sources:
   s1:
     kind: decision_notice
@@ -98,11 +106,10 @@ summary: >-
   A public space and riverside walkway beside the River Irwell at West Riverside, New
   Bailey Street, approved on 1 February 2011 (10/59710/FUL) together with a private car
   park. Condition 4 says the public realm and landscaping are managed under an approved
-  management and maintenance document. It was finished in 2012,
-  partly paid for by the council and the regional development agency. The application's ownership certificate names a
-  company as an owner of part of the land. In 2016 the council approved two residential
-  buildings here (16/67780/FULEIA and 16/67779/FULEIA). The planning reports call the
-  walkway newly constructed and say the schemes add steps, ramps and terraces and link New
-  Bailey Street to the public space in front of the Lowry Hotel. Condition 20 of the second
-  permission asks for a scheme to manage the public realm. The documents read do not set a
-  legal right of public access.
+  management and maintenance document. It was finished in 2012, partly paid for by the
+  council and the regional development agency. The application's ownership certificate
+  names a company as an owner of part of the land. In 2016 the council approved two
+  residential buildings here (16/67780/FULEIA and 16/67779/FULEIA). The planning reports
+  call the walkway newly constructed and say the schemes add steps, ramps and terraces
+  and link New Bailey Street to the public space in front of the Lowry Hotel. Condition
+  20 of the second permission asks for a scheme to manage the public realm.

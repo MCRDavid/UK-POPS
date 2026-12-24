@@ -8,14 +8,18 @@ level: ground
 location:
   osm_point: relation/14311254
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Crusader Mill
-    (relation 14311254, read 22 December 2026), the building beside the square, not at the
-    square itself
+    Placed at the western end of Crusader Mill (OpenStreetMap relation 14311254), beside the
+    mill next door that the bridge joins it to. The square itself is not mapped
+  accuracy: nearby
 ownership:
   type: unknown
 access:
   basis: unknown
   sources: [s3]
+features:
+  - kind: planting
+    note: As planned in 2024
+    source: s1
 sources:
   s1:
     kind: news
@@ -51,5 +55,4 @@ summary: >-
   Street. When work began in November 2024 the developer said the space had been closed
   to the public for decades and would be open to the public, so that anyone could enjoy
   it. In January 2025 it said the courtyard was finished, with a coffee shop, as a place
-  for people working there, people living nearby and the general public. The pages read
-  do not say who owns it, set opening hours or state a legal right of public access.
+  for people working there, people living nearby and the general public.

@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Irwell, as approved in 2007
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -39,8 +43,7 @@ verification:
   last_reviewed: 2026-12-17
 summary: >-
   New public realm at Greengate, approved on 21 June 2007 (planning permission
-  06/53597/FUL): a square by the water fronting the River Irwell, a wider pedestrian route
-  along Greengate, and a new city square north of the railway viaduct with a pedestrian
-  bridge over the Irwell to Victoria Street. A condition required a management plan for
-  maintaining the public realm before work began. The documents read do not say who owns
-  the land, whether every part was built, or set a legal right of public access.
+  06/53597/FUL): a square by the water fronting the River Irwell, a wider pedestrian
+  route along Greengate, and a new city square north of the railway viaduct with a
+  pedestrian bridge over the Irwell to Victoria Street. A condition required a
+  management plan for maintaining the public realm before work began.

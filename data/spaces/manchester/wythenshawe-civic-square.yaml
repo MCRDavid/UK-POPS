@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/wythenshawe-civic-square
 name: Civic public square, Wythenshawe town centre
 council: manchester
@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Wythenshawe
     Town Centre tram stop (node 6524144472, read 22 December 2026), next to the town centre,
     not at the square itself
+  accuracy: rough
 ownership:
   type: unknown
 access:
@@ -36,12 +37,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/6524144472
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: The transformation of Wythenshawe Town Centre has begun
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/the-transformation-of-wythenshawe-town-centre-has-begun/
+    document_date: 2025-12-15
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Work starts on first phase of £500m Wythenshawe regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/work-starts-on-first-phase-of-500m-wythenshawe-regen/
+    document_date: 2026-01-30
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A new and improved public square in Wythenshawe town centre, now called Civic, with
-  planting, seating and room for events. The developer said in December 2025 that work on
-  the square would start in early 2026 and that the new spaces should open in 2027. The UK
-  Government and Manchester City Council are paying for the works. The pages read do not say
-  who owns the square or state a legal right of public access.
+  planting, seating and room for events. The developer said in December 2025 that work
+  on the square would start in early 2026 and that the new spaces should open in 2027.
+  In January 2026 work began on the culture hub beside it, which has its own permission
+  (142287/VO/2025). No report was found that says when work on the square itself began.
+  The UK Government and Manchester City Council are paying for the works.

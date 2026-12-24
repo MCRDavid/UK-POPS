@@ -312,6 +312,7 @@ button:disabled {
 /* The map page. On a phone: search, map, then the spaces on the map. On a wide screen the
    map stays in view on the right while the rest scrolls on the left. */
 .explore-map {
+  position: relative;
   margin: 0.5rem 0;
 }
 
@@ -423,9 +424,25 @@ button:disabled {
   gap: 0.35rem;
 }
 
+.covered {
+  visibility: hidden;
+}
+
 .map-status {
   margin: 0.5rem 0 0;
   color: var(--muted);
+}
+
+/* Over the empty map while it loads, so nothing below moves when it is gone. */
+.map-loading {
+  position: absolute;
+  top: 9rem;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  margin: 0;
+  text-align: center;
+  pointer-events: none;
 }
 
 /* The key, in a panel that opens over the map's top left corner. */
@@ -629,12 +646,6 @@ button:disabled {
   outline-offset: -3px;
 }
 
-.finder label {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 #filter-active {
   min-width: 1.5rem;
   padding: 0 0.35rem;
@@ -689,12 +700,21 @@ button:disabled {
 
 .filter-panel {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
-  gap: 0.6rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr));
+  gap: 0.6rem 0.75rem;
   padding: 0.75rem;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 0.5rem;
+}
+
+.filter-check,
+#filter-done {
+  grid-column: 1 / -1;
+}
+
+#filter-done {
+  justify-self: start;
 }
 
 .filter-check {
@@ -732,8 +752,7 @@ button:disabled {
 }
 
 /* Lists of spaces. */
-.space-list,
-.area-list {
+.space-list {
   list-style: none;
   margin: 0 0 1rem;
   padding: 0;
@@ -792,6 +811,8 @@ button:disabled {
   flex-wrap: wrap;
   gap: 0.35rem 1.25rem;
   margin: 0.75rem 0;
+  padding: 0;
+  list-style: none;
 }
 
 .area-list a {
@@ -994,6 +1015,52 @@ button:disabled {
   }
 }
 
+.known {
+  width: 100%;
+  max-width: 32rem;
+  border-collapse: collapse;
+}
+
+.known caption {
+  padding-bottom: 0.4rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.known th,
+.known td {
+  padding: 0.4rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-weight: 400;
+}
+
+.known thead th {
+  font-weight: 600;
+}
+
+.known tr > :last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.meanings {
+  max-width: 44rem;
+}
+
+.meanings dt {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.meanings dd {
+  margin: 0;
+}
+
 .missing {
   max-width: 44rem;
   margin: 1.25rem 0;
@@ -1051,7 +1118,10 @@ button:disabled {
     border-color: ButtonText;
   }
 
-  .chip[aria-pressed="true"] {
+  /* Without this the browser paints its own backing behind the words, and hides them. */
+  .chip[aria-pressed="true"],
+  .chip[aria-pressed="true"] [data-count] {
+    forced-color-adjust: none;
     color: HighlightText;
     background: Highlight;
   }

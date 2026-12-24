@@ -9,18 +9,29 @@ level: ground
 location:
   osm_point: way/179047351
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Rochdale
-    Canal Tow Path (way 179047351, read 23 December 2026)
+    Placed on the canal path mapped under the buildings (OpenStreetMap way 179047351)
+  accuracy: exact
+  outline:
+    osm: [way/179047351, way/179047352, way/179047354]
+    source: s3
+    how_drawn: >-
+      The canal path mapped in OpenStreetMap under the buildings, from Dale Street to Auburn
+      Street
 ownership:
   type: unknown
   manager: Canal & River Trust
   sources: [s2, s4]
 access:
   basis: planning_condition
+  hours_kind: set
   free_to_enter: "yes"
   hours: 7am to 10pm (condition 5 of the 2015 permission for the gates)
   closures: Gates approved in 2015 let the towpath be closed between 10pm and 7am
   sources: [s1, s4]
+features:
+  - kind: water
+    note: Beside the Rochdale Canal
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -45,10 +56,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Rochdale Canal Tow Path (OpenStreetMap way 179047351)
+    title: Map of Rochdale Canal undercroft, Piccadilly (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/179047351
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47925/-2.23250
+    checked: 2026-12-24
   s4:
     kind: other
     title: Work to be carried out to protect 'The Undercroft' in Manchester
@@ -76,4 +87,3 @@ summary: >-
   10pm. The application form says the night closure would rest on a public space
   protection order, which is a council order that can restrict access to a place. The
   form lists a waterways charity, a court and a company as owners of parts of the site.
-  Whether the gates still follow these hours was not checked.

@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/regent-road-water-street-arrival-square
 name: Arrival square at Regent Road and Water Street
@@ -7,10 +7,11 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.262409, 53.474085]
+  osm_point: way/910147319
   how_placed: >-
-    Centre of postcode M3 4JU (postcodes.io, read 22 December 2026), the address the
-    register gives for the application, not the exact position of the square
+    Placed between Regent Road and the One Regent building (OpenStreetMap way 910147319),
+    where the approved plans put the square
+  accuracy: nearby
 ownership:
   type: private
   manager: The building's management company, under the 2018 maintenance strategy
@@ -18,6 +19,19 @@ ownership:
 access:
   basis: unknown
   sources: [s1, s2]
+features:
+  - kind: seating
+    note: As planned in 2014
+    source: s2
+  - kind: planting
+    note: As planned in 2014
+    source: s2
+  - kind: water
+    note: Beside the River Irwell
+    source: s2
+  - kind: lighting
+    note: Lit in the evening, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -63,18 +77,28 @@ sources:
     clause: Condition 23 (public realm maintenance)
     document_date: 2018-12-12
     checked: 2026-12-23
+  s6:
+    kind: listing
+    title: 1 Water Street (tall buildings database)
+    publisher: Council on Vertical Urbanism
+    url: https://www.skyscrapercenter.com/building/1-water-street/28177
+    checked: 2026-12-24
+  s7:
+    kind: openstreetmap
+    title: One Regent (OpenStreetMap way 910147319)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/910147319
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A small arrival square with seating, planting, steps and a shared walking and cycling
   path, planned at the corner of Regent Road and Water Street beside the River Irwell.
   The council approved it on 31 October 2014 with a 28 storey building of flats
-  (105611/FO/2014/C1). Condition 23 asks for a maintenance strategy for the public realm
-  that stays in force for good. The planning statement says a gated entrance leads
-  residents to the riverside walk, and that a continuous public link along the river is
-  a longer term aim. The section 106 agreement says a company owned the freehold in
-  2014. The documents read do not set a legal right of public access, and whether the
-  square was built as planned was not checked. The maintenance strategy approved on 12
-  December 2018 says the public realm must be kept in good repair for residents and the
-  general public.
+  (105611/FO/2014/C1), which was finished in 2017. The maintenance strategy approved on
+  12 December 2018 says the public realm must be kept in good repair for residents and
+  the general public. The planning statement says a gated entrance leads residents to
+  the riverside walk, and that a continuous public link along the river is a longer term
+  aim. The section 106 agreement says a company owned the freehold in 2014. No page was
+  found that shows the square itself.

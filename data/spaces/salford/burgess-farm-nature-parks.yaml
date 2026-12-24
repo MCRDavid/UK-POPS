@@ -4,7 +4,7 @@ id: salford/burgess-farm-nature-parks
 name: Burgess Farm nature parks, Walkden
 council: salford
 status: unknown
-space_type: park
+space_type: nature
 level: ground
 location:
   osm_point: node/533846232
@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A chain of ponds, as planned
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -45,11 +49,10 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Two nature parks planned beside 350 homes at Burgess Farm, off Hilton Lane in Walkden. The
-  homes were allowed on appeal in July 2012 (10/58745/OUTEIA), and the council approved the
-  details of the parks on 1 September 2016 (16/68300/REM). The appeal report says the parks
-  would link to the area by public footpaths and be open for informal recreation. The
-  western one was planned with paths, signs and a chain of ponds for great crested newts.
-  The company behind the scheme owned the land at the time and promised to create the parks
-  and look after them for 10 years. Whether they have been laid out, and who owns them now,
-  was not checked. The documents read do not set a legal right of public access.
+  Two nature parks planned beside 350 homes at Burgess Farm, off Hilton Lane in Walkden.
+  The homes were allowed on appeal in July 2012 (10/58745/OUTEIA), and the council
+  approved the details of the parks on 1 September 2016 (16/68300/REM). The appeal
+  report says the parks would link to the area by public footpaths and be open for
+  informal recreation. The western one was planned with paths, signs and a chain of
+  ponds for great crested newts. The company behind the scheme owned the land at the
+  time and promised to create the parks and look after them for 10 years.

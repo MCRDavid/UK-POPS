@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/bentinck-street-square-chester-road
 name: Bentinck Street square, off Chester Road
@@ -26,6 +26,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: As planned
+    source: s3
 sources:
   s1:
     kind: decision_notice
@@ -82,7 +86,7 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped public square planned between two blocks of flats on a site between
   Bentinck Street and Chester Road, near St George's Church in Hulme. An application in
@@ -90,9 +94,7 @@ summary: >-
   describe it. A 2014 letter says the square and its planting would follow the old line
   of Church Street and let people see the church. The 2014 form says old cobbles would
   be reused in the new square. It lists companies as owners of parts of the site, and
-  the council's highways service as another. The documents read do not set opening hours
-  or state a legal right of public access. Whether the square was built was not checked.
-  It is a different place from the square planned beside Phoenix House on the same
-  street. The legal basis for public access is not yet confirmed. The building is now
-  called Sky Gardens. In February 2022 the council accepted a maintenance schedule for
-  its public realm, to be followed for good.
+  the council's highways service as another. The building is now called Sky Gardens. In
+  February 2022 the council accepted a maintenance schedule for its public realm, to be
+  followed for good. No page was found that shows the square itself. It is a different
+  place from the square planned beside Phoenix House on the same street.

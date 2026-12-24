@@ -9,9 +9,10 @@ level: ground
 location:
   osm_point: way/27948100
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Great Jackson
-    Street, postcode M15 4NP (way 27948100, read 21 December 2026), the address of the
-    scheme, not at the square itself
+    Placed on Great Jackson Street between Silvercroft Street and Melbourne Street
+    (OpenStreetMap way 27948100), where the plan in the agreement shows the square, between
+    the four towers
+  accuracy: nearby
 ownership:
   type: private
   sources: [s2, s5]
@@ -84,5 +85,4 @@ summary: >-
   in January 2026 to make way for the scheme. The officer's report says the buildings
   are designed around the square. Condition 4 asks for full disabled access to the
   public realm, and each phase needs an approved landscape management plan. The section
-  106 agreement names companies as the owners of the site. The documents read do not set
-  a legal right of public access.
+  106 agreement names companies as the owners of the site.

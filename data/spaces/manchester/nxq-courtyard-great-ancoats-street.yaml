@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/nxq-courtyard-great-ancoats-street
 name: Courtyard at NXQ, Lever Street
 council: manchester
@@ -8,8 +8,9 @@ level: ground
 location:
   osm_point: way/1551663930
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Great Ancoats
-    Street (way 1551663930, read 23 December 2026), part of the street near the site
+    Placed on the building at the corner of Lever Street and Great Ancoats Street, where the
+    scheme is (OpenStreetMap way 1551663930)
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -38,10 +39,9 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A courtyard planned in the middle of an 18-storey office scheme at the corner of Lever
-  Street and Great Ancoats Street. A report said people would reach the offices through it
-  and that the public could use it. Councillors approved the scheme in January 2025. Whether
-  building has started was not checked. The pages read do not say who owns it or state a
-  legal right of public access.
+  Street and Great Ancoats Street. Councillors approved the scheme in January 2025.
+  Reports say people would reach the offices through the courtyard and that it would be
+  publicly accessible. No report was found that says building has started.

@@ -12,6 +12,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the path
     mapped as Potato Wharf near Dawson Street (way 243048595, read 21 December 2026). The
     pocket park is at the corner of Potato Wharf and New Elm Street, not at this point
+  accuracy: exact
+  outline:
+    osm: [way/243048595]
+    source: s5
+    how_drawn: The footpath mapped in OpenStreetMap. The pocket park itself is not mapped
 ownership:
   type: private
   manager: A private management company
@@ -19,6 +24,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Medlock
+    source: s3
 sources:
   s1:
     kind: decision_notice
@@ -75,8 +84,8 @@ verification:
 summary: >-
   A small pocket park at the corner of Potato Wharf and New Elm Street, and a footpath
   along the south of the River Medlock to Dawson Street, beside two blocks of flats in
-  Castlefield. The landscape management plan says both are open to the public, and that a
-  private management company looks after all the ground floor space within the site. The
-  council approved the plan on 6 January 2022 under condition 27 of planning permission
-  109335/FO/2015/C1, to be carried out in perpetuity. The gardens between the blocks are
-  for residents. The legal basis for public access is not yet confirmed.
+  Castlefield. The landscape management plan says both are open to the public, and that
+  a private management company looks after all the ground floor space within the site.
+  The council approved the plan on 6 January 2022 under condition 27 of planning
+  permission 109335/FO/2015/C1, to be carried out in perpetuity. The gardens between the
+  blocks are for residents.

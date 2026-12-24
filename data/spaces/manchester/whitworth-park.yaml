@@ -22,6 +22,16 @@ ownership:
 access:
   basis: unknown
   sources: [s6]
+features:
+  - kind: seating
+    note: Benches
+    source: s1
+  - kind: play
+    note: Play areas
+    source: s1
+  - kind: planting
+    note: Trees, grass and shrubs
+    source: s1
 sources:
   s1:
     kind: other

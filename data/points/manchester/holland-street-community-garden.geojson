@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/holland-street-community-garden",
-  "osm": "way/28038073",
-  "read": "2026-12-23",
+  "osm": "way/726879326",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2114996,
-   53.4884423
+   -2.2125381,
+   53.4887055
   ]
  }
 }

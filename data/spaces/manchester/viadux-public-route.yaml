@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/viadux-public-route
 name: Public route and steps at Viadux, Great Bridgewater Street
 council: manchester
@@ -10,10 +10,16 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Viadux (way
     1301001892, read 23 December 2026), the tower the route runs beside
+  accuracy: nearby
 ownership:
   type: unknown
 access:
   basis: unknown
+  step_free: "yes"
+  step_free_note: >-
+    The architects describe new stairs and a lift. No page says whether the lift is
+    working
+  step_free_source: s1
   sources: []
 sources:
   s1:
@@ -38,10 +44,9 @@ sources:
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped walking route with stairs and a lift, from the Deansgate-Castlefield tram
-  stop down to Watson Street. It was made with a 40-storey tower on an old railway viaduct.
-  In June 2024 the developer said the council would open the route later that summer.
-  Whether it is open now was not checked. The pages read do not say who owns it or state a
-  legal right of public access.
+  stop down to Watson Street. It was made with a 40 storey tower on an old railway
+  viaduct. In June 2024 the developer said the route was finished and that the council
+  would open it later that summer. No later page was found that says whether it is open.

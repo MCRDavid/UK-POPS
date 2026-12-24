@@ -1,0 +1,45 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/potato-wharf-pocket-park",
+  "osm": [
+   "way/243048595"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.2599239,
+    53.4751799
+   ],
+   [
+    -2.2600267,
+    53.4751354
+   ],
+   [
+    -2.2601088,
+    53.4749898
+   ],
+   [
+    -2.2602107,
+    53.4747789
+   ],
+   [
+    -2.2602771,
+    53.4745918
+   ],
+   [
+    -2.2603642,
+    53.4744387
+   ],
+   [
+    -2.260463,
+    53.4743441
+   ]
+  ]
+ }
+}

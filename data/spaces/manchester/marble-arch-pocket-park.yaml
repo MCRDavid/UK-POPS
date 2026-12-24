@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/marble-arch-pocket-park
-name: Pocket park beside the Marble Arch, Rochdale Road (planned)
+name: Pocket park beside the Marble Arch, Rochdale Road (approved)
 council: manchester
-status: proposed
+status: approved
 space_type: park
 level: ground
 location:
@@ -11,11 +11,14 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Marble Arch
     Inn (node 307642219, read 22 December 2026), the pub beside the site, not at the park
     itself
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: news
@@ -37,12 +40,28 @@ sources:
     url: https://www.placenorthwest.co.uk/permission-granted-to-keep-ryebank-fields-green/
     document_date: 2026-09-24
     checked: 2026-12-22
+  s4:
+    kind: committee_report
+    title: Committee report for application 145583/FO/2026 (85 Rochdale Road)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fnzsLIAQ
+    planning_reference: 145583/FO/2026
+    clause: Applicant, and the description of the landscaped area beside the pub
+    document_date: 2026-12-17
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Consent for McGoff's pub-adjacent Manchester resi finally granted
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/consent-for-mcgoffs-pub-adjacent-manchester-resi-finally-granted/
+    document_date: 2026-12-18
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A small park planned in a 13-metre gap between the Marble Arch pub and a proposed block of
-  153 flats off Rochdale Road, application 145583/FO/2026. A May 2026 report called it an
-  area of public realm and said the application had been submitted. In September 2026 the
-  planning committee put off its decision until after a site visit. No later decision was
-  found. The page read does not say who owns it or state a legal right of public access.
+  A small park planned in a 13 metre gap between the Marble Arch pub and a block of 153
+  flats off Rochdale Road (145583/FO/2026). The council's planning committee voted for
+  the scheme on 17 December 2026. The committee report describes a landscaped area with
+  trees and rain gardens, where planting soaks up rainwater, next to the listed pub. It
+  calls it shared public realm.

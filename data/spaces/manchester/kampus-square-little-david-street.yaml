@@ -26,7 +26,15 @@ ownership:
   sources: [s2, s3, s1]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 27 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: []
+features:
+  - kind: lighting
+    note: Low path lighting, in the approved strategy
+    source: s3
 sources:
   s1:
     kind: decision_notice
@@ -85,5 +93,4 @@ summary: >-
   operation for good; the council approved the Kampus Public Realm Maintenance Strategy
   on 7 January 2022. The strategy says Native manages Kampus for its owner and maintains
   the public realm day to day, while streets adopted as highway are kept by the City
-  Council. The documents read do not set opening hours or state a legal right of public
-  access.
+  Council.

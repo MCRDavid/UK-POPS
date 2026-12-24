@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/moston-lane-square
 name: Moston Lane public square (planned)
 council: manchester
@@ -8,10 +8,12 @@ level: ground
 location:
   osm_point: way/4956657
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pym Street (way
-    4956657, read 22 December 2026), beside the site, not at the planned square itself
+    Placed between Pym Street and Hartley Street, by Moston Lane, where the report puts the
+    planned square
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -35,11 +37,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/4956657
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: All-clear for Moston and Tib Street proposals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/all-clear-for-moston-and-tib-stret-proposals/
+    document_date: 2026-04-09
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Aviva, Place Capital selected for Moston regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/aviva-place-capital-and-homes-england-selected-for-moston-regen/
+    document_date: 2026-03-05
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square planned between Pym Street and Hartley Street, facing Moston Lane, on the
-  site of a supermarket that is due to move. A March 2026 report said Manchester City
-  Council had acquired the sites and that the square would have seating, lighting, trees and
-  room for markets. Whether the square itself has planning permission was not checked.
+  A public square planned between Pym Street and Hartley Street, facing Moston Lane, on
+  the site of a supermarket that is due to move. In April 2026 the council approved the
+  supermarket's move (144823/FO/2025), which would free the land. A report then said the
+  council had bought the sites and that the old supermarket would be cleared for the
+  square, with seating, lighting, trees and room for markets. Development partners for
+  the wider area were chosen in March 2026. No planning permission for the square itself
+  was found.

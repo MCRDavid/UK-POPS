@@ -17,10 +17,15 @@ ownership:
   type: unknown
 access:
   basis: planning_condition
+  hours_kind: always
   hours: >-
     At all times, in line with a management scheme approved by the council (condition 39 of
     permission 06/53168/OUT). A final approval of that scheme was not found
   sources: [s2]
+features:
+  - kind: water
+    note: Beside the Manchester Ship Canal
+    source: s1
 sources:
   s1:
     kind: committee_report
