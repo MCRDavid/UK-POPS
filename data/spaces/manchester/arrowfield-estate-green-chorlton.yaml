@@ -1,0 +1,70 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/arrowfield-estate-green-chorlton
+name: Arrowfield Estate green and play area
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/1181961396
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the play
+    area behind Foxbench Walk (way 1181961396, read 24 December 2026)
+  accuracy: exact
+ownership:
+  type: private
+  sources: [s3]
+access:
+  basis: unknown
+  sources: []
+features:
+  - kind: play
+    source: s4
+  - kind: sport
+    note: Outdoor gym, as planned in 2012
+    source: s1
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Design and access statement for 100075/FO/2012/S1 (Foxbench Walk and green spaces)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1GQXIA3
+    planning_reference: 100075/FO/2012/S1
+    clause: Sections 1, 4 and 5 (public green spaces, play area and outdoor gym)
+    checked: 2026-12-24
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 100075/FO/2012/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PzexQIAR
+    planning_reference: 100075/FO/2012/S1
+    document_date: 2012-11-16
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Application form for 100075/FO/2012/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q212yIAB
+    planning_reference: 100075/FO/2012/S1
+    clause: Certificate A (the applicant as sole owner)
+    checked: 2026-12-24
+  s4:
+    kind: openstreetmap
+    title: the play area behind Foxbench Walk (OpenStreetMap way 1181961396)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1181961396
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  Grass and a play area among the homes of the Arrowfield Estate, off Nell Lane. A
+  housing trust planned the play area in 2012, along with an outdoor gym on the larger
+  green. Its design statement calls these the public green spaces of the estate, and
+  says the play area would be accessible to all residents. The trust signed the
+  application form as sole owner. The council gave permission on 16 November 2012.
+  OpenStreetMap shows a play area behind Foxbench Walk. No page was found that confirms
+  the outdoor gym was built, or says whether people from outside the estate may use the
+  green.
