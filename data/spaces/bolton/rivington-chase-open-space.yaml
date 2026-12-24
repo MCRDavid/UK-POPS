@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/rivington-chase-open-space
 name: Rivington Chase open space
 council: bolton
-status: unknown
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -30,12 +30,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/506702155
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Bellway lodges plans for 458 homes at Horwich Loco Works
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bellway-lodges-plans-for-458-homes-at-horwich-loco-works/
+    document_date: 2025-12-23
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Novo and Bluemantle join forces for next phases of 1,700-home Rivington Chase
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/novo-and-bluemantle-join-forces-to-deliver-next-phases-of-1700-home-rivington-chase/
+    document_date: 2025-01-29
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Bolton Council's public map of council land and highways
+    publisher: Bolton Council
+    url: https://maps.bolton.gov.uk/residents/
+    clause: My Maps, Property ownership and Transport and streets
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Open space planned with new homes on the former locomotive works in Horwich. The
-  developer's plan promises a significant amount of open space that the public can use,
-  including a green corridor across the site towards Middlebrook. How much has been
-  built, and who will look after it, were not checked. The pages read do not state a
-  legal right of public access.
+  Open space planned with up to 1,700 homes on the former locomotive works in Horwich.
+  The developer's plan promises a significant amount of open space that the public can
+  use, including a green corridor across the site towards Middlebrook. A two-kilometre
+  main road through the site is finished, and homes are being built in stages. Plans for
+  458 more homes went to the council in December 2025. Several landowners are involved,
+  including public bodies. The council's public map shows public footpaths across the
+  site near Moss Lane. How much of the open space is ready, and who will look after it,
+  was not stated. The pages read do not state a legal right of public access.

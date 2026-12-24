@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/cutacre-country-park
 name: Cutacre Country Park
 council: bolton
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -16,8 +16,10 @@ location:
     source: s3
     how_drawn: The country park as mapped in OpenStreetMap
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: Cutacre Country Park Management Company Limited
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -41,14 +43,37 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/582530223
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Accounts to 31 December 2024, Cutacre Country Park Management Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/11891161/filing-history
+    clause: Strategic report and report of the directors, pages 2 to 4
+    document_date: 2025-12-23
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: £10k plans for Cutacre will put green oasis in Bolton on the map
+    publisher: The Bolton News
+    url: https://www.theboltonnews.co.uk/li/districtnews/19117280.10k-plans-cutacre-will-put-green-oasis-bolton-map/
+    document_date: 2021-02-26
+    checked: 2026-12-24
+  s6:
+    kind: council_report
+    title: Public Rights of Way Improvement Plan 2018 to 2028
+    publisher: Bolton Council
+    url: https://www.bolton.gov.uk/downloads/file/994/public-rights-of-way-improvement-plan
+    clause: Pages 5 and 30
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A large country park on a former surface mine, made with the Logistics North business
-  park. In 2017 the developer described 550 acres of park with paths, ponds and viewing
-  platforms, and said later work would open all of it to the public. The scheme spans
-  Bolton, Salford and Wigan. A transport consultant says about 17 km of paths went
-  through public rights of way orders, so many routes may be public paths. Who owns and
-  runs the park now was not checked. The legal basis for access beyond any public rights
-  of way is not yet confirmed.
+  park. It has lakes, ponds, a car park, footpaths and bridleways. People were already
+  using it every day in early 2021, and a Friends group looks after projects such as a
+  community orchard. The park is privately owned. A management company in the owner's
+  group maintains it as public open space. The council's rights of way plan says new
+  footpaths and bridleways were made on the site, so many routes are public paths. The
+  scheme spans Bolton, Salford and Wigan. The legal basis for access beyond any public
+  rights of way is not yet confirmed.

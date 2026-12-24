@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/church-wharf-riverside
 name: Church Wharf riverside
 council: bolton
@@ -39,13 +39,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/740419843
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Bolton Council's public map of council land and highways
+    publisher: Bolton Council
+    url: https://maps.bolton.gov.uk/residents/
+    clause: My Maps, Property ownership and Transport and streets
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Land beside the River Croal on the edge of Bolton town centre. The council's 2018
   planning guidance says public access along the riverside must be kept and improved,
   and asks for new public space by the water. In October 2025 the council approved 415
-  homes, a hotel and shops on 7.5 acres here. The committee report and the decision were
-  not read, so what was agreed for the riverside needs checking. The pages read do not
-  state a legal right of public access.
+  homes, a hotel and shops on 7.5 acres here, to be built in three stages. The council's
+  public map shows that it owns much of the land north of the river, and lists the path
+  beside the water as not adopted. The committee report and the decision were not read,
+  so what was agreed for the riverside needs checking. The pages read do not state a
+  legal right of public access.

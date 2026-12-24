@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: wigan/winstanley-hall-grounds
 name: Paths planned at Winstanley Hall
 council: wigan
@@ -11,8 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Winstanley
     Hall (way 35136616, read 23 December 2026), the hall itself
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -38,13 +39,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/35136616
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Hundreds oppose plans to restore Tudor mansion
+    publisher: BBC News, on AOL
+    url: https://www.aol.com/articles/hundreds-oppose-plans-restore-tudor-051925918.html
+    document_date: 2026-04-02
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Footpaths that the public could use, planned in the grounds of the empty Winstanley
-  Hall near Wigan. The developer wants to restore the hall as homes and build 396 more
-  around it, with a community space and a heritage centre. The hall is empty and in very
-  poor condition, so the grounds should not be treated as open. The decision on the
-  application was not checked. The pages read do not state a legal right of public
-  access.
+  Hall near Wigan. The developer, which bought the hall in 2025, wants to restore it as
+  homes and build 396 more around it, with a community space and a heritage centre. In
+  April 2026 the council said it had made no decision, and hundreds of people had
+  objected. The hall is on private land, in very poor condition and partly collapsed, so
+  the grounds should not be treated as open. The pages read do not state a legal right
+  of public access.

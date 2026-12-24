@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/the-address-altrincham
 name: Square at The Address, Altrincham
 council: trafford
@@ -30,12 +30,29 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1174789706
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: Trafford Council's public map of adopted highways
+    publisher: Trafford Council
+    url: https://maps.trafford.gov.uk/
+    clause: My Maps, Highways, Adopted Highways
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Altrincham’s Regent Road apartments to get under way
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/altrinchams-regent-road-apartments-to-get-under-way/
+    document_date: 2019-09-23
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A landscaped public square around 70 flats and a council-run car park on Regent Road,
-  Altrincham. The developer says the square adds green space and makes it easier to walk
-  to the shops. The two blocks of flats were finished in December 2022 and April 2023.
-  Whether the square belongs to the council or a private owner was not checked. The
-  pages read do not state a legal right of public access.
+  A landscaped public square, planned as Chapel Square, around 70 flats and a
+  council-run car park on Regent Road, Altrincham. The developer says the square adds
+  green space and makes it easier to walk to the shops. The two blocks of flats were
+  finished in December 2022 and April 2023. The council's public map of adopted
+  highways, read in December 2026, does not show the square as public highway. Regent
+  Road and Albert Street beside it are shown. No page read says whether the square
+  belongs to the council or a private owner. The pages read do not state a legal right
+  of public access.

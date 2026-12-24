@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/trafford-wharfside-square
 name: Riverside square planned at Trafford Wharfside
 council: trafford
@@ -11,8 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Victoria
     Place (way 916578806, read 23 December 2026), so this point is only a rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -30,12 +31,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/916578806
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: All clear for Cole Waterhouse’s £200m Old Trafford resi
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/all-clear-for-cole-waterhouses-200m-old-trafford-resi/
+    document_date: 2025-09-12
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Cole Waterhouse close to securing funding for £250m Trafford resi
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/cole-waterhouse-close-to-securing-funding-for-250m-trafford-resi/
+    document_date: 2026-09-25
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A new public square planned beside the Manchester Ship Canal, near Trafford Wharf
-  Road. The architects say it is part of a set of public and private green spaces within
-  a scheme of homes, student rooms and teaching space. The council approved the scheme
-  in September 2025. Who will look after the square was not stated. The pages read do
-  not state a legal right of public access.
+  Road. It is part of 62,000 square feet of public and private green space in a scheme
+  of homes, student rooms and teaching space. A private developer bought the site in
+  April 2024, and the council approved the scheme in September 2025. In September 2026
+  the developer was still arranging the money and planned to start building by the end
+  of 2027. Who will look after the square was not stated. The pages read do not state a
+  legal right of public access.

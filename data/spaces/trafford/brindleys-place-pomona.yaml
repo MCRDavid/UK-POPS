@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/brindleys-place-pomona
 name: Brindley's Place, Pomona Island
 council: trafford
@@ -33,12 +33,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/6355362619
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: >-
+      Peel Waters submits outline planning application for Manchester Waters masterplan
+    publisher: Peel Waters
+    url: https://www.peelwaters.co.uk/news/peel-waters-submits-outline-planning-application-for-manchester-waters-masterplan/
+    document_date: 2025-12-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A public square planned at the north-east entrance to Pomona Island, by the Cornbrook
   tram stop and the Bridgewater Canal. The design document describes a flexible central
-  space with buildings opening onto it. A second square and a park are planned further
-  into the site. This was a design for a planning application, not a permission. The
-  pages read do not state a legal right of public access.
+  space with buildings opening onto it. A second square and a five-acre waterside park
+  are planned further into the site. The developer applied for outline permission for
+  about 2,600 homes in December 2025 and said over half the site would be public spaces
+  and green areas. No decision was found in December 2026, so this is a plan and not a
+  permission. The pages read do not state a legal right of public access.

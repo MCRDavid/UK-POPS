@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/stanley-square-sale
 name: Stanley Square, Sale
 council: trafford
@@ -14,6 +14,7 @@ location:
 ownership:
   type: private
   how_known: document
+  manager: Altered Space, the asset manager (as reported in February 2026)
   sources: [s1]
 access:
   basis: unknown
@@ -40,12 +41,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/110895135
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Trafford Council's public map of adopted highways
+    publisher: Trafford Council
+    url: https://maps.trafford.gov.uk/
+    clause: My Maps, Highways, Adopted Highways
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  The central square of a shopping centre in Sale. The architects describe trees,
-  planting and a flexible space used for pop-up activities and events, with cafes that
-  open onto it. A private investor bought the centre, as reported in February 2026, and
-  a private company manages it. The pages read do not give opening hours or state a
-  legal right of public access.
+  The central square of an open-air shopping centre in Sale. The architects describe
+  trees, planting and a flexible space used for pop-up activities and events, with cafes
+  that open onto it. A private investor bought the centre, as reported in February 2026,
+  and a private company manages it. The council's public map of adopted highways, read
+  in December 2026, does not show the square as public highway. School Road, which it
+  joins, is shown. The pages read do not give opening hours or state a legal right of
+  public access.

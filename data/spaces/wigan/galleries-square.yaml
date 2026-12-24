@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: wigan/galleries-square
 name: The Galleries public square, Wigan
 council: wigan
-status: approved
+status: under_construction
 space_type: square
 level: ground
 location:
@@ -12,11 +12,12 @@ location:
     Galleries site (way 1184810207, read 23 December 2026), so this point is only a
     rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_body
+  how_known: document
+  sources: [s3, s6]
 access:
-  basis: unknown
-  sources: []
+  basis: public_land
+  sources: [s3, s6]
 sources:
   s1:
     kind: news
@@ -31,12 +32,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1184810207
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: The Galleries redevelopment
+    publisher: Wigan Council
+    url: https://www.wigan.gov.uk/Council/Projects/Galleries25/Galleries-redevelopment.aspx
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: >-
+      Construction works to commence at Wigan's former Galleries shopping centre site
+      following agreement signing
+    publisher: Wigan Council
+    url: https://www.wigan.gov.uk/News/Articles/2024/October/Construction-works-to-commence-at-Wigan's-former-Galleries-shopping-centre-site-following-agreement-signing..aspx
+    document_date: 2024-10-11
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Wigan’s STACK to open by year end, Fettlers pushed back to 2027
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/wigans-stack-to-open-by-year-end-fettlers-pushed-back-to-2027/
+    document_date: 2026-07-13
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Wigan Council's public map of land it owns
+    publisher: Wigan Council
+    url: https://experience.arcgis.com/experience/210e15d145594482a5d981d7f32ca601
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square and other landscaped spaces planned on the site of the Galleries
-  shopping centre in Wigan town centre. The scheme was approved in November 2021, with
-  homes, a hotel and a market hall. The council and a developer are partners, so the
-  land may be council owned. That, and whether the square is finished, were not checked.
-  The pages read do not state a legal right of public access.
+  A landscaped public square for outdoor events, being built on the site of the
+  Galleries shopping centre in Wigan town centre. The scheme is now called Fettlers. It
+  also has a market hall, a hotel and homes. The council bought the shopping centre in
+  2018, and its public map of council land still covers the site. Building started in
+  October 2024. In July 2026 the market hall was due to open in spring 2027, with the
+  council running it. The square is not open yet. The pages read do not say who will
+  look after it or state a legal right of public access.

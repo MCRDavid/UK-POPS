@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/stamford-square-altrincham
 name: Stamford Square, Altrincham
 council: trafford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -16,8 +16,9 @@ location:
     source: s2
     how_drawn: The pedestrian area named Stamford Square in OpenStreetMap
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s4, s5]
 access:
   basis: unknown
   sources: []
@@ -35,12 +36,41 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/8091043
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: A Summer programme of weekend events in Stamford Square
+    publisher: Stamford Quarter
+    url: https://www.stamfordquarter.com/
+    document_date: 2026-07-09
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Stamford Quarter Celebrates a Successful 2024
+    publisher: Bruntwood
+    url: https://bruntwood.co.uk/news/stamford-quarter-celebrates-a-successful-2024/
+    document_date: 2024-12-13
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Altrincham’s Stamford Quarter sees footfall jump following redevelopment
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/altrinchams-stamford-quarter-sees-footfall-jump-following-redevelopment/
+    document_date: 2024-12-16
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Trafford Council's public map of adopted highways
+    publisher: Trafford Council
+    url: https://maps.trafford.gov.uk/
+    clause: My Maps, Highways, Adopted Highways
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A square at the entrance to the Stamford Quarter shopping area in Altrincham. In 2021
-  a joint venture between a developer and the council planned seating terraces, trees
-  and new steps linking the square to Stamford New Road. Whether that work was done, and
-  who owns the square, were not checked. The pages read do not state a legal right of
-  public access.
+  A square at the heart of the Stamford Quarter shopping area in Altrincham, used for
+  seating, food, music and weekend events. A programme of events ran there in summer
+  2026. The shopping area was bought in 2019 by a joint venture between a developer and
+  the council. It finished £1.7 million of work on the paths and spaces in August 2024.
+  The council's public map of adopted highways, read in December 2026, does not show the
+  square as public highway. The pages read do not state a legal right of public access.

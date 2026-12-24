@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/stretford-mall-park
 name: Park planned at the Stretford Mall site
 council: trafford
-status: proposed
+status: approved
 space_type: park
 level: ground
 location:
@@ -12,8 +12,9 @@ location:
     Stretford (way 729693529, read 23 December 2026), so this point is only a rough
     guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s3, s4]
 access:
   basis: unknown
   sources: []
@@ -31,12 +32,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/729693529
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Trafford signs off 251 Stretford Mall apartments
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/trafford-signs-off-251-stretford-mall-apartments/
+    planning_reference: 118672/RES/26
+    document_date: 2026-07-10
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Close to 300 Stretford homes up for approval
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/close-to-300-stretford-homes-up-for-approval/
+    planning_reference: 118672/RES/26
+    document_date: 2026-07-01
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: £175m Trafford Stretford Mall resi job out to bid
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2025/12/09/175m-trafford-stretford-mall-resi-job-out-to-bid/
+    document_date: 2025-12-09
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A new public park planned with 248 homes on the site of Stretford Mall. In March 2026
-  the developer said the layout would let the public walk through the development. A
-  joint venture between the developer and the council is behind the plans. The decision
-  on the application was not read. The pages read do not state a legal right of public
-  access.
+  A public park of nearly two acres planned with 251 homes on the site of Stretford
+  Mall. Councillors approved the homes and the park in July 2026. A 50/50 joint venture
+  between a developer and the council is behind the plans. Building was expected to run
+  from June 2027 to August 2029, so there is nothing to visit yet. In March 2026 the
+  developer said the layout would let the public walk through the development. The pages
+  read do not state a legal right of public access.
