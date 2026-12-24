@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/great-northern-square
 name: Great Northern Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -19,15 +19,13 @@ location:
       The area mapped in OpenStreetMap as the pedestrian area named Great Northern Square
 ownership:
   type: private
-  how_known: applicant
-  sources: [s1]
+  sources: [s1, s5]
 access:
   basis: planning_obligation
-  hours: >-
-    The 1996 section 106 agreement says the Civic Square is not to be used other than as
-    public open space unless the council approves otherwise (clause 13). It sets no opening
-    hours. Whether a later agreement or approval changed this was not checked
-  sources: [s4]
+  closures: >-
+    A Christmas pop-up bar takes up part or all of the square from 4 November to 31
+    December 2026
+  sources: [s4, s6, s7]
 sources:
   s1:
     kind: planning_application
@@ -59,20 +57,48 @@ sources:
     planning_reference: 048574/FO/CITY3/95
     clause: Definition of "The Civic Square" and clause 13 (the Civic Square not to be used otherwise than as public open space)
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: Consultation launched on the future of Great Northern
+    publisher: Trilogy Real Estate
+    url: https://www.trilogyproperty.com/news-1/2022/9/6/trilogy-launch-public-consultation-on-plans-for-manchesters-great-northern-warehouse
+    document_date: 2022-09-06
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: >-
+      Bar Hütte gets ready to return with big festive bash marking 10 years in the city
+    publisher: Confidentials
+    url: https://confidentials.com/manchester/bar-hütte-gets-ready-to-return-with-big-festive-bash-marking-10-years-in-the-city
+    document_date: 2026-09-07
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Festive favourite Bar Hütte is back at the Great Northern Warehouse
+    publisher: Manchester Wire
+    url: https://manchesterwire.co.uk/?p=101518
+    document_date: 2026-11-11
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Manchester approves £213m Great Northern regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-approves-213m-great-northern-regen/
+    document_date: 2023-02-16
+    checked: 2026-12-23
 verification:
   level: document_checked
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A square in front of the Great Northern Warehouse, between Deansgate and Peter Street.
-  Application 135565/FO/2022, for the wider Great Northern complex, includes public realm
-  works to reconfigure the square and add more public realm. On 17 December 2026 the
-  register showed it at "Recommendation Made", with no decision yet. A draft section 106
-  agreement (a legal agreement with the council) filed in February 2024 deals with
-  housing and viability; it has no public access terms and is not signed. The documents
-  read do not say who owns the square itself or set opening hours. An older section 106
-  agreement, for the 1990s redevelopment (048574/FO/CITY3/95), defines a new Civic Square
-  on the land fronting Peter Street, Deansgate and Watson Street. In clause 13 the
-  developer of the time promised the council that the Civic Square would not be used
-  other than as public open space, unless the council approved otherwise. The access
-  basis shown is that clause. Whether a later agreement or approval changed it was not
-  checked.
+  The owners of the warehouse complex are companies. An older section 106 agreement (a
+  legal agreement with the council), for the 1990s redevelopment (048574/FO/CITY3/95),
+  defines a new Civic Square on the land fronting Peter Street, Deansgate and Watson
+  Street. In clause 13 the developer of the time promised the council that the Civic
+  Square would not be used other than as public open space, unless the council approved
+  otherwise. The access basis shown is that clause. It sets no opening hours, and
+  whether a later agreement or approval changed it was not checked. Application
+  135565/FO/2022, for the wider complex, includes work to redesign the square. The
+  council's planning committee backed it in February 2023, but on 17 December 2026 the
+  register still showed "Recommendation Made", with no decision notice. The draft
+  agreement filed for it has no public access terms and is not signed.

@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/st-peters-square
 name: St Peter's Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -23,7 +23,9 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    Entry is controlled and numbers are limited at large events, such as New Year's Eve
+  sources: [s4]
 sources:
   s1:
     kind: council_report
@@ -47,13 +49,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/8876397
     checked: 2026-12-17
+  s4:
+    kind: news
+    title: >-
+      Manchester's free New Year's Eve firework spectacular will return to welcome in
+      2027
+    publisher: Secret Manchester
+    url: https://secretmanchester.com/free-new-years-eve-fireworks-manchester-city-centre/
+    document_date: 2026-12-18
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: St. Peter's Square, Manchester, UK
+    publisher: Latz + Partner
+    url: https://www.latzundpartner.de/en/projekte/urbane-transformation/st-peters-square-manchester-uk/
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-24
 summary: >-
-  The square at the centre of the Civic Quarter, with a Metrolink stop and listed buildings
-  around it. On 12 February 2025 the council approved its own application for security
-  bollards and a wayfinding sign in the square. The officer report describes it as a fully
-  pedestrianised, open and accessible public square with trees and a flower garden. The
-  documents read do not say who owns the square or state a legal right of public access
-  to it.
+  The square at the centre of the Civic Quarter, with a Metrolink stop and listed
+  buildings around it. It was redesigned around the second tram line through the square,
+  with stone paving and a grove of trees. On 12 February 2025 the council approved its
+  own application for security bollards and a wayfinding sign in the square
+  (141671/VO/2024). The officer report describes it as a fully pedestrianised, open and
+  accessible public square with trees and a flower garden. A New Year's Eve event with
+  controlled entry was planned there for 31 December 2026. The documents read do not say
+  who owns the square or state a legal right of public access to it.

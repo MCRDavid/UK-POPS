@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/tootal-buildings-courtyard
 name: Tootal Buildings courtyard, Great Bridgewater Street
 council: manchester
@@ -12,7 +12,8 @@ location:
     Bridgewater Street (way 28174535, read 23 December 2026), the street the courtyard is
     reached from
 ownership:
-  type: unknown
+  type: private
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -30,12 +31,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/28174535
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Portman Travel more than doubles Tootal Buildings footprint
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/portman-travel-more-than-doubles-tootal-buildings-footprint/
+    document_date: 2023-11-27
+    checked: 2026-12-23
+  s4:
+    kind: news
+    title: THING OF THE WEEK
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/thing-of-the-week-254/
+    document_date: 2022-07-22
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A courtyard between listed office buildings, reached from Great Bridgewater Street. In
-  2021 a planning application was made to replace its concrete benches with new seats and
-  planting. The plans called it a green space for office workers and visitors alike. What
-  was decided, and whether anyone may use the courtyard today, was not checked. The page
-  read does not say who owns it or state a legal right of public access.
+  2021 a planning application was made to replace its concrete benches with new seats
+  and planting. The plans called it a green space for office workers and visitors alike,
+  and the new courtyard was finished in July 2022. The buildings belong to companies.
+  The pages read do not say whether anyone may use the courtyard today, or state a legal
+  right of public access.

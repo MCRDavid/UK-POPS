@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/science-and-industry-museum-upper-yard
 name: Science and Industry Museum Upper Yard and Station Approach
 council: manchester
-status: unknown
+status: partly_open
 space_type: courtyard
 level: ground
 location:
@@ -13,10 +13,21 @@ location:
     museum's postcode. The edges of the yard were not checked against the approved plans
 ownership:
   type: unknown
-  sources: []
+  manager: The Science and Industry Museum, part of the Science Museum Group
+  sources: [s3]
 access:
   basis: unknown
-  sources: []
+  free_to_enter: "yes"
+  booking: recommended
+  hours_kind: set
+  hours: The museum is open 10am to 5pm daily. No separate hours were found for the yard
+  closures: >-
+    The museum closes from 24 to 26 December and on 1 January. The 1830 viaduct, station
+    and warehouse are closed for repairs
+  step_free: "yes"
+  step_free_note: An October 2025 report says the yard now gives accessible routes
+  step_free_source: s6
+  sources: [s4, s5, s6, s7, s8]
 sources:
   s1:
     kind: decision_notice
@@ -33,16 +44,58 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QM7QjIAL
     planning_reference: 140203/FO/2024
     checked: 2026-12-22
+  s3:
+    kind: other
+    title: Lower and Upper Yard
+    publisher: Science and Industry Museum
+    url: https://www.scienceandindustrymuseum.org.uk/about-us/we-are-changing/lower-and-upper-yard
+    checked: 2026-12-23
+  s4:
+    kind: other
+    title: Plan your visit
+    publisher: Science and Industry Museum
+    url: https://www.scienceandindustrymuseum.org.uk/visit
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: We are changing
+    publisher: Science and Industry Museum
+    url: https://www.scienceandindustrymuseum.org.uk/we-are-changing
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Manchester's Power Hall to reopen after major restoration
+    publisher: Museums Association
+    url: https://www.museumsassociation.org/museums-journal/news/2025/10/manchesters-power-hall-reopens-after-major-repairs/
+    document_date: 2025-10-02
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: Frequently asked questions
+    publisher: Science and Industry Museum
+    url: https://www.scienceandindustrymuseum.org.uk/visit/faqs
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: >-
+      Securiscape installs its biggest-ever planters at Manchester's historic industrial
+      museum
+    publisher: Architects' Datafile (netMAGmedia)
+    url: https://architectsdatafile.co.uk/?p=381957
+    document_date: 2026-07-08
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   The outdoor yards of the Science and Industry Museum on Liverpool Road, Castlefield,
   on the site of the former Liverpool Road railway station. Planning permission
-  140203/FO/2024 (decided on 31 July 2024) covers a phased refurbishment of the Upper Yard
-  and the Station Approach: new step-free routes, planters, fixed seating and resurfacing.
-  The officer report describes outdoor spaces and walkways that let visitors explore the
-  historic buildings, and new seating on the viaduct in an area long closed to visitors.
-  Condition 11 asks for a landscape management plan before each phase is used. Who owns
-  the land and when the yards are open were not checked, and the legal basis for public
-  access is not yet confirmed.
+  140203/FO/2024 (decided on 31 July 2024) covers a phased refurbishment of the Upper
+  Yard and the Station Approach: new step-free routes, planters, fixed seating and
+  resurfacing. The Upper Yard was finished as the museum's Power Hall reopened in autumn
+  2025, and the museum says some of its outdoor space there is open every day. The 1830
+  station and viaduct were still closed for repairs when the page was read in December
+  2026. The museum says the yard is the first step towards a 1 km accessible walking
+  loop through its site. Entry to the museum is free. Condition 11 asks for a landscape
+  management plan before each phase is used. The pages read do not say who owns the
+  land, and the legal basis for public access is not yet confirmed.

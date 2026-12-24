@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/kampus-garden
 name: Kampus Garden
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -13,9 +13,14 @@ location:
     itself
 ownership:
   type: unknown
+  manager: Native, which operates Kampus
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    Can be used for ticketed events. A party on 29 August 2026 took over the gardens
+    from 2pm to 11pm
+  sources: [s5, s6]
 sources:
   s1:
     kind: news
@@ -38,13 +43,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/11414713484
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: About us
+    publisher: Kampus
+    url: https://www.kampus-mcr.co.uk/about-us
+    document_date: 2024-01-03
+    checked: 2026-12-23
+  s5:
+    kind: listing
+    title: Kampus Love Party 2026
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/events/kampus-love-party-2026/
+    document_date: 2026-08-29
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Visiting Kampus
+    publisher: Kampus
+    url: https://www.kampus-mcr.co.uk/visiting-kampus/
+    document_date: 2025-06-27
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: Kampus
+    publisher: Chapman Taylor
+    url: https://www.chapmantaylor.com/projects/kampus
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A planted garden beside the canal at the centre of the Kampus development off Aytoun
-  Street, with a raised former security cabin called the Bungalow. Two reports from November
-  2020 said the garden was permanently open to the public and open to everyone. The roof
-  terraces above are for residents. The garden is listed apart from the Kampus square and
-  Little David Street. Its opening today was not checked. The pages read do not say who owns
-  it or state a legal right of public access.
+  Street, with a raised former security cabin called the Bungalow. The development was
+  finished in 2021. Its visitor page describes a canal-side garden that is open to all,
+  with tables where people can eat and drink from the bars and restaurants around it.
+  Two reports from November 2020 said the garden was permanently open to the public. The
+  roof terraces above are for residents. The garden is listed apart from the Kampus
+  square and Little David Street. The pages read do not say who owns it, set opening
+  hours or state a legal right of public access.

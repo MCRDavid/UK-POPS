@@ -1,9 +1,9 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/great-jackson-street-plot-f-square
 name: Great Jackson Street Plot F square (approved)
 council: manchester
-status: approved
+status: under_construction
 space_type: square
 level: ground
 location:
@@ -57,13 +57,43 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s6:
+    kind: news
+    title: £1bn BTR platform buys planned 51-storey Renaker tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/1bn-btr-platform-buys-planned-51-storey-renaker-tower/
+    document_date: 2025-03-06
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: New Jackson neighbourhood
+    publisher: Renaker
+    url: https://newjacksonmanchester.com/amenities/?anchor=
+    checked: 2026-12-23
+  s8:
+    kind: other
+    title: Renaker Delivers New Green Spaces Across the City
+    publisher: Renaker
+    url: https://renaker.com/news/delivering-new-green-spaces-across-the-city
+    document_date: 2026-04-20
+    checked: 2026-12-23
+  s9:
+    kind: news
+    title: Renaker plots more skyscrapers at Great Jackson Street
+    publisher: Place North West
+    url: https://placenorthwest.co.uk/?p=343808
+    document_date: 2021-06-14
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
   A central square with seating and raised lawns, planned between two 51-storey
-  residential towers and approved on 1 July 2022 (132199/FO/2021). The landscape report
-  says the lawns are for residents, nearby communities and the general public, with
-  separate private gardens for residents. The section 106 agreement names a company as
-  freehold owner of the site. The documents read do not set a legal right of public
-  access, and whether the square has been built was not checked.
+  residential towers and approved on 1 July 2022 (132199/FO/2021). The first tower, now
+  called Contour, was finished in November 2026. The second was being built when last
+  reported in March 2025. The developer said in April 2026 that a new green space called
+  Contour Gardens would follow in the last three months of 2026; the pages read do not
+  say whether that is this square, or whether it has opened. The landscape report says
+  the lawns are for residents, nearby communities and the general public, with separate
+  private gardens for residents. The section 106 agreement names a company as freehold
+  owner of the site. The documents read do not set a legal right of public access.

@@ -1,7 +1,8 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/inchley-road-square-upper-brook-street
-name: Inchley Road square, Upper Brook Street (approved)
+name: Two public squares, Inchley Road and Upper Brook Street (approved)
+other_names: [Inchley Road square]
 council: manchester
 status: approved
 space_type: square
@@ -46,15 +47,32 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/4575267
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: Manchester buys former garage for £16m to support £550m regen
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-buys-former-garage-for-16m-to-support-550m-regen/
+    document_date: 2026-03-02
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Fresh images of major Manchester life science/student cluster
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/fresh-images-of-major-manchester-life-science-student-cluster/
+    document_date: 2023-05-24
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   Two public squares approved on 29 November 2024 with student housing and science
-  buildings between Upper Brook Street and Kincardine Road (137401/FO/2023). Condition
-  37 says part of Inchley Road is to be closed to traffic and turned into a public
-  square, with better walking and cycling links to Gartside Gardens. The committee
-  report describes a new square beside the former Unitarian chapel and about 2 acres of
-  public realm in all. Condition 54 asks for a 30 year plan for looking after it. The
-  documents read do not say who would own the squares or set a legal right of public
-  access, and whether building has started was not checked.
+  buildings between Upper Brook Street and Kincardine Road (137401/FO/2023), part of a
+  7.5-acre plan with about three acres of public space. Condition 37 says part of
+  Inchley Road is to be closed to traffic and turned into a public square, with better
+  walking and cycling links to Gartside Gardens. The committee report describes a new
+  square beside the former Unitarian chapel. Condition 54 asks for a 30 year plan for
+  looking after the public realm. Building is under way on the neighbouring plots
+  (137399/FO/2023). In March 2026 the council agreed to borrow money to buy a former
+  garage site there and lease it to the developer. No page found says work on the
+  squares has started. The documents read do not say who would own the squares, or set
+  opening hours or a legal right of public access.

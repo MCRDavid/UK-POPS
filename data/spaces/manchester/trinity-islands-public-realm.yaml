@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/trinity-islands-public-realm
 name: Trinity Islands public realm
 council: manchester
-status: approved
+status: partly_open
 space_type: other
 level: ground
 location:
@@ -18,7 +18,7 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  sources: [s6, s7]
 sources:
   s1:
     kind: decision_notice
@@ -64,17 +64,40 @@ sources:
       141017/JO/2024
     document_date: 2025-10-13
     checked: 2026-12-23
+  s6:
+    kind: other
+    title: Trinity Island Neighbourhood, Manchester
+    publisher: Renaker
+    url: https://renaker.com/trinity-island/
+    document_date: 2026-09-23
+    checked: 2026-12-23
+  s7:
+    kind: listing
+    title: Trinity Island Pizza Club
+    publisher: Renaker
+    url: https://renaker.com/event/nj-pizza-club-2/
+    document_date: 2026-12-15
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Manchester set to approve Renaker's £741m Trinity Islands
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-set-to-approve-renakers-741m-trinity-islands/
+    document_date: 2022-02-09
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Public realm around four residential towers on two plots beside the River Irwell,
   between Regent Road, Water Street and Trinity Way. Planning permission 132429/FO/2021
-  was granted on 13 May 2022, to be built in phases. The landscape management report
-  says the space is for residents and the wider public. It describes lawns, seating,
-  straight walkways between the towers, steps and ramps to a riverside walk, and a small
-  play area placed for community access. The council approved this plan for conditions
-  on all four towers in October 2025. The section 106 agreement read does not set out
-  public access to the public realm. Whether each phase is built was not checked. The
-  documents read do not set opening hours for the outdoor space, and the legal basis for
-  public access is not yet confirmed.
+  was granted on 13 May 2022, to be built in phases. The first tower was finished in
+  November 2025. The developer says the first part of the park, called Trinity Gardens,
+  is open, with green space, a children's play park and a dog park. It plans 1.6 acres
+  of green space in all, and a walkway along 130 metres of the river. A weekly food van
+  in the gardens is listed as a public event. The landscape management report says the
+  space is for residents and the wider public. It describes lawns, seating, walkways
+  between the towers, steps and ramps to a riverside walk, and a play area placed for
+  community access. The council approved this plan in October 2025. The section 106
+  agreement read does not set out public access to the public realm. The documents read
+  do not set opening hours, and the legal basis for public access is not yet confirmed.
