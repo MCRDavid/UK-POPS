@@ -17,8 +17,8 @@ ownership:
   manager: A management company, still to be set up
   sources: [s3]
 access:
-  basis: planning_obligation
-  sources: [s3, s4]
+  basis: unknown
+  sources: []
 sources:
   s1:
     kind: news
@@ -53,7 +53,7 @@ sources:
     clause: Paragraphs 52, 73 and 74
     checked: 2026-12-24
 verification:
-  level: document_checked
+  level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   Public open space planned with 540 homes next to Woodford Garden Village, about 14.65

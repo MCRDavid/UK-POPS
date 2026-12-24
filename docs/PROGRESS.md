@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): missing facts for the other eight councils, part 2
+
+- 16 spaces in Stockport and Bury brought up to date from council reports, planning
+  inquiry files, developers' pages and news. All nine Stockport spaces are done, and seven
+  of the nine in Bury.
+- Status changes: Stockport Exchange square, the Weir Mill squares and The Rock are open;
+  the open space at Holcombe Mill is being built; Jacksons Lane and the Prestwich village
+  square have permission.
+- No new access basis in this part. Several planning agreements could not be found.
+- Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
+  left off the map.
+
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
 
 The rest of the Manchester spaces, and four in Oldham and Rochdale, were checked against
