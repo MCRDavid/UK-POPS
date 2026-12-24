@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/medlock-square-etihad-campus",
-  "osm": "node/6990397522",
-  "read": "2026-12-23",
+  "osm": "relation/2521617",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2004159,
-   53.4854134
+   -2.2003153,
+   53.4846926
   ]
  }
 }

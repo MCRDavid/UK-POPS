@@ -405,6 +405,59 @@ def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
     assert v.errors == []
 
 
+def test_a_search_of_the_list_shows_the_best_matches_first(visit, site):
+    v = visit()
+    filters = (ROOT / "site/assets/js/filters.js").read_text(encoding="utf-8")
+    v.page.route(
+        "**/filters.js",
+        lambda route: route.fulfill(
+            body=filters.replace("SUGGESTIONS = 6", "SUGGESTIONS = 2"),
+            content_type="text/javascript",
+        ),
+    )
+    v.page.goto(site + "spaces/")
+    best = v.page.locator("#best")
+    expect(best).to_be_hidden()
+    v.page.get_by_label("Search name, postcode or area").fill("example square")
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    expect(best).to_be_hidden()  # one match needs no list of its own
+    v.page.get_by_label("Search name, postcode or area").fill("example")
+    expect(best.get_by_role("link")).to_have_count(2)
+    expect(v.page.locator('.area-list a[href="#council-example"] + span')).to_have_text("4")
+    v.page.get_by_role("button", name="Clear all").click()
+    expect(best).to_be_hidden()
+    assert v.errors == []
+
+
+def test_the_filter_panel_ends_with_a_button_to_the_spaces_found(visit, site):
+    v = visit(viewport=PHONE)
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    _filters(v.page)
+    v.page.get_by_label("Council area").select_option("example")
+    v.page.get_by_role("button", name="Show 4 spaces").click()
+    expect(v.page.locator("#filter-panel")).to_be_hidden()
+    expect(v.page.locator("#filter-toggle")).to_be_focused()
+    expect(v.page.locator("#filter-count")).to_be_in_viewport()
+    expect(v.page.locator("#map")).to_be_in_viewport()
+
+
+def test_controls_the_card_would_cover_are_put_away(visit, site):
+    v = visit(viewport={"width": 320, "height": 480})
+    v.page.goto(site + "?space=example/example-square")
+    _wait_for_map(v.page)
+    expect(v.page.locator("#space-details")).to_be_visible()
+    card = v.page.locator("#space-details").bounding_box()
+    for part in (".map-key", ".map-zoom"):
+        box = v.page.locator(part).bounding_box()
+        touching = box["y"] + box["height"] > card["y"] and box["x"] < card["x"] + card["width"]
+        if touching:
+            expect(v.page.locator(part)).to_be_hidden()
+    v.page.locator("#space-details-close").click()
+    expect(v.page.locator(".map-key")).to_be_visible()
+    expect(v.page.locator(".map-zoom")).to_be_visible()
+
+
 def test_search_and_select_filters(visit, site):
     v = visit()
     v.page.goto(site + "spaces/")
@@ -506,9 +559,10 @@ def test_the_list_beside_the_map_follows_the_map(visit, site):
     expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
     # Open spaces come first; the only planned one is last.
     assert _results(v.page)[-1] == "example/example-gardens"
-    # A place far from every space.
+    # A place far from every space. The blank page between them stops the first map writing
+    # its own position over the address.
+    v.page.goto("about:blank")
     v.page.goto(site + "#14/53.9/-2.9")
-    v.page.reload()
     _wait_for_map(v.page)
     expect(v.page.locator("#results-count")).to_have_text(
         "None in this part of the map; 5 elsewhere."

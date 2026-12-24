@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the
     building 4 Angel Square (way 1212464629, read 22 December 2026), not at the square
     itself
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

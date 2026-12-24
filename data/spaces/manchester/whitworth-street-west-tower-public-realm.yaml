@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth
     Street West near First Street (way 155768981, read 23 December 2026), the street beside
     the site, not at the space itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:

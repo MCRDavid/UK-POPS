@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/potato-wharf-pocket-park",
   "osm": "way/243048595",
-  "read": "2026-12-21",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2602103,
-   53.4747798
+   -2.2602134,
+   53.4747713
   ]
  }
 }

@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Dantzic Street
     in the NOMA area (way 195773785, read 23 December 2026), a street through the area, as
     the gardens are spread around it
+  accuracy: rough
 ownership:
   type: unknown
   manager: A not-for-profit gardening group, working with the area's developers

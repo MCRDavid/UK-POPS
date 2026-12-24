@@ -6,10 +6,16 @@ status: open
 space_type: waterside
 level: ground
 location:
-  osm_point: node/2286547171
+  osm_point: way/1585487641
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Islington
-    Marina (node 2286547171, read 22 December 2026)
+    Placed on the paved area mapped beside the marina (OpenStreetMap way 1585487641)
+  accuracy: exact
+  outline:
+    osm: [way/1585487641, way/1585487640, way/1585487645, way/1585487644]
+    source: s2
+    how_drawn: >-
+      The paved areas mapped in OpenStreetMap along the northern and eastern edges of the
+      marina
 ownership:
   type: unknown
   manager: >-
@@ -33,10 +39,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: New Islington Marina (OpenStreetMap node 2286547171)
+    title: Map of New Islington Marina (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/2286547171
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.48365/-2.22368
+    checked: 2026-12-24
   s3:
     kind: decision_notice
     title: Register record with the decision on application 075470/FO/2005/N1 (water park)

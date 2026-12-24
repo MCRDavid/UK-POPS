@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/parsonage-river-irwell-walkway",
-  "osm": "way/170156790",
-  "read": "2026-12-23",
+  "osm": "way/1579332688",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2494957,
-   53.4823678
+   -2.2502897,
+   53.4821597
   ]
  }
 }

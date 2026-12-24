@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/one-castlefield-gardens",
-  "osm": "way/121040347",
-  "read": "2026-12-23",
+  "osm": "way/610249590",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2651896,
-   53.469849
+   -2.2654968,
+   53.4706309
   ]
  }
 }

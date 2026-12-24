@@ -6,11 +6,11 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: way/943229363
+  osm_point: way/1097300115
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
-    part of Baring Street (way 943229363, read 23 December 2026), a street beside the site,
-    not at the square itself
+    Placed in the middle of the building site mapped beside Mayfield Park (OpenStreetMap way
+    1097300115). Where the square will be on this site was not worked out
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +32,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Baring Street (OpenStreetMap way 943229363)
+    title: Mayfield (OpenStreetMap way 1097300115)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/943229363
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1097300115
+    checked: 2026-12-24
   s4:
     kind: planning_application
     title: >-

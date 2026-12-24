@@ -17,6 +17,7 @@ const none = document.getElementById("no-matches");
 const switcher = document.getElementById("filter-switch");
 const toggle = document.getElementById("filter-toggle");
 const panel = document.getElementById("filter-panel");
+const done = document.getElementById("filter-done");
 const active = document.getElementById("filter-active");
 const clear = document.getElementById("filter-clear");
 const suggestions = document.getElementById("search-matches");
@@ -135,6 +136,7 @@ function writeSummary(filter, shown) {
   if (!shown.length) count.textContent = "No spaces match.";
   else if (shown.length === all) count.textContent = `All ${all} spaces`;
   else count.textContent = `${shown.length} of ${all} spaces`;
+  done.textContent = shown.length ? `Show ${shown.length} spaces` : "Close the filters";
   const used = SELECTS.filter((name) => filter[name]).length + filter.free + filter.hide;
   active.replaceChildren();
   active.hidden = !used;
@@ -149,9 +151,20 @@ function writeSummary(filter, shown) {
   if (switcher) switcher.href = `${switcher.dataset.base}${query(filter)}`;
 }
 
-// On the list page: hide the items that do not match, then any council left empty.
-function writeList(shown) {
+// On the list page: hide the items that do not match, then any council left empty. The
+// list keeps its order by area, so a search also puts copies of its best matches on top.
+function writeList(shown, searching) {
   const ids = new Set(shown.map((space) => space.id));
+  const best = document.getElementById("best");
+  best.hidden = !searching || shown.length <= SUGGESTIONS;
+  const copies = best.hidden ? [] : shown.slice(0, SUGGESTIONS);
+  best.querySelector("ul").replaceChildren(
+    ...copies.map(({ id }) => {
+      const copy = document.querySelector(`.space-group [data-id="${CSS.escape(id)}"]`).cloneNode(true);
+      copy.hidden = false;
+      return copy;
+    }),
+  );
   for (const item of document.querySelectorAll(".space-group .space-item")) {
     item.hidden = !ids.has(item.dataset.id);
   }
@@ -160,7 +173,9 @@ function writeList(shown) {
     group.hidden = !left;
     group.querySelector("[data-group-count]").textContent = left;
     const jump = document.querySelector(`.area-list a[href="#${group.id}"]`);
-    if (jump) jump.closest("li").hidden = !left;
+    if (!jump) continue;
+    jump.closest("li").hidden = !left;
+    jump.nextElementSibling.textContent = left;
   }
 }
 
@@ -201,7 +216,7 @@ function apply(reason) {
   writeCounts(filter, found);
   writeExtraChips(filter);
   writeSummary(filter, shown);
-  if (form.dataset.page === "list") writeList(shown);
+  if (form.dataset.page === "list") writeList(shown, Boolean(filter.q));
   if (reason !== "start") writeAddress(filter);
   if (reason === "search") writeSuggestions(filter, shown);
   matching = shown;
@@ -237,6 +252,12 @@ function readAddress() {
 async function start() {
   if (!form) return;
   toggle.addEventListener("click", () => openPanel(panel.hidden));
+  // On a phone the open panel fills the screen, so its last button goes to what was found.
+  done.addEventListener("click", () => {
+    openPanel(false);
+    toggle.focus({ preventScroll: true });
+    count.scrollIntoView({ block: "start" });
+  });
   field("q").addEventListener("input", () => apply("search"));
   panel.addEventListener("change", () => apply("filter"));
   for (const chip of chips) {

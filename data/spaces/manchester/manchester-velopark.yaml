@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Velopark
     Bridge (way 1217027017, read 23 December 2026), the bridge beside the space, not at the
     space itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:

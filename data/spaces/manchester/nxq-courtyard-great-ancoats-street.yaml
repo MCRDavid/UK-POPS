@@ -8,8 +8,9 @@ level: ground
 location:
   osm_point: way/1551663930
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Great Ancoats
-    Street (way 1551663930, read 23 December 2026), part of the street near the site
+    Placed on the building at the corner of Lever Street and Great Ancoats Street, where the
+    scheme is (OpenStreetMap way 1551663930)
+  accuracy: nearby
 ownership:
   type: unknown
 access:

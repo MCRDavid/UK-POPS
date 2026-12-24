@@ -11,6 +11,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Blackley
     New Road (way 1072298860, read 23 December 2026)
+  accuracy: rough
 ownership:
   type: private
   how_known: applicant

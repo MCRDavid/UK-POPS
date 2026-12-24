@@ -9,9 +9,10 @@ level: ground
 location:
   osm_point: way/27948100
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Great Jackson
-    Street, postcode M15 4NP (way 27948100, read 21 December 2026), the address of the
-    scheme, not at the square itself
+    Placed on Great Jackson Street between Silvercroft Street and Melbourne Street
+    (OpenStreetMap way 27948100), where the plan in the agreement shows the square, between
+    the four towers
+  accuracy: nearby
 ownership:
   type: private
   sources: [s2, s5]

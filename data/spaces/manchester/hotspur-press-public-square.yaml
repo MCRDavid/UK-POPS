@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for The Hotspur
     Press, 2 Gloucester Street (way 114615385, read 18 December 2026), the site of the
     scheme, not at the square itself
+  accuracy: nearby
 ownership:
   type: private
   sources: [s4, s5]

@@ -3,13 +3,13 @@
  "properties": {
   "id": "manchester/rochdale-canal-undercroft-piccadilly",
   "osm": "way/179047351",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2325011,
+   -2.2325012,
    53.4792466
   ]
  }

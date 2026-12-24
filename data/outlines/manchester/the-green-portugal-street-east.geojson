@@ -1,0 +1,47 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/the-green-portugal-street-east",
+  "osm": [
+   "way/1581219579"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2240626,
+     53.4776781
+    ],
+    [
+     -2.2236297,
+     53.477954
+    ],
+    [
+     -2.2239078,
+     53.4781176
+    ],
+    [
+     -2.2240267,
+     53.478046
+    ],
+    [
+     -2.2241001,
+     53.4780891
+    ],
+    [
+     -2.2244971,
+     53.4778382
+    ],
+    [
+     -2.2240626,
+     53.4776781
+    ]
+   ]
+  ]
+ }
+}

@@ -20,8 +20,7 @@ ownership:
   type: unknown
 access:
   basis: unknown
-  free_to_enter: "yes"
-  sources: [s4]
+  sources: []
 features:
   - kind: art
     note: A wooden sculpture, reported in 2010
@@ -59,8 +58,7 @@ verification:
   last_reviewed: 2026-12-24
 summary: >-
   A paved square in front of the old Salford Town Hall, off Chapel Street. The council's
-  highway status map shows it as an adopted street, which means the highway authority
-  looks after it and the public may use it at any time, as on any other street. A 2010
-  report said walkways around it were improved with the cathedral gardens next door, as
-  part of public space works along Chapel Street. Who owns the land under the street was
-  not found.
+  highway status map lists it as an adopted street, which means it is looked after as a
+  public highway. A 2010 report said walkways around it were improved with the cathedral
+  gardens next door, as part of public space works along Chapel Street. Who owns the land
+  under the street was not found.
