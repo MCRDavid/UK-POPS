@@ -9,6 +9,9 @@
   `location.outline` (ADR 0008). OpenStreetMap outlines are written by
   `uv run python -m pipeline.outlines` or the "Fetch outlines" workflow, never typed or
   traced from a council plan. OpenStreetMap data is © OpenStreetMap contributors, ODbL 1.0.
+- `places.json`: the nearest postcode, ward and stop to each space, written by
+  `uv run python -m pipeline.places` (add `--changed` to look up only new spaces and points
+  that moved). Never edited by hand. Its sources keep their own licences (DATA_LICENCES.md).
 
 Fields added since the blueprint (ADR 0013), all optional:
 

@@ -371,12 +371,21 @@ def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
 def test_search_and_select_filters(visit, site):
     v = visit()
     v.page.goto(site + "spaces/")
-    search = v.page.get_by_label("Search name, street or area")
+    search = v.page.get_by_label("Search name, postcode or area")
     search.fill("sky park")
     expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
     assert _shown(v.page) == ["example/example-gardens"]
+    search.fill("ex1 1ex")
+    assert _shown(v.page) == ["example/example-square"]
     search.fill("")
     _filters(v.page)
+    v.page.get_by_label("When it is open").select_option("set")
+    assert sorted(_shown(v.page)) == ["example/example-cafe-terrace", "example/example-square"]
+    v.page.get_by_label("What is there").select_option("seating")
+    assert _shown(v.page) == ["example/example-square"]
+    expect(v.page).to_have_url(re.compile(r"hours=set&has=seating"))
+    v.page.get_by_label("What is there").select_option("")
+    v.page.get_by_label("When it is open").select_option("")
     v.page.get_by_label("Council area").select_option("sample")
     assert _shown(v.page) == ["sample/sample-yard"]
     expect(v.page.locator("#council-example")).to_be_hidden()
@@ -493,12 +502,12 @@ def test_search_offers_matches_that_open_on_the_map(visit, site):
     v = visit(viewport=PHONE, reduced_motion="reduce")
     v.page.goto(site)
     _wait_for_map(v.page)
-    v.page.get_by_label("Search name, street or area").fill("example")
+    v.page.get_by_label("Search name, postcode or area").fill("example")
     matches = v.page.get_by_role("list", name="Best matches")
     expect(matches.get_by_role("button")).to_have_count(4)
     v.page.keyboard.press("Escape")
     expect(matches).to_be_hidden()
-    v.page.get_by_label("Search name, street or area").fill("sky")
+    v.page.get_by_label("Search name, postcode or area").fill("sky")
     matches.get_by_role("button", name="Example Podium Gardens").click()
     card = v.page.get_by_role("dialog", name="Example Podium Gardens")
     expect(card).to_be_visible()
@@ -606,7 +615,7 @@ def test_focus_goes_into_the_card_and_back(visit, site):
     v = visit(viewport=PHONE, reduced_motion="reduce")
     v.page.goto(site)
     _wait_for_map(v.page)
-    search = v.page.get_by_label("Search name, street or area")
+    search = v.page.get_by_label("Search name, postcode or area")
     search.fill("square")
     first = v.page.get_by_role("list", name="Best matches").get_by_role("button").first
     v.page.keyboard.press("ArrowDown")

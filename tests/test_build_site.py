@@ -495,12 +495,25 @@ def test_rules_for_a_council_area_show_on_its_page_and_its_spaces(built):
 
 
 def test_nearby_spaces_and_distances(built):
-    assert build_site.about_distance(20) == "next to it"
-    assert build_site.about_distance(212) == "about 200 metres away"
-    assert build_site.about_distance(990) == "about 1 kilometre away"
-    assert round(build_site.distance((-2.24, 53.48), (-2.24, 53.489))) == 1001
+    assert build_site.about_distance(20) == "less than 100 metres"
+    assert build_site.about_distance(212) == "about 200 metres"
+    assert build_site.about_distance(990) == "about 1 kilometre"
     html = space_html(built, "example/example-square")
     assert "Close by" in html and "About 150 metres away" in html
+
+
+def test_where_a_space_is_in_words_and_in_the_search(built):
+    square = space_html(built, "example/example-square")
+    assert (
+        "Near EX1 1EX, in Example Central ward. The nearest stop is Example Cross tram stop, "
+        "about 250 metres away."
+    ) in square
+    index = json.loads((built / "assets" / "space-index.json").read_text(encoding="utf-8"))
+    near = {space["id"]: space.get("near") for space in index["spaces"]}
+    assert near["example/example-square"] == "EX1 1EX Example Central Example Cross"
+    # Looked up for a point the walk no longer has.
+    assert near["example/example-walk"] is None
+    assert "Moved Since" not in space_html(built, "example/example-walk")
 
 
 def test_a_summary_becomes_short_paragraphs_with_no_words_changed():
