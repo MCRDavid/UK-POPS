@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/chorlton-square",
-  "osm": "node/4950567193",
-  "read": "2026-12-22",
+  "osm": "way/60257548",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2788248,
-   53.4431786
+   -2.2784553,
+   53.4431478
   ]
  }
 }

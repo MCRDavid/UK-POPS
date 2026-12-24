@@ -1,17 +1,18 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/baring-street-riverside-walkway-mayfield
 name: Baring Street riverside walkway, Mayfield (approved)
 council: manchester
-status: approved
+status: under_construction
 space_type: route
 level: ground
 location:
-  osm_point: way/441988186
+  osm_point: way/1586513071
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    southern part of Baring Street (way 441988186, read 23 December 2026), beside the
-    site, not at the walkway itself
+    Placed on the riverside path mapped between Baring Street and Mayfield Park
+    (OpenStreetMap way 1586513071), at the edge of the office site. The approved walkway
+    itself is not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -50,19 +51,37 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Baring Street (OpenStreetMap way 441988186)
+    title: Map of the area (OpenStreetMap way 1586513071)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/441988186
+    url: https://www.openstreetmap.org/way/1586513071
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: >-
+      North West's first office development of 2025 breaks ground as part of major
+      extension to Mayfield Park, Manchester
+    publisher: Landsec
+    url: https://www.landsec.com/en/media-insights/press-releases/north-west-s-first-office-development-2025-breaks-ground-at-mayfield-park
+    document_date: 2025-07-15
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Club de Padel submits Mayfield proposals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/club-de-padel-submits-mayfield-proposals/
+    document_date: 2026-11-23
     checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A walkway beside the River Medlock with new public realm, approved on 18 September
   2023 as part of a nine storey office building between Baring Street and Mayfield Park
-  (137263/FO/2023). The officer report refers to the area's development framework, which
-  asks for buildings to be set back from the river to leave a generous public walkway. A
-  condition says disabled people must have full access to all areas of public realm. A
-  company made the application. Mayfield Park, next to the site, has its own page. The
-  documents read do not set opening hours for the walkway or state a legal right of
-  public access. Whether building work has started was not checked.
+  (137263/FO/2023). Work on the building, now called The Republic, began in July 2025
+  and is due to finish in 2028; a November 2026 report said it was still being built.
+  The reports do not mention the walkway itself. The officer report refers to the area's
+  development framework, which asks for buildings to be set back from the river to leave
+  a generous public walkway. Condition 26 says disabled people must have full access to
+  all areas of public realm. A company made the application. Mayfield Park, next to the
+  site, has its own page. The documents read do not set opening hours for the walkway or
+  state a legal right of public access.

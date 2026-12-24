@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/st-johns-place-gateway
 name: St John's Place and gateway
 council: manchester
-status: unknown
+status: approved
 space_type: square
 level: ground
 location:
@@ -14,7 +14,8 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s2, s3]
+  manager: The estate's website says Form Property manages St John's
+  sources: [s2, s3, s6]
 access:
   basis: unknown
   sources: []
@@ -63,9 +64,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/10207770529
     checked: 2026-12-23
+  s6:
+    kind: other
+    title: St. John's - Manchester (estate website)
+    publisher: St John's Estate Limited / Allied London
+    url: https://www.stjohnsmanchester.com/
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Lendlease completes Allied London's Globe Building
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/lendlease-completes-allied-londons-globe-building/
+    document_date: 2022-05-11
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Practical completion for Granada Studios overhaul
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/practical-completion-for-granada-studios-overhaul/
+    document_date: 2026-03-24
+    checked: 2026-12-23
+  s9:
+    kind: news
+    title: LPPI snaps up WPP's Manchester HQ for around £45m
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/lppi-acquires-wpps-manchester-hq-for-around-45m/
+    document_date: 2026-10-26
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Public space planned at the northern way into the St John's area, between New Quay
   Street, the River Irwell and the old Granada studios. The planning statement describes
@@ -74,6 +102,8 @@ summary: >-
   Spinningfields, kept open and free of furniture, with trees and public art. The
   council approved Building 2 and the public realm around it on 18 January 2019, and
   changes to that scheme on 29 January 2020. It asked for a maintenance strategy for the
-  outdoor areas. A planned tower was to follow, with temporary landscaping until then.
-  How much of the space is finished was not checked. The documents read do not set
-  opening hours or state a legal right of public access.
+  outdoor areas. Building 2, now called the Globe Building, was finished in May 2022. In
+  March 2026 the St John's Place plot, meant for a tower, was still listed as a future
+  development site. The pages read do not say how much of the public space around the
+  Globe Building is finished. They do not set opening hours or state a legal right of
+  public access.

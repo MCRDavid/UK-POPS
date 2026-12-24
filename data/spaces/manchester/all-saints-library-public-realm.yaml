@@ -1,4 +1,4 @@
-# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+# Sources read in December 2026 (each source gives its date).
 id: manchester/all-saints-library-public-realm
 name: All Saints library public realm
 council: manchester
@@ -6,12 +6,14 @@ status: approved
 space_type: route
 level: ground
 location:
-  point: [-2.239114, 53.470933]
+  osm_point: way/1510264814
   how_placed: >-
-    Placed at the centre of postcode M15 6BH, the address on the decision notice
-    (postcodes.io, read 13 December 2026), not at the public realm itself
+    Placed on the site where the library is being built, between the Mancunian Way and All
+    Saints Park (OpenStreetMap way 1510264814). The public realm will be around the building
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: university
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -38,13 +40,53 @@ sources:
     publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
     url: https://api.postcodes.io/postcodes/M15%206BH
     checked: 2026-12-13
+  s4:
+    kind: planning_application
+    title: Application form for 145084/FO/2026 (former All Saints Library)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Ux8yjIAB
+    planning_reference: 145084/FO/2026
+    clause: Applicant (the university) and ownership certificate A
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Eric Wright starts on £16m MMU campus hub
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/eric-wright-starts-on-20m-mmu-campus-hub/
+    document_date: 2026-10-09
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: MMU unveils plans for £20m student welcome building
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/mmu-unveils-plans-for-20m-student-welcome-building/
+    document_date: 2026-02-06
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: Our new Library
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/about-us/our-campus/investment/our-new-library
+    checked: 2026-12-23
+  s8:
+    kind: openstreetmap
+    title: Map of the area (OpenStreetMap way 1510264814)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1510264814
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-13
+  last_reviewed: 2026-12-24
 summary: >-
   New public realm planned around a new university library on the All Saints campus,
-  Oxford Road, approved on 8 May 2026 for Manchester Metropolitan University. The officer
-  report describes a pedestrian through route between the library and a neighbouring
-  university building, and more public realm than today. Condition 35 requires full
-  disabled access to all areas of public realm. The documents read do not say who owns
-  the land or set a legal right of public access.
+  Oxford Road, approved on 8 May 2026 for Manchester Metropolitan University
+  (144697/FO/2025). The officer report describes a pedestrian through route between the
+  library and a neighbouring university building, and more public realm than today.
+  Reports describe it as a boulevard linking All Saints Park with the campus buildings
+  on the other side of the Mancunian Way. The old library has to come down first.
+  Building work is due to start in 2027 and the new library to open in September 2030.
+  Condition 35 requires full disabled access to all areas of public realm. The
+  university signed the form for the neighbouring campus hub (145084/FO/2026) as the
+  only owner of that site. The university says the new space is for students, staff and
+  the wider community. The documents read do not set opening hours or a legal right of
+  public access.

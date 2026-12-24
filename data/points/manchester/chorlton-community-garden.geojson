@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/chorlton-community-garden",
   "osm": "way/60257373",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2789267,
-   53.4446373
+   -2.2787627,
+   53.4444082
   ]
  }
 }

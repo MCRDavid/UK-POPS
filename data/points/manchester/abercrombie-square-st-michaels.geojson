@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/abercrombie-square-st-michaels",
-  "osm": "way/1046230724",
-  "read": "2026-12-22",
+  "osm": "way/1076990936",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2477592,
-   53.4785364
+   -2.2479399,
+   53.4786172
   ]
  }
 }

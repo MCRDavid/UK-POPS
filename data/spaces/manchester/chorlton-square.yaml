@@ -6,11 +6,11 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: node/4950567193
+  osm_point: way/60257548
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the jobcentre
-    on Wilbraham Road (node 4950567193, read 22 December 2026), a mapped point by the former
-    shopping centre, not at the planned square itself
+    Placed in the middle of the former shopping centre, where the new square and homes are
+    planned (OpenStreetMap way 60257548)
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -42,10 +42,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Jobcentre Plus, Wilbraham Road (OpenStreetMap node 4950567193)
+    title: Chorlton Precinct (OpenStreetMap way 60257548)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/4950567193
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/60257548
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

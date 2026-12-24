@@ -1,4 +1,4 @@
-# Sources read on 14 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/one-st-johns-public-realm
 name: One St John's public realm
@@ -40,14 +40,38 @@ sources:
     publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
     url: https://api.postcodes.io/postcodes/M3%204JQ
     checked: 2026-12-14
+  s4:
+    kind: news
+    title: Select consults on 31-storey Manchester tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/select-consults-on-31-storey-manchester-tower/
+    document_date: 2026-09-28
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Select's latest Manchester tower in for planning
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/selects-latest-manchester-tower-in-for-planning/
+    document_date: 2026-11-20
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Manchester tower plans seek 381 flats at St John's
+    publisher: Planning Geek
+    url: https://www.planninggeek.co.uk/2026/manchester-tower-381-flats/
+    document_date: 2026-11-20
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-14
+  last_reviewed: 2026-12-24
 summary: >-
-  Public realm proposed around a 31-storey residential building of 381 homes at the Albert
-  Shed site, New Quay Street and Water Street. The application was still under
-  consultation when read, so nothing is approved. The applicant's operational management
-  plan says the building's management company would keep the surrounding public realm in
-  good repair for residents and the general public, with CCTV, and expects the building to
-  open in 2030 or 2031. No document read sets a legal right of public access or says who
-  owns the land.
+  Public realm proposed around a 31-storey residential building of 381 homes at the
+  Albert Shed site, New Quay Street and Water Street. The developer plans trees,
+  planting, seating and a new pocket park at the front of the building, with better
+  walking access to the river. The application (PLA-2026-002206) was validated in
+  November 2026 and no decision was found when last checked in December 2026, so nothing
+  is approved. The applicant's operational management plan says the building's
+  management company would keep the surrounding public realm in good repair for
+  residents and the general public, with CCTV, and expects the building to open in 2030
+  or 2031. No document read sets a legal right of public access or says who owns the
+  land.

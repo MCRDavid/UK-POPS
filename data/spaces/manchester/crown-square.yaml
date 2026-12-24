@@ -1,9 +1,9 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/crown-square
 name: Crown Square, Spinningfields
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -16,7 +16,7 @@ ownership:
   sources: [s2, s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s5]
 sources:
   s1:
     kind: decision_notice
@@ -49,14 +49,47 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s5:
+    kind: other
+    title: Bar & Restaurant Manchester, The Oast House
+    publisher: The Oast House (The New World Trading Company)
+    url: https://theoasthouse.uk.com/
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Crown Square
+    publisher: Allied London
+    url: https://www.alliedlondon.com/portfolio-crown-square/
+    document_date: 2021-10-11
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: >-
+      Crown Square reopens after Allied London's redesign brings Europe to Manchester
+    publisher: Allied London
+    url: https://alliedlondon.com/crown-square-reopens-after-allied-londons-redesign-brings-europe-to-manchester/
+    document_date: 2018-09-10
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: >-
+      Confirmed: The Oast House to remain a permanent fixture in Spinningfields
+    publisher: Bdaily
+    url: https://bdaily.co.uk/articles/2017/08/15/confirmed-the-oast-house-to-remain-a-permanent-fixture-in-spinningfields
+    document_date: 2017-08-15
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
-  A square in Spinningfields, next to the Oast House. Planning permission
+  A square in Spinningfields, next to the Oast House pub. Planning permission
   115836/FO/2017, approved on 5 October 2017, covers redeveloping it with two food and
-  drink pavilions, an events stage, canopies and hard landscaping. Condition 4 describes
-  its paved areas as pedestrian routes, and condition 8 asks for a management plan for the
-  areas used with the licensed premises. On the application form the applicant company
-  certified that it was the only owner of the land. The documents read do not say how much
-  was built, or set a legal right of public access.
+  drink pavilions, an events stage, canopies and hard landscaping. It reopened on 10
+  September 2018, and the developer lists a stage, two bars, a fire pit, concrete
+  seating and new paving among the work done. The pub's bar and beer garden take up part
+  of the square and were trading in December 2026. A 2017 article said the pub's long
+  lease covers the public space in front of it. Condition 4 describes the square's paved
+  areas as pedestrian routes, and condition 8 asks for a management plan for the areas
+  used with the licensed premises. On the application form the applicant company
+  certified that it was the only owner of the land. The documents read do not set
+  opening hours or a legal right of public access.

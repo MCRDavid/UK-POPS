@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/one-piccadilly-gardens-walkway
 name: One Piccadilly Gardens walkway
@@ -17,9 +17,10 @@ ownership:
 access:
   basis: unknown
   closures: >-
-    The applicant's design statement says the walkway has been closed at times for
-    security reasons. In May 2026 the council approved plans to enclose it
-  sources: [s1, s2, s3, s5, s6]
+    Under plans the council's committee approved in May 2026, the walkway will be closed
+    at both ends and become part of the building's entrance. The applicant's design
+    statement says it had been closed at times before for security reasons
+  sources: [s1, s2, s3, s5, s6, s7, s8]
 sources:
   s1:
     kind: planning_application
@@ -76,18 +77,48 @@ sources:
     clause: Condition 12, part a (highway works and the through route)
     document_date: 2026-12-01
     checked: 2026-12-23
+  s7:
+    kind: news
+    title: >-
+      'Undesirable behaviour' prompts closure of Manchester walkway
+    publisher: BBC News
+    url: https://www.bbc.co.uk/news/articles/c9q39v8wy38o
+    document_date: 2026-05-29
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Manchester approves 1 Piccadilly, NQ Building mods
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-approves-1-piccadilly-nq-building-mods/
+    document_date: 2026-06-01
+    checked: 2026-12-23
+  s9:
+    kind: news
+    title: L&G ready to kick off £20m investment at One Piccadilly
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/lg-ready-to-kick-off-20m-investment-at-one-piccadilly/
+    document_date: 2026-06-30
+    checked: 2026-12-23
+  s10:
+    kind: news
+    title: Council to enhance Piccadilly Gardens walkway
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/council-to-enhance-piccadilly-gardens-walkway/
+    document_date: 2020-06-02
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A covered walkway of about 39 metres through the ground floor of the office building
-  at One Piccadilly Gardens, between Piccadilly Gardens and Portland Street. A notice
-  sent to the council in 2026 says the walkway is governed by a walkway agreement of 4
-  December 2003, made under section 35 of the Highways Act 1980. That law lets a
-  building owner and a council agree a public route through a building. The agreement
-  itself was not found, so its terms were not read. On 29 May 2026 the council approved
-  plans to enclose the walkway and make it part of the building (144522/FO/2025). The
-  notice says the owner intends to stop up the walkway, which means ending the public
-  route. On 1 December 2026 the council said a formal stopping up order was still
-  needed. Whether the walkway is open now was not checked. The legal basis for public
-  access is not yet confirmed.
+  at One Piccadilly Gardens, between Piccadilly Gardens and Portland Street. A May 2026
+  report said up to 2,000 people a day used it. A notice sent to the council in 2026
+  says it is governed by a walkway agreement of 4 December 2003, made under section 35
+  of the Highways Act 1980. That law lets a building owner and a council agree a public
+  route through a building. The agreement itself was not found, so its terms were not
+  read. On 29 May 2026 the council approved plans to enclose the walkway and make it
+  part of the building (144522/FO/2025). Work was due to start in July 2026 and take 12
+  months. The notice says the owner intends to stop up the walkway, which means ending
+  the public route. On 1 December 2026 the council said a formal stopping up order was
+  still needed. Whether the walkway is open now was not found. The legal basis for
+  public access is not yet confirmed.

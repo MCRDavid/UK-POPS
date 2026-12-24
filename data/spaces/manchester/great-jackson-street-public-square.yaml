@@ -1,4 +1,4 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/great-jackson-street-public-square
 name: Great Jackson Street public square (approved)
@@ -58,13 +58,31 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s6:
+    kind: news
+    title: Renaker strikes S106 deal for next five Manchester towers
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2026/09/14/renaker-strikes-s106-deal-for-next-five-manchester-towers/
+    document_date: 2026-09-14
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: >-
+      Meanwhile Use Operator, Club de Padel to Close as Renaker Prepares for Next Phase
+      of New Jackson
+    publisher: Renaker
+    url: https://renaker.com/news/meanwhile-use-operator-club-de-padel-to-close-as-renaker-prepares-for-next-phase-of-new-jackson
+    document_date: 2026-01-09
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
   A public square planned with four residential towers at Great Jackson Street, approved
-  on 10 September 2026 (planning permission 137226/FO/2023). The officer's report says the
-  buildings are designed around the square. Condition 4 asks for full disabled access to
-  the public realm, and each phase needs an approved landscape management plan. The section
-  106 agreement names companies as the owners of the site. The documents read do not set a
-  legal right of public access.
+  on 10 September 2026 (137226/FO/2023). In September 2026 the developer had not yet
+  given a date for work to start. A padel club that used the land for two years closed
+  in January 2026 to make way for the scheme. The officer's report says the buildings
+  are designed around the square. Condition 4 asks for full disabled access to the
+  public realm, and each phase needs an approved landscape management plan. The section
+  106 agreement names companies as the owners of the site. The documents read do not set
+  a legal right of public access.

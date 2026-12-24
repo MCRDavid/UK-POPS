@@ -23,6 +23,7 @@ import argparse
 import csv
 import io
 import json
+import math
 import re
 import shutil
 import sys
@@ -304,6 +305,9 @@ SPACE_TYPE_LABELS = {
     "roof_garden": "Roof garden",
     "viewing_gallery": "Viewing gallery",
     "atrium": "Indoor atrium",
+    "community_garden": "Community garden",
+    "waterside": "Waterside space",
+    "nature": "Woodland or nature site",
     "other": "Other open space",
 }
 STATUS_LABELS = {
@@ -373,6 +377,27 @@ SOURCE_KIND_LABELS = {
     "land_registry": "HM Land Registry data",
     "other": "Other",
 }
+HOURS_LABELS = {
+    "always": "Open at all times",
+    "daylight": "Open in daylight",
+    "set": "Open at set hours",
+    "unknown": "Not known",
+}
+FEATURE_LABELS = {
+    "seating": "Seating",
+    "lighting": "Lighting",
+    "toilets": "Toilets",
+    "play": "Play area",
+    "sport": "Sport",
+    "food_and_drink": "Food and drink",
+    "water": "Water",
+    "planting": "Trees and planting",
+    "art": "Art",
+    "events": "Events",
+    "cycle_parking": "Cycle parking",
+}
+# The choices of the "Has" filter: step-free access, then the features.
+HAS_LABELS = {"step_free": "Step-free access", **FEATURE_LABELS}
 ANSWER_LABELS = {"yes": "Yes", "no": "No", "partly": "Partly", "unknown": "Not known"}
 BOOKING_LABELS = {
     "none": "Not needed",
@@ -393,7 +418,10 @@ CSV_FIELDS = (
     "access_basis",
     "access_basis_label",
     "free_to_enter",
+    "hours_kind",
     "hours",
+    "step_free",
+    "features",
     "ownership_type",
     "ownership_how_known",
     "manager",
@@ -564,6 +592,9 @@ def space_properties(space: Space) -> dict:
         "owner_group": owner_group(space.ownership),
         "owner_label": OWNER_GROUPS[owner_group(space.ownership)]["label"],
         "free_to_enter": space.access.free_to_enter,
+        "hours_kind": space.access.hours_kind,
+        "step_free": space.access.step_free,
+        "features": [feature.kind for feature in space.features],
         "verification_level": space.verification.level,
         "last_reviewed": space.verification.last_reviewed.isoformat(),
         "has_outline": space.location.outline is not None,
@@ -599,6 +630,12 @@ LOCATION_NOTES = {
 }
 
 
+def has(space: Space) -> list[str]:
+    """The keys of HAS_LABELS that a source says are true of a space."""
+    found = ["step_free"] if space.access.step_free == "yes" else []
+    return found + [feature.kind for feature in space.features]
+
+
 def index_entry(space: Space) -> dict:
     """What the map, the filters and the lists beside them need to know about a space. A
     point from OpenStreetMap is not here: it stays in osm-geometry.geojson (ODbL)."""
@@ -622,6 +659,10 @@ def index_entry(space: Space) -> dict:
         "intro": intro(space.summary),
         "text": space.summary,
     }
+    if space.access.hours_kind != "unknown":
+        entry["hours_kind"] = space.access.hours_kind
+    if has(space):
+        entry["has"] = has(space)
     if space.location.accuracy in LOCATION_NOTES:
         entry["where"] = LOCATION_NOTES[space.location.accuracy]
     if space.location.point:
@@ -662,6 +703,12 @@ def filter_choices(spaces: list[Space]) -> dict:
         ],
         "owners": [key for key in OWNER_GROUPS if key in owners],
         "owner_sets": [key for key, (_, groups) in OWNER_SETS.items() if owners >= set(groups)],
+        "hours": [
+            key
+            for key in HOURS_LABELS
+            if key != "unknown" and any(space.access.hours_kind == key for space in spaces)
+        ],
+        "has": [key for key in HAS_LABELS if any(key in has(space) for space in spaces)],
         "customers": "customers_only" in bases,
         "free": any(space.access.free_to_enter == "yes" for space in spaces),
     }
@@ -763,7 +810,10 @@ def spaces_csv(spaces: list[Space]) -> str:
             "access_basis": space.access.basis,
             "access_basis_label": BASIS_LABELS[space.access.basis],
             "free_to_enter": space.access.free_to_enter,
+            "hours_kind": space.access.hours_kind,
             "hours": space.access.hours or "",
+            "step_free": space.access.step_free,
+            "features": "; ".join(feature.kind for feature in space.features),
             "ownership_type": space.ownership.type,
             "ownership_how_known": space.ownership.how_known,
             "manager": space.ownership.manager or "",
@@ -777,6 +827,101 @@ def spaces_csv(spaces: list[Space]) -> str:
             {k: spreadsheet_safe(v) if isinstance(v, str) else v for k, v in row.items()}
         )
     return buffer.getvalue()
+
+
+PARAGRAPH_LENGTH = 260
+
+
+def paragraphs(summary: str) -> list[str]:
+    """A summary split between sentences into short paragraphs, which are easier to read on
+    a phone. No words change."""
+    found: list[str] = []
+    start = 0
+    ends = [match.end() for match in SENTENCE_END.finditer(summary)] + [len(summary)]
+    sentences = []
+    for end in ends:
+        sentences.append(summary[start:end].strip())
+        start = end
+    for sentence in sentences:
+        if found and len(found[-1]) + len(sentence) <= PARAGRAPH_LENGTH:
+            found[-1] += f" {sentence}"
+        else:
+            found.append(sentence)
+    return found
+
+
+def visit_answer(space: Space) -> str:
+    """Whether someone can visit, in a sentence that claims no more than the sources do."""
+    return {
+        "open": "Yes, as far as the sources show.",
+        "partly_open": "In part. The sources show some of it is open.",
+        "under_construction": "Not yet. The sources show it is being built.",
+        "approved": "Perhaps not yet. It is an approved plan and may not be built.",
+        "proposed": "Not yet. It is a proposed plan.",
+        "closed": "No. The sources show it is closed.",
+        "unknown": "Not known. The sources read do not show if it is open.",
+    }[space.status]
+
+
+def not_yet_known(space: Space) -> list[str]:
+    """The facts still missing that matter to a visitor. A space that is not there yet has no
+    hours or step-free route to look up, so those are left out for it."""
+    here = space.status in OPEN_STATUSES or space.status == "unknown"
+    access = space.access
+    missing = [
+        ("whether it is open", space.status == "unknown"),
+        ("who owns it", space.ownership.type == "unknown"),
+        ("what keeps it open", access.basis == "unknown"),
+        ("its opening hours", here and not access.hours and access.hours_kind == "unknown"),
+        ("whether it is step-free", here and access.step_free == "unknown"),
+        ("who looks after it", here and not space.ownership.manager),
+    ]
+    return [words for words, is_missing in missing if is_missing]
+
+
+EARTH_RADIUS = 6371000  # metres
+NEARBY_LIMIT = 1000  # metres
+NEARBY_COUNT = 4
+
+
+def distance(a: tuple[float, float], b: tuple[float, float]) -> float:
+    """Metres between two [longitude, latitude] points, near enough over a city."""
+    across = math.radians(b[0] - a[0]) * math.cos(math.radians((a[1] + b[1]) / 2))
+    return math.hypot(across, math.radians(b[1] - a[1])) * EARTH_RADIUS
+
+
+def about_distance(metres: float) -> str:
+    """A distance as people say it: points are rarely exact, so it is rounded."""
+    if metres < 75:
+        return "next to it"
+    if metres < 975:
+        return f"about {round(metres / 50) * 50} metres away"
+    return "about 1 kilometre away"
+
+
+def nearby(
+    space: Space, spaces: list[Space], points: dict[str, tuple[float, float]]
+) -> list[tuple[Space, str]]:
+    """The closest other spaces, with how far away each is in a straight line."""
+    here = points[space.id]
+    found = sorted(
+        ((distance(here, points[other.id]), other) for other in spaces if other.id != space.id),
+        key=lambda pair: pair[0],
+    )
+    close = [(metres, other) for metres, other in found if metres <= NEARBY_LIMIT]
+    return [(other, about_distance(metres)) for metres, other in close[:NEARBY_COUNT]]
+
+
+def directions(point: tuple[float, float]) -> dict[str, str]:
+    """Links that open a point in other maps. The address forms were read on Google's "Maps
+    URLs" page and OpenStreetMap's wiki on 24 December 2026."""
+    longitude, latitude = (f"{value:.5f}" for value in point)
+    google = urlencode({"api": 1, "destination": f"{latitude},{longitude}"})
+    marker = urlencode({"mlat": latitude, "mlon": longitude})
+    return {
+        "Google Maps": f"https://www.google.com/maps/dir/?{google}",
+        "OpenStreetMap": f"https://www.openstreetmap.org/?{marker}#map=18/{latitude}/{longitude}",
+    }
 
 
 def correction_link(page_url: str, name: str) -> str:
@@ -947,6 +1092,9 @@ def build(
             "kind": SOURCE_KIND_LABELS,
             "answer": ANSWER_LABELS,
             "booking": BOOKING_LABELS,
+            "hours": HOURS_LABELS,
+            "feature": FEATURE_LABELS,
+            "has": HAS_LABELS,
             "status_short": STATUS_SHORT,
             "basis_short": BASIS_SHORT,
         },
@@ -958,6 +1106,10 @@ def build(
         "council_short": council_short,
         "intro": intro,
         "location_notes": LOCATION_NOTES,
+        "paragraphs": paragraphs,
+        "visit_answer": visit_answer,
+        "not_yet_known": not_yet_known,
+        "directions": directions,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
         "basis_group": basis_group,
@@ -1018,11 +1170,12 @@ def build(
             path=path,
             root="../" * path.count("/"),
             title=space.name,
-            description=f"{space.name}: {BASIS_LABELS[space.access.basis]}. "
-            f"Who owns it, what keeps it open and the documents that say so.",
+            description=intro(space.summary),
             space=space,
             point=checked.points[space.id],
+            source_numbers={name: number for number, name in enumerate(space.sources, start=1)},
             council=councils[space.council],
+            nearby=nearby(space, spaces, checked.points),
             out_of_date=space.may_be_out_of_date(today),
         )
         (out / path).mkdir(parents=True, exist_ok=True)

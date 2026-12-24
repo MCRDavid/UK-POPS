@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/birley-campus-gardens
 name: Birley campus plaza and gardens, Hulme
 council: manchester
@@ -6,15 +6,26 @@ status: open
 space_type: other
 level: ground
 location:
-  osm_point: way/200510781
+  osm_point: way/693554801
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester
-    Metropolitan University's Birley Fields campus (way 200510781, read 22 December 2026)
+    Placed on the plaza mapped in the middle of the Birley campus (OpenStreetMap way
+    693554801)
+  accuracy: exact
+  outline:
+    osm: [way/693554801, way/693554803, way/693554802, way/1252874138]
+    source: s4
+    how_drawn: >-
+      The plaza and the two large lawns mapped in OpenStreetMap at the middle of the campus.
+      The smaller gardens around it are not included
 ownership:
   type: unknown
+  manager: >-
+    Hulme Community Garden Centre looks after the woodland area, says an undated
+    university page. No manager was found for the rest
+  sources: [s5]
 access:
   basis: unknown
-  sources: []
+  sources: [s5]
 sources:
   s1:
     kind: other
@@ -36,16 +47,31 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Manchester Metropolitan University's Birley Fields campus (OpenStreetMap way 200510781)
+    title: Map of Birley campus plaza and gardens, Hulme (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/200510781
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.46674/-2.24739
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Sustainability Birley, Birley Archive Project
+    publisher: Manchester Metropolitan University
+    url: https://livinglines.mmu.ac.uk/grow-birley/sustainability.php
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Birley Energy Centre
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/about-us/our-campus/investment/birley-energy-centre
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  Outdoor spaces on Manchester Metropolitan University's campus in Hulme: a plaza, lawns, an
-  eco garden with wetland, a herb garden and a community orchard. The landscape architect
-  describes an open public realm that keeps the walking routes people already used, with
-  public gardens and space for community events. The pages read do not say who owns the
-  land, set opening hours or state a legal right of public access.
+  Outdoor spaces on Manchester Metropolitan University's campus in Hulme: a plaza,
+  lawns, an eco garden with wetland, a herb garden, woodland and a community orchard.
+  The university says about two thirds of the campus site was kept as green space. The
+  landscape architect describes an open public realm that keeps the walking routes
+  people already used, with public gardens and space for community events. A university
+  page says the herbs in the sensory garden are available to all, and that people may
+  pick some of the woodland plants. The pages read do not say who owns the land, set
+  opening hours or state a legal right of public access.

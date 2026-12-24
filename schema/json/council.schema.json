@@ -1,6 +1,55 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
+    "AreaRule": {
+      "additionalProperties": false,
+      "description": "A rule that covers a whole council area, such as a public spaces protection order. It\nis written once here and shown on the council's page and on the pages of its spaces.",
+      "properties": {
+        "title": {
+          "description": "What the rule is about, in a word or two",
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "text": {
+          "description": "The rule in our own words, and where it does not apply",
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        },
+        "until": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The day it ends, when a source says",
+          "title": "Until"
+        }
+      },
+      "required": [
+        "title",
+        "text",
+        "url",
+        "checked"
+      ],
+      "title": "AreaRule",
+      "type": "object"
+    },
     "CouncilSource": {
       "additionalProperties": false,
       "description": "Where a council file's values were read, and when (CLAUDE.md: look up on the day).",
@@ -122,6 +171,14 @@
         "type": "string"
       },
       "title": "S106 Publications",
+      "type": "array"
+    },
+    "area_rules": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/AreaRule"
+      },
+      "title": "Area Rules",
       "type": "array"
     },
     "notes": {

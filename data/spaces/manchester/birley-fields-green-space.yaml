@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/birley-fields-green-space
 name: Green space planned at Birley Fields, Hulme
 council: manchester
@@ -6,15 +6,18 @@ status: proposed
 space_type: other
 level: ground
 location:
-  osm_point: way/1006536034
+  osm_point: way/136104915
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Greenheys Lane
-    West in Hulme (way 1006536034, read 23 December 2026), a street beside the site
+    Placed in the middle of the open land mapped between Old Birley Street and Greenheys
+    Lane West (OpenStreetMap way 136104915), which matches the size of the site in the
+    report. The green space would take up part of it
+  accuracy: nearby
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  sources: [s5, s6]
 sources:
   s1:
     kind: news
@@ -32,16 +35,46 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Greenheys Lane West (OpenStreetMap way 1006536034)
+    title: Map of the area (OpenStreetMap way 136104915)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1006536034
+    url: https://www.openstreetmap.org/way/136104915
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: >-
+      Notice near M15 5AQ: Old Birley Street, Archway, Phoenix Way And Greenheys Lane
+      West - Intends To Dispose Of Open Space Land
+    publisher: Public Notice Portal (Manchester City Council notice)
+    url: https://publicnoticeportal.uk/notice/planning/6a4381e9314ac1014ee39015
+    document_date: 2026-07-01
     checked: 2026-12-23
+  s5:
+    kind: planning_application
+    title: Covering letter for PLA-2026-002524 (Birley Fields)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fjaPVIAY
+    planning_reference: PLA-2026-002524
+    checked: 2026-12-24
+  s6:
+    kind: management_plan
+    title: >-
+      Residential and operational management strategy for PLA-2026-002524 (Birley
+      Fields)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000fjDG8IAM
+    planning_reference: PLA-2026-002524
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Green space planned with 298 affordable homes on a 2.7-acre site at Greenheys Lane West
-  and Old Birley Street. A December 2026 report said the plans had been submitted, and
-  quoted the developer as saying half the site would be public green space. The council had
-  not yet decided. The pages read do not say who owns it or state a legal right of public
-  access.
+  Green space planned with 298 affordable homes on a 2.7-acre site at Greenheys Lane
+  West and Old Birley Street. The application (PLA-2026-002524) was submitted in
+  December 2026 and had not been decided when read. Its covering letter describes
+  publicly accessible public realm and landscaping, with community growing and play
+  spaces. The management strategy says the landscaping would be kept in good repair for
+  residents and the public. A December 2026 report said more than half of the site would
+  be landscaped, and that work could start in autumn 2027 and finish in late 2029. The
+  council is the landowner now. In a notice of 1 July 2026 it said it intends to dispose
+  of the land, which it calls open space. The outcome was not found. The documents read
+  do not set opening hours or state a legal right of public access.

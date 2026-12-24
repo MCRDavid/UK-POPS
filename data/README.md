@@ -10,7 +10,17 @@
   `uv run python -m pipeline.outlines` or the "Fetch outlines" workflow, never typed or
   traced from a council plan. OpenStreetMap data is © OpenStreetMap contributors, ODbL 1.0.
 
-There is no real data yet. Every value in a real file must come from a source recorded in
+Fields added since the blueprint (ADR 0013), all optional:
+
+- Council files: `area_rules`, a list of rules that cover the whole area (`title`, `text`,
+  `url`, `checked`, and `until` if a source gives the day it ends). Shown on the council's
+  page and its spaces' pages, so never repeat them in a space file.
+- Space files: `access.hours_kind` (`always`, `daylight` or `set`), beside the exact words in
+  `access.hours`; `access.step_free_note` with `access.step_free_source`, which `step_free`
+  needs; and `features`, a list of what a visitor would find there (`kind`, an optional short
+  `note`, and `source`). Say in a note when something is planned and not seen on site.
+
+Every value in a real file must come from a source recorded in
 the same file, checked on the day it is added. Test files with invented places live in
 `tests/fixtures/`, never here.
 

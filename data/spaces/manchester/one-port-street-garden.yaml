@@ -1,4 +1,4 @@
-# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/one-port-street-garden
 name: Urban garden, One Port Street
 council: manchester
@@ -13,7 +13,7 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s4]
+  sources: [s6]
 access:
   basis: unknown
   sources: []
@@ -39,6 +39,20 @@ sources:
     url: https://www.openstreetmap.org/way/1579299692
     checked: 2026-12-23
   s4:
+    kind: other
+    title: Hotel approval in Manchester
+    publisher: re-form landscape architecture
+    url: https://re-formlandscape.com/data/?a=getAll
+    document_date: 2017-04-18
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Select completes 33-storey Manchester tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/select-completes-33-storey-manchester-tower/
+    document_date: 2026-01-30
+    checked: 2026-12-23
+  s6:
     kind: committee_report
     title: >-
       Delegated officer report on applications 142348/LO/2025 and 142363/NMC/2025 (changes
@@ -47,7 +61,7 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKcYsIAL
     planning_reference: 142363/NMC/2025
     checked: 2026-12-24
-  s5:
+  s7:
     kind: decision_notice
     title: Decision notice for CDN/25/0695 (public realm details under 132489/FO/2021)
     publisher: Manchester City Council (planning register)
@@ -59,13 +73,15 @@ verification:
   level: unverified
   last_reviewed: 2026-12-24
 summary: >-
-  A planted garden at the foot of a block of flats that opened in early 2026, near Great
-  Ancoats Street. Reports speak of about 22,000 square feet of public green space there in
-  all, but one also lists the garden with the residents' facilities. The flats were approved
-  in 2022 (132489/FO/2021). A change approved in May 2025 (142363/NMC/2025) keeps a private
-  residents' courtyard and separate public gardens with play features and seating. It
-  removed a planned gate on Great Ancoats Street, so that a footpath runs through to the
-  Tariff Street scheme next door. The officer's report says this removes earlier controls
-  that would have limited access at certain hours. The council approved the public realm
-  details in September 2025. The applicant is a company, so the owner is likely private.
-  The documents read do not set opening hours or a legal right of public access.
+  A planted garden at the foot of a block of 477 flats that opened in January 2026, near
+  Great Ancoats Street. Its landscape designers describe an urban garden for residents
+  and the public, planted with more than 50 trees. Reports speak of about 22,000 square
+  feet of public green space there in all, but one also lists the garden with the
+  residents' facilities. The flats were approved in 2022 (132489/FO/2021). A change
+  approved in May 2025 (142363/NMC/2025) keeps a private residents' courtyard and separate
+  public gardens with play features and seating. It removed a planned gate on Great
+  Ancoats Street, so that a footpath runs through to the Tariff Street scheme next door.
+  The officer's report says this removes earlier controls that would have limited access
+  at certain hours. The council approved the public realm details in September 2025. The
+  applicant is a company, so the owner is likely private. The documents read do not set
+  opening hours or a legal right of public access.

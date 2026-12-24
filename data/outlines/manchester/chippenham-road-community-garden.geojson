@@ -1,0 +1,47 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/chippenham-road-community-garden",
+  "osm": [
+   "way/726879344"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2194988,
+     53.4838624
+    ],
+    [
+     -2.2193156,
+     53.4837233
+    ],
+    [
+     -2.2189201,
+     53.4839039
+    ],
+    [
+     -2.2191281,
+     53.4840679
+    ],
+    [
+     -2.2194113,
+     53.4839287
+    ],
+    [
+     -2.2193919,
+     53.4839131
+    ],
+    [
+     -2.2194988,
+     53.4838624
+    ]
+   ]
+  ]
+ }
+}
