@@ -1,5 +1,6 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied.
+# More facts read and added on 24 December 2026.
 id: salford/greengate-riverside-walkway
 name: Greengate riverside walkway
 council: salford
@@ -61,16 +62,26 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq00000H65UfIAJ?c__r=Arcus_BE_Public_Register
     planning_reference: 17/69573/FUL
     checked: 2026-12-20
+  s5:
+    kind: management_plan
+    title: Landscape management and maintenance plan (OTH/2026/0731)
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000soqnWIAQ
+    planning_reference: 17/69573/FUL
+    clause: Introduction and maintenance sections
+    document_date: 2026-07-29
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-24
 summary: >-
   A new public riverside walkway beside the River Irwell at Greengate, required by
-  condition 6 of planning permission 17/69573/FUL to replace a public walkway lost to the
-  development. The condition asks for a safe, direct route for walking and cycling that
-  joins existing sections of the riverside walkway. As amended in January 2025, the
-  walkway opens once the walkway to the south east is open, giving a through route to New
-  Bridge Street. In August 2025 the council had not yet approved the details, and a new
-  request was under consultation when checked, so the walkway may not be open yet. Once
-  open, the condition says it is kept as a continuous public walkway at all times
-  (wording checked by the project owner on 17 December 2026).
+  condition 6 of planning permission 17/69573/FUL to replace a public walkway lost to
+  the development. The condition asks for a safe, direct route for walking and cycling
+  that joins existing sections of the riverside walkway. As amended in January 2025, the
+  walkway opens once the walkway to the south east is open, giving a through route to
+  New Bridge Street. In August 2025 the council had not yet approved the details, and a
+  new request was under consultation when checked on 24 December 2026, so the walkway
+  may not be open yet. The plan sent with that request expects a private management
+  company to look after it. Once open, the condition says it is kept as a continuous
+  public walkway at all times.

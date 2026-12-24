@@ -1,9 +1,10 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied. The decision notice is a scanned image, read by OCR in memory.
+# More facts read and added on 24 December 2026.
 id: salford/chapman-square
 name: Chapman Square, Peel Park campus
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -14,10 +15,15 @@ location:
     square
   accuracy: nearby
 ownership:
-  type: unknown
+  type: university
+  sources: [s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: art
+    note: A large sculpture called Embrace, placed here in November 2023
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -33,11 +39,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/19828638
     checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Application form for 11/60336/FUL
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000PlAgIAK
+    planning_reference: 11/60336/FUL
+    clause: Section 25 (ownership certificate A)
+    document_date: 2011-05-19
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Salford University becomes new home of mental health sculpture
+    publisher: Salford Now
+    url: https://www.salfordnow.co.uk/2023/11/17/salford-university-becomes-new-home-of-mental-health-sculpture/
+    document_date: 2023-11-17
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-17
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  Public realm improvements to Chapman Square and Cockcroft Road on the University of
-  Salford's Peel Park campus, approved on 18 August 2011 (planning permission
-  11/60336/FUL) with a new teaching building for the arts that includes a cafe, shops
-  and a theatre.
+  A square on the University of Salford's Peel Park campus, between the university
+  buildings and Cockcroft Road. It was improved as part of a permission of 18 August
+  2011 (11/60336/FUL) for a teaching building for the arts with a cafe, shops and a
+  theatre. In November 2023 a sculpture by a local artist was placed in the square as
+  part of a public art trail about mental health.
