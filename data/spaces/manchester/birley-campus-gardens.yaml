@@ -73,12 +73,23 @@ sources:
     publisher: Manchester Metropolitan University
     url: https://www.mmu.ac.uk/about-us/our-campus/investment/birley-energy-centre
     checked: 2026-12-23
+  s7:
+    kind: decision_notice
+    title: Decision notice for application 095557/FO/2011/S1 (the campus)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q2CpKIAV
+    planning_reference: 095557/FO/2011/S1
+    clause: Description (walking and cycling routes, and a new public open space)
+    document_date: 2012-02-28
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   Outdoor spaces on Manchester Metropolitan University's campus in Hulme: a plaza,
   lawns, an eco garden with wetland, a herb garden, woodland and a community orchard.
+  The council approved the campus on 28 February 2012, with walking and cycling routes and
+  a new public open space (095557/FO/2011/S1).
   The university says about two thirds of the campus site was kept as green space. The
   landscape architect describes an open public realm that keeps the walking routes
   people already used, with public gardens and space for community events. A university

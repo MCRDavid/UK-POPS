@@ -1,0 +1,68 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/paxton-place-open-space-beswick
+name: Paxton Place open space, Beswick
+council: manchester
+status: open
+space_type: other
+level: ground
+location:
+  osm_point: way/1125652533
+  how_placed: >-
+    Placed on the grass mapped at the western end of Paxton Place (OpenStreetMap way
+    1125652533, read 24 December 2026). The site also runs east, round the building at
+    163 Ashton Old Road
+  accuracy: nearby
+ownership:
+  type: private
+  how_known: applicant
+  sources: [s1, s3]
+access:
+  basis: unknown
+  sources: [s1, s2]
+sources:
+  s1:
+    kind: council_report
+    title: Delegated officer report for application 128224/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Ps7fJIAR
+    planning_reference: 128224/FO/2020
+    clause: >-
+      Description of site, description of development, and the section on the principle
+      of the use
+    document_date: 2021-02-15
+    checked: 2026-12-24
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 128224/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsEjMIAV
+    planning_reference: 128224/FO/2020
+    clause: Description (public open space) and condition 3 (footpaths)
+    document_date: 2021-02-17
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Application form for application 128224/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsisQIAR
+    planning_reference: 128224/FO/2020
+    clause: Ownership certificate (certificate A, the applicant as sole owner)
+    checked: 2026-12-24
+  s4:
+    kind: openstreetmap
+    title: Grass off Paxton Place (OpenStreetMap way 1125652533)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1125652533
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A strip of grass, shrubs and trees between Ashton Old Road and the homes on Paxton
+  Place. A developer built the homes more than 15 years before 2021. The council's 2021
+  report calls it an existing area of public open space, with two informal paths worn by
+  people walking across it. On 17 February 2021 the council approved plans to surface
+  both paths, 2 metres wide, and plant five trees (128224/FO/2020). The report says the
+  paths are not public highway. The application form says the applicant, a company, was
+  the only owner. No source was found that says whether the work was done.

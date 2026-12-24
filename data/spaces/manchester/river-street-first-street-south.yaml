@@ -19,7 +19,9 @@ ownership:
   sources: [s2, s6]
 access:
   basis: unknown
-  sources: [s1, s4, s5]
+  step_free_note: The permissions of 2023 and 2025 ask for full disabled access to the public areas. Not checked on site
+  step_free_source: s8
+  sources: [s1, s4, s5, s8]
 sources:
   s1:
     kind: decision_notice
@@ -84,17 +86,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1341449131
     checked: 2026-12-24
+  s8:
+    kind: decision_notice
+    title: Decision notice for application 141786/FO/2024 (Plot 9B)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKU3LIAX
+    planning_reference: 141786/FO/2024
+    clause: Condition 25 (access for disabled people to publicly accessible areas)
+    document_date: 2025-07-18
+    checked: 2026-12-24
+  s9:
+    kind: planning_application
+    title: Landscape design statement for Plot 9B, application 141786/FO/2024
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QLDbPIAX
+    planning_reference: 141786/FO/2024
+    clause: Character zones (First Street, Hulme Street and Medlock Street)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
 summary: >-
-  Pedestrian streets and paths planned around three buildings on the south side of the
-  First Street estate. The council approved them in 2022 and 2023 (132600/FO/2021,
-  136043/FO/2023 and 136170/FO/2023). The designs carry First Street on as a walking
-  route to Hulme Street, and pave River Street in stone to match James Grigor Square.
-  The 2022 officer report says the landscape there would be public. Both 2023
-  permissions ask for full disabled access to the publicly accessible areas during the
-  hours they are open to the general public, but do not give those hours. The food hall
-  plan says the estate will manage the public realm, with public seating. OpenStreetMap
-  shows part of River Street as a pedestrian street. No source was found that says which
-  of the other paths are finished.
+  Pedestrian streets and paths planned around four buildings on the south side of the
+  First Street estate. The council approved them between 2022 and 2025 (132600/FO/2021,
+  136043/FO/2023, 136170/FO/2023 and 141786/FO/2024). The designs carry First Street on
+  as a walking route to Hulme Street, with trees and planting beds, and pave River Street
+  in stone to match James Grigor Square. The 2022 officer report says the landscape there
+  would be public. The three later permissions ask for full disabled access to the
+  publicly accessible areas during the hours they are open to the general public, but do
+  not give those hours. The food hall plan says the estate will manage the public realm,
+  with public seating. OpenStreetMap shows part of River Street as a pedestrian street.

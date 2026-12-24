@@ -102,6 +102,23 @@ sources:
     planning_reference: 082968/FO/2007/N1
     clause: Sloped access into sunken square
     checked: 2026-12-24
+  s9:
+    kind: decision_notice
+    title: Decision notice for application 103249/FO/2013/N1 (land next to the first square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1skaIAB
+    planning_reference: 103249/FO/2013/N1
+    clause: Description (use of land for public open space) and condition 6 (management plan)
+    document_date: 2013-09-20
+    checked: 2026-12-24
+  s10:
+    kind: planning_application
+    title: Application form for application 103249/FO/2013/N1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q1jXSIAZ
+    planning_reference: 103249/FO/2013/N1
+    clause: Section 4 (site address details)
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -116,4 +133,7 @@ summary: >-
   statement says a regional public body owned the land then, and that it would pass
   either to the council, kept separate from the highway, or to a management company paid
   for by local estate charges. Which one happened was not found, so the owner today is
-  not known.
+  not known. On 20 September 2013 the council approved more public open space next to it,
+  between Hood Street, Cotton Street and Blossom Street (103249/FO/2013/N1). The
+  application form said a public body owned all of that land, and that no part of it was
+  adopted highway or had a right of way.

@@ -46,6 +46,25 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1247011208
     checked: 2026-12-22
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 119979/FO/2018 (John Dalton House)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pw2eCIAR
+    planning_reference: 119979/FO/2018
+    clause: >-
+      Description (enhancement of Mulberry Square) and condition 20 (maintenance of outside
+      areas)
+    document_date: 2018-08-24
+    checked: 2026-12-24
+  s5:
+    kind: planning_application
+    title: Covering letter for application 119979/FO/2018
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PwSOwIAN
+    planning_reference: 119979/FO/2018
+    clause: The site, and the description of the proposed development
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -55,4 +74,7 @@ summary: >-
   built-in seats and a mature plane tree. A 2016 news report on the plans for John
   Dalton House said the work on the square was part of that planning application. At
   that time the square was used for a restaurant's outdoor seating and for deliveries to
-  the buildings around it.
+  the buildings around it. The council approved a later plan on 24 August 2018 to turn John
+  Dalton House into a hotel and improve the square (119979/FO/2018). Its covering letter
+  calls the square public realm, and condition 20 asks for a plan for looking after the
+  outside areas. The pages read do not say who does that.

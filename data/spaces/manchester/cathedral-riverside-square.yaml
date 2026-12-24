@@ -83,12 +83,23 @@ sources:
     url: https://www.placenorthwest.co.uk/memorial-opens-for-manchester-arena-terror-attack-victims/
     document_date: 2022-01-05
     checked: 2026-12-23
+  s7:
+    kind: decision_notice
+    title: Decision notice for application 128045/VO/2020 (later design for the same space)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsJ9sIAF
+    planning_reference: 128045/VO/2020
+    clause: Description (the three phases) and condition 12 (event management strategy)
+    document_date: 2021-01-22
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   A public square and new public space planned by the council beside Manchester
-  Cathedral, in three phases, and approved on 25 January 2019 (121341/VO/2018). The
+  Cathedral, in three phases, and approved on 25 January 2019 (121341/VO/2018). A
+  later design for all three phases was approved on 22 January 2021 (128045/VO/2020). The
   first phase lies between the cathedral and Chetham's School of Music. The Glade of
-  Light, a memorial garden there, opened to the public on 5 January 2022. Condition 16
-  asks for a plan for managing events before the space opens.
+  Light, a memorial garden there, opened to the public on 5 January 2022. The later
+  permission asks for a plan for managing events before the square in front of the
+  cathedral is used.
