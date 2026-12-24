@@ -6,10 +6,11 @@ status: approved
 space_type: other
 level: ground
 location:
-  osm_point: way/1423253106
+  osm_point: way/135912656
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles Street
-    (way 1423253106, read 23 December 2026), the street the site is on
+    Placed at Weston Hall (OpenStreetMap way 135912656), on the site where the new buildings
+    and public space are planned
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -34,10 +35,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Charles Street (OpenStreetMap way 1423253106)
+    title: Weston Hall (OpenStreetMap way 135912656)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1423253106
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/135912656
+    checked: 2026-12-24
   s4:
     kind: committee_report
     title: >-

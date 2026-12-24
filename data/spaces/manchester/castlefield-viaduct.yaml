@@ -29,6 +29,10 @@ access:
     Closed for maintenance works when the National Trust's page was read on 23 December
     2026. No reopening date was given
   step_free: "yes"
+  step_free_note: >-
+    Level throughout, says the National Trust. Lifts lead up to the viaduct, and some
+    were out of order when the page was read
+  step_free_source: s1
   rules:
     - text: No cycling on the viaduct
       source: s1

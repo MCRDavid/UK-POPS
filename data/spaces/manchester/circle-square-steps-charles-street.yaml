@@ -7,10 +7,16 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/975708406
+  osm_point: way/1434024209
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Charles
     Street (way 975708406, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1434024209]
+    source: s5
+    how_drawn: >-
+      The steps mapped in OpenStreetMap between Vita Living North and Vita Student Charles
 ownership:
   type: private
   how_known: applicant
@@ -62,10 +68,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Charles Street (OpenStreetMap way 975708406)
+    title: Circle Square steps to Charles Street (OpenStreetMap way 1434024209)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/975708406
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1434024209
+    checked: 2026-12-24
   s6:
     kind: decision_notice
     title: >-

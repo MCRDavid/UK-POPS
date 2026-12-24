@@ -8,8 +8,16 @@ level: ground
 location:
   osm_point: way/1417177715
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ancoats
-    Mobility Hub (way 1417177715, read 23 December 2026), the building beside the space
+    Placed on the strip of paths and planting mapped between Ancoats Mobility Hub and
+    Ancoats Green
+  accuracy: exact
+  outline:
+    osm: [way/1417177715, way/1417177716, way/1520153757, relation/19386704]
+    source: s3
+    how_drawn: >-
+      Approximate: the strip of paths and planting between the car park building and the
+      site to its south, from Poland Street to Ancoats Green
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -31,10 +39,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Ancoats Mobility Hub (OpenStreetMap way 1417177715)
+    title: Map of Public space at Ancoats Mobility Hub, Poland Street (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1417177715
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48645/-2.22480
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -7,11 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: node/11018080423
+  osm_point: way/1241634057
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castle
-    Wharf, 2A Chester Road (node 11018080423, read 23 December 2026), the building
-    between the two sets of steps, not at the steps themselves
+    Placed on the western set of steps, beside the Castle Wharf flats (OpenStreetMap way
+    1241634057)
+  accuracy: exact
+  outline:
+    osm: [way/1241634057, way/1241634056]
+    source: s5
+    how_drawn: >-
+      The path and steps mapped in OpenStreetMap at the western end of the Castle Wharf
+      flats. The other set of steps, at the eastern end, is not shown
 ownership:
   type: private
   sources: [s3]
@@ -57,10 +63,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Castle Wharf, 2A Chester Road (OpenStreetMap node 11018080423)
+    title: Map of Castle Wharf steps, Chester Road to Castlefield Basin (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/11018080423
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47360/-2.25432
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -8,8 +8,16 @@ level: ground
 location:
   osm_point: way/60257373
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chorlton
-    Library (way 60257373, read 23 December 2026), the library next to the garden
+    Placed on the open ground between Chorlton Library and the pub next door, on Manchester
+    Road
+  accuracy: exact
+  outline:
+    osm: [way/60257373, way/364968948]
+    source: s2
+    how_drawn: >-
+      Approximate: the open ground between the end of Chorlton Library and the lane beside
+      the pub, on Manchester Road
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -25,10 +33,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Chorlton Library (OpenStreetMap way 60257373)
+    title: Map of Chorlton Community Garden, Manchester Road (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/60257373
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.44441/-2.27876
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -19,6 +19,15 @@ the owner. Keep entries short and factual.
 
 Next: the same for the Northern Quarter, Ancoats and north, east and south Manchester.
 
+## 2026-12-24: places and outlines, Manchester part 1
+
+- Checked where 33 Manchester spaces are against OpenStreetMap and aerial photographs.
+  18 now have an outline (8 of them approximate) and 15 have a point close by, on or next
+  to the right site.
+- The first line outlines are in, for steps and a riverside walkway.
+
+Next: the rest of Manchester, then Salford and the other eight councils.
+
 ## 2026-12-23 (night): ready-made outlines, and room for approximate ones
 
 - 41 more spaces now have an outline: parks and squares that OpenStreetMap maps as one
@@ -29,6 +38,19 @@ Next: the same for the Northern Quarter, Ancoats and north, east and south Manch
 
 Next: go through every other space, move its point onto the space where it can be found,
 and draw an approximate outline.
+
+## 2026-12-24 (early): space pages that answer first
+
+- Space pages start with the answers a visitor wants, each with the number of its source.
+  What is not known is one line. Links open the space on the map, in Google Maps or in
+  OpenStreetMap, and up to four spaces close by are listed (ADR 0013).
+- Rules for a whole council area live once in the council's file. Salford has two (dogs and
+  alcohol).
+- New optional fields: a kind of opening hours, step-free notes with a source, and what is
+  there (seats, play area and so on), with filters that appear once spaces have them. New
+  kinds of space: community garden, waterside, and woodland or nature site.
+
+Next: where a space is in words (nearest postcode and stop), then the about page.
 
 ## 2026-12-24 (early): a map page and lists for hundreds of spaces
 

@@ -1,0 +1,53 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/chorlton-community-garden",
+  "osm": [
+   "way/60257373",
+   "way/364968948"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.278838,
+     53.444452
+    ],
+    [
+     -2.278912,
+     53.44444
+    ],
+    [
+     -2.278866,
+     53.444377
+    ],
+    [
+     -2.27858,
+     53.44435
+    ],
+    [
+     -2.278701,
+     53.444476
+    ],
+    [
+     -2.27877,
+     53.444464
+    ],
+    [
+     -2.27877,
+     53.444455
+    ],
+    [
+     -2.278838,
+     53.444452
+    ]
+   ]
+  ]
+ }
+}
