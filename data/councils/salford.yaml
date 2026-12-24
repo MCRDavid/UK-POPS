@@ -10,6 +10,23 @@ document_terms: >-
   The council's page says planning applications published on its website are subject to
   copyright restrictions, without saying what they are. UK-POPS links to documents on the
   council's own site and never copies them.
+# Read on 24 December 2026. Both orders were extended for three years in October 2026; the
+# pages do not give the day they end.
+area_rules:
+  - title: Dogs
+    text: >-
+      No more than four dogs for each person. Keep a dog on a lead on roads and pavements, and
+      wherever an authorised officer asks. No dogs in children's play areas, marked sports
+      areas, or memorial parks and gardens. Guide and assistance dogs are exempt from most of
+      this.
+    url: https://www.salford.gov.uk/crime-reduction-and-emergencies/anti-social-behaviour/public-spaces-protection-orders/dog-control-pspo
+    checked: 2026-12-24
+  - title: Alcohol
+    text: >-
+      Stop drinking, and hand over open alcohol, if an authorised officer asks. Licensed
+      premises are not covered.
+    url: https://www.salford.gov.uk/crime-reduction-and-emergencies/anti-social-behaviour/public-spaces-protection-orders/alcohol-consumption-pspo
+    checked: 2026-12-24
 notes: >-
   New Bailey and MediaCityUK are in Salford (blueprint section 1). No published list of
   section 106 agreements has been looked for yet; needs checking.

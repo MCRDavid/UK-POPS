@@ -5,7 +5,7 @@
 // match are hidden. On the map page a "spaces-filtered" event tells the map and the list
 // beside it which spaces to show, and the best matches for a search are offered under the
 // box. The filters live in the page address (?q=...&council=...&type=...&basis=...
-// &level=...&status=...&owner=...&free=yes&hide=customers_only), written with
+// &level=...&status=...&owner=...&hours=...&has=...&free=yes&hide=customers_only), written with
 // history.replaceState, so a filtered view can be shared, and the link to the other page
 // keeps them. Nothing is stored on the device.
 
@@ -22,7 +22,7 @@ const clear = document.getElementById("filter-clear");
 const suggestions = document.getElementById("search-matches");
 const chipBox = document.getElementById("filter-chips");
 const chips = Array.from(document.querySelectorAll(".chip[data-filter]"));
-const SELECTS = ["status", "type", "council", "owner", "basis", "level"];
+const SELECTS = ["status", "type", "council", "owner", "basis", "hours", "has", "level"];
 const KEYS = ["q", ...SELECTS, "free", "hide"];
 const SUGGESTIONS = 6;
 
@@ -51,6 +51,8 @@ function fits(space, filter, except) {
   if (wants("status") && space.status_group !== filter.status) return false;
   if (wants("type") && space.type !== filter.type) return false;
   if (wants("council") && space.council !== filter.council) return false;
+  if (wants("hours") && space.hours_kind !== filter.hours) return false;
+  if (wants("has") && !space.has?.includes(filter.has)) return false;
   if (wants("level") && space.level !== filter.level) return false;
   if (filter.hide && space.basis === "customers_only") return false;
   if (filter.free && space.free !== "yes") return false;
