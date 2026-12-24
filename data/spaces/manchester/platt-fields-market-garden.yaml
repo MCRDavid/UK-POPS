@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Platt Fields
     Market Garden (way 912939661, read 23 December 2026), the garden itself
+  accuracy: exact
+  outline:
+    osm: [way/912939661]
+    source: s2
+    how_drawn: The community garden as mapped in OpenStreetMap
 ownership:
   type: unknown
 access:

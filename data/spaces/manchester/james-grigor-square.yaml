@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for James Grigor
     Square (way 316036816, read 21 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/316036816]
+    source: s3
+    how_drawn: The area named James Grigor Square in OpenStreetMap
 ownership:
   type: private
   how_known: applicant

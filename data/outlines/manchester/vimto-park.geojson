@@ -1,0 +1,51 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/vimto-park",
+  "osm": [
+   "way/137908529"
+  ],
+  "fetched": "2026-12-23",
+  "osm_data_as_of": "2026-12-23T22:59:58Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.235163,
+     53.4754209
+    ],
+    [
+     -2.235051,
+     53.4752388
+    ],
+    [
+     -2.2336509,
+     53.4755421
+    ],
+    [
+     -2.2335562,
+     53.4754058
+    ],
+    [
+     -2.2328349,
+     53.4755704
+    ],
+    [
+     -2.23305,
+     53.4759092
+    ],
+    [
+     -2.2343151,
+     53.4756168
+    ],
+    [
+     -2.235163,
+     53.4754209
+    ]
+   ]
+  ]
+ }
+}

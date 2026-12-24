@@ -6,10 +6,16 @@ status: closed
 space_type: park
 level: elevated
 location:
-  osm_point: relation/18881992
+  osm_point: way/1066894506
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
     Viaduct (relation 18881992, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1066894506]
+    source: s2
+    how_drawn: >-
+      The part of the viaduct mapped in OpenStreetMap as Castlefield Viaduct Urban Park
 ownership:
   type: public_body
   manager: >-
@@ -38,10 +44,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Castlefield Viaduct (OpenStreetMap relation 18881992)
+    title: Castlefield Viaduct sky park (OpenStreetMap way 1066894506)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/relation/18881992
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1066894506
+    checked: 2026-12-23
   s3:
     kind: other
     title: "Project profile: Castlefield Viaduct"

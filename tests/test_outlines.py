@@ -82,6 +82,35 @@ def test_an_open_way_is_refused():
         outlines.polygons(line)
 
 
+def test_open_ways_make_lines_for_a_route():
+    first = {"type": "way", "id": 1, "geometry": nodes((-2.24, 53.48), (-2.239, 53.48))}
+    second = {"type": "way", "id": 2, "geometry": nodes((-2.239, 53.48), (-2.238, 53.481))}
+    assert outlines.element_geometry([first]) == {
+        "type": "LineString",
+        "coordinates": [[-2.24, 53.48], [-2.239, 53.48]],
+    }
+    feature = outlines.outline_feature(SQUARE, {"elements": [first, second]}, TODAY)
+    assert feature["geometry"]["type"] == "MultiLineString"
+    assert outlines.check_outline(feature, SQUARE) == []
+    with pytest.raises(outlines.OutlineError, match="is a line, not a closed area"):
+        outlines.element_geometry([first, WAY_2])
+
+
+def test_an_approximate_outline_is_not_fetched_and_its_file_says_so(tmp_path):
+    raw = validate.load_yaml(FIXTURES / "spaces" / "example" / "example-square.yaml")
+    raw["location"]["outline"]["approximate"] = True
+    space = Space.model_validate(raw)
+
+    def never(elements):
+        raise AssertionError("an approximate outline is not fetched")
+
+    assert outlines.fetch_all([space], tmp_path, fetch=never, today=TODAY) == ([], [])
+    feature = outlines.outline_feature(SQUARE, ANSWER, TODAY)
+    assert any("properties.approximate" in p for p in outlines.check_outline(feature, space))
+    feature["properties"]["approximate"] = True
+    assert outlines.check_outline(feature, space) == []
+
+
 def test_ways_that_do_not_join_are_refused():
     with pytest.raises(outlines.OutlineError, match="do not join"):
         outlines.join_rings([[[0, 0], [1, 0]], [[5, 5], [6, 6]]])
@@ -151,7 +180,10 @@ def test_an_outline_file_without_a_space_is_reported(data):
     ("change", "message"),
     [
         (lambda f: f.update(type="FeatureCollection"), "must be one GeoJSON Feature"),
-        (lambda f: f["geometry"].update(type="Point"), "Polygon or MultiPolygon"),
+        (
+            lambda f: f["geometry"].update(type="Point"),
+            "must be a Polygon, MultiPolygon",
+        ),
         (lambda f: f["geometry"]["coordinates"][0].pop(), "must be closed"),
         (lambda f: f["properties"].update(id="example/other"), "properties.id"),
         (

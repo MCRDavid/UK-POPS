@@ -39,3 +39,7 @@ of all spaces to its own page.
 - Old links to the home page with filters (`/?owner=...`) still work, and now filter the
   map.
 - The deploy check also looks for `spaces/index.html` and `assets/space-filters.json`.
+
+## Update, 24 December 2026
+
+Layout, filters and symbols were changed for hundreds of spaces: see ADR 0012.

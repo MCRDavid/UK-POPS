@@ -12,6 +12,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian way named Lincoln Square, postcode M2 5JJ (way 30095475, read 17 December
     2026)
+  accuracy: exact
+  outline:
+    osm: [way/30095475]
+    source: s3
+    how_drawn: The pedestrian area named Lincoln Square in OpenStreetMap
 ownership:
   type: unknown
 access:

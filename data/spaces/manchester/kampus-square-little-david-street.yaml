@@ -13,6 +13,12 @@ location:
     Warehouse (Minshull House) and Chorlton Street (way 1027198235, read 18 December
     2026). The council documents name the square but its exact edges were not checked
     against the approved plans.
+  accuracy: exact
+  outline:
+    osm: [way/1027198235]
+    source: s4
+    how_drawn: >-
+      The pedestrian area mapped in OpenStreetMap between Minshull House and Chorlton Street
 ownership:
   type: private
   how_known: applicant

@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the park
     mapped as LIVIA (way 271913407, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/271913407]
+    source: s3
+    how_drawn: The park named LIVIA in OpenStreetMap
 ownership:
   type: public_body
   how_known: applicant

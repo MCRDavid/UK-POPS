@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Barbirolli
     Square (way 1001644830, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1001644830]
+    source: s6
+    how_drawn: The pedestrian area named Barbirolli Square in OpenStreetMap
 ownership:
   type: private
   sources: [s1, s2, s4]

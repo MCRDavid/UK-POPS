@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Ryebank Fields
     (way 59188622, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/59188622]
+    source: s3
+    how_drawn: The fields as mapped in OpenStreetMap
 ownership:
   type: unknown
 access:

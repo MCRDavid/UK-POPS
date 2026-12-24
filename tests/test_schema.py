@@ -343,3 +343,20 @@ def test_an_element_is_listed_once():
     data = square()
     data["location"]["outline"]["osm"] = ["way/1", "way/1"]
     refused(data, "lists an element twice")
+
+
+def test_an_approximate_outline_lists_the_elements_it_was_worked_out_from():
+    data = square()
+    data["location"]["outline"]["approximate"] = True
+    assert Space.model_validate(data).location.outline.approximate
+    data["location"]["outline"].update(osm=[], source="s2")
+    refused(data, "one drawn on a visit is not marked approximate")
+
+
+def test_the_accuracy_of_a_point_uses_three_words():
+    data = square()
+    assert Space.model_validate(data).location.accuracy is None
+    data["location"]["accuracy"] = "nearby"
+    assert Space.model_validate(data).location.accuracy == "nearby"
+    data["location"]["accuracy"] = "roughly"
+    refused(data, "'exact', 'nearby' or 'rough'")

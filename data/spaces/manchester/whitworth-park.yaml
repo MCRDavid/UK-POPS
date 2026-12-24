@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth Park
     (way 4705157, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/4705157]
+    source: s3
+    how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: university
   manager: Manchester City Council, with a Friends group
