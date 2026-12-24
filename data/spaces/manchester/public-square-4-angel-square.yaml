@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/public-square-4-angel-square
 name: Public square, 4 Angel Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -18,7 +18,7 @@ ownership:
   sources: [s3]
 access:
   basis: unknown
-  sources: [s1]
+  sources: [s1, s5]
 sources:
   s1:
     kind: decision_notice
@@ -52,16 +52,30 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1212464629
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: 4 Angel Square
+    publisher: SimpsonHaugh
+    url: https://simpsonhaugh.com/projects/4-angel-square
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: NOMA
+    publisher: Murraywood Construction
+    url: https://murraywood.com/noma
+    document_date: 2025-02-12
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A public square beside the office building at 4 Angel Square, in the NOMA area. The
   permission of 26 July 2019 (123437/FO/2019) describes the creation of a new public
   square and landscaping, on a site bounded by Miller Street, the ring road, Munster
-  Street and Beswick Row. A condition says disabled people must have full access to all
-  areas of public realm. It is a different place from the park called Angel Square,
-  which has its own page. The application was made by a company, and the form lists the
-  council's highways service as owner of part of the land. The documents read do not set
-  opening hours or a legal right of public access, and whether the square is finished
-  and open was not checked.
+  Street and Beswick Row. The architects list the building as finished, with a covered
+  walkway that ends in the new public square, linked to Angel Square. A contractor says
+  it completed the paving, planters and street furniture. A condition says disabled
+  people must have full access to all areas of public realm. It is a different place
+  from the park called Angel Square, which has its own page. The application was made by
+  a company, and the form lists the council's highways service as owner of part of the
+  land. The documents read do not set opening hours or a legal right of public access.

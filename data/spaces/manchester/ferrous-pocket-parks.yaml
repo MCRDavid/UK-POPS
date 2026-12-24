@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/ferrous-pocket-parks
-name: Pocket parks at Ferrous, Chapeltown Street (planned)
+name: Pocket parks at Ferrous, Chapeltown Street (approved)
 council: manchester
-status: proposed
+status: approved
 space_type: park
 level: ground
 location:
@@ -38,12 +38,36 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/341760642
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: Boost for Capital&Centric's £40m Manchester BTR
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/boost-for-captialcentrics-107-flat-manchester-btr/
+    document_date: 2026-04-08
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Manchester tower deal finally unlocked after four-year stall
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2026/04/08/manchester-tower-deal-finally-unlocked-after-four-year-stall/
+    document_date: 2026-04-08
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: £1.6m GMCA funding unlocks new homes and affordable housing
+    publisher: Capital&Centric
+    url: https://www.capitalandcentric.com/journal/ps1-6m-gmca-funding-unlocks-new-homes-and-affordable-housing
+    document_date: 2026-03-19
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  Two small parks with planting and seats, planned beside 107 flats on Chapeltown Street.
-  The developer calls them an improvement on the current public spaces there, and a March
-  2026 report described pockets of public space with a kiosk. That report said work would
-  start later in the year. Whether it has started, and the planning decision, were not
-  checked. The pages read do not say who owns them or state a legal right of public access.
+  Small parks with planting and seats, planned beside 107 flats on Chapeltown Street.
+  The scheme was approved in March 2022 and then stalled. In April 2026 it passed to a
+  fund backed by two companies and a public housing agency, with work due to start by
+  the end of 2026 and the first homes due in mid to late 2028. The developer's project
+  page describes two pocket parks, but its March 2026 news page describes one, with
+  mature trees and a kiosk for food or drink. The developer calls them an improvement on
+  the current public spaces there. No page found says that building has started. The
+  pages read do not say who will own the parks, or state a legal right of public access.

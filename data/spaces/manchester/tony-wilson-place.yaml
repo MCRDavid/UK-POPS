@@ -1,4 +1,4 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/tony-wilson-place
 name: Tony Wilson Place
@@ -16,7 +16,7 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  sources: [s5]
 sources:
   s1:
     kind: decision_notice
@@ -48,12 +48,37 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s5:
+    kind: other
+    title: Dare to IMAGINE at First Street
+    publisher: First Street
+    url: https://www.firststreetmanchester.com/events/dare-to-imagine-at-first-street/
+    document_date: 2026-10-28
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Host your event
+    publisher: First Street
+    url: https://www.firststreetmanchester.com/host-your-event/
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: First Street honours city's cultural heritage
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=419388
+    document_date: 2014-09-12
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
-  The square outside the HOME arts centre at First Street. The 2017 planning application
-  for a statue here gives the existing use as "Public Square", and its ownership
-  certificate says notice was given to a company as owner. The council approved the statue
-  on 16 June 2017 (115937/FO/2017). Who owns the square may have changed since then. The
-  documents read do not set a legal right of public access.
+  The main square of the First Street estate, outside the HOME arts centre, with bars
+  and restaurants around it. It was named in September 2014, when that phase of First
+  Street was being built. The estate calls it a year-round event space and invites
+  people to apply to hold events there. Recent ones include free outdoor film screenings
+  in August 2026 and a free light installation from 12 November 2026. A 2017 planning
+  application for a statue gives the existing use as "Public Square", and its ownership
+  certificate says notice was given to a company as owner. The council approved the
+  statue on 16 June 2017 (115937/FO/2017). Parts of the estate have been sold since, so
+  the owner may have changed. The pages and documents read do not set opening hours or a
+  legal right of public access.

@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/cambridge-halls-central-space
 name: Central space, Cambridge Halls site, Cavendish Street
 council: manchester
-status: approved
+status: under_construction
 space_type: courtyard
 level: ground
 location:
@@ -17,7 +17,10 @@ ownership:
   sources: []
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    Cavendish Street, which runs through the site, is closed to the public during the
+    works. The university expects it to reopen in September 2030
+  sources: [s4]
 sources:
   s1:
     kind: decision_notice
@@ -44,17 +47,49 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/1839029
     checked: 2026-12-24
+  s4:
+    kind: other
+    title: Cambridge Halls redevelopment
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/about-us/our-campus/investment/cambridge-halls
+    document_date: 2026-02-09
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Unite, MMU clear Gateway 2 hurdle
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/unite-mmu-clear-gateway-2-hurdle/
+    document_date: 2026-09-03
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: >-
+      Unite Students and Manchester Metropolitan finalise groundbreaking partnership
+    publisher: Unite Group
+    url: https://www.unitegroup.com/?p=16436
+    document_date: 2026-02-03
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: >-
+      Unite, MMU secure consent for £400m PBSA revamp after access 'battle'
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/unite-mmu-secure-consent-for-400m-pbsa-revamp-after-access-battle/
+    document_date: 2025-08-29
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A planted central space planned between two new student towers, on the site of the
-  Cambridge Halls of Residence. The council gave planning permission on 12 December
-  2025. The environmental statement says the space can be entered from Higher Chatham
-  Street and from Cambridge Street, with some areas private and some public, and that
-  the paved and planted edge around the buildings will be open to the public. It also
-  says people will still be able to walk through on the line of Cavendish Street.
-  Conditions ask for disabled access to the public realm and for a 30 year landscape
-  management plan. The point on the map is on Higher Chatham Street. The documents read
-  do not say who owns the land, set opening hours or state a legal right of public
-  access.
+  Cambridge Halls of Residence. The council gave planning permission on 12 December 2025
+  (142888/FO/2025). The old halls had been demolished and ground works were under way by
+  September 2026. The first homes are due for the 2029/30 academic year. The
+  environmental statement says the space can be entered from Higher Chatham Street and
+  from Cambridge Street, with some areas private and some public, and that the paved and
+  planted edge around the buildings will be open to the public. It also says people will
+  still be able to walk through on the line of Cavendish Street. Conditions ask for
+  disabled access to the public realm and for a 30 year landscape management plan. The
+  site was the university's and is now being built by a joint venture. The documents
+  read do not say who owns the land today, set opening hours or state a legal right of
+  public access.

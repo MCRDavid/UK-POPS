@@ -16,6 +16,21 @@ the owner. Keep entries short and factual.
 
 Next: the same for the other spaces once their new facts are merged.
 
+## 2026-12-24 (early): missing facts for Manchester, part 1
+
+- 74 Manchester space files filled in from planning documents and recent web pages: whether
+  the space is open or built, the type of owner, who looks after it, hours and closures,
+  step-free access and visitor rules. Areas: Piccadilly, Mayfield, First Street, St John's,
+  Castlefield, Spinningfields, the city centre squares, NOMA, Oxford Road and the
+  universities.
+- One new access basis from a planning document: the riverside walkway approved on
+  Blackfriars Street (condition 8(h) of 132088/FO/2021). It is not built yet.
+- Two entries removed: a First Street square from a 2016 scheme that was replaced and never
+  built, and a second entry for the two squares approved at Upper Brook Street.
+- Pall Mall Court piazza now has its new name, Pollen Square.
+
+Next: the same for the Northern Quarter, Ancoats and north, east and south Manchester.
+
 ## 2026-12-24: places and outlines, Manchester part 1
 
 - Checked where 33 Manchester spaces are against OpenStreetMap and aerial photographs.

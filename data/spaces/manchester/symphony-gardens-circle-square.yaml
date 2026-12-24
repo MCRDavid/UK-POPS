@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/symphony-gardens-circle-square
-name: Symphony Gardens, Circle Square (approved)
+name: Symphony Gardens, Circle Square
 council: manchester
-status: approved
+status: open
 space_type: park
 level: ground
 location:
@@ -17,7 +17,7 @@ ownership:
   sources: [s3]
 access:
   basis: unknown
-  sources: [s1, s2]
+  sources: [s1, s2, s4]
 sources:
   s1:
     kind: decision_notice
@@ -48,16 +48,24 @@ sources:
       Applicant details (a company) and condition 6(g) (management and maintenance)
     document_date: 2025-10-10
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Circle Square's Free Summer in the City Picnic Full Lineup Revealed
+    publisher: Bruntwood SciTech
+    url: https://bruntwood.co.uk/news/circle-squares-free-summer-in-the-city-picnic-full-lineup-revealed/
+    document_date: 2026-07-27
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A planned garden beside the No.3 Circle Square office building, between Newman Street,
-  the building and Manchester Technology Centre. The council approved it on 4 November
-  2022 (134288/FO/2022). The officer report says it would be an informal space for
-  residents, workers and visitors, with two new walking links. Condition 27 asks for
-  full disabled access to the publicly accessible areas while they are open to the
-  public. The council approved the landscape and management details on 10 October 2025
-  (CDN/25/0811). It is separate from Symphony Park nearby. The documents read do not set
-  opening hours or a legal right of public access, and whether the garden has been built
-  was not checked.
+  A garden beside the No.3 Circle Square office building, between Newman Street, the
+  building and Manchester Technology Centre. It opened in summer 2025, and the developer
+  calls it a newly landscaped public green space of 24,000 square feet. Outdoor exercise
+  classes were planned there for a free event on 8 August 2026. The council approved the
+  garden on 4 November 2022 (134288/FO/2022). The officer report says it would be an
+  informal space for residents, workers and visitors, with two new walking links.
+  Condition 27 asks for full disabled access to the publicly accessible areas while they
+  are open to the public. The council approved the landscape and management details on
+  10 October 2025 (CDN/25/0811). It is separate from Symphony Park nearby. The documents
+  read do not set opening hours or a legal right of public access.

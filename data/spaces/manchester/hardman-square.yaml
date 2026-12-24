@@ -1,4 +1,4 @@
-# Sources read on 14 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/hardman-square
 name: Hardman Square
@@ -67,18 +67,33 @@ sources:
     planning_reference: 142116/FO/2025
     clause: Ownership certificate A (the applicant, a company, is the only owner of the site)
     checked: 2026-12-22
+  s7:
+    kind: news
+    title: Hardman Pavilion
+    publisher: Architecture Today
+    url: https://architecturetoday.co.uk/hardman-pavilion/
+    document_date: 2019-08-27
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Public realm set to remain at Hardman Square
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/public-realm-set-to-remain-at-hardman-square/
+    document_date: 2016-07-05
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A paved and planted square in Spinningfields, surrounded by offices, shops, restaurants
-  and bars. On 28 November 2017 the council approved a redevelopment of the square with a
-  pavilion building, two kiosks and new public realm. The management strategy approved
-  under condition 2 says the external areas are managed by the Spinningfields Management
-  Company, with public seating for people to use. On 8 July 2025 the council let a
-  temporary pavilion bar, toilets and outdoor seating stay on part of the square for three
-  years. The officer report says this means a loss of public realm, and that the public
-  realm must be put back when the temporary permission ends. The 2025 application form
-  says the applicant, a company, is the only owner of the pavilion site. The documents
-  read do not say who owns the rest of the square or state a legal right of public access
-  to it.
+  A paved and planted square in Spinningfields, surrounded by offices, shops,
+  restaurants and bars. It was first meant for an office building and became public
+  space when those plans stalled. On 28 November 2017 the council approved a
+  redevelopment with a pavilion building, two kiosks and new public realm, reported
+  complete in August 2019. The management strategy approved under condition 2 says the
+  external areas are managed by the Spinningfields Management Company, with public
+  seating for people to use. On 8 July 2025 the council let a temporary pavilion bar,
+  toilets and outdoor seating stay on part of the square for three years. The officer
+  report says this means a loss of public realm, and that the public realm must be put
+  back when the temporary permission ends. The 2025 application form says the applicant,
+  a company, is the only owner of the pavilion site. The documents read do not say who
+  owns the rest of the square or state a legal right of public access to it.
