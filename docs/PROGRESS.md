@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (morning): leads from the 23 December night run
+
+- Read the leads from the night run (834 pages, 321 applications, 250 documents).
+- One Port Street garden: added the 2025 landscaping change and public realm approval.
+- Added the open space and play areas at the former Brackley Golf Club, Little Hulton.
+- Notes: docs/research/nightly-leads-2026-12-24.md. Access basis of both is not yet
+  confirmed.
+
 ## 2026-12-23 (night): ready-made outlines, and room for approximate ones
 
 - 41 more spaces now have an outline: parks and squares that OpenStreetMap maps as one
