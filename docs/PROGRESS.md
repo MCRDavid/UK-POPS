@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (late): more of the Manchester planning register, part 2
+
+- New: the Green Quarter open space (Cheetham Hill), Goulden Street courtyard (New Cross,
+  gates shut outside 8am to 8pm), River Street and its paths at First Street, and the
+  planned canal link at Brunswick Mill (Ancoats).
+- Corrected: the Baring Street riverside walkway belongs to the office scheme called The
+  Poulton, not to The Republic, so it shows as approved, not under construction. It also has
+  the new permission of 16 December 2026.
+
+Next: the last saved leads for Manchester.
+
 ## 2026-12-24 (night): 36 Manchester planning records read, 14 pages filled in
 
 - The last 36 planning applications linked to Manchester spaces were read. 14 pages have

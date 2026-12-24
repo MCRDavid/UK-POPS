@@ -397,6 +397,16 @@
     "metres": 580
    }
   },
+  "manchester/brunswick-mill-canal-link": {
+   "point": 917972309,
+   "postcode": "M40 7QX",
+   "ward": "Ancoats & Beswick",
+   "stop": {
+    "kind": "tram",
+    "name": "Holt Town",
+    "metres": 260
+   }
+  },
   "manchester/brunswick-park": {
    "point": 3826839376,
    "postcode": "M13 9PS",
@@ -1445,6 +1455,16 @@
     "kind": "tram",
     "name": "Cornbrook",
     "metres": 670
+   }
+  },
+  "manchester/river-street-first-street-south": {
+   "point": 458150084,
+   "postcode": "M15 4GU",
+   "ward": "Deansgate",
+   "stop": {
+    "kind": "rail",
+    "name": "Manchester Oxford Road",
+    "metres": 360
    }
   },
   "manchester/river-street-tower-public-realm": {
