@@ -19,8 +19,9 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: public_highway
+  free_to_enter: "yes"
+  sources: [s4]
 features:
   - kind: art
     note: A wooden sculpture, reported in 2010
