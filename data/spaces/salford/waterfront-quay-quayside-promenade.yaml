@@ -1,10 +1,11 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied. The section 106 agreement is a scanned document, read by OCR in memory; its
 # wording was checked by the project owner against the council's copy on 17 December 2026.
+# More facts read and added on 24 December 2026.
 id: salford/waterfront-quay-quayside-promenade
 name: Quayside promenade and routes, Waterfront Quay
 council: salford
-status: unknown
+status: approved
 space_type: route
 level: ground
 location:
@@ -15,7 +16,8 @@ location:
     The promenade and routes run around the edges of the site beside Ontario Basin and the
     smaller basins; their exact line is not yet mapped here
 ownership:
-  type: unknown
+  type: public_body
+  sources: [s1, s6]
 access:
   basis: planning_obligation
   hours: >-
@@ -32,8 +34,10 @@ sources:
     publisher: Salford City Council
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NWw3IAG
     planning_reference: 19/74411/HYBEIA
-    clause: Schedule 3, paragraphs 9.2 and 9.3; Schedule 2 plan PLZ053 (publicly accessible locations, ground level)
-    checked: 2026-12-17
+    clause: >-
+      Background recital C (freehold); Schedule 3, paragraphs 9.2 and 9.3; Schedule 2
+      plan PLZ053 (publicly accessible locations, ground level)
+    checked: 2026-12-24
   s2:
     kind: decision_notice
     title: Decision notice for application 19/74411/HYBEIA (Waterfront Quay)
@@ -56,18 +60,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/438309387
     checked: 2026-12-17
+  s5:
+    kind: committee_report
+    title: Delegated report on PA/2024/0675 (lawful start of permission 19/74411/HYBEIA)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq0000078hoXIAQ
+    planning_reference: PA/2024/0675
+    clause: Site description; planning appraisal (implementation works, 15 to 24 April 2024)
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Salford City Council land and property ownership map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=208c3306818d41209ddda3061dc14b6f
+    clause: >-
+      Property and estates layers: Pedestrian walkways / tree lined promenades
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-24
 summary: >-
-  The quayside promenade and the ground-level walking and cycling routes of the Waterfront
-  Quay redevelopment, called Cotton Quay, at Salford Quays (planning permission
-  19/74411/HYBEIA). The 2021
-  section 106 agreement (a legal agreement with the council) refers to a quayside
-  promenade, and its plan of publicly accessible places shades most of the ground-level
-  routes and quaysides as accessible by the public at all hours. Schedule 3, paragraph
-  9.2, says the public must have continuous unrestricted access to those areas, with
-  temporary closures allowed for emergencies, maintenance, repair or cleaning
-  (paragraph 9.3). In 2024 the council certified that the permission had been lawfully
-  started. The project owner checked paragraph 9.2 against the council's copy on
-  17 December 2026.
+  The quayside promenade and ground-level walking and cycling routes planned in the
+  Waterfront Quay redevelopment at Salford Quays, also called Cotton Quay (planning
+  permission 19/74411/HYBEIA). The new promenade is not built yet. The quay edges are
+  already there, and the council's property map lists them as its own pedestrian
+  walkways. The 2021 section 106 agreement (a legal agreement with the council) has a
+  plan that marks the quaysides, including the south edge along the three small basins,
+  and most routes between the buildings as open to the public at all hours. Schedule 3,
+  paragraph 9.2, says the public must have continuous unrestricted access to them. The
+  council owns the freehold of most of the site, which is let on long leases. Work under
+  the permission so far is a short piece of new road, laid in April 2024. The site was
+  put up for sale in June 2025, so the plans may change.
