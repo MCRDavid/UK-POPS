@@ -405,6 +405,30 @@ def test_hide_customers_only_filters_the_list_and_the_address(visit, site):
     assert v.errors == []
 
 
+def test_a_search_of_the_list_shows_the_best_matches_first(visit, site):
+    v = visit()
+    filters = (ROOT / "site/assets/js/filters.js").read_text(encoding="utf-8")
+    v.page.route(
+        "**/filters.js",
+        lambda route: route.fulfill(
+            body=filters.replace("SUGGESTIONS = 6", "SUGGESTIONS = 2"),
+            content_type="text/javascript",
+        ),
+    )
+    v.page.goto(site + "spaces/")
+    best = v.page.locator("#best")
+    expect(best).to_be_hidden()
+    v.page.get_by_label("Search name, postcode or area").fill("example square")
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    expect(best).to_be_hidden()  # one match needs no list of its own
+    v.page.get_by_label("Search name, postcode or area").fill("example")
+    expect(best.get_by_role("link")).to_have_count(2)
+    expect(v.page.locator('.area-list a[href="#council-example"] + span')).to_have_text("4")
+    v.page.get_by_role("button", name="Clear all").click()
+    expect(best).to_be_hidden()
+    assert v.errors == []
+
+
 def test_the_filter_panel_ends_with_a_button_to_the_spaces_found(visit, site):
     v = visit(viewport=PHONE)
     v.page.goto(site)

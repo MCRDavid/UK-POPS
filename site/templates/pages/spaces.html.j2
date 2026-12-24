@@ -6,15 +6,19 @@
 {% block main %}
 <h1>All spaces</h1>
 {% if spaces %}
-<p>{{ spaces | length }} spaces so far, by council area. Each has its own page with the documents behind it. A label shows only what a source says: no label for the owner, or for what keeps a space open, means that is not yet known.</p>
+<p>{{ spaces | length }} spaces so far, by council area. No label for the owner, or for what keeps a space open, means it is <a href="{{ root }}about/#words">not yet known</a>.</p>
 {% set finder_page = "list" %}
 {% set switch_href = root %}
 {% set switch_text = "See on the map" %}
 {% include "_filters.html.j2" %}
+<section id="best" aria-labelledby="best-heading" hidden>
+  <h2 id="best-heading">Best matches</h2>
+  <ul class="space-list space-columns"></ul>
+</section>
 <nav aria-label="Areas">
   <ul class="area-list">
     {% for council, council_spaces in by_council if council_spaces %}
-    <li><a href="#council-{{ council.id }}">{{ council_short(council.name) }}</a> {{ council_spaces | length }}</li>
+    <li><a href="#council-{{ council.id }}">{{ council_short(council.name) }}</a> <span data-area-count>{{ council_spaces | length }}</span></li>
     {% endfor %}
   </ul>
 </nav>
