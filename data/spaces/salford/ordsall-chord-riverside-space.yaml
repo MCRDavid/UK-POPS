@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/ordsall-chord-riverside-space
 name: Riverside space at the Ordsall Chord footbridge
 council: salford
@@ -24,6 +25,9 @@ access:
 features:
   - kind: water
     note: Beside the River Irwell
+    source: s2
+  - kind: art
+    note: Panels on the history of the Stephenson bridge, reported in 2023
     source: s2
 sources:
   s1:
@@ -54,10 +58,11 @@ sources:
     url: https://www.openstreetmap.org/#map=18/53.47829/-2.26006
     checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Paved spaces and steps on the banks of the River Irwell, by the 1830 Stephenson
   railway bridge. A footbridge joins the Salford side to Aviva Studios in Manchester.
-  The bridge was finished in 2017 and opened to the public in June 2023. Salford City
-  Council's river strategy calls the Salford side a public space.
+  The bridge was finished in 2017 and opened to the public in June 2023, once work on
+  both banks was done. Panels on the Salford side tell the history of the older bridge.
+  Salford City Council's river strategy calls the Salford side a public space.

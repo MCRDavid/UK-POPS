@@ -25,10 +25,9 @@ ownership:
   sources: [s4, s12]
 access:
   basis: unknown
-  step_free: partly
   step_free_note: >-
     The 2016 plans show steps, ramps and terraces between the riverside walk and the
-    higher ground beside it. This is from a report on the plans, not a visit
+    higher ground beside it. Not checked on site
   step_free_source: s7
   sources: [s7]
 features:

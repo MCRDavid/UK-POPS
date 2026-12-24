@@ -19,10 +19,9 @@ ownership:
   sources: [s5, s7]
 access:
   basis: unknown
-  step_free: partly
   step_free_note: >-
     The 2014 design statement shows ramps from the car park and a lift to the raised
-    plaza, as well as steps. Not seen on site
+    plaza, as well as steps. Not checked on site
   step_free_source: s6
   sources: []
 features:
