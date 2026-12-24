@@ -9,8 +9,9 @@ level: ground
 location:
   osm_point: way/637034261
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Darras Road
-    (way 637034261, read 23 December 2026)
+    Placed at the corner of Darras Road and Levenshulme Road (OpenStreetMap way 637034261),
+    where the documents describe the site. The space itself is not mapped
+  accuracy: nearby
 ownership:
   type: private
   sources: [s2, s3]

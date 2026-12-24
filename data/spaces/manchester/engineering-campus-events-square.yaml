@@ -6,11 +6,17 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1067005194
+  osm_point: way/989863361
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Booth Street
-    East (way 1067005194, read 23 December 2026), a street beside the engineering buildings,
-    not at the square itself
+    Placed on the paved and planted area mapped between the Nancy Rothwell Building and the
+    Aquatics Centre
+  accuracy: exact
+  outline:
+    osm: [relation/13292888, way/989863361, way/989863363, way/989863366]
+    source: s2
+    how_drawn: >-
+      The paved area and lawns mapped in OpenStreetMap between the Nancy Rothwell Building,
+      the Aquatics Centre and Booth Street East
 ownership:
   type: university
   sources: [s3]
@@ -36,10 +42,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Booth Street East (OpenStreetMap way 1067005194)
+    title: Map of Events square, Manchester Engineering Campus (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1067005194
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.46923/-2.23472
+    checked: 2026-12-24
   s3:
     kind: other
     title: >-

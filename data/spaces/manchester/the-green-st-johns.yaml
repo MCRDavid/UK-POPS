@@ -6,10 +6,18 @@ status: open
 space_type: square
 level: ground
 location:
-  point: [-2.25642, 53.477953]
+  osm_point: way/1369685227
   how_placed: >-
-    Placed at the centre of postcode M3 4AP (postcodes.io, read 22 December 2026), the
-    postcode the square's own website gives
+    Placed in the middle of the paved square mapped beside Aviva Studios (OpenStreetMap way
+    1369685227)
+  accuracy: exact
+  outline:
+    osm: [way/1369685227]
+    source: s7
+    how_drawn: >-
+      Approximate: the paved square mapped in OpenStreetMap beside Aviva Studios and Goods
+      Yard Street. The map does not name it
+    approximate: true
 ownership:
   type: private
   sources: [s2]
@@ -76,6 +84,12 @@ sources:
     publisher: St John's Estate Limited / Allied London
     url: https://www.stjohnsmanchester.com/
     checked: 2026-12-23
+  s7:
+    kind: openstreetmap
+    title: Map of The Green, St John's (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.47832/-2.25622
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

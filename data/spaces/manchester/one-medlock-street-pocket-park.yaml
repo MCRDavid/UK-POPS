@@ -6,10 +6,11 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: way/4794840
+  osm_point: way/114490766
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Medlock Street
-    (way 4794840, read 23 December 2026), the road beside the site
+    Placed in the middle of the site mapped beside Medlock Street (OpenStreetMap way
+    114490766), not at the pocket park itself
+  accuracy: nearby
 ownership:
   type: private
   sources: [s5]
@@ -40,10 +41,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Medlock Street (OpenStreetMap way 4794840)
+    title: One Medlock Street (OpenStreetMap way 114490766)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/4794840
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/114490766
+    checked: 2026-12-24
   s5:
     kind: news
     title: Starting gun fired for 1,000-bed Manchester PBSA

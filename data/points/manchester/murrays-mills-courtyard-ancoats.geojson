@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/murrays-mills-courtyard-ancoats",
-  "osm": "way/1250858271",
-  "read": "2026-12-23",
+  "osm": "way/1250928879",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2266978,
-   53.4840677
+   -2.2266857,
+   53.4840523
   ]
  }
 }

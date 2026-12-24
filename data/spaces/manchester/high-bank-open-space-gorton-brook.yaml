@@ -7,10 +7,12 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/165548179
+  osm_point: way/342174027
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for High Bank
-    (way 165548179, read 23 December 2026)
+    Placed on the footpath mapped beside Tannery Way (OpenStreetMap way 342174027), where
+    the plan in the agreement shows the path and open space behind the houses. The exact
+    edges were not worked out
+  accuracy: nearby
 ownership:
   type: unknown
   sources: [s2]
@@ -45,10 +47,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: High Bank (OpenStreetMap way 165548179)
+    title: Footpath beside Tannery Way (OpenStreetMap way 342174027)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/165548179
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/342174027
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

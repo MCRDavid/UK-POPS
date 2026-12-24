@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/darras-road-community-space",
   "osm": "way/637034261",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.1752398,
-   53.4555812
+   -2.172861,
+   53.455925
   ]
  }
 }

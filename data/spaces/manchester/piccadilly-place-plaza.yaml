@@ -7,10 +7,14 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/450777090
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Piccadilly
-    Place (way 450777090, read 22 December 2026)
+  osm_point: way/355195247
+  how_placed: Placed on the paved ground between the Piccadilly Place buildings
+  accuracy: exact
+  outline:
+    osm: [way/355195247, way/355195248, way/355195246]
+    source: s5
+    how_drawn: "Approximate: the paved ground between the Piccadilly Place buildings"
+    approximate: true
 ownership:
   type: private
   how_known: applicant
@@ -62,10 +66,10 @@ sources:
     checked: 2026-12-22
   s5:
     kind: openstreetmap
-    title: Piccadilly Place (OpenStreetMap way 450777090)
+    title: Map of Piccadilly Place plaza (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/450777090
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47806/-2.23314
+    checked: 2026-12-24
   s6:
     kind: news
     title: Ares finally offloads £143m Piccadilly Place

@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for One Port Street
     (way 1579299692, read 23 December 2026), the building beside the garden
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

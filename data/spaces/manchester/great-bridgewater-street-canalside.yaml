@@ -7,11 +7,11 @@ status: approved
 space_type: waterside
 level: ground
 location:
-  point: [-2.24611, 53.474685]
+  osm_point: way/449234604
   how_placed: >-
-    Placed at the last recorded centre of postcode M1 5ES, the postcode the council gives
-    for the site. The postcode was ended in June 2025 (postcodes.io, read 22 December
-    2026). The area was not checked against the approved plans
+    Placed by the canalside path below 70 Great Bridgewater Street (OpenStreetMap way
+    449234604). The exact edges of the area were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -34,6 +34,12 @@ sources:
     publisher: Place North West
     url: https://www.placenorthwest.co.uk/manchesters-havelock-on-the-block-with-60m-price-tag/
     document_date: 2026-06-10
+    checked: 2026-12-24
+  s3:
+    kind: openstreetmap
+    title: Canalside at Great Bridgewater Street (OpenStreetMap way 449234604)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/449234604
     checked: 2026-12-24
 verification:
   level: unverified

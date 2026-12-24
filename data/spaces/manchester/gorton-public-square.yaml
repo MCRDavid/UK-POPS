@@ -6,10 +6,18 @@ status: open
 space_type: square
 level: ground
 location:
-  point: [-2.172478, 53.462419]
+  osm_point: way/1460249466
   how_placed: >-
-    Placed at the centre of postcode M18 8LD, the address on the decision notice
-    (postcodes.io, read 13 December 2026), not at the square itself
+    Placed on the northern part of the car park between the supermarket and Gorton Market,
+    off Garratt Way, where the documents put the square
+  accuracy: exact
+  outline:
+    osm: [way/244173554, way/1460249466, way/1344429206]
+    source: s8
+    how_drawn: >-
+      Approximate: the ground between the footpath beside the supermarket and the car park
+      lane to the west of Gorton Market, south of Garratt Way
+    approximate: true
 ownership:
   type: public_body
   how_known: applicant
@@ -90,6 +98,12 @@ sources:
     publisher: About Manchester
     url: https://aboutmanchester.co.uk/first-images-as-new-public-square-unveiled-in-gorton-town-centre/
     document_date: 2025-04-22
+    checked: 2026-12-24
+  s8:
+    kind: openstreetmap
+    title: Map of Gorton public square (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.46227/-2.17330
     checked: 2026-12-24
 verification:
   level: unverified

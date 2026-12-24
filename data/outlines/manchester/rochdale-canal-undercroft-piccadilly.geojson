@@ -1,0 +1,49 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/rochdale-canal-undercroft-piccadilly",
+  "osm": [
+   "way/179047351",
+   "way/179047352",
+   "way/179047354"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2317095,
+     53.4795855
+    ],
+    [
+     -2.2332928,
+     53.4789077
+    ]
+   ],
+   [
+    [
+     -2.2332928,
+     53.4789077
+    ],
+    [
+     -2.2339565,
+     53.4786197
+    ]
+   ],
+   [
+    [
+     -2.2339565,
+     53.4786197
+    ],
+    [
+     -2.2342287,
+     53.4784953
+    ]
+   ]
+  ]
+ }
+}
