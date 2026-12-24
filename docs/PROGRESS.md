@@ -71,6 +71,17 @@ Next: the rest of Manchester, then Salford and the other eight councils.
 Next: go through every other space, move its point onto the space where it can be found,
 and draw an approximate outline.
 
+## 2026-12-24 (morning): a second look on small screens and in high contrast
+
+- The filters sit in two columns, so the whole panel fits a phone screen, and end with a
+  button that goes to the spaces found.
+- On a small map the key and zoom buttons are put away while a card lies over them.
+- In high contrast mode the chosen quick filter can be read again.
+- A search on the list of all spaces shows its six best matches on top, and the numbers
+  beside the areas follow the search.
+
+Next: other ways of showing the site, saved as pictures to choose from.
+
 ## 2026-12-24 (early): where each space is, in words
 
 - Each space's page says the nearest postcode, its ward and the nearest tram stop, railway
