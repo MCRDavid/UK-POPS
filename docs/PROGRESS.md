@@ -14,6 +14,7 @@ the owner. Keep entries short and factual.
 - No new access basis in this part.
 - Next: 36 planning records are still unread, and 45 Manchester spaces still have an
   unknown status.
+
 ## 2026-12-24 (afternoon): missing facts for the other eight councils, part 2
 
 - 16 spaces in Stockport and Bury brought up to date from council reports, planning
@@ -51,6 +52,7 @@ their sources, OpenStreetMap and aerial photographs (looked at only, never copie
 
 Next: planning documents still in the queue (management plans, hours and owners), then a
 second look at what is still missing.
+
 ## 2026-12-24: missing facts for the other eight councils, part 1
 
 - 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
@@ -939,6 +941,7 @@ keeps a space open and add a colour and letter for the owner group (private, cou
 public body, partnership, charity or university, not yet confirmed); a "Who owns it"
 filter; owner shown in the list, pages, map summary and downloads. Data and search
 keywords stay with the research thread.
+
 ## 2026-12-13 (midnight): wider scope and keywords (branch claude/widen-scope)
 
 - The owner checked condition 3 against the council's copy; PR 22 (first space) merged.
@@ -994,6 +997,7 @@ tests refuse). OpenStreetMap outlines are designed in ADR 0006 but not built.
 
 Next: real spaces from the research thread show on the map as they land; task 8 (About
 page and glossary), task 9 (testing by hand).
+
 ## 2026-12-13: issue forms and corrections page (task 7, branch claude/project-thread-nx1yws)
 
 Done:
