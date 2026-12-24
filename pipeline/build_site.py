@@ -32,7 +32,7 @@ from urllib.parse import quote, urlencode, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
-from pipeline import places
+from pipeline import osm_details, places
 from pipeline.outlines import CREDIT as OSM_CREDIT
 from pipeline.places import metres
 from pipeline.validate import DATA, validate
@@ -778,10 +778,14 @@ def spaces_geojson(spaces: list[Space]) -> dict:
 
 
 def osm_geojson(
-    spaces: list[Space], points: dict[str, tuple[float, float]], outlines: dict[str, dict]
+    spaces: list[Space],
+    points: dict[str, tuple[float, float]],
+    outlines: dict[str, dict],
+    mapped: dict[str, dict],
 ) -> dict:
-    """OpenStreetMap data only: the points of spaces placed from OpenStreetMap and the
-    outlines, each with the space id it belongs to and nothing else of ours."""
+    """OpenStreetMap data only: the points of spaces placed from OpenStreetMap, the outlines
+    and what is mapped inside them, each with the space id it belongs to and nothing else of
+    ours."""
     features = []
     for space in spaces:
         if space.location.osm_point and space.id in points:
@@ -810,7 +814,8 @@ def osm_geojson(
                         "kind": "outline",
                         "osm": list(outline.osm),
                         "from": OUTLINE_FROM[bool(outline.osm)],
-                    },
+                    }
+                    | ({"shows": entry["shows"]} if (entry := mapped.get(space.id)) else {}),
                 }
             )
     return _collection(features, OSM_CREDIT, OSM_LICENCE, OSM_LICENCE_URL)
@@ -987,6 +992,33 @@ def choice_counts(spaces: list[Space]) -> dict[tuple[str, str], int]:
     return found
 
 
+# What pipeline/osm_details.py found inside an outline, in words.
+MAPPED_LABELS = {
+    "lit": "most paths lit",
+    "unlit": "most paths not lit",
+    "paved": "mostly paved",
+    "unpaved": "mostly unpaved",
+    "steps": "steps",
+    "narrow_gates": "kissing gates or cycle barriers",
+    "seats": "benches",
+    "picnic_tables": "picnic tables",
+    "toilets": "toilets",
+    "drinking_water": "drinking water",
+    "play": "play area",
+    "exercise": "exercise equipment",
+    "cycle_parking": "cycle parking",
+    "fountain": "fountain",
+    "art": "art",
+}
+
+
+def mapped_there(entry: dict | None) -> str:
+    """What OpenStreetMap shows inside a space's outline, as part of a sentence. Empty when
+    nothing is mapped, which never means that nothing is there."""
+    words = ", ".join(MAPPED_LABELS[kind] for kind in (entry or {}).get("shows", []))
+    return words[:1].upper() + words[1:]
+
+
 STOP_LABELS = {"tram": "{} tram stop", "rail": "{} station", "bus": "{} bus stop"}
 
 
@@ -1104,6 +1136,7 @@ def build(
     councils = checked.councils
     spaces = sorted(checked.spaces.values(), key=lambda s: (councils[s.council].name, s.name))
     near = places.current(places.load(data), checked.points)
+    mapped = osm_details.current(osm_details.load(data), checked.spaces, checked.outlines)
     version = _package("maplibre-gl")["version"]
     if version != MAPLIBRE_VERSION:
         raise BuildError(
@@ -1232,7 +1265,9 @@ def build(
     data_files = {
         "geojson": json.dumps(spaces_geojson(spaces), indent=2, ensure_ascii=False) + "\n",
         "osm": json.dumps(
-            osm_geojson(spaces, checked.points, checked.outlines), indent=1, ensure_ascii=False
+            osm_geojson(spaces, checked.points, checked.outlines, mapped),
+            indent=1,
+            ensure_ascii=False,
         )
         + "\n",
         "csv": spaces_csv(spaces),
@@ -1278,6 +1313,8 @@ def build(
             council=councils[space.council],
             nearby=nearby(space, spaces, checked.points),
             where=where(space, near.get(space.id)),
+            mapped=mapped_there(mapped.get(space.id)),
+            mapped_read=mapped.get(space.id, {}).get("read"),
             out_of_date=space.may_be_out_of_date(today),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
@@ -1311,6 +1348,7 @@ def build(
         f"built {len(written)} pages ({len(spaces)} spaces, {len(councils)} councils) and 404.html",
         f"added MapLibre GL JS {version} to {vendor.relative_to(out)}",
         f"map style: {config['style']}",
+        f"{len(mapped)} outlines have been looked up (python -m pipeline.osm_details)",
         f"{len(near)} spaces have a nearest postcode and stop (python -m pipeline.places)",
         f"wrote sitemap.xml listing {len(written)} pages ({date.today().isoformat()})",
     ]

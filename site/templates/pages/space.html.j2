@@ -29,6 +29,7 @@
   {% if space.access.step_free != "unknown" or space.access.step_free_note %}<div><dt>Step-free access</dt><dd>{% if space.access.step_free != "unknown" %}{{ labels.answer[space.access.step_free] }}.{% endif %}{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
   {% if space.access.free_to_enter != "unknown" %}<div><dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}.</dd></div>{% endif %}
   {% if space.access.booking not in ("unknown", "none") %}<div><dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}.</dd></div>{% endif %}
+  {% if mapped %}<div><dt>On OpenStreetMap</dt><dd>{{ mapped }}. Volunteers mapped these. We have not checked them, and there may be more. <a href="{{ root }}data-licences/">© OpenStreetMap contributors</a>, read {{ mapped_read | long_date }}.</dd></div>{% endif %}
 </dl>
 
 <p class="page-actions"><a class="button" href="{{ root }}?space={{ space.id }}">{{ icon("pin") }}See it on the map</a></p>

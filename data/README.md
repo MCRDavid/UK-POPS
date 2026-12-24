@@ -12,6 +12,9 @@
 - `places.json`: the nearest postcode, ward and stop to each space, written by
   `uv run python -m pipeline.places` (add `--changed` to look up only new spaces and points
   that moved). Never edited by hand. Its sources keep their own licences (DATA_LICENCES.md).
+- `osm-details.json`: what OpenStreetMap shows inside each outline, such as lit paths, steps
+  and benches (ADR 0014). Written by `uv run python -m pipeline.osm_details`, never by hand.
+  OpenStreetMap data, ODbL 1.0: never copy it into a space file.
 
 Fields added since the blueprint (ADR 0013), all optional:
 
