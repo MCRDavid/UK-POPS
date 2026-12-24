@@ -22,7 +22,18 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2007 permission asked for a scheme for disabled people to reach the square,
+    including its lower part. Not checked on site
+  step_free_source: s4
   sources: []
+features:
+  - kind: food_and_drink
+    note: Restaurants around the square
+    source: s1
+  - kind: art
+    note: Public art, in the 2007 permission
+    source: s4
 sources:
   s1:
     kind: council_report
@@ -91,4 +102,4 @@ summary: >-
   statement says a regional public body owned the land then, and that it would pass
   either to the council, kept separate from the highway, or to a management company paid
   for by local estate charges. Which one happened was not found, so the owner today is
-  not known. The documents read do not state a legal right of public access.
+  not known.

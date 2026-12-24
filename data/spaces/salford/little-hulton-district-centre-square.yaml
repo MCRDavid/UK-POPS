@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: New planting, planned in 2025
+    source: s1
 sources:
   s1:
     kind: news
@@ -35,6 +39,5 @@ verification:
   last_reviewed: 2026-12-23
 summary: >-
   A paved square among the shops in Little Hulton. A housing association and the City
-  Council have each paid for half of a £500,000 scheme to improve its layout, planting and
-  drainage. Work began in February 2025. Whether it has been finished was not checked. The
-  page read does not say who owns it or state a legal right of public access.
+  Council have each paid for half of a £500,000 scheme to improve its layout, planting
+  and drainage. Work began in February 2025.

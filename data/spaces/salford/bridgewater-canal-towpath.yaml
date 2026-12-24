@@ -18,6 +18,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Bridgewater Canal
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -48,9 +52,8 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A walking and cycling path along the canal, part of a longer route called the Bridgewater
-  Way. A 2010 plan made for the council said a private company owned the canal. The
-  company's website welcomes people walking and cycling, asks cyclists to give way to people
-  on foot, and says parts may close for repairs. The council says the stretch by the RHS
-  garden was improved with public money. The pages read do not state a legal right of public
-  access.
+  A walking and cycling path along the canal, part of a longer route called the
+  Bridgewater Way. A 2010 plan made for the council said a private company owned the
+  canal. The company's website welcomes people walking and cycling, asks cyclists to
+  give way to people on foot, and says parts may close for repairs. The council says the
+  stretch by the RHS garden was improved with public money.

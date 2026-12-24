@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s1
 sources:
   s1:
     kind: news
@@ -74,5 +78,4 @@ summary: >-
   Reports in autumn 2022 said ground works had begun. In December 2023 the developer
   asked for changes to the design, and in January 2024 it hoped to start building that
   year. Its website describes over two acres of public space beside the canal. No later
-  news was found, so whether the space has been built is not known. The pages read do
-  not say who owns it or state a legal right of public access.
+  news was found, so whether the space has been built is not known.

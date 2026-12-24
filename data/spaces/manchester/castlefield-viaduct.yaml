@@ -39,6 +39,19 @@ access:
     - text: Dogs must be on a lead
       source: s1
   sources: [s1, s4]
+features:
+  - kind: planting
+    note: A garden on the viaduct
+    source: s1
+  - kind: cycle_parking
+    note: At the entrance
+    source: s1
+  - kind: seating
+    note: Seats along the viaduct
+    source: s1
+  - kind: toilets
+    note: Two accessible toilets near the entrance
+    source: s1
 sources:
   s1:
     kind: other
@@ -92,5 +105,4 @@ summary: >-
   Highways says it looks after the structure for the owner, a government department, and
   that a charity called Railway Paths will take over the project from the National
   Trust. A longer version of the park, along the full 330 metres, has planning
-  permission, and in September 2026 the Trust was still raising money for it. The pages
-  read do not state a legal right of public access.
+  permission, and in September 2026 the Trust was still raising money for it.

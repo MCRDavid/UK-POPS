@@ -28,6 +28,16 @@ access:
     A July 2026 report describes accessible paths, and some walkways with steps
   step_free_source: s4
   sources: [s4, s5]
+features:
+  - kind: planting
+    note: Woodland
+    source: s1
+  - kind: water
+    note: Beside the River Irk
+    source: s1
+  - kind: events
+    note: Small events
+    source: s1
 sources:
   s1:
     kind: news
@@ -72,5 +82,4 @@ summary: >-
   North regeneration, which the City Council is carrying out in a joint venture with a
   developer. A report describes accessible paths up through the wood, and circular
   walkways with steps, leading to a flat area for resting and small events. The
-  developer's own team looks after the park for the joint venture. The pages read do not
-  say who owns the land, set opening hours or state a legal right of public access.
+  developer's own team looks after the park for the joint venture.

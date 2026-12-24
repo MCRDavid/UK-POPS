@@ -20,6 +20,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Built-in seats
+    source: s1
+  - kind: planting
+    note: Round planters and a mature plane tree
+    source: s1
 sources:
   s1:
     kind: other
@@ -48,5 +55,4 @@ summary: >-
   built-in seats and a mature plane tree. A 2016 news report on the plans for John
   Dalton House said the work on the square was part of that planning application. At
   that time the square was used for a restaurant's outdoor seating and for deliveries to
-  the buildings around it. The pages read do not say who owns the square, set opening
-  hours or state a legal right of public access.
+  the buildings around it.

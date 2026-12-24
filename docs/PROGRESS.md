@@ -99,6 +99,19 @@ Next: a second look at every page, by keyboard, in high contrast and on small sc
 
 Next: where a space is in words (nearest postcode and stop), then the about page.
 
+## 2026-12-24 (early): tidier summaries, and what is there
+
+- 228 Manchester and Salford spaces: summaries no longer repeat that something is not known,
+  because each page now lists that once.
+- Added from sources already cited: what is there (seats, play areas, planting, water and so
+  on), what a document says about step-free access, and a kind of opening hours. Notes say
+  when a fact comes from a plan and was not checked on site.
+- Woods, nature reserves, community gardens and waterside places now have their own kind.
+- A step-free note now shows even when the answer itself is not known.
+
+Next: the same for the rest of Salford and the other eight councils once their new facts are
+merged.
+
 ## 2026-12-24 (early): a map page and lists for hundreds of spaces
 
 - Map page: dots that become symbols and names, a list beside the map that follows it, a card

@@ -3,7 +3,7 @@ id: manchester/islington-wharf-canalside
 name: Islington Wharf canalside, Ancoats
 council: manchester
 status: unknown
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/1135485499
@@ -15,6 +15,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s1
 sources:
   s1:
     kind: news
@@ -44,5 +48,4 @@ summary: >-
   The developer is a joint venture between a property company and the canal charity. In
   2022 it said the spaces by the canal were for everyone to enjoy. The fourth and last
   group of homes was finished in August 2023. No later page about the canalside space
-  was found, so whether all of it is open today is not confirmed. The pages read do not
-  say who owns it or state a legal right of public access.
+  was found, so whether all of it is open today is not confirmed.

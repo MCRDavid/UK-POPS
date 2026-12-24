@@ -19,6 +19,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Manchester, Bolton and Bury Canal
+    source: s1
+  - kind: seating
+    note: Along the canal
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -63,10 +70,10 @@ verification:
   last_reviewed: 2026-12-23
 summary: >-
   Paths and seating beside the restored Manchester, Bolton and Bury Canal at Middlewood
-  Locks. The council's 2020 report on the third phase (20/75275/REM) says the first phase
-  of the canalside public realm was complete, and describes a clear definition of publicly
-  accessible areas across the site. Rolling Street, in the same development, has its own
-  entry. A 2014 section 106 agreement (a legal agreement tied to the planning permission)
-  says a management company, paid for by a service charge on occupiers, must look after the
-  public realm for the life of the development, under a scheme the council approves. That
-  scheme was not found. The documents read do not set a legal right of public access.
+  Locks. The council's 2020 report on the third phase (20/75275/REM) says the first
+  phase of the canalside public realm was complete, and describes a clear definition of
+  publicly accessible areas across the site. Rolling Street, in the same development,
+  has its own entry. A 2014 section 106 agreement (a legal agreement tied to the
+  planning permission) says a management company, paid for by a service charge on
+  occupiers, must look after the public realm for the life of the development, under a
+  scheme the council approves. That scheme was not found.

@@ -18,6 +18,10 @@ ownership:
   sources: [s3]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 38 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s1, s5]
 sources:
   s1:
@@ -78,4 +82,4 @@ summary: >-
   people must have full access to all areas of public realm. It is a different place
   from the park called Angel Square, which has its own page. The application was made by
   a company, and the form lists the council's highways service as owner of part of the
-  land. The documents read do not set opening hours or a legal right of public access.
+  land.

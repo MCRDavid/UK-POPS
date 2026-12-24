@@ -480,6 +480,13 @@ def test_space_page_says_once_what_is_not_known(built):
     assert "Not known." not in square
 
 
+def test_a_step_free_note_shows_when_the_answer_is_not_known(built):
+    html = space_html(built, "example/example-square")
+    glance = html.split('<dl class="glance">')[1].split("</dl>")[0]
+    assert "Step-free access" in glance
+    assert "The 2019 plans show a ramp. Not checked on site." in glance
+
+
 def test_a_planned_space_has_no_directions_or_missing_hours():
     space = build_site.validate(FIXTURES).spaces["example/example-walk"]
     planned = space.model_copy(update={"status": "approved"})

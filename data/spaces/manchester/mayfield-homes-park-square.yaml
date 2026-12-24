@@ -3,7 +3,7 @@ id: manchester/mayfield-homes-park-square
 name: Planned park square and gardens, Mayfield homes
 council: manchester
 status: approved
-space_type: other
+space_type: square
 level: ground
 location:
   osm_point: way/943229363
@@ -74,5 +74,4 @@ summary: >-
   building called The Republic and one of the new blocks, as a place to gather, with a
   feature pine tree and a round bench. The team that runs Mayfield Park is meant to look
   after the new public realm too. A joint venture of a developer and public bodies is
-  behind the scheme. The pages read do not say who will own the square, set opening
-  hours or state a legal right of public access.
+  behind the scheme.

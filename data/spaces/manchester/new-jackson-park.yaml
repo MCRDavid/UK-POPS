@@ -21,6 +21,13 @@ access:
     - text: No smoking
       source: s2
   sources: [s1, s6, s2]
+features:
+  - kind: play
+    note: A children's play area
+    source: s2
+  - kind: planting
+    note: Lawns
+    source: s1
 sources:
   s1:
     kind: news
@@ -93,5 +100,4 @@ summary: >-
   was open to residents and the wider city. The neighbourhood's website still describes
   it as a smoke-free public park for residents and the wider community (page changed in
   November 2026). A news report says the council's agreement with the developer required
-  a public park. That agreement has not been read. The documents read do not set opening
-  hours or a legal right of public access.
+  a public park. That agreement has not been read.

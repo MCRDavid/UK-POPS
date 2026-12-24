@@ -16,6 +16,12 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Stone and timber seats
+    source: s1
+  - kind: planting
+    source: s1
 sources:
   s1:
     kind: news
@@ -34,9 +40,8 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A square on three levels between Greengate and Blackfriars Street, with seating and trees.
-  A January 2022 article described it as part of a walking route away from traffic, from
-  Manchester Cathedral over the river footbridge and on to Blackfriars Street. The article
-  says most of the spaces it lists are privately owned and open to all, but does not say
-  which. The article does not say who owns this square, set opening hours or state a legal
-  right of public access.
+  A square on three levels between Greengate and Blackfriars Street, with seating and
+  trees. A January 2022 article described it as part of a walking route away from
+  traffic, from Manchester Cathedral over the river footbridge and on to Blackfriars
+  Street. The article says most of the spaces it lists are privately owned and open to
+  all, but does not say which.

@@ -22,6 +22,9 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: events
+    source: s1
 sources:
   s1:
     kind: council_report

@@ -26,6 +26,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: As planned
+    source: s3
 sources:
   s1:
     kind: decision_notice

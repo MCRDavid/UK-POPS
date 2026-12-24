@@ -26,7 +26,7 @@
     {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
   {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
   {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
-  {% if space.access.step_free != "unknown" %}<div><dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}.{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
+  {% if space.access.step_free != "unknown" or space.access.step_free_note %}<div><dt>Step-free access</dt><dd>{% if space.access.step_free != "unknown" %}{{ labels.answer[space.access.step_free] }}.{% endif %}{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}
   {% if space.access.free_to_enter != "unknown" %}<div><dt>Free to enter</dt><dd>{{ labels.answer[space.access.free_to_enter] }}.</dd></div>{% endif %}
   {% if space.access.booking not in ("unknown", "none") %}<div><dt>Booking</dt><dd>{{ labels.booking[space.access.booking] }}.</dd></div>{% endif %}
 </dl>

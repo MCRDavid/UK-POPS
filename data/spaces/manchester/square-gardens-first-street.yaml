@@ -18,7 +18,18 @@ ownership:
   sources: [s1, s2, s3]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 28 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s10]
+features:
+  - kind: planting
+    note: Trees and open green space, as planned
+    source: s7
+  - kind: seating
+    note: As planned
+    source: s7
 sources:
   s1:
     kind: decision_notice
@@ -131,5 +142,4 @@ summary: >-
   as vacant that month. Condition 10 covers the public realm, including how its publicly
   accessible areas are managed, and the council approved those details for the first
   phase on 2 July 2025. The section 106 agreement says companies own or lease parts of
-  the site and the council owns the freehold of another part. The documents read do not
-  set a legal right of public access.
+  the site and the council owns the freehold of another part.

@@ -18,6 +18,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Manchester Ship Canal
+    source: s3
+  - kind: food_and_drink
+    note: Food and drink units, approved in 2022
+    source: s1
+  - kind: seating
+    note: Outdoor tables and seats, approved in 2022
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -56,13 +66,13 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  The outdoor walkway around the Quayside MediaCity shopping centre, beside the Manchester
-  Ship Canal at Salford Quays. The council's 2019 report on 18/72343/FUL calls the area a
-  key piece of public realm that brings people on foot to the centre, the wider Quays and
-  the bridge. Permission 22/79657/FUL (26 May 2022) allowed the walkway to be altered and
-  extended, with outdoor seating, food, drink and shop units in shipping containers at
-  waterside level, and landscaping. Condition 8 limits when the units trade and says their
-  seating is not to be used after 21:00; it does not set hours for the walkway itself. The
-  2019 legal agreement says a private company holds the lease of the land next to the
-  building and the council owns the freehold of the rest. It covers payments only. The
-  documents read do not state a legal right of public access.
+  The outdoor walkway around the Quayside MediaCity shopping centre, beside the
+  Manchester Ship Canal at Salford Quays. The council's 2019 report on 18/72343/FUL
+  calls the area a key piece of public realm that brings people on foot to the centre,
+  the wider Quays and the bridge. Permission 22/79657/FUL (26 May 2022) allowed the
+  walkway to be altered and extended, with outdoor seating, food, drink and shop units
+  in shipping containers at waterside level, and landscaping. Condition 8 limits when
+  the units trade and says their seating is not to be used after 21:00; it does not set
+  hours for the walkway itself. The 2019 legal agreement says a private company holds
+  the lease of the land next to the building and the council owns the freehold of the
+  rest. It covers payments only.

@@ -23,6 +23,10 @@ ownership:
   sources: [s3, s7]
 access:
   basis: unknown
+  step_free_note: >-
+    Planning condition 22 asks for full disabled access to all areas of public realm.
+    Not checked on site
+  step_free_source: s1
   sources: [s8]
 sources:
   s1:
@@ -101,5 +105,4 @@ summary: >-
   access to all areas of public realm and for a strategy to manage the public realm next
   to it. The work was finished in March 2026, with new greenery and seating. The owner
   says the square, now called Pollen Square, is open and inviting for customers,
-  neighbours and visitors alike. The documents read do not set its opening hours or
-  state a legal right of public access to it.
+  neighbours and visitors alike.

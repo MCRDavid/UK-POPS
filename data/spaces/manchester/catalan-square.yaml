@@ -20,6 +20,13 @@ ownership:
 access:
   basis: unknown
   sources: [s4, s5]
+features:
+  - kind: water
+    note: Beside the Bridgewater Canal
+    source: s1
+  - kind: food_and_drink
+    note: Bars around the square
+    source: s2
 sources:
   s1:
     kind: other
@@ -64,5 +71,4 @@ summary: >-
   Manchester Geographical Society and the National Trust lead people through or past the
   square, and a new cafe opened beside it in April 2026. A 2022 article says one estate
   company owns much of the land south of the railway viaducts, but does not name this
-  square. The pages read do not say who looks after it or state a legal right of public
-  access.
+  square.

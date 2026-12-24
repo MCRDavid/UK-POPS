@@ -4,7 +4,7 @@ id: manchester/holland-street-community-garden
 name: Community garden, Holland Street and Wardle Street
 council: manchester
 status: open
-space_type: park
+space_type: community_garden
 level: ground
 location:
   osm_point: way/28038073
@@ -22,6 +22,13 @@ access:
     Planned in 2011 with level access from the footpath and across the garden
   step_free_source: s2
   sources: [s2, s4]
+features:
+  - kind: seating
+    note: As planned in 2011
+    source: s1
+  - kind: planting
+    note: Raised planters, as planned in 2011
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -66,5 +73,4 @@ summary: >-
   statement for that application says the garden would be a space that all can use, run
   for local residents by a housing association that looked after the land under a
   council housing contract. It describes level access from the footpath and across the
-  garden. The point on the map is on Wardle Street. The documents read do not say who
-  owns the land, set opening hours or state a legal right of public access.
+  garden. The point on the map is on Wardle Street.

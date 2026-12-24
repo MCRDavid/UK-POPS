@@ -22,6 +22,8 @@ Fields added since the blueprint (ADR 0013), all optional:
   `access.hours`; `access.step_free_note` with `access.step_free_source`, which `step_free`
   needs; and `features`, a list of what a visitor would find there (`kind`, an optional short
   `note`, and `source`). Say in a note when something is planned and not seen on site.
+- Leave plain "not known" sentences out of a summary: the page lists the missing facts by
+  itself. Keep a sentence that says what a named planning document leaves out.
 
 Every value in a real file must come from a source recorded in
 the same file, checked on the day it is added. Test files with invented places live in

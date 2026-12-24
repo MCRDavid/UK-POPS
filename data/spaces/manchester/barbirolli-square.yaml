@@ -21,7 +21,20 @@ ownership:
   sources: [s1, s2, s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2015 plans replace the steps with a gentle slope of 1 in 25. Not checked on
+    site
+  step_free_source: s4
   sources: []
+features:
+  - kind: seating
+    source: s4
+  - kind: planting
+    note: Planters
+    source: s4
+  - kind: water
+    note: Beside the canal basin
+    source: s4
 sources:
   s1:
     kind: planning_application
@@ -83,5 +96,4 @@ summary: >-
   application form says notice was given to a company and to Manchester City Council,
   and the 2022 form, from a company, says notice was given to the council. The 2015
   design statement says the council's part is within the public realm but is not adopted
-  highway (a road or path the council must maintain). The documents read do not set a
-  legal right of public access.
+  highway (a road or path the council must maintain).

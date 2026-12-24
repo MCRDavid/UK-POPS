@@ -18,6 +18,16 @@ ownership:
 access:
   basis: unknown
   sources: [s1]
+features:
+  - kind: seating
+    note: Terraced seating walls, in the landscape schedule
+    source: s1
+  - kind: planting
+    note: Trees and rain gardens, in the landscape schedule
+    source: s1
+  - kind: water
+    note: Beside the canal basin
+    source: s1
 sources:
   s1:
     kind: management_plan
@@ -81,6 +91,4 @@ summary: >-
   114818/FO/2016. The same decision lets the external seating areas run only between
   08:00 and midnight. A 2019 report says a company holds a long lease of the hotel site
   from another company. The 2016 application form also lists the council's highways
-  service among the owners who were told about the plans. The documents read do not say
-  when the route is open to walk through, or state a legal right of public access.
-  Whether it was built as shown was not checked.
+  service among the owners who were told about the plans.

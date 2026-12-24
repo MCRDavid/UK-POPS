@@ -17,10 +17,22 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  hours_kind: always
   hours: >-
     The document sent to the council in 2024 says the street level public realm will be
     open to the public 24 hours a day, 7 days a week
+  step_free_note: >-
+    The plans show step-free ways in from Jackson's Row and Southmill Street, and
+    steps from Bootle Street. Not checked on site
+  step_free_source: s6
   sources: [s4, s5]
+features:
+  - kind: seating
+    note: Benches, in the planning documents
+    source: s6
+  - kind: planting
+    note: Trees, in the planning documents
+    source: s6
 sources:
   s1:
     kind: other
@@ -110,5 +122,4 @@ summary: >-
   public 24 hours a day. The council approved the details for condition 31 on 20
   September 2024, though its notice does not name that document. The section 106
   agreement of February 2021 says a company and the council each own parts of the site.
-  It does not say who owns the square. No page found says whether all of the square is
-  finished. No legal right of public access has been confirmed.
+  No page found says whether all of the square is finished.

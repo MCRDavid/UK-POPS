@@ -16,6 +16,13 @@ ownership:
 access:
   basis: unknown
   sources: [s5]
+features:
+  - kind: food_and_drink
+    note: Cafes and restaurants
+    source: s2
+  - kind: events
+    note: A covered events space
+    source: s2
 sources:
   s1:
     kind: news
@@ -76,5 +83,4 @@ summary: >-
   2026. Those behind it say it is meant for everyday visitors as well as event crowds.
   The square's website is run by companies in the football club's group. It does not say
   who looks after the outdoor space, whether the space is open at all hours, or what
-  happens on event days. The pages read do not say who owns the land or state a legal
-  right of public access.
+  happens on event days.

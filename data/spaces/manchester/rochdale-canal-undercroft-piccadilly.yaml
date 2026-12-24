@@ -17,10 +17,15 @@ ownership:
   sources: [s2, s4]
 access:
   basis: planning_condition
+  hours_kind: set
   free_to_enter: "yes"
   hours: 7am to 10pm (condition 5 of the 2015 permission for the gates)
   closures: Gates approved in 2015 let the towpath be closed between 10pm and 7am
   sources: [s1, s4]
+features:
+  - kind: water
+    note: Beside the Rochdale Canal
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -76,4 +81,3 @@ summary: >-
   10pm. The application form says the night closure would rest on a public space
   protection order, which is a council order that can restrict access to a place. The
   form lists a waterways charity, a court and a company as owners of parts of the site.
-  Whether the gates still follow these hours was not checked.

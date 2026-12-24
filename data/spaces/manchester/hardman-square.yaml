@@ -19,6 +19,17 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s5
+  - kind: food_and_drink
+    note: Restaurants and bars around the square
+    source: s2
+  - kind: planting
+    source: s2
+  - kind: art
+    note: Public art, in the 2017 permission
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -95,5 +106,4 @@ summary: >-
   toilets and outdoor seating stay on part of the square for three years. The officer
   report says this means a loss of public realm, and that the public realm must be put
   back when the temporary permission ends. The 2025 application form says the applicant,
-  a company, is the only owner of the pavilion site. The documents read do not say who
-  owns the rest of the square or state a legal right of public access to it.
+  a company, is the only owner of the pavilion site.

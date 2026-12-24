@@ -25,7 +25,21 @@ access:
   closures: >-
     Fenced off for rebuilding. About half was closed from 9 March 2026 and the rest was
     due to close later that year. The council expects to finish in 2027
+  step_free_note: >-
+    The 2026 permission asks for full disabled access to the walkways and lawn
+    (condition 22). Not checked on site
+  step_free_source: s1
   sources: [s4, s5, s6, s7]
+features:
+  - kind: play
+    note: A play space, approved in 2026
+    source: s1
+  - kind: events
+    note: Events, approved in 2026
+    source: s1
+  - kind: planting
+    note: A lawn and new planting, approved in 2026
+    source: s1
 sources:
   s1:
     kind: decision_notice

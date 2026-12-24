@@ -24,6 +24,12 @@ access:
     - text: No e-scooters. The university does not allow them anywhere on its campus.
       source: s5
   sources: [s6, s7]
+features:
+  - kind: seating
+    source: s1
+  - kind: planting
+    note: Trees, shrubs and wildflowers
+    source: s1
 sources:
   s1:
     kind: news

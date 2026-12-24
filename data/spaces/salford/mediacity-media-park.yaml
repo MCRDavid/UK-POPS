@@ -20,6 +20,15 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    source: s3
+  - kind: seating
+    note: As planned in 2008
+    source: s3
+  - kind: lighting
+    note: Well-lit footpaths, as planned in 2008
+    source: s3
 sources:
   s1:
     kind: decision_notice

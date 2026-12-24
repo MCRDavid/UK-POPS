@@ -19,11 +19,22 @@ ownership:
   sources: [s1, s2]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     At all times once the route is finished. Short closures are allowed for emergencies,
     repairs, cleaning or public safety (section 106 agreements of 2018 and 2020,
     Schedule 6, paragraph 3.1 in each)
   sources: [s1, s2]
+features:
+  - kind: seating
+    note: Stepped seats in the pocket park, as planned
+    source: s3
+  - kind: planting
+    note: As planned
+    source: s3
+  - kind: water
+    note: Meets the River Irwell
+    source: s3
 sources:
   s1:
     kind: s106_agreement
@@ -74,5 +85,4 @@ summary: >-
   once the route is finished, the owners must allow the public to use it freely at all
   times and for good. They may close it for a time for emergencies, repairs, cleaning or
   public safety. Signs must say that the route is privately owned, that people use it by
-  permission and that it is not a public highway. Whether the route is finished was not
-  checked.
+  permission and that it is not a public highway.

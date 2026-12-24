@@ -24,6 +24,10 @@ ownership:
 access:
   basis: unknown
   sources: [s5, s4]
+features:
+  - kind: food_and_drink
+    note: Cafe bar, planned in 2020
+    source: s1
 sources:
   s1:
     kind: news
@@ -77,6 +81,4 @@ summary: >-
   landscaping and maintenance details on 11 March 2020 (CDN/19/1042). In 2020 the
   developer said it was creating a public square with a cafe bar, as outside space that
   anyone could enjoy. A March 2022 report said the hotel and square were due to open
-  that spring. No recent page about the square was found. The applicant was a company,
-  so the owner is likely private. The documents read do not set opening hours or state a
-  legal right of public access.
+  that spring. No recent page about the square was found.

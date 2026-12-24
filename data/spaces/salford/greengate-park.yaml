@@ -20,10 +20,15 @@ ownership:
   type: unknown
 access:
   basis: planning_obligation
+  hours_kind: set
   hours: >-
     During the opening hours agreed in its approved management plan (2022 section 106
     agreement, definition of Greengate Park and Schedule 4, paragraph 1.2). The plan has
     not been read, so the hours are not known
+  step_free_note: >-
+    The section 106 agreement says the park's design has level access. Not checked on
+    site
+  step_free_source: s3
   sources: [s3]
 sources:
   s1:

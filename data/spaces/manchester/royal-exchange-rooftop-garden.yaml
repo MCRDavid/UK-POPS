@@ -15,8 +15,13 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  hours_kind: set
   hours: Monday to Friday, 9am to 5pm, as reported in November 2016
   sources: [s1]
+features:
+  - kind: planting
+    note: A lawn
+    source: s1
 sources:
   s1:
     kind: news
