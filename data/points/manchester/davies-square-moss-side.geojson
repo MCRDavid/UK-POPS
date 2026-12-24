@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/davies-square-moss-side",
   "osm": "way/1229989807",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2400614,
-   53.4598441
+   -2.240112,
+   53.4599609
   ]
  }
 }

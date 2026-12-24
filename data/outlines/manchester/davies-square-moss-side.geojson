@@ -1,0 +1,43 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/davies-square-moss-side",
+  "osm": [
+   "way/1229989807",
+   "way/1229989803",
+   "way/1229989806",
+   "way/1229989804"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.240348,
+     53.459911
+    ],
+    [
+     -2.23982,
+     53.459817
+    ],
+    [
+     -2.239896,
+     53.46001
+    ],
+    [
+     -2.240348,
+     53.46001
+    ],
+    [
+     -2.240348,
+     53.459911
+    ]
+   ]
+  ]
+ }
+}

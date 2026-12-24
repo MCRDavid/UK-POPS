@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/red-bank-roger-street-public-space",
-  "osm": "way/1388056191",
-  "read": "2026-12-23",
+  "osm": "way/1079144627",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2380221,
-   53.4911152
+   -2.2379756,
+   53.4912883
   ]
  }
 }

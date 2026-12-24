@@ -7,11 +7,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/1341944715
+  osm_point: way/1581208489
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    Manchester Digital Campus site next door (way 1341944715, read 22 December 2026),
-    not at the park itself
+    Placed on the open land next to the Manchester Digital Campus site, between Great
+    Ancoats Street and Cotton Field Park (OpenStreetMap way 1581208489). The park would take
+    up part of it
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s3]
@@ -52,10 +53,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Manchester Digital Campus (OpenStreetMap way 1341944715)
+    title: Open land off Great Ancoats Street (OpenStreetMap way 1581208489)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1341944715
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1581208489
+    checked: 2026-12-24
   s5:
     kind: news
     title: Manchester Digital Campus gets green light

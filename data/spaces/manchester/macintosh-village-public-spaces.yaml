@@ -7,10 +7,11 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/155998759
+  osm_point: way/734006538
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hulme
-    Street (way 155998759, read 23 December 2026)
+    Placed on the walking part of Lower Chatham Street, in the middle of the site
+    (OpenStreetMap way 734006538). The separate spaces were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -32,10 +33,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Hulme Street (OpenStreetMap way 155998759)
+    title: Lower Chatham Street (OpenStreetMap way 734006538)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/155998759
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/734006538
+    checked: 2026-12-24
   s3:
     kind: other
     title: City Living Goes Green

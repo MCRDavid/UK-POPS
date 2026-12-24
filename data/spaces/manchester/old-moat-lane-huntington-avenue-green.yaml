@@ -8,9 +8,15 @@ space_type: park
 level: ground
 location:
   osm_point: way/142434741
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Old Moat
-    Lane (way 142434741, read 23 December 2026)
+  how_placed: Placed on the grass at the corner of Old Moat Lane and Huntington Avenue
+  accuracy: exact
+  outline:
+    osm: [way/142434741]
+    source: s3
+    how_drawn: >-
+      Approximate: the grass on both sides of the short road at the corner of Old Moat Lane
+      and Huntington Avenue
+    approximate: true
 ownership:
   type: private
   how_known: applicant
@@ -45,10 +51,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Old Moat Lane (OpenStreetMap way 142434741)
+    title: Map of Old Moat Lane and Huntington Avenue green (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/142434741
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.43588/-2.23606
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

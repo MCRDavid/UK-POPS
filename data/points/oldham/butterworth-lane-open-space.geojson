@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "oldham/butterworth-lane-open-space",
-  "osm": "way/93879380",
-  "read": "2026-12-23",
-  "attribution": "© OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+  "osm": "way/1274084636",
+  "read": "2026-12-24",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.16146,
-   53.52352
+   -2.158571,
+   53.5240118
   ]
  }
 }

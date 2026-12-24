@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/rochdale-canal-garden-newton-heath",
-  "osm": "node/431208270",
-  "read": "2026-12-22",
+  "osm": "way/37077906",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.182932,
-   53.5014944
+   -2.1843961,
+   53.5010647
   ]
  }
 }

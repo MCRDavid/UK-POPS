@@ -7,10 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.240848, 53.468226]
+  osm_point: way/419461794
   how_placed: >-
-    Placed at the grid reference given on the planning application form (384109,
-    396859), converted to latitude and longitude
+    Placed on the walking street mapped between Boundary Lane and Higher Cambridge Street
+    (OpenStreetMap way 419461794)
+  accuracy: exact
+  outline:
+    osm: [way/419461794]
+    source: s4
+    how_drawn: >-
+      The walking street mapped in OpenStreetMap between Boundary Lane and Higher Cambridge
+      Street
 ownership:
   type: unknown
   manager: Manchester Metropolitan University (as planned in 2014)
@@ -52,6 +59,14 @@ sources:
     planning_reference: 106482/FO/2014/S1
     clause: Section 30 (ownership certificate B)
     checked: 2026-12-23
+  s4:
+    kind: openstreetmap
+    title: >-
+      Walkway between Boundary Lane and Higher Cambridge Street (approved 2014)
+      (OpenStreetMap way 419461794)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/419461794
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

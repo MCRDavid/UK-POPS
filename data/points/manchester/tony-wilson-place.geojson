@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/tony-wilson-place",
-  "osm": "way/1281855669",
-  "read": "2026-12-21",
+  "osm": "way/1001730527",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2470693,
-   53.4732872
+   -2.2471336,
+   53.4734845
   ]
  }
 }

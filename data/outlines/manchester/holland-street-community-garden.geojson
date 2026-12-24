@@ -1,0 +1,39 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/holland-street-community-garden",
+  "osm": [
+   "way/726879326"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2124065,
+     53.4889175
+    ],
+    [
+     -2.2129123,
+     53.4886814
+    ],
+    [
+     -2.212694,
+     53.4885112
+    ],
+    [
+     -2.2121562,
+     53.4887296
+    ],
+    [
+     -2.2124065,
+     53.4889175
+    ]
+   ]
+  ]
+ }
+}

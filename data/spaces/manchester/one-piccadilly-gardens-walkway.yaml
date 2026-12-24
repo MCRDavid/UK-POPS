@@ -11,6 +11,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for One
     Piccadilly Gardens (way 28039124, read 23 December 2026)
+  accuracy: nearby
 ownership:
   type: private
   sources: [s1, s5]

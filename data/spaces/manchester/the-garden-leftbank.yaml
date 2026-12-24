@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
     route called Leftbank (way 30342931, read 22 December 2026), not at the garden itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:

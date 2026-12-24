@@ -7,10 +7,11 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.262409, 53.474085]
+  osm_point: way/910147319
   how_placed: >-
-    Centre of postcode M3 4JU (postcodes.io, read 22 December 2026), the address the
-    register gives for the application, not the exact position of the square
+    Placed between Regent Road and the One Regent building (OpenStreetMap way 910147319),
+    where the approved plans put the square
+  accuracy: nearby
 ownership:
   type: private
   manager: The building's management company, under the 2018 maintenance strategy
@@ -81,6 +82,12 @@ sources:
     title: 1 Water Street (tall buildings database)
     publisher: Council on Vertical Urbanism
     url: https://www.skyscrapercenter.com/building/1-water-street/28177
+    checked: 2026-12-24
+  s7:
+    kind: openstreetmap
+    title: One Regent (OpenStreetMap way 910147319)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/910147319
     checked: 2026-12-24
 verification:
   level: unverified
