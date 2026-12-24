@@ -786,16 +786,6 @@
     "metres": 240
    }
   },
-  "manchester/first-street-south-plot-8-square": {
-   "point": 2594129206,
-   "postcode": "M15 4FN",
-   "ward": "Deansgate",
-   "stop": {
-    "kind": "tram",
-    "name": "Deansgate-Castlefield",
-    "metres": 320
-   }
-  },
   "manchester/fishmarket-square-high-street": {
    "point": 2752520243,
    "postcode": "M4 1HG",
@@ -1804,16 +1794,6 @@
     "kind": "rail",
     "name": "Manchester Oxford Road",
     "metres": 850
-   }
-  },
-  "manchester/upper-brook-street-squares": {
-   "point": 2420188487,
-   "postcode": "M13 9JU",
-   "ward": "Ardwick",
-   "stop": {
-    "kind": "rail",
-    "name": "Manchester Oxford Road",
-    "metres": 770
    }
   },
   "manchester/viadux-public-route": {
