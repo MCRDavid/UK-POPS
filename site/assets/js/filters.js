@@ -17,6 +17,7 @@ const none = document.getElementById("no-matches");
 const switcher = document.getElementById("filter-switch");
 const toggle = document.getElementById("filter-toggle");
 const panel = document.getElementById("filter-panel");
+const done = document.getElementById("filter-done");
 const active = document.getElementById("filter-active");
 const clear = document.getElementById("filter-clear");
 const suggestions = document.getElementById("search-matches");
@@ -135,6 +136,7 @@ function writeSummary(filter, shown) {
   if (!shown.length) count.textContent = "No spaces match.";
   else if (shown.length === all) count.textContent = `All ${all} spaces`;
   else count.textContent = `${shown.length} of ${all} spaces`;
+  done.textContent = shown.length ? `Show ${shown.length} spaces` : "Close the filters";
   const used = SELECTS.filter((name) => filter[name]).length + filter.free + filter.hide;
   active.replaceChildren();
   active.hidden = !used;
@@ -237,6 +239,12 @@ function readAddress() {
 async function start() {
   if (!form) return;
   toggle.addEventListener("click", () => openPanel(panel.hidden));
+  // On a phone the open panel fills the screen, so its last button goes to what was found.
+  done.addEventListener("click", () => {
+    openPanel(false);
+    toggle.focus({ preventScroll: true });
+    count.scrollIntoView({ block: "start" });
+  });
   field("q").addEventListener("input", () => apply("search"));
   panel.addEventListener("change", () => apply("filter"));
   for (const chip of chips) {
