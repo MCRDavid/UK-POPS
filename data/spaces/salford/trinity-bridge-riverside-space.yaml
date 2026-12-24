@@ -22,8 +22,8 @@ ownership:
   type: private
   sources: [s4]
 access:
-  basis: unknown
-  sources: []
+  basis: lease_or_licence
+  sources: [s4]
 features:
   - kind: water
     note: Beside the River Irwell
@@ -55,15 +55,18 @@ sources:
     publisher: Salford City Council
     url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
     clause: >-
-      Trinity Bridge permissive footpath layer: Dearmans Place, Trinity Bridge
+      Trinity Bridge permissive footpath layer, note on Dearmans Place, Trinity Bridge
+      (150 years from 18 March 1997)
     checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24
 summary: >-
   A paved space beside the River Irwell, where the Trinity Bridge footbridge lands in
-  Salford. OpenStreetMap names it Clermont-Ferrand Square. The council's highway map
-  describes the paths here as crossing a company's land. The council's 2022 plan for
-  Chapel Wharf calls it one of the biggest areas of open space on this part of the
-  river, and suggests turning much of it green, with terraces stepping down to the
-  water. The council's river strategy also marks it as a public space.
+  Salford. OpenStreetMap names it Clermont-Ferrand Square. A note on the council's
+  highway map says a company must let the public use the footpaths here, which cross its
+  land, for 150 years from 18 March 1997. They are permissive paths, which means people
+  use them by permission. The mapped paths cover about a quarter of the space. The
+  agreement behind the note was not found. The council's 2022 plan for Chapel Wharf
+  calls this one of the biggest areas of open space on this part of the river, and
+  suggests turning much of it green, with terraces stepping down to the water.

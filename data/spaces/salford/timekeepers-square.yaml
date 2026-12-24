@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/timekeepers-square
 name: Timekeepers Square
 council: salford
@@ -20,8 +21,8 @@ location:
 ownership:
   type: unknown
 access:
-  basis: unknown
-  sources: []
+  basis: public_highway
+  sources: [s3]
 features:
   - kind: art
     source: s1
@@ -38,10 +39,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/19804101
     checked: 2026-12-24
+  s3:
+    kind: other
+    title: Salford City Council highway status map
+    publisher: Salford City Council
+    url: https://salfordcc.maps.arcgis.com/apps/instant/basic/index.html?appid=1d9f8ac484b441f29ab066b8acd85cdc
+    clause: >-
+      Adopted highways layer: St Philips Square, Bank Place, Great George Street and
+      Bank Street
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A square with artworks at the centre of 36 houses near St Philip's Church, off Chapel
-  Street. An architecture magazine calls it a new public square and says the car park
-  courtyards behind the houses are private.
+  Street. The council's highway status map lists St Philip's Square, Bank Place and
+  parts of two other streets as adopted, which means they are looked after as public
+  highway. Together they cover most of the square. An architecture magazine calls it a
+  new public square and says the car park courtyards behind the houses are private.
