@@ -19,7 +19,8 @@ blueprint) must be read before any storage is added. It was not re-read for this
 3. OpenFreeMap (`tiles.openfreemap.org`) is the only outside host. Any new outside host
    needs the owner's decision, a check of its cookies and storage, and an update to the
    notice first.
-4. Settings live in the page address only. Today that is the map position after the #.
+4. Settings live in the page address only. That is the map position
+   after the #, and the search, filters and open space after the ?. Searches run in the browser.
 5. Every page links to the privacy notice.
 
 ## How the rules are enforced

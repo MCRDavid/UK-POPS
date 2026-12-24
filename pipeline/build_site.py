@@ -573,7 +573,9 @@ def space_properties(space: Space) -> dict:
 
 def council_short(name: str) -> str:
     """Bolton for "Bolton Metropolitan Borough Council", for lists and the map."""
-    return re.sub(r"\s+(?:(?:Metropolitan |London )?Borough |City |County |District )?Council$", "", name)
+    return re.sub(
+        r"\s+(?:(?:Metropolitan |London )?Borough |City |County |District )?Council$", "", name
+    )
 
 
 # The end of a sentence: a full stop after a word, a number or a closing bracket, then a
@@ -588,6 +590,13 @@ def intro(summary: str) -> str:
     if len(first) <= INTRO_LENGTH:
         return first + "."
     return first[:INTRO_LENGTH].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+
+
+# Said on the map's card and the space's page when the point is not on the space itself.
+LOCATION_NOTES = {
+    "nearby": "The point on the map is beside this space, not on it.",
+    "rough": "The point on the map shows only the general area.",
+}
 
 
 def index_entry(space: Space) -> dict:
@@ -613,6 +622,8 @@ def index_entry(space: Space) -> dict:
         "intro": intro(space.summary),
         "text": space.summary,
     }
+    if space.location.accuracy in LOCATION_NOTES:
+        entry["where"] = LOCATION_NOTES[space.location.accuracy]
     if space.location.point:
         entry["point"] = list(space.location.point)
     return entry
@@ -895,11 +906,9 @@ def build(
         "zoom": ZOOM,
         "maxBounds": MAX_BOUNDS,
         "maplibre": MAPLIBRE_VERSION,
-                "outlines": {
+        "outlines": {
             "colours": {key: group["colour"] for key, group in OWNER_GROUPS.items()},
-            "darkColours": {
-                key: lighter(group["colour"]) for key, group in OWNER_GROUPS.items()
-            },
+            "darkColours": {key: lighter(group["colour"]) for key, group in OWNER_GROUPS.items()},
             "fillOpacity": OUTLINE_FILL_OPACITY,
             "edgeWidth": OUTLINE_EDGE_WIDTH,
             "routeWidth": OUTLINE_ROUTE_WIDTH,
@@ -948,6 +957,7 @@ def build(
         "filters": filter_choices(spaces),
         "council_short": council_short,
         "intro": intro,
+        "location_notes": LOCATION_NOTES,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
         "basis_group": basis_group,

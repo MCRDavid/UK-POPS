@@ -373,7 +373,13 @@ def test_the_list_has_every_space_in_the_index(built):
 
 def test_the_map_page_has_its_parts_in_order(built):
     html = (built / "index.html").read_text(encoding="utf-8")
-    order = ['id="filters"', '<details class="map-key"', 'id="map"', 'id="results"', "about-heading"]
+    order = [
+        'id="filters"',
+        '<details class="map-key"',
+        'id="map"',
+        'id="results"',
+        "about-heading",
+    ]
     places = [html.index(part) for part in order]
     assert places == sorted(places)
     assert 'data-index="./assets/space-index.json"' in html
@@ -445,7 +451,7 @@ def test_text_from_data_is_escaped_in_pages(tmp_path):
     )
     out = tmp_path / "out"
     build_site.build(out, offline_style=True, data=data)
-    assert '>Walk &#34;A&#34; &amp; B</a>' in (out / "spaces" / "index.html").read_text()
+    assert ">Walk &#34;A&#34; &amp; B</a>" in (out / "spaces" / "index.html").read_text()
     page = (out / "spaces" / "example" / "example-walk" / "index.html").read_text()
     assert "<h1>Walk &#34;A&#34; &amp; B</h1>" in page
 

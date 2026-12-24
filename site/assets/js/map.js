@@ -508,7 +508,12 @@ function openCard(id, { focus = true } = {}) {
   const missing = [];
   if (space.owner === "unknown") missing.push("who owns it");
   if (space.basis === "unknown") missing.push("what keeps it open");
-  part("unknown").textContent = missing.length ? `Not yet known: ${missing.join(" or ")}.` : "";
+  part("unknown").textContent = [
+    missing.length ? `Not yet known: ${missing.join(" or ")}.` : "",
+    space.where ?? "",
+  ]
+    .filter(Boolean)
+    .join(" ");
   part("link").href = new URL(space.page, root).href;
   part("link").setAttribute("aria-label", `Full details of ${space.name}`);
   writeNeighbours(part("near"), space);
