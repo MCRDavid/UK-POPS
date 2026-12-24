@@ -1,0 +1,63 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/green-quarter-open-space-lord-street
+name: Green Quarter open space, off Lord Street
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/1566328458
+  how_placed: >-
+    Placed on a ring of garden paths mapped off Lord Street, inside the Green Quarter
+    site (OpenStreetMap way 1566328458, read 24 December 2026). The documents read do
+    not show where the open space was planned, so this is the likely spot only
+  accuracy: nearby
+ownership:
+  type: unknown
+  sources: []
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: decision_notice
+    title: Decision for application 070444/OO/2003/N1 (outline plan for the site)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0VlRIAV
+    planning_reference: 070444/OO/2003/N1
+    clause: Description of the proposal
+    document_date: 2004-06-14
+    checked: 2026-12-24
+  s2:
+    kind: decision_notice
+    title: Decision for application 069587/FO/2003/N1 (homes and new public open space)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0W99IAF
+    planning_reference: 069587/FO/2003/N1
+    clause: Description of the proposal
+    document_date: 2004-02-03
+    checked: 2026-12-24
+  s3:
+    kind: other
+    title: The Green Quarter
+    publisher: Manchester History
+    url: https://manchesterhistory.net/manchester/newbuild/greenquarter.html
+    checked: 2026-12-24
+  s4:
+    kind: openstreetmap
+    title: a garden path off Lord Street, Green Quarter (OpenStreetMap way 1566328458)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1566328458
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  An open space planned with the homes, offices and hotel of the Green Quarter, between
+  Cheetham Hill Road, Lord Street and Red Bank. Two applications approved in 2004
+  describe the provision of a new public open space. A local history site says more than
+  half of the area was to be public open space, with lawns, tree-lined walkways and
+  water features. The homes were built, but the decision notices do not show where the
+  open space is or say who may use it. No page was found that shows whether the gardens
+  there today are open to everyone.
