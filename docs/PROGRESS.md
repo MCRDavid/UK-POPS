@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24: missing facts for the other eight councils, part 1
+
+- 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
+  councils' own public maps, company filings and news: whether each is open, being built or
+  only planned, the type of owner and who looks after it.
+- The councils' public maps of adopted roads and council land are read for one fact at a
+  time. They are now listed in DATA_LICENCES.md, with Companies House.
+- Facts already found for all 51 spaces (seats, play areas, water, kinds of place) added.
+
+Next: Stockport, Bury, Oldham, Rochdale and Tameside, then the leads left off the map.
+
 ## 2026-12-24 (early): missing facts for Manchester, part 1
 
 - 74 Manchester space files filled in from planning documents and recent web pages: whether
@@ -47,7 +58,12 @@ and draw an approximate outline.
 - An entry is left out when the point has moved since it was looked up, so run
   `uv run python -m pipeline.places --changed` after moving points.
 
-Next: the about page, then a second look at every page.
+- The about page explains every label and a few planning words, and counts how many spaces
+  have each fact. Council pages start with links to their parts.
+- The map page no longer jumps while it loads: the search, the counts and the first spaces of
+  the list are in the page from the start.
+
+Next: a second look at every page, by keyboard, in high contrast and on small screens.
 
 ## 2026-12-24 (early): space pages that answer first
 

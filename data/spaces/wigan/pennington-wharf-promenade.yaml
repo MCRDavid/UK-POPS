@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: wigan/pennington-wharf-promenade
 name: Pennington Wharf promenade and village green
 council: wigan
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Around a marina
+    source: s1
 sources:
   s1:
     kind: other
@@ -29,11 +33,25 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/148848114
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: Pennington Waterside & Marina
+    publisher: Aquavista
+    url: https://www.aquavista.com/find-a-marina/pennington-waterside-marina
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Taylor Wimpey kicks off 470 Leigh homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/taylor-wimpey-kicks-off-470-leigh-homes/
+    document_date: 2026-10-14
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A promenade around a marina and a one-acre village green in Leigh, planned with 471
   homes by the Leeds and Liverpool Canal. The housebuilder lists them as part of the
-  permission. The page does not say who owns or looks after them, or whether they are
-  open at all times. The pages read do not state a legal right of public access.
+  permission. The homes had sold out by October 2026 and the marina is in use. A private
+  company runs the marina, and its jetties are behind gates with key fobs. No page read
+  says whether the promenade is open at all times, or who owns it and looks after it.

@@ -17,6 +17,12 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: water
+    note: Water features
+    source: s1
 sources:
   s1:
     kind: other
@@ -38,4 +44,3 @@ summary: >-
   Ashton-under-Lyne. The developer says these large areas of public realm were made
   first, before the offices, and that the scheme was finished in 2011. The council and
   other public bodies were partners, so some or all of the land may be publicly owned.
-  That was not checked. The pages read do not state a legal right of public access.
