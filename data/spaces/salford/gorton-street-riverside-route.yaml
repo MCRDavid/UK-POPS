@@ -45,15 +45,20 @@ sources:
     document_date: 2025-03-20
     checked: 2026-12-23
   s3:
+    kind: openstreetmap
+    title: Gorton Street (OpenStreetMap way 159131980)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/159131980
+    checked: 2026-12-23
+  s4:
     kind: decision_notice
     title: Decision notice for application PA/2026/0425 (changes to the approved plans)
-    publisher: Salford City Council
-    url: https://www.openstreetmap.org/way/159131980
-    checked: 2026-12-24
-    doc: 068Tv00000nDSv8IAG
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000nDSv8IAG
     planning_reference: PA/2026/0425
     clause: Condition 32 (public realm and access from the riverside walkway)
     document_date: 2026-10-30
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24

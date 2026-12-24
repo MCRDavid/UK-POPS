@@ -1,8 +1,9 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/gore-street-public-square
 name: Public square at Gore Street, Chapel Street
 council: salford
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -12,10 +13,18 @@ location:
     (way 30076065, read 22 December 2026), the street beside the development, not at the
     square itself
 ownership:
-  type: unknown
+  type: private
+  sources: [s5]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: cycle_parking
+    note: 30 public cycle stands in the plans
+    source: s6
+  - kind: food_and_drink
+    note: Small shop and cafe units along the route, in the plans
+    source: s6
 sources:
   s1:
     kind: news
@@ -43,11 +52,57 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/30076065
     checked: 2026-12-22
+  s5:
+    kind: s106_agreement
+    title: >-
+      Section 106 agreement for application 15/66415/FUL (land at Gore Street, Trinity
+      Way and Chapel Street)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000RInnIAG
+    planning_reference: 15/66415/FUL
+    clause: Background, recitals B and C (who owns the land)
+    checked: 2026-12-24
+  s6:
+    kind: committee_report
+    title: Planning officer's report on application 15/66415/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000DgjNqIAJ
+    planning_reference: 15/66415/FUL
+    clause: Description of the proposal (public space through the centre of the site)
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: Eight and a half new public spaces for Manchester city centre
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/eight-new-public-spaces-for-manchester-city-centre-theyre-already-here
+    document_date: 2022-01-12
+    checked: 2026-12-24
+  s8:
+    kind: news
+    title: SITE VISIT | The Filaments completes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/site-visit-the-filaments-completes/
+    document_date: 2021-06-08
+    checked: 2026-12-24
+  s9:
+    kind: decision_notice
+    title: Decision notice for application 15/66415/FUL
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000DgiefIAB
+    planning_reference: 15/66415/FUL
+    clause: Conditions 1 to 16
+    document_date: 2017-08-25
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A square planned between apartment blocks bounded by Trinity Way and Chapel Street,
-  with a route through a railway arch towards New Bailey. A July 2017 report said the
-  plans were approved, and the builder said in May 2021 that the development was
-  finished. Gardens on the raised podiums are private.
+  A paved space and walking route between the blocks of flats known as The Filaments,
+  bounded by Trinity Way, Chapel Street and Gore Street. The council approved the scheme
+  on 25 August 2017 (15/66415/FUL). The planning report describes public space at ground
+  level through the middle of the site, linking Chapel Street to Gore Street, with small
+  shop units and 30 public cycle stands along it. The flats were finished in 2021. A
+  January 2022 article describes the walk from New Bailey Square under a railway arch to
+  Gore Street and on to Chapel Street. The gardens on the raised podiums are private.
+  The planning conditions and the section 106 agreement, which deals with payments, say
+  nothing about public access to the route.

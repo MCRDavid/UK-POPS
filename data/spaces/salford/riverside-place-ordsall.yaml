@@ -1,5 +1,6 @@
 # Sources read on 22 and 23 December 2026. Council documents were read from the council's own
 # register. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/riverside-place-ordsall
 name: Riverside Place, Ordsall Lane (planned)
 council: salford
@@ -17,6 +18,23 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: >-
+      Planned: benches and tiered seats facing the river
+    source: s4
+  - kind: play
+    note: >-
+      Planned: natural play and a small play area with a tee-pee structure
+    source: s4
+  - kind: planting
+    note: >-
+      Planned: lawns, planting beds and rain gardens
+    source: s4
+  - kind: lighting
+    note: >-
+      Planned: the landscape statement has a lighting strategy
+    source: s4
 sources:
   s1:
     kind: news
@@ -48,14 +66,15 @@ sources:
     document_date: 2026-12-04
     checked: 2026-12-23
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  Public realm (outdoor space meant for everyone) planned beside the River Irwell and Regent
-  Road, as part of 814 homes on the site of Riverside Retail Park. The developer's landscape
-  statement of December 2026 describes a central open space with lawns, seating and play for
-  residents and the wider community. Sloping paths, steps and tiered seats would lead down
-  about 4 metres to the riverside walkway. It gives the size of the main public realm as
-  4,797 square metres, in private ownership. The application (PA/2026/0539) was still under
-  consultation when checked, so the design may change. Nothing read yet sets opening hours or
-  a legal right of public access.
+  Public realm (outdoor space meant for everyone) planned beside the River Irwell and
+  Regent Road, as part of 814 homes on the site of Riverside Retail Park. The
+  developer's landscape statement of December 2026 describes a central open space with
+  lawns, seating and play for residents and the wider community. Sloping paths at 1 in
+  21, steps and tiered seats would lead down about 4 metres to the riverside walkway. It
+  gives the size of the main public realm as 4,797 square metres, in private ownership.
+  The application (PA/2026/0539) was still under consultation when checked, so the
+  design may change. The documents read so far do not set a legal right of public
+  access.

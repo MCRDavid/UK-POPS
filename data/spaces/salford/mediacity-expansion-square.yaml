@@ -1,4 +1,5 @@
 # Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/mediacity-expansion-square
 name: Square planned in the MediaCity expansion
 council: salford
@@ -12,7 +13,8 @@ location:
     stop (node 5813634101, read 23 December 2026), the stop the new square would be linked
     to, so this point is only a rough guide
 ownership:
-  type: unknown
+  type: private
+  sources: [s1]
 access:
   basis: unknown
   sources: []
@@ -30,12 +32,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/5813634101
     checked: 2026-12-23
+  s3:
+    kind: other
+    title: MediaCity/Quayside Regeneration Framework
+    publisher: Salford City Council
+    url: https://www.salford.gov.uk/planning-building-and-regeneration/regeneration/mediacityuk-and-the-quays/mediacityquayside-regeneration-framework
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A large public square planned at the centre of the next stage of MediaCity, between
-  Media Park and Broadway tram stop. The February 2024 plan for the area describes it as
-  a neighbourhood space for local people, reached by a walking route from the tram stop.
-  The plan gives the idea, not a final design. The plan does not say who would own the
-  square or state a legal right of public access.
+  Media Park and Broadway tram stop. The February 2024 plan for the area calls it the
+  Town Square and describes a neighbourhood space for local people, reached by a green
+  walking route from the tram stop. The council adopted that plan in March 2024, so it
+  must be weighed when planning applications come in. The plan was brought forward by
+  the companies that own most of the land in the area. It puts the square in the second
+  of three building phases, over 15 to 20 years. It gives the idea, not a final design,
+  and does not state a legal right of public access.

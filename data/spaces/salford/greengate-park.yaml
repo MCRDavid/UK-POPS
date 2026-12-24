@@ -1,9 +1,10 @@
 # Sources read on 20 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/greengate-park
 name: Greengate Park
 council: salford
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -17,19 +18,30 @@ location:
     how_drawn: >-
       The area mapped in OpenStreetMap as the park named Greengate Park
 ownership:
-  type: unknown
+  type: private
+  manager: A neighbourhood management company (not named)
+  sources: [s7, s8]
 access:
   basis: planning_obligation
+  free_to_enter: "yes"
   hours_kind: set
-  hours: >-
-    During the opening hours agreed in its approved management plan (2022 section 106
-    agreement, definition of Greengate Park and Schedule 4, paragraph 1.2). The plan has
-    not been read, so the hours are not known
+  closures: >-
+    May be closed for a short time for emergencies, maintenance, repair or cleaning,
+    public health and safety, or antisocial behaviour (2022 section 106 agreement,
+    Schedule 4, paragraph 2.2)
+  step_free: "yes"
   step_free_note: >-
-    The section 106 agreement says the park's design has level access. Not checked on
-    site
-  step_free_source: s3
-  sources: [s3]
+    The 2020 officer report says Queen Street would be raised to give level access for
+    all into the park. A plan, not checked on site
+  step_free_source: s7
+  sources: [s3, s7]
+features:
+  - kind: seating
+    note: Planned around the outline of the old church, in the 2020 officer report
+    source: s7
+  - kind: planting
+    note: Trees and shrubs in raised beds, as planned in 2020
+    source: s7
 sources:
   s1:
     kind: decision_notice
@@ -51,11 +63,13 @@ sources:
   s3:
     kind: s106_agreement
     title: Section 106 agreement (2022) for the section 73 permission 21/78473/HYBEIA
-    publisher: Salford City Council (planning register)
+    publisher: Salford City Council
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000NkGXIA0
     planning_reference: 21/78473/HYBEIA
-    clause: Definition of Greengate Park; Schedule 4 paragraph 1.2 (complete the park and give the public access under the approved management plan before Building 1 is first occupied)
-    checked: 2026-12-20
+    clause: >-
+      Definitions of Greengate Park and Public Access; Schedule 4, paragraphs 1.2,
+      2.1(a), 2.2 and 3.1
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision letter for 23/81448/DISCON (conditions of 21/78473/HYBEIA, Phase 2)
@@ -79,16 +93,47 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1046362241
     checked: 2026-12-20
+  s7:
+    kind: committee_report
+    title: Officer report on application 19/74465/HYBEIA
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000SGevIAG
+    planning_reference: 19/74465/HYBEIA
+    clause: Site description; Phase 1 public realm (the park)
+    checked: 2026-12-24
+  s8:
+    kind: management_plan
+    title: Landscape Management Report for Phase 2 (submitted under OTH/2024/0042)
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000002812bIAA
+    planning_reference: OTH/2024/0042
+    clause: Page 3 (management of the public realm and park)
+    checked: 2026-12-24
+  s9:
+    kind: other
+    title: Greengate Park Opens to Public
+    publisher: Renaker
+    url: https://www.renaker.com/greengate-park-opens-to-public/
+    document_date: 2023-11-23
+    checked: 2026-12-24
+  s10:
+    kind: news
+    title: New restaurants and bars opening in Manchester this November 2024
+    publisher: Manchester's Finest
+    url: https://www.manchestersfinest.com/eating-and-drinking/best-new-openings-in-manchester-novmber-2024/
+    document_date: 2024-10-31
+    checked: 2026-12-24
 verification:
   level: document_checked
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
-  A new park in Greengate, Salford, built as Phase 1 of a scheme of residential towers.
-  The 2020 permission (19/74465/HYBEIA) included a new public park, and Phases 2 and 3 a
-  public square. The section 106 agreements of 2020 and 2022 define Greengate Park as open
-  greenspace to be accessible by the public during agreed opening hours, under a
-  management plan covering public access and opening hours. The owners promise to finish
-  the park and give the public access, under that plan, before the first tower (Building 1)
-  is occupied. A 2024 council letter records that Phase 1 verification reports, including
-  the park, were approved. The approved management plan and its opening hours have not
-  been read yet.
+  A public park of over half an acre in Greengate, Salford, between Queen Street and
+  King Street. It opened in November 2023 with the first of three new residential
+  towers. The land was the site of Christ Church and its burial ground, then a car park.
+  The 2020 plans show the outline of the church marked in paving and seats, with trees
+  and shrubs in raised beds. The section 106 agreement (a legal agreement tied to the
+  planning permission) says the public can use the park during opening hours agreed with
+  the council in a management plan. That plan was not among the papers read, so the
+  hours are not given here; the council's officers described the park in 2020 as free to
+  use in the daytime. The council's plans for Greengate show a further part of the park
+  to the east, on other land.

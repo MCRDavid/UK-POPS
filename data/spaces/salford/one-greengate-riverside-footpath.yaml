@@ -26,7 +26,7 @@ access:
   closures: >-
     May be closed for a time for emergencies, maintenance, repair or public health and
     safety (Schedule 4, paragraph 2.1)
-  sources: [s1, s3]
+  sources: [s1, s4]
 features:
   - kind: water
     note: Beside the River Irwell
@@ -48,19 +48,24 @@ sources:
     planning_reference: 13/63524/FUL
     checked: 2026-12-23
   s3:
+    kind: openstreetmap
+    title: One Greengate (OpenStreetMap way 256474191)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/256474191
+    checked: 2026-12-23
+  s4:
     kind: planning_application
     title: Design and access statement for application 23/82208/FULEIA (Gorton Street), July 2024
-    publisher: Salford City Council
-    url: https://www.openstreetmap.org/way/256474191
-    checked: 2026-12-24
-    doc: 068Sq000009K8nSIAS
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000009K8nSIAS
     planning_reference: 23/82208/FULEIA
     clause: Pages 9 and 78 (riverside walk in front of the neighbouring development)
     document_date: 2024-07-15
-  s4:
+    checked: 2026-12-24
+  s5:
     kind: committee_report
     title: Officer report on application PA/2026/0425 (Gorton Street)
-    publisher: Salford City Council
+    publisher: Salford City Council (planning register)
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000nCEChIAO
     planning_reference: PA/2026/0425
     clause: Description of the site
