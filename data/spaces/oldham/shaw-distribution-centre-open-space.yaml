@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: oldham/shaw-distribution-centre-open-space
 name: Open space at the former Shaw Distribution Centre
 council: oldham
-status: unknown
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -13,8 +13,10 @@ location:
     only a rough guide
   accuracy: rough
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: applicant
+  manager: Old Brook View Residents Management Company Limited
+  sources: [s4, s7]
 access:
   basis: unknown
   sources: []
@@ -33,11 +35,59 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/1965786635
     checked: 2026-12-23
+  s3:
+    kind: committee_report
+    title: >-
+      Officer report on OUT/345898/20: former Shaw Distribution Centre
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s126140/345898%20report.pdf
+    planning_reference: OUT/345898/20
+    clause: Pages 5, 15 and 16
+    document_date: 2021-07-22
+    checked: 2026-12-24
+  s4:
+    kind: committee_report
+    title: >-
+      Planning Committee papers, 26 February 2025: report on RES/353501/24
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/g9192/Public+reports+pack+26th-Feb-2025+18.00+Planning+Committee.pdf?T=10
+    planning_reference: RES/353501/24
+    clause: Paragraph 4.5
+    document_date: 2025-02-26
+    checked: 2026-12-24
+  s5:
+    kind: council_report
+    title: Oldham's Monitoring Report, April 2023 to March 2024
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s149494/Oldhams%20Monitoring%20report%20-%20appendix%201.pdf
+    clause: Page 15
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Oldham rubber stamps nearly 300 homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/oldham-rubber-stamps-nearly-300-homes/
+    planning_reference: RES/353501/24
+    document_date: 2025-03-04
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: Articles of association, Old Brook View Residents Management Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/15834579/filing-history
+    clause: Objects
+    document_date: 2024-07-12
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Open space planned with new homes on the former Shaw Distribution Centre site at
-  Linney Lane. The council's summary of the planning agreement, signed on 30 March 2022,
-  says the developer must provide open space on the site, run by a management company.
+  Open space being made with new homes, called Old Brook View, on the former Shaw
+  Distribution Centre site between Linney Lane and Beal Lane. The 2021 officer report
+  describes 3.3 hectares of open space, with a play area in a central park and grass to
+  walk on beside the River Beal, which would be brought out of its underground pipe.
+  Work on the first homes began in March 2024, and the council approved the second phase
+  of 192 homes in early 2025. The second phase report says a footpath would run through
+  the riverside space and join the first phase. The council's summary of the planning
+  agreement, signed on 30 March 2022, says a management company must run the open space.
   The agreement itself has not been read.

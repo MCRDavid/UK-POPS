@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/land-south-of-wigan-road-hindley
 name: Open space planned south of Wigan Road, Hindley
 council: bolton
@@ -12,11 +12,16 @@ location:
     homes and green space are proposed
   accuracy: nearby
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: applicant
+  sources: [s1]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Informal play areas planned
+    source: s1
 sources:
   s1:
     kind: planning_application
@@ -24,7 +29,8 @@ sources:
       Land South of Wigan Road, Hindley: Planning Statement
     publisher: Lichfields, for the applicant
     url: https://docs.planning.org.uk/20260713/111/THLRT0DEJ2800/eyedx97amjr48ei9.pdf
-    clause: Paragraphs 2.15, 3.19 and 5.101
+    planning_reference: 01245/26
+    clause: Paragraphs 2.12, 2.15, 3.19, 3.20 and 5.101
     document_date: 2026-04-28
     checked: 2026-12-23
   s2:
@@ -33,11 +39,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1082199296
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Keepmoat tables 310-home Hindley proposals
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/keepmoat-tables-310-home-hindley-proposals/
+    planning_reference: 01245/26
+    document_date: 2026-07-16
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Green space proposed with up to 310 homes, just inside Bolton and next to Hindley. The
   planning statement says the public cannot use the site now, and that the plans would
-  open large parts of it. It gives 2.8 hectares of open space that the public could use.
-  The application was not decided in the documents read.
+  open large parts of it. It gives 2.8 hectares of open space that the public could use,
+  with play areas and a circular walking route with exercise equipment. A public
+  footpath, WES194, already runs along the eastern edge and would get a new surface. A
+  housebuilder applied for permission in 2026. The application was not decided in the
+  documents read.

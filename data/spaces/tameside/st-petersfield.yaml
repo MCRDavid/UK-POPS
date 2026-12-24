@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: tameside/st-petersfield
 name: St Petersfield public realm
 council: tameside
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -19,8 +19,9 @@ location:
       up to the edge of Stamford Street West
     approximate: true
 ownership:
-  type: unknown
-  sources: []
+  type: public_body
+  how_known: document
+  sources: [s3]
 access:
   basis: unknown
   sources: []
@@ -43,11 +44,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.48516/-2.10188
     checked: 2026-12-24
+  s3:
+    kind: council_report
+    title: St Petersfield Investment Prospectus
+    publisher: Tameside Council
+    url: https://www.tameside.gov.uk/documents/d/guest/7997_sitewide_prospectus_v5_reduced-pdf
+    clause: Page 3
+    checked: 2026-12-24
+  s4:
+    kind: council_report
+    title: St Petersfield Masterplan Vision Report
+    publisher: Tameside Council
+    url: https://www.tameside.gov.uk/documents/d/guest/7997-st-petersfield-masterplan-report_final-lr-pdf
+    clause: Pages 7 and 16
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Outdoor spaces with seating and water features at an office quarter in
-  Ashton-under-Lyne. The developer says these large areas of public realm were made
-  first, before the offices, and that the scheme was finished in 2011. The council and
-  other public bodies were partners, so some or all of the land may be publicly owned.
+  Ashton-under-Lyne, around Henry Square and the Old Baths. The developer says these
+  large areas of public realm were made first, before the offices, and that the scheme
+  was finished in 2011. The council's prospectus says the council owns most of the land
+  at St Petersfield. Its masterplan says Henry Square is little used now, and proposes
+  to make it the main public square of the area, with events and activities.

@@ -70,6 +70,17 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
   of 13 February 2026, Schedule 4, paragraphs 1 to 3.
 - The agreement gives no opening hours, so none are shown. The space is not built yet.
 
+## 2026-12-24 (afternoon): missing facts for the other eight councils, part 3
+
+- The last 11 spaces filled in from committee reports, planning documents, council pages
+  and Companies House: Oldham (5), Rochdale (2), Tameside (3) and Bolton (1). All 51 spaces
+  in these eight councils have now been through this check.
+- Dovestone Reservoir and St Petersfield are now shown as open, Shaw Distribution Centre as
+  under construction and Rosary Road as approved.
+- Nine of the 11 now show a known or likely owner type. Broadway Green and Godley Green stay unknown:
+  one is passing to a management company and the other has several owners.
+- No access basis was added in this part.
+
 ## 2026-12-24 (afternoon): missing facts for Manchester, part 3
 
 - 17 Manchester space files improved from planning documents read overnight: who owns or

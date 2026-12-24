@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: oldham/rosary-road-open-space
 name: Open space planned south of Rosary Road
 council: oldham
-status: proposed
+status: approved
 space_type: park
 level: ground
 location:
@@ -13,8 +13,9 @@ location:
     guide
   accuracy: rough
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  sources: [s5]
 access:
   basis: unknown
   sources: []
@@ -33,11 +34,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/64028148
     checked: 2026-12-23
+  s3:
+    kind: committee_report
+    title: >-
+      Officer report on FUL/354869/25: land to the south of Rosary Road
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/s156642/FUL.354869.25%20-%20Land%20at%20Rosary%20Road%20-%20FINAL%2009.12.2025.pdf
+    planning_reference: FUL/354869/25
+    clause: Paragraphs 10.19 and 10.21, and recommended condition 12
+    document_date: 2025-12-17
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Oldham signs off 72 affordable homes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/oldham-signs-off-72-affordable-homes/
+    planning_reference: FUL/354869/25
+    document_date: 2025-12-22
+    checked: 2026-12-24
+  s5:
+    kind: committee_report
+    title: Cabinet minutes, 23 March 2026
+    publisher: Oldham Council
+    url: https://committees.oldham.gov.uk/documents/g9624/Printed%20minutes%2023rd-Mar-2026%2018.00%20Cabinet.pdf?T=1
+    planning_reference: FUL/354869/25
+    clause: Items 27 and 36
+    document_date: 2026-03-23
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Public open space planned with 72 homes at Fitton Hill, Oldham. The planning statement
-  says a public right of way, Oldham Footpath 45, would be moved and surfaced to run
-  through it. It says a management company, appointed by a housing provider, would look
-  after shared areas.
+  Public open space planned with 72 homes at Fitton Hill, Oldham. The council approved
+  the scheme in December 2025. The officer report describes about 0.95 hectares of green
+  space to the east, south and west of the homes. A public right of way, Oldham Footpath
+  45, would be moved and given a proper surface as it winds through the space. The
+  report recommended a condition that a plan for looking after the open space is agreed
+  before anyone moves in. The planning statement says a management company, appointed by
+  a housing provider, would look after shared areas. In March 2026 the council agreed to
+  sell a small strip of land so that a road could reach the site.

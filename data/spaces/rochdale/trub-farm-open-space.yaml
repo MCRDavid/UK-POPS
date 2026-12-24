@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: rochdale/trub-farm-open-space
 name: Trub Farm open space and canal path
 council: rochdale
@@ -13,11 +13,17 @@ location:
     rough guide
   accuracy: rough
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: A management company, or the owner. Not yet named
+  sources: [s4]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Play equipment planned
+    source: s3
 sources:
   s1:
     kind: news
@@ -33,10 +39,40 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/30877197
     checked: 2026-12-23
+  s3:
+    kind: decision_notice
+    title: >-
+      Decision notice for 24/01007/FUL: Trub Farm, Manchester Road
+    publisher: Rochdale Borough Council
+    url: https://account.rochdale.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000YQFxbIAH
+    planning_reference: 24/01007/FUL
+    clause: Description and condition 14
+    document_date: 2026-07-16
+    checked: 2026-12-24
+  s4:
+    kind: s106_agreement
+    title: Planning agreement for Trub Farm, Manchester Road (section 106)
+    publisher: Rochdale Borough Council
+    url: https://account.rochdale.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000WM2IhIAL
+    planning_reference: 24/01007/FUL
+    clause: Clauses 6 and 7
+    document_date: 2026-05-28
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: L&G on board for 158-home Castleton scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/lg-on-board-for-158-home-castleton-scheme/
+    document_date: 2026-08-25
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Public open space and a walking and cycling path to the Rochdale Canal, planned with
-  158 affordable homes off Manchester Road, Castleton. Councillors backed the scheme in
-  July 2025, with a legal agreement still to be signed.
+  Public open space and a walking link to the Rochdale Canal towpath, planned with 158
+  affordable homes off Manchester Road, Castleton. Rochdale Borough Council gave
+  permission on 16 July 2026, after a planning agreement was signed on 28 May 2026. The
+  agreement says the last five homes cannot be lived in until the council confirms that
+  the open space is finished. A management company or the owner must then look after it
+  for good. A condition on the permission asks for a timetable for the open space and
+  the canal link before work starts.
