@@ -467,7 +467,7 @@ def test_the_list_beside_the_map_follows_the_map(visit, site):
     expect(v.page.locator("#results-count")).to_have_text(
         "None in this part of the map; 5 elsewhere."
     )
-    v.page.get_by_role("button", name="Show every space").click()
+    v.page.get_by_role("button", name="Show all spaces").click()
     expect(v.page.locator("#results-count")).to_contain_text("5 on this part of the map")
     v.page.locator("#results").get_by_role("link", name="Example Square").click()
     expect(v.page).to_have_url(site + SPACE_PAGE)

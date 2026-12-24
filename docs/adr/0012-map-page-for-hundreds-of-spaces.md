@@ -23,7 +23,7 @@ Clusters hide who owns the spaces, which is the point of the colours. Dots keep 
   open. White with a dashed edge: planned, being built or closed. Before, "not known" and
   "planned" looked the same.
 - **The map follows the filters.** A search or a choice that finds nothing on screen moves
-  the map to what it found. "Show every space" goes back out.
+  the map to what it found. "Show all spaces" goes back out.
 - **A card instead of a modal dialog.** Selecting a space opens a card over the bottom of the
   map with its kind, area, labels and the first sentence about it. The map stays in use.
   `?space=` in the address opens a space's card, so a space page can link to it.
