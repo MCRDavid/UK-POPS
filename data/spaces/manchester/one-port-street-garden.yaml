@@ -11,7 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for One Port Street
     (way 1579299692, read 23 December 2026), the building beside the garden
 ownership:
-  type: unknown
+  type: private
+  how_known: applicant
+  sources: [s6]
 access:
   basis: unknown
   sources: []
@@ -50,6 +52,23 @@ sources:
     url: https://www.placenorthwest.co.uk/select-completes-33-storey-manchester-tower/
     document_date: 2026-01-30
     checked: 2026-12-23
+  s6:
+    kind: committee_report
+    title: >-
+      Delegated officer report on applications 142348/LO/2025 and 142363/NMC/2025 (changes
+      to the landscaping approved under 132489/FO/2021)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKcYsIAL
+    planning_reference: 142363/NMC/2025
+    checked: 2026-12-24
+  s7:
+    kind: decision_notice
+    title: Decision notice for CDN/25/0695 (public realm details under 132489/FO/2021)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKPFCIA5
+    planning_reference: CDN/25/0695
+    document_date: 2025-09-25
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -58,5 +77,11 @@ summary: >-
   Great Ancoats Street. Its landscape designers describe an urban garden for residents
   and the public, planted with more than 50 trees. Reports speak of about 22,000 square
   feet of public green space there in all, but one also lists the garden with the
-  residents' facilities. Which parts anyone can use was not confirmed. The pages read do
-  not say who owns it or state a legal right of public access.
+  residents' facilities. The flats were approved in 2022 (132489/FO/2021). A change
+  approved in May 2025 (142363/NMC/2025) keeps a private residents' courtyard and separate
+  public gardens with play features and seating. It removed a planned gate on Great
+  Ancoats Street, so that a footpath runs through to the Tariff Street scheme next door.
+  The officer's report says this removes earlier controls that would have limited access
+  at certain hours. The council approved the public realm details in September 2025. The
+  applicant is a company, so the owner is likely private. The documents read do not set
+  opening hours or a legal right of public access.
