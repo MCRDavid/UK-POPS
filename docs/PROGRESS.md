@@ -134,6 +134,16 @@ Next: a second look at every page, by keyboard, in high contrast and on small sc
 
 Next: where a space is in words (nearest postcode and stop), then the about page.
 
+## 2026-12-24 (morning): what OpenStreetMap shows inside each outline
+
+- A space with an outline now has a line, "On OpenStreetMap", for what volunteers have mapped
+  there: lit or paved paths, steps, benches, toilets, play areas, cycle parking and art. 89
+  spaces have one so far (ADR 0014).
+- It is OpenStreetMap data under the ODbL, in `data/osm-details.json` and
+  `osm-geometry.geojson`, never in our own facts or their downloads.
+
+Next: run `uv run python -m pipeline.osm_details --changed` whenever outlines are added.
+
 ## 2026-12-24 (early): tidier summaries, and what is there
 
 - 228 Manchester and Salford spaces: summaries no longer repeat that something is not known,

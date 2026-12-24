@@ -12,7 +12,7 @@ from pathlib import Path
 import pytest
 from site_helpers import need_node_modules
 
-from pipeline import build_site
+from pipeline import build_site, osm_details
 
 ROOT = build_site.ROOT
 FIXTURES = Path(__file__).parent / "fixtures" / "data"
@@ -616,12 +616,33 @@ def test_osm_geometry_holds_openstreetmap_points_and_outlines_only(built):
         "kind": "outline",
         "osm": ["way/1", "way/2"],
         "from": "OpenStreetMap",
+        "shows": ["lit", "steps", "seats"],
     }
     walk = features["outline:example/example-walk"]["properties"]
     assert walk["from"] == "Drawn by hand from a visit"
+    assert "shows" not in walk  # looked up for an outline that has changed since
     points = json.loads((built / "data" / "spaces.geojson").read_text(encoding="utf-8"))
     has = {f["id"]: f["properties"]["has_outline"] for f in points["features"]}
     assert has["example/example-square"] is True and has["example/example-gardens"] is False
+
+
+def test_space_page_says_what_openstreetmap_shows_with_its_credit(built):
+    glance = (
+        space_html(built, "example/example-square")
+        .split('<dl class="glance">')[1]
+        .split("</dl>")[0]
+    )
+    row = glance.split("<dt>On OpenStreetMap</dt>")[1]
+    assert "Most paths lit, steps, benches. Volunteers mapped these." in row
+    assert "© OpenStreetMap contributors</a>, read 24 December 2026." in row
+    assert "On OpenStreetMap" not in space_html(built, "example/example-walk")
+    for file in ("assets/space-index.json", "data/spaces.geojson", "data/spaces.csv"):
+        assert "most paths lit" not in (built / file).read_text(encoding="utf-8").lower()
+
+
+def test_every_kind_of_mapped_thing_has_words():
+    assert set(build_site.MAPPED_LABELS) == set(osm_details.KINDS)
+    assert build_site.mapped_there(None) == build_site.mapped_there({"shows": []}) == ""
 
 
 def test_csv_leaves_openstreetmap_points_out(built):

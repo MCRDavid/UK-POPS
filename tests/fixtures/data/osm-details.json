@@ -1,0 +1,23 @@
+{
+ "about": "Fictional things on a fictional map, for the tests",
+ "written": "2026-12-24",
+ "attribution": "Fictional",
+ "spaces": {
+  "example/example-square": {
+   "outline": 2164205170,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "steps",
+    "seats"
+   ]
+  },
+  "example/example-walk": {
+   "outline": 1,
+   "read": "2026-12-24",
+   "shows": [
+    "toilets"
+   ]
+  }
+ }
+}
