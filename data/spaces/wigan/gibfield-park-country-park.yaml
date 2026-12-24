@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: wigan/gibfield-park-country-park
 name: Country park planned at Gibfield Park
 council: wigan
@@ -38,12 +38,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/33173871
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Gibfield Park Development Update
+    publisher: Wigan Council
+    url: https://www.wigan.gov.uk/News/Articles/2026/October/Gibfield-Park-Development-Update.aspx
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: >-
+      Phase One: Gibfield Meadows
+    publisher: Peel Land
+    url: https://www.gibfieldpark.co.uk/phase-one-gibfield-meadows
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A 71-acre country park proposed between Atherton and Westhoughton, with 500 homes and
-  business space. The private landowner ran a second consultation on its plans in July
-  2026. It also proposed a five-acre green corridor between existing homes and new
-  buildings. These were plans for consultation, not a planning permission. The pages
-  read do not state a legal right of public access.
+  business space. The private landowner ran a second consultation in July 2026. In
+  August 2026 the council's Cabinet agreed to object to the plans. In October 2026 the
+  council said no application for the wider scheme had been made or approved. A first
+  stage of up to 170 homes, with a play area, public open space and a green corridor,
+  was being planned separately. Nothing has been built, and the country park is only an
+  idea at this stage.

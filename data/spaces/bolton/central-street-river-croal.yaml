@@ -1,9 +1,9 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/central-street-river-croal
 name: Central Street and the River Croal
 council: bolton
-status: unknown
-space_type: other
+status: open
+space_type: waterside
 level: ground
 location:
   osm_point: way/56244460
@@ -13,10 +13,15 @@ location:
     guide
 ownership:
   type: unknown
-  sources: []
+  manager: The developer, which stays on site as landlord (as described in 2023)
+  sources: [s1]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the River Croal
+    source: s1
 sources:
   s1:
     kind: news
@@ -33,11 +38,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/56244460
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: >-
+      Placefirst completes £35m Deansgate Gardens build-to-rent scheme in Bolton town
+      centre
+    publisher: Placefirst
+    url: https://www.placefirst.co.uk/news/developments/placefirst-completes-35m-deansgate-gardens-build-to-rent-scheme-in-bolton-town-centre/
+    document_date: 2025-09-22
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: Deansgate Gardens
+    publisher: Levitt Bernstein
+    url: https://www.levittbernstein.co.uk/portfolio/deansgate-gardens/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  New public space beside the River Croal, being made in July 2023 with 167 homes for
-  rent. The council said the developer would stay on site to manage the neighbourhood
-  after building. Whether the space is finished and open was not checked. The pages read
-  do not state a legal right of public access.
+  New public space beside the River Croal, made with 167 homes for rent called Deansgate
+  Gardens. The homes and the public spaces were finished in September 2025. The
+  architects describe a walking route through the site and new links to the river. There
+  are also communal outdoor spaces. The council said in 2023 that the developer would
+  stay on site to manage the neighbourhood. Who owns the public parts was not stated.

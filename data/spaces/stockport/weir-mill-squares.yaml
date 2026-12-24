@@ -16,6 +16,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A courtyard with trees
+    source: s1
+  - kind: food_and_drink
+    note: Places to eat
+    source: s1
+  - kind: water
+    note: Beside the River Mersey
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,5 +47,4 @@ summary: >-
   New squares at a restored mill beside the River Mersey and Stockport's viaduct. The
   developer describes a courtyard with trees and places to eat, and a second square by
   the water that opens up access to the river. The homes were being let when the page
-  was read. The page does not say whether both squares are finished or when they are
-  open. The pages read do not state a legal right of public access.
+  was read.

@@ -3,7 +3,7 @@ id: rochdale/watergrove-reservoir
 name: Watergrove Reservoir
 council: rochdale
 status: open
-space_type: other
+space_type: nature
 level: ground
 location:
   osm_point: way/4699555
@@ -16,7 +16,13 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
-  sources: []
+  hours_kind: always
+  hours: Open all day, every day
+  sources: [s1]
+features:
+  - kind: water
+    note: A reservoir
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,5 +43,4 @@ summary: >-
   A reservoir with walking trails, a bridleway and a bird hide above Wardle. The leaflet
   says a water company owns the land and that it is open all day, every day, for people
   to enjoy. Part of the Pennine Bridleway passes through. The leaflet is undated, and
-  does not say whether access to the rest of the land is a legal right. No legal right
-  of public access is confirmed yet.
+  does not say whether access to the rest of the land is a legal right.

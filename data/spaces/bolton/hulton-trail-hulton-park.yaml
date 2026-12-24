@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bolton/hulton-trail-hulton-park
 name: Hulton Trail, Hulton Park
 council: bolton
@@ -46,14 +46,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/41209949
     checked: 2026-12-23
+  s5:
+    kind: news
+    title: GMCA sinks £70m into Bolton’s Ryder Cup dream
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/gmca-sinks-70m-into-boltons-ryder-cup-dream/
+    document_date: 2026-03-18
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A walking route planned through Hulton Park as part of a scheme for a golf course and
   up to 1,036 homes. Condition 6 of the 2020 permission said no more than 499 homes
   could be lived in until the trail was finished and open to the public. It called the
   trail public right of way infrastructure, so parts may become highway. A second
-  permission was granted on appeal in October 2022. Its conditions were not read. No
-  page read says the trail has been built. The legal basis for access beyond any public
-  rights of way is not yet confirmed.
+  permission was granted on appeal in October 2022. Its conditions were not read. In
+  March 2026 the scheme still depended on the site being chosen for the 2035 Ryder Cup.

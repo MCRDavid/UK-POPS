@@ -17,6 +17,16 @@ the owner. Keep entries short and factual.
 
 Next: planning documents still in the queue (management plans, hours and owners), then a
 second look at what is still missing.
+## 2026-12-24: missing facts for the other eight councils, part 1
+
+- 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
+  councils' own public maps, company filings and news: whether each is open, being built or
+  only planned, the type of owner and who looks after it.
+- The councils' public maps of adopted roads and council land are read for one fact at a
+  time. They are now listed in DATA_LICENCES.md, with Companies House.
+- Facts already found for all 51 spaces (seats, play areas, water, kinds of place) added.
+
+Next: Stockport, Bury, Oldham, Rochdale and Tameside, then the leads left off the map.
 
 ## 2026-12-24 (early): missing facts for Manchester, part 1
 
