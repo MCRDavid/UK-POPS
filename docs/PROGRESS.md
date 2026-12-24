@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): missing facts for Manchester, part 3
+
+- 17 Manchester space files improved from planning documents read overnight: who owns or
+  looks after the space, step-free routes and what the plans say about opening.
+- One new space: the streets beside All Saints Park that were laid out for walking.
+- Managers are now given as a kind of organisation where naming one could point to the
+  owner.
+- No new access basis in this part.
+- Next: about 50 planning records are still unread, and 45 Manchester spaces still have an
+  unknown status.
+
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
 
 The rest of the Manchester spaces, and four in Oldham and Rochdale, were checked against

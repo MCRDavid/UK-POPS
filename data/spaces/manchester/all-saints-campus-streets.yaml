@@ -14,17 +14,18 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Lower
     Ormond Street (way 187813120, read 24 December 2026)
+  accuracy: exact
 ownership:
   type: unknown
   sources: [s2]
 access:
-  basis: planning_condition
+  basis: unknown
   step_free: "yes"
   step_free_note: >-
     Planned in 2020 with every route no steeper than 1 in 21, so that no ramps are
     needed
   step_free_source: s4
-  sources: [s1, s2, s3]
+  sources: [s1, s2, s3, s7]
 features:
   - kind: seating
     note: Tiered seats and benches along the walking areas, says the maker
@@ -83,8 +84,15 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/187813120
     checked: 2026-12-24
+  s7:
+    kind: other
+    title: Cambridge Halls redevelopment
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/about-us/our-campus/investment/cambridge-halls
+    document_date: 2026-02-09
+    checked: 2026-12-24
 verification:
-  level: document_checked
+  level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   Streets beside All Saints Park, in the middle of Manchester Metropolitan University's
@@ -96,8 +104,7 @@ summary: >-
   ownership. After comments from footpath societies it offered to keep routes open
   instead. Condition 25 says these publicly accessible routes will be kept in
   perpetuity, which means for good, to keep the right of public access across the site.
-  The access basis shown is that condition. The plan it names shows the routes on
-  Cavendish Street west of Oxford Road, Lower Ormond Street and Higher Ormond Street. No
-  page was found that shows whether the change of ownership has been completed. The part
-  of Cavendish Street west of Lower Ormond Street is a different stretch, closed for
-  building work.
+  The plan it names shows the routes on Cavendish Street west of Oxford Road, Lower
+  Ormond Street and Higher Ormond Street. No page was found that shows whether the
+  change of ownership has been completed. The part of Cavendish Street west of Lower
+  Ormond Street is a different stretch, closed until September 2030 for building work.

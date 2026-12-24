@@ -18,7 +18,7 @@ location:
 ownership:
   type: private
   how_known: applicant
-  manager: Property Alliance Group (asset manager for Piccadilly Place in 2021)
+  manager: A property company that was asset manager for Piccadilly Place in 2021
   sources: [s1, s2, s6]
 access:
   basis: unknown

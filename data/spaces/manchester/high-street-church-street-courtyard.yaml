@@ -17,7 +17,7 @@ ownership:
   type: unknown
   sources: []
 access:
-  basis: planning_condition
+  basis: unknown
   sources: [s1]
 sources:
   s1:
@@ -46,13 +46,13 @@ sources:
     url: https://www.openstreetmap.org/way/268589349
     checked: 2026-12-23
 verification:
-  level: document_checked
+  level: unverified
   last_reviewed: 2026-12-24
 summary: >-
   A courtyard with walking routes through it, approved on 2 October 2020 as part of a 22
   storey block of 361 flats on High Street, Church Street and Birchin Lane in the
   Northern Quarter (121375/FO/2018). Condition 7(e) asks for a management strategy that
   sets the hours when the courtyard and the routes through it would be open to the
-  public. The access basis shown is that condition. The hours have not been found. The
-  section 106 agreement (a legal agreement made with a planning permission) says a
-  company and the council each own parts of the site.
+  public. The hours have not been found. The section 106 agreement (a legal agreement
+  made with a planning permission) says a company and the council each own parts of the
+  site.
