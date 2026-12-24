@@ -502,6 +502,26 @@ def test_nearby_spaces_and_distances(built):
     assert "Close by" in html and "About 150 metres away" in html
 
 
+def test_the_about_page_explains_every_label_and_counts_the_facts(built):
+    html = (built / "about" / "index.html").read_text(encoding="utf-8")
+    assert set(build_site.BASIS_MEANINGS) == set(build_site.BASIS_LABELS)
+    for basis, label in build_site.BASIS_LABELS.items():
+        assert label.replace("'", "&#39;") in html, basis
+        assert build_site.BASIS_MEANINGS[basis].replace("'", "&#39;") in html, basis
+    facts = dict(build_site.facts_known(list(build_site.validate(FIXTURES).spaces.values())))
+    assert facts["Whether it is open, planned or closed"] == 5
+    assert facts["Whether it is step-free"] == 2
+    assert facts["Its outline on the map"] == 2
+    walk = space_html(built, "example/example-walk")
+    assert 'href="../../../about/#words"' in walk and 'id="words"' in html
+
+
+def test_a_council_page_links_to_its_parts(built):
+    html = (built / "councils" / "example" / "index.html").read_text(encoding="utf-8")
+    for part in ("open", "not_yet", "rules", "documents"):
+        assert f'href="#{part}"' in html and f'id="{part}"' in html, part
+
+
 def test_where_a_space_is_in_words_and_in_the_search(built):
     square = space_html(built, "example/example-square")
     assert (

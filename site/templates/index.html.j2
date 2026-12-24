@@ -50,6 +50,7 @@
           <li>{{ marker(root, "area", 24) }}<span>A shaded area or thick line in the owner's colour shows the outline of a space, where one is known. A dashed edge means it is not open now, or not known to be. Some outlines are only a guide; the space's page says so.</span></li>
           <li>Every other space shows only its symbol, which may be near the space instead of on it. Each space's page says how its point was placed.</li>
         </ul>
+        <p><a href="{{ root }}about/#words">What these words mean</a></p>
       </div>
     </details>
     <div class="map-zoom" role="group" aria-label="Zoom the map">
@@ -102,7 +103,7 @@
 
 <section aria-labelledby="about-heading" class="about-map">
   <h2 id="about-heading">About the map</h2>
-  <p>{{ site_name }} is a free, open map and directory of privately owned public spaces. For each space it records who owns and runs it, what keeps it open to the public (if anything), the stated rules and hours, and links to the documents that say so. Many facts are not yet known, and the site says so. <a href="{{ root }}about/">How facts are checked</a>.</p>
+  <p>{{ site_name }} is a free, open map and directory of privately owned public spaces. For each space it records who owns and runs it, what keeps it open to the public (if anything), the stated rules and hours, and links to the documents that say so. Many facts are not yet known, and the site says so. <a href="{{ root }}about/">What the words mean and how facts are checked</a>.</p>
   <p>You can also <a href="{{ root }}data/">download every space</a> or <a href="{{ root }}corrections/">suggest a space or a correction</a>.</p>
 </section>
 {% endblock %}

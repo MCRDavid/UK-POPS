@@ -20,10 +20,10 @@
   <div class="tag-owner-{{ owner }}"><dt>Who owns it</dt><dd>
     {%- if space.ownership.how_known == "applicant" %}{{ owner_groups[owner].label }}. An applicant does not have to own the land, and no document seen names the owner.
     {%- elif space.ownership.type == "unknown" %}Not yet known.
-    {%- else %}{{ labels.ownership[space.ownership.type] }}.{% endif %}
+    {%- else %}{{ labels.owner_answer[space.ownership.type] }}.{% endif %}
     {{- refs(space.ownership.sources) }}</dd></div>
   <div class="tag-{{ basis_group(space.access.basis) }}"><dt>What keeps it open</dt><dd>{{ labels.basis[space.access.basis] }}.
-    {%- if space.access.basis == "unknown" %} A reason is shown only once a document that sets one has been read.{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
+    {%- if space.access.basis == "unknown" %} <a href="{{ root }}about/#words">What this means</a>{% else %}{{ refs(space.access.sources) }}{% endif %}</dd></div>
   {% if space.ownership.manager %}<div><dt>Who looks after it</dt><dd>{{ space.ownership.manager }}.{{ refs(space.ownership.sources) }}</dd></div>{% endif %}
   {% if space.features %}<div><dt>{% if group == "open" %}What is there{% elif group == "not_yet" %}What is planned{% else %}What sources describe{% endif %}</dt><dd>{% for feature in space.features %}{{ labels.feature[feature.kind] }}{% if feature.note %} ({{ feature.note }}){% endif %}{{ refs([feature.source]) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
   {% if space.access.step_free != "unknown" %}<div><dt>Step-free access</dt><dd>{{ labels.answer[space.access.step_free] }}.{% if space.access.step_free_note %} {{ space.access.step_free_note }}{% if not space.access.step_free_note.endswith(".") %}.{% endif %}{% endif %}{{ refs([space.access.step_free_source]) }}</dd></div>{% endif %}

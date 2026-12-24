@@ -229,7 +229,7 @@ def test_keyboard_skip_link_comes_first_and_every_control_is_reachable(visit, si
 
     expected = v.page.evaluate(
         "() => Array.from(document.querySelectorAll('a[href], button:not([disabled])'))"
-        ".filter(e => e.offsetParent !== null).length"
+        ".filter(e => e.checkVisibility()).length"  # not those inside the closed key
     )
     reached = set()
     v.page.keyboard.press("Home")

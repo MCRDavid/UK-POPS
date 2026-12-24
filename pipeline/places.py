@@ -20,12 +20,12 @@ in the files they belong to.
 
 import argparse
 import csv
-import hashlib
 import io
 import json
 import math
 import sys
 import urllib.request
+import zlib
 from collections.abc import Callable, Iterable
 from datetime import date
 from pathlib import Path
@@ -67,9 +67,9 @@ def metres(a: Point, b: Point) -> float:
     return math.hypot(across, math.radians(b[1] - a[1])) * EARTH_RADIUS
 
 
-def fingerprint(point: Point) -> str:
-    """Changes when a point moves by about a metre, and does not give the point away."""
-    return hashlib.sha256(f"{point[0]:.5f},{point[1]:.5f}".encode()).hexdigest()[:10]
+def fingerprint(point: Point) -> int:
+    """A number that changes when a point moves by about a metre."""
+    return zlib.crc32(f"{point[0]:.5f},{point[1]:.5f}".encode())
 
 
 def fetch(url: str, body: bytes | None = None) -> bytes:

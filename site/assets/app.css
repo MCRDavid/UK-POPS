@@ -732,8 +732,7 @@ button:disabled {
 }
 
 /* Lists of spaces. */
-.space-list,
-.area-list {
+.space-list {
   list-style: none;
   margin: 0 0 1rem;
   padding: 0;
@@ -792,6 +791,8 @@ button:disabled {
   flex-wrap: wrap;
   gap: 0.35rem 1.25rem;
   margin: 0.75rem 0;
+  padding: 0;
+  list-style: none;
 }
 
 .area-list a {
@@ -992,6 +993,52 @@ button:disabled {
   .glance > div {
     border-left-color: color-mix(in srgb, var(--tag, var(--border)) 60%, #ffffff);
   }
+}
+
+.known {
+  width: 100%;
+  max-width: 32rem;
+  border-collapse: collapse;
+}
+
+.known caption {
+  padding-bottom: 0.4rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.known th,
+.known td {
+  padding: 0.4rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-weight: 400;
+}
+
+.known thead th {
+  font-weight: 600;
+}
+
+.known tr > :last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.meanings {
+  max-width: 44rem;
+}
+
+.meanings dt {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.meanings dd {
+  margin: 0;
 }
 
 .missing {

@@ -4,7 +4,7 @@
  "attribution": "Fictional",
  "places": {
   "example/example-square": {
-   "point": "c02244efab",
+   "point": 2386232414,
    "postcode": "EX1 1EX",
    "ward": "Example Central",
    "stop": {
@@ -14,7 +14,7 @@
    }
   },
   "example/example-walk": {
-   "point": "cb875f115c",
+   "point": 2681742410,
    "postcode": "EX9 9EX",
    "ward": "Moved Since",
    "stop": {

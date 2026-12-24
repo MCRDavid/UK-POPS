@@ -205,6 +205,23 @@ BASIS_GROUPS = {
         "shape": "diamond",
     },
 }
+# What each reason means, for the about page. The evidence each one needs is in blueprint
+# section 3.3.
+BASIS_MEANINGS = {
+    "public_highway": "The council's record shows the route is a highway: a road or path that "
+    "everyone has the right to use.",
+    "planning_obligation": "A legal agreement made with planning permission, often called a "
+    "section 106 agreement, says the public must be able to use the space.",
+    "planning_condition": "A condition of a planning permission says the public must be able "
+    "to use the space.",
+    "lease_or_licence": "A lease or licence of the land says the public must be able to use it.",
+    "public_land": "A council or other public body owns the land.",
+    "permissive": "The space is open, and no legal duty to keep it open was found. The owner "
+    "could change that.",
+    "customers_only": "The place says it is for its customers.",
+    "unknown": "No document has been read that settles it. This does not mean the space is "
+    "closed, or that nobody has a right to use it.",
+}
 # Ownership groups. Each colour has a contrast of at least 4.5:1 with white (the letter
 # and the ring round each symbol) and at least 3:1 with the light map background.
 OWNER_GROUPS = {
@@ -352,6 +369,13 @@ VERIFICATION_LABELS = {
     "unverified": "Not yet checked against a primary document",
     "document_checked": "Checked against the documents listed below",
     "site_checked": "Checked against the documents below and on a site visit",
+}
+OWNERSHIP_ANSWERS = {
+    "private": "A private owner, confirmed by a document",
+    "public_private_partnership": "A public and private partnership, confirmed by a document",
+    "public_body": "A council or other public body, confirmed by a document",
+    "charity": "A charity, confirmed by a document",
+    "university": "A university, confirmed by a document",
 }
 OWNERSHIP_LABELS = {
     "private": "Private",
@@ -833,6 +857,26 @@ def spaces_csv(spaces: list[Space]) -> str:
     return buffer.getvalue()
 
 
+def facts_known(spaces: list[Space]) -> list[tuple[str, int]]:
+    """How many spaces have each fact, for the about page."""
+    return [
+        (words, sum(1 for space in spaces if known(space)))
+        for words, known in (
+            ("Whether it is open, planned or closed", lambda s: s.status != "unknown"),
+            (
+                "Who owns it, from a document",
+                lambda s: s.ownership.type != "unknown" and s.ownership.how_known != "applicant",
+            ),
+            ("Who is likely to own it", lambda s: s.ownership.how_known == "applicant"),
+            ("What keeps it open", lambda s: s.access.basis != "unknown"),
+            ("Its opening hours", lambda s: s.access.hours or s.access.hours_kind != "unknown"),
+            ("Who looks after it", lambda s: s.ownership.manager),
+            ("Whether it is step-free", lambda s: s.access.step_free != "unknown"),
+            ("Its outline on the map", lambda s: s.location.outline is not None),
+        )
+    ]
+
+
 PARAGRAPH_LENGTH = 260
 
 
@@ -1105,7 +1149,9 @@ def build(
             "level": LEVEL_LABELS,
             "verification": VERIFICATION_LABELS,
             "ownership": OWNERSHIP_LABELS,
+            "owner_answer": OWNERSHIP_ANSWERS,
             "kind": SOURCE_KIND_LABELS,
+            "basis_meaning": BASIS_MEANINGS,
             "answer": ANSWER_LABELS,
             "booking": BOOKING_LABELS,
             "hours": HOURS_LABELS,
@@ -1125,6 +1171,7 @@ def build(
         "paragraphs": paragraphs,
         "visit_answer": visit_answer,
         "not_yet_known": not_yet_known,
+        "facts_known": facts_known,
         "directions": directions,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
