@@ -1,9 +1,9 @@
-# Sources read on 20 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/sadlers-yard
 name: Sadler's Yard and the New Century Hall link
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -21,10 +21,19 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s2, s3]
+  manager: >-
+    The NOMA estate team, with Plant, a not-for-profit gardening cooperative, looking
+    after the planting
+  sources: [s2, s3, s7, s8]
 access:
   basis: unknown
-  sources: []
+  hours: >-
+    Open 24 hours, says a city guide listing last changed in 2022. The estate itself
+    gives no hours
+  rules:
+    - text: Dogs must be on a lead (the estate's rule for its gardens)
+      source: s8
+  sources: [s9, s10, s8]
 sources:
   s1:
     kind: decision_notice
@@ -73,18 +82,53 @@ sources:
     planning_reference: 134087/FO/2022
     clause: Certificate A (the applicant as sole owner of the application site)
     checked: 2026-12-23
+  s7:
+    kind: other
+    title: The best alfresco dining spots in Manchester
+    publisher: NOMA Manchester
+    url: https://noma-manchester.com/blog/best-alfresco-dining-spots-in-manchester/
+    document_date: 2026-02-12
+    checked: 2026-12-23
+  s8:
+    kind: other
+    title: Outdoors at NOMA (outdoor spaces page)
+    publisher: NOMA Manchester
+    url: https://noma-manchester.com/eat-drink-play/outdoor-spaces/
+    document_date: 2025-09-29
+    checked: 2026-12-23
+  s9:
+    kind: listing
+    title: Sadler's Yard
+    publisher: Creative Tourist
+    url: https://creativetourist.com/venue/sadlers-yard
+    document_date: 2022-09-07
+    checked: 2026-12-23
+  s10:
+    kind: listing
+    title: December at NOMA
+    publisher: NOMA Manchester
+    url: https://noma-manchester.com/whats-on/december-at-noma/
+    document_date: 2026-12-04
+    checked: 2026-12-23
+  s11:
+    kind: other
+    title: Sadler's Yard opens in heart of regeneration zone
+    publisher: Hardscape
+    url: https://hardscape.co.uk/?p=10255
+    document_date: 2016-01-27
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A pedestrianised square in the NOMA area of Manchester city centre, with a newer
-  pedestrian link past New Century Hall to Miller Street. A 2021 council report
-  describes Sadler's Yard as a public square created in earlier phases of NOMA, used for
-  events and markets. Permission 124348/FO/2019 for New Century Hall included new public
-  realm with a pedestrian connection between Sadler's Yard and Miller Street; condition
-  23 asked for details including a management and maintenance strategy for that public
-  realm. A 2022 variation replaced this with a condition to carry out the landscaping to
-  approved drawings. The documents read do not say who owns the square, set opening
-  hours or state a legal right of public access. A 2022 officer report calls the link to
-  Miller Street a public walkway. A company signed that application as sole owner of the
-  New Century Hall site.
+  pedestrian link past New Century Hall to Miller Street. It opened on 3 December 2015.
+  A 2021 council report describes it as a public square created in earlier phases of
+  NOMA, used for events and markets, and the estate held a free event there on 10
+  December 2026. Permission 124348/FO/2019 for New Century Hall included new public
+  realm with a pedestrian connection between the yard and Miller Street; condition 23
+  asked for details including a management and maintenance strategy. A 2022 variation
+  replaced this with a condition to carry out the landscaping to approved drawings. A
+  2022 officer report calls the link to Miller Street a public walkway. A company signed
+  that application as sole owner of the New Century Hall site. The documents read do not
+  say who owns the square or state a legal right of public access.

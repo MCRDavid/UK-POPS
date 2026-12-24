@@ -26,7 +26,8 @@ access:
   closures: >-
     Events and markets take up part of the square, such as the Christmas markets each
     winter
-  sources: [s4]
+  step_free: "yes"
+  sources: [s4, s2]
 sources:
   s1:
     kind: decision_notice

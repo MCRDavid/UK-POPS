@@ -1,9 +1,9 @@
-# Sources read on 14 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/angel-square
 name: Angel Square
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -20,10 +20,16 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s4]
+  manager: >-
+    The NOMA estate team, with Plant, a not-for-profit gardening cooperative, looking
+    after the gardens
+  sources: [s4, s5]
 access:
   basis: unknown
-  sources: []
+  rules:
+    - text: Dogs must be on a lead (the estate's rule for its gardens)
+      source: s5
+  sources: [s5]
 sources:
   s1:
     kind: decision_notice
@@ -55,15 +61,37 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/s/detail/a1DSl000007GNa2MAG?c__r=Arcus_BE_Public_Register
     planning_reference: 135551/FO/2022
     checked: 2026-12-20
+  s5:
+    kind: other
+    title: Outdoors at NOMA (outdoor spaces page)
+    publisher: NOMA Manchester
+    url: https://noma-manchester.com/eat-drink-play/outdoor-spaces/
+    document_date: 2025-09-29
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Public Realm for NOMA site
+    publisher: Mecanoo
+    url: https://mecanoo.nl/Projects/project/144/Public-Realm-for-NOMA-site
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Angel Square landscape takes shape
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/angel-square-landscape-takes-shape/
+    document_date: 2012-09-03
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-14
+  last_reviewed: 2026-12-24
 summary: >-
-  An area of public realm of about half a hectare in the NOMA area, north of Miller Street
-  and south of 1 Angel Square, with paths, seating and planting. On 26 January 2023 the
-  council approved a scheme to improve it, with new landscaping, a small building for
-  community use, lighting, signage and cycle parking. A change to two conditions was
-  approved on 30 January 2026. The officer report describes the aim as better connections
-  across the space for local people and visitors. The documents read do not say who owns
-  the land, set opening hours or state a legal right of public access. Whether the works
-  have started is not known.
+  A green square in the NOMA area, north of Miller Street and south of 1 Angel Square,
+  with lawns, paths, seating and planting. It was laid out from 2012 as gardens for
+  office staff and members of the public. The estate's website lists it as a place to
+  relax and meet, and says it looks after four acres of open public space. On 26 January
+  2023 the council approved a scheme to improve it, with new landscaping, a small
+  building for community use, lighting, signage and cycle parking (135551/FO/2022). A
+  change to two conditions was approved on 30 January 2026. The officer report describes
+  the aim as better connections across the space for local people and visitors. No page
+  found says those works have started. The documents read do not set opening hours or
+  state a legal right of public access.
