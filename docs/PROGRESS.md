@@ -11,6 +11,15 @@ the owner. Keep entries short and factual.
   of 13 February 2026, Schedule 4, paragraphs 1 to 3.
 - The agreement gives no opening hours, so none are shown. The space is not built yet.
 
+## 2026-12-24 (afternoon): two access bases, Salford
+
+- Ashtons Field: planning obligation, from the 2004 section 106 agreement (Schedule 2,
+  paragraph 6). The management plan it asks for was not found.
+- Bexley Square: public highway, from the adopted highways layer of the council's highway
+  status map.
+
+Next: the other 66 Salford spaces.
+
 ## 2026-12-24 (afternoon): missing facts for Salford, part 1
 
 - 44 Salford space files filled in from planning documents, the council's own public maps
