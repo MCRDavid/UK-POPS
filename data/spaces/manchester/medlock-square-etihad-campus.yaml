@@ -73,6 +73,23 @@ sources:
     url: https://www.medlocksquare.com/privacy-policy
     document_date: 2026-03-03
     checked: 2026-12-24
+  s8:
+    kind: decision_notice
+    title: Decision notice for application 136763/FO/2023 (stadium north stand and square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMfbCIAT
+    planning_reference: 136763/FO/2023
+    clause: Description (new covered square with public realm works)
+    document_date: 2023-10-24
+    checked: 2026-12-24
+  s9:
+    kind: other
+    title: Operating schedule and event management plan submitted with application 136763/FO/2023
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QMtL0IAL
+    planning_reference: 136763/FO/2023
+    clause: Opening times by use (covered square) and introduction
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -81,6 +98,9 @@ summary: >-
   between the Etihad Stadium and the Co-op Live arena. A hotel and the first food and
   drink businesses there were open by September 2026, and a museum opened in December
   2026. Those behind it say it is meant for everyday visitors as well as event crowds.
+  The council approved the covered square on 24 October 2023 (136763/FO/2023). The
+  operating plan sent with the application says it would be open to the public whenever the
+  wider campus is open. For ticketed events each end would be fenced off, with people
+  walking around the outside. On match days it might be a ticketed area for fans.
   The square's website is run by companies in the football club's group. It does not say
-  who looks after the outdoor space, whether the space is open at all hours, or what
-  happens on event days.
+  who looks after the outdoor space.

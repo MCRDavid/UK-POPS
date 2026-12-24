@@ -16,6 +16,10 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free_note: >-
+    The plans describe step-free walking and cycling links to the airport bridge and to
+    Wythenshawe. Not built yet. Not checked on site
+  step_free_source: s6
   sources: []
 sources:
   s1:
@@ -51,6 +55,14 @@ sources:
     url: https://www.placenorthwest.co.uk/airport-employment-cluster-ready-for-lift-off/
     document_date: 2026-04-09
     checked: 2026-12-24
+  s6:
+    kind: other
+    title: Design and access statement for application 145543/OO/2026 (MIX Manchester, first phase)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000c0cSVIAY
+    planning_reference: 145543/OO/2026
+    clause: Landscape plan, key landscape features and inclusive design
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
@@ -58,7 +70,10 @@ summary: >-
   Public spaces planned on a 60 acre campus of laboratories, workshops, offices and
   hotels beside the airport. The council approved a framework, which guides later
   planning applications, in November 2024. An application for the first part was
-  submitted in spring 2026 (145543/OO/2026), and no decision was found. The developers
+  submitted in spring 2026 (145543/OO/2026), and no decision was found. Its design statement
+  shows an arrival square at the airport footbridge, a green space for staff and visitors,
+  a social space with seats and room for events, and paths linking the bridge with
+  Wythenshawe. A linear park and small neighbourhood gardens are planned for later. The developers
   are a partnership of the airport group, the City Council, a public pension fund and a
   construction company. The campus website promises extensive public realm and green
   spaces, but describes them mainly as a benefit for people who work there.
