@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/deansgate-square
 name: Deansgate Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -22,7 +22,11 @@ ownership:
   sources: [s4]
 access:
   basis: unknown
-  sources: []
+  free_to_enter: "yes"
+  closures: >-
+    Events can take up part of the square. An indoor curling venue stood there in the
+    winter of 2025 to 2026
+  sources: [s6, s7, s8]
 sources:
   s1:
     kind: council_report
@@ -61,17 +65,48 @@ sources:
     url: https://confidentials.com/manchester/deansgate-square-gets-the-public-realm-right
     document_date: 2021-06-02
     checked: 2026-12-22
+  s6:
+    kind: other
+    title: The Curling Club
+    publisher: Renaker
+    url: https://renaker.com/event/the-curling-club/
+    document_date: 2025-10-01
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Eight and a half new public spaces for Manchester city centre
+    publisher: Manchester Confidential
+    url: https://confidentials.com/manchester/eight-new-public-spaces-for-manchester-city-centre-theyre-already-here
+    document_date: 2022-01-12
+    checked: 2026-12-23
+  s8:
+    kind: other
+    title: Christmas on the Square
+    publisher: Renaker
+    url: https://renaker.com/event/christmas-on-the-square/
+    document_date: 2026-11-13
+    checked: 2026-12-23
+  s9:
+    kind: other
+    title: Screen on The Square
+    publisher: Renaker
+    url: https://renaker.com/event/screen-on-the-square/
+    document_date: 2025-06-16
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A square between residential towers next to the River Medlock, south of Deansgate
-  station and north of the Mancunian Way, with commercial units at the foot of the towers.
-  A 2025 officer report calls it an area of public realm, with vehicle access controlled
-  by bollards. On 28 October 2025 the council allowed a temporary marquee for indoor
-  curling on the square until 28 February 2026, and the report says public access around
-  the square would be kept during its construction. The ownership certificate for that
-  application names a company as an owner of the marquee site. In a June 2021 article the
-  developer said the square might be privately managed but was definitely public realm, and
-  very much open to the public. The documents read do not set opening hours or state a
-  legal right of public access to the square.
+  station and north of the Mancunian Way, with commercial units at the foot of the
+  towers. It opened in 2021 and has a wall that tells the history of the site. In
+  January 2022 a newspaper counted it among new privately owned public spaces that are
+  open to all, with street furniture and no need to spend money. The developer runs
+  public events there, such as open-air films in summer and Christmas sessions from 16
+  to 20 December 2026. A 2025 officer report calls the square an area of public realm,
+  with vehicle access controlled by bollards. The ownership certificate for that
+  application (143404/FO/2025, a temporary marquee) names a company as an owner of the
+  marquee site. In a June 2021 article the developer said the square might be privately
+  managed but was definitely public realm, and very much open to the public. The
+  documents read do not set opening hours or state a legal right of public access to the
+  square.

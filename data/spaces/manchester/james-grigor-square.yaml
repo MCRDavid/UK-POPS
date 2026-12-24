@@ -1,4 +1,4 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/james-grigor-square
 name: James Grigor Square
@@ -17,7 +17,7 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
-  sources: []
+  sources: [s5, s6]
 sources:
   s1:
     kind: decision_notice
@@ -50,12 +50,27 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s5:
+    kind: other
+    title: Host your event
+    publisher: First Street
+    url: https://www.firststreetmanchester.com/host-your-event/
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: House of Social Summer Wellness Series
+    publisher: First Street
+    url: https://www.firststreetmanchester.com/events/house-of-social-summer-wellness-series/
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
-  A square with lawns and trees beside River Street, on the First Street estate. A 2023
-  planning statement calls it public green space, well used at lunchtimes and for outdoor
-  screenings and family events. In April 2023 the council gave permission until 11 April
-  2025 for a marketing suite on part of it; whether that is still there was not checked.
-  The documents read do not set a legal right of public access.
+  A square with lawns and trees beside River Street, on the First Street estate. The
+  estate says it has hosted summer screenings and pop-up events, and invites people to
+  apply to hold events there. Exercise classes were held on the grass in August 2026. A
+  2023 planning statement calls it public green space, well used at lunchtimes and for
+  outdoor screenings and family events. In April 2023 the council gave permission until
+  11 April 2025 for a marketing suite on part of it; the pages read do not say whether
+  that is still there. The documents read do not set opening hours or a legal right of
+  public access.

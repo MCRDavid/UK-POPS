@@ -1,10 +1,10 @@
-# Sources read on 21 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/square-gardens-first-street
 name: Square Gardens, First Street
 other_names: [Plot 11 First Street, First Street South]
 council: manchester
-status: unknown
+status: partly_open
 space_type: square
 level: ground
 location:
@@ -18,7 +18,7 @@ ownership:
   sources: [s1, s2, s3]
 access:
   basis: unknown
-  sources: []
+  sources: [s10]
 sources:
   s1:
     kind: decision_notice
@@ -90,14 +90,46 @@ sources:
     publisher: HM Land Registry
     url: https://use-land-property-data.service.gov.uk/datasets/ccod
     checked: 2026-12-21
+  s10:
+    kind: other
+    title: Square Gardens
+    publisher: SimpsonHaugh
+    url: https://simpsonhaugh.com/projects/square-gardens
+    checked: 2026-12-23
+  s11:
+    kind: news
+    title: Sign-off for Downing's 29-storey Manchester PBSA
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/sign-off-for-downings-29-storey-manchester-pbsa/
+    document_date: 2026-12-22
+    checked: 2026-12-23
+  s12:
+    kind: news
+    title: Downing's co-living 'blueprint' reaches full occupancy
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/downings-co-living-blueprint-reaches-full-occupancy/
+    document_date: 2025-09-19
+    checked: 2026-12-23
+  s13:
+    kind: news
+    title: Downing moves forward with First Street resi
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=465363
+    document_date: 2019-09-26
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-21
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square and a park planned among four residential buildings south of First
-  Street, approved on 9 March 2021 (125573/FO/2019). Condition 10 covers the public realm,
-  including how its publicly accessible areas are managed; the council approved those
-  details for the first phase on 2 July 2025. A new design for the last building, approved
-  on 18 December 2026 (138831/FO/2023), makes the park larger. The section 106 agreement
-  says companies own or lease parts of the site and the council owns the freehold of
-  another part. The documents read do not set a legal right of public access.
+  A public square, a park and a walking street among residential buildings south of
+  First Street, approved on 9 March 2021 (125573/FO/2019). It replaced a 2016 scheme for
+  the same plot (111170/FO/2016/C1) that was never built. The first buildings were
+  finished between 2024 and 2025. The architects list the scheme as completed in
+  September 2024 and say 5,800 of its 9,900 square metres of new landscape are open to
+  the public. The rest is for residents. The last building was approved on 18 December
+  2026 (138831/FO/2023), with a design that makes the park larger; its plot was reported
+  as vacant that month. Condition 10 covers the public realm, including how its publicly
+  accessible areas are managed, and the council approved those details for the first
+  phase on 2 July 2025. The section 106 agreement says companies own or lease parts of
+  the site and the council owns the freehold of another part. The documents read do not
+  set a legal right of public access.
