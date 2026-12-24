@@ -7,10 +7,15 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/27942600
+  osm_point: way/726879344
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Chippenham
-    Road (way 27942600, read 23 December 2026)
+    Placed in the middle of the garden mapped as Chippenham Road Community Garden
+    (OpenStreetMap way 726879344)
+  accuracy: exact
+  outline:
+    osm: [way/726879344]
+    source: s3
+    how_drawn: The garden mapped in OpenStreetMap as Chippenham Road Community Garden
 ownership:
   type: unknown
   manager: A housing association (as planned in 2012)
@@ -41,10 +46,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Chippenham Road (OpenStreetMap way 27942600)
+    title: Community garden, Chippenham Road (OpenStreetMap way 726879344)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27942600
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/726879344
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

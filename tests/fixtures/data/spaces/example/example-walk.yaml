@@ -17,6 +17,8 @@ access:
   basis: unknown
   free_to_enter: "yes"
   step_free: partly
+  step_free_note: Steps at the west end; a ramp at the east end
+  step_free_source: v1
   rules:
     - text: Dogs on leads
       source: v1

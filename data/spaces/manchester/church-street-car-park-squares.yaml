@@ -7,11 +7,11 @@ status: proposed
 space_type: square
 level: ground
 location:
-  osm_point: way/450777081
+  osm_point: way/30909679
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Red Lion Street
-    (way 450777081, read 22 December 2026), a street near the site, not at the planned
-    squares themselves
+    Placed on the Church Street car park, where the squares are planned (OpenStreetMap way
+    30909679)
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s2]
@@ -34,10 +34,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Red Lion Street (OpenStreetMap way 450777081)
+    title: Church Street (OpenStreetMap way 30909679)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/450777081
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/30909679
+    checked: 2026-12-24
   s4:
     kind: planning_application
     title: Covering letter for PLA-2026-002526 (Church Street car park)

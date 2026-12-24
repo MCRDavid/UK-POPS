@@ -17,9 +17,12 @@ ownership:
 access:
   basis: unknown
   free_to_enter: "yes"
+  hours_kind: set
   hours: Sunday to Thursday, 10am to 4pm
   closures: Some days for private events, and a festive break
   step_free: "yes"
+  step_free_note: The venue says it is fully accessible for wheelchairs and buggies
+  step_free_source: s3
   sources: [s3]
 sources:
   s1:

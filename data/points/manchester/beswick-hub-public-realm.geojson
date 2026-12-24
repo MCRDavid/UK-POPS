@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/beswick-hub-public-realm",
-  "osm": "node/11056991661",
-  "read": "2026-12-23",
+  "osm": "way/948853342",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.1965851,
-   53.4780498
+   -2.1962752,
+   53.4781217
   ]
  }
 }

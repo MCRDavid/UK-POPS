@@ -18,6 +18,9 @@ ownership:
 access:
   basis: unknown
   step_free: "yes"
+  step_free_note: >-
+    Organisers of a 2025 walk said there is wheelchair access from Nicholas Street
+  step_free_source: s5
   sources: [s5, s4]
 sources:
   s1:

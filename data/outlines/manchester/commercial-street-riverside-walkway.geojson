@@ -1,0 +1,57 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/commercial-street-riverside-walkway",
+  "osm": [
+   "way/1272707148"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.249922,
+    53.4726954
+   ],
+   [
+    -2.2503056,
+    53.4725946
+   ],
+   [
+    -2.2504997,
+    53.4725487
+   ],
+   [
+    -2.2506538,
+    53.4725285
+   ],
+   [
+    -2.2508248,
+    53.4725267
+   ],
+   [
+    -2.2509434,
+    53.472556
+   ],
+   [
+    -2.2510558,
+    53.4726331
+   ],
+   [
+    -2.2511837,
+    53.4727504
+   ],
+   [
+    -2.250807,
+    53.4729246
+   ],
+   [
+    -2.2507827,
+    53.4729358
+   ]
+  ]
+ }
+}

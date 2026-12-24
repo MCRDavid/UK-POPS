@@ -7,11 +7,12 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1046230724
+  osm_point: way/1076990936
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Abercromby
-    pub on Bootle Street (way 1046230724, read 22 December 2026), which stands within the St
-    Michael's scheme, not at the square itself
+    Placed in the middle of the part of the St Michael's site still mapped as being built,
+    beside the Abercromby pub (OpenStreetMap way 1076990936). The square is next to the pub,
+    but its edges are not mapped yet
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -29,10 +30,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: the pub on Bootle Street (OpenStreetMap way 1046230724)
+    title: St Michael's (OpenStreetMap way 1076990936)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1046230724
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1076990936
+    checked: 2026-12-24
   s3:
     kind: decision_notice
     title: Decision notice for application 125549/JO/2019 (St Michael's)

@@ -18,6 +18,9 @@ ownership:
 access:
   basis: unknown
   step_free: "yes"
+  step_free_note: >-
+    Planned in 2011 with level access from the footpath and across the garden
+  step_free_source: s2
   sources: [s2, s4]
 sources:
   s1:

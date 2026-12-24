@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   step_free: partly
+  step_free_note: >-
+    Plans in 2009 asked for slopes no steeper than 1 in 20. The designers say the canal
+    bridge is fully accessible, but the space also steps down to the canal
+  step_free_source: s3
   sources: [s1, s3]
 sources:
   s1:

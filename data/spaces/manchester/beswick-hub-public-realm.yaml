@@ -6,11 +6,23 @@ status: open
 space_type: other
 level: ground
 location:
-  osm_point: node/11056991661
+  osm_point: way/948853342
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Beswick Library
-    (node 11056991661, read 23 December 2026), a building the space surrounds, not at the
-    space itself
+    Placed on the paths mapped between the front of the building and Grey Mare Lane
+  accuracy: exact
+  outline:
+    osm:
+      - way/948853342
+      - way/948853332
+      - way/948853337
+      - way/948853335
+      - way/948853336
+      - way/154573700
+    source: s2
+    how_drawn: >-
+      Approximate: the paths and ground between the front of the building and Grey Mare
+      Lane, as far as the junction with Sunny Lowry Road
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -25,10 +37,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Beswick Library (OpenStreetMap node 11056991661)
+    title: Map of Public space at Beswick Hub, Grey Mare Lane (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/11056991661
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47812/-2.19628
+    checked: 2026-12-24
   s3:
     kind: news
     title: New leisure centre opens at Beswick community hub

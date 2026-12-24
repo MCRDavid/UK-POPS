@@ -24,6 +24,9 @@ ownership:
 access:
   basis: unknown
   step_free: partly
+  step_free_note: >-
+    A July 2026 report describes accessible paths, and some walkways with steps
+  step_free_source: s4
   sources: [s4, s5]
 sources:
   s1:

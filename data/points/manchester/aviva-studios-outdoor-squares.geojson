@@ -2,14 +2,14 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/aviva-studios-outdoor-squares",
-  "osm": "way/1089886229",
-  "read": "2026-12-22",
+  "osm": "way/1185821484",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2577281,
+   -2.2588124,
    53.478171
   ]
  }

@@ -22,11 +22,16 @@ ownership:
   sources: [s4, s6]
 access:
   basis: planning_condition
+  hours_kind: daylight
   hours: >-
     Open every day, and closed after sundown each night, says the park's own page (read
     23 December 2026). It says the hours change through the seasons. The council's
     approval of 12 January 2023 ties the hours to dusk and dawn
   step_free: "yes"
+  step_free_note: >-
+    A 2023 festival page calls the park wheelchair accessible, with smooth concrete
+    paths and metal bridges
+  step_free_source: s7
   rules:
     - text: No barbecues, alcohol, gazebos, tents or large structures
       source: s6

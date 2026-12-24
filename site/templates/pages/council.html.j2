@@ -1,5 +1,5 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import space_row, icon with context %}
+{% from "macros.html.j2" import area_rules, icon, space_row with context %}
 {% block main %}
 {% set short = council_short(council.name) %}
 <nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li></ol></nav>
@@ -18,6 +18,11 @@
 </ul>
 {% endif %}
 {% endfor %}
+{% endif %}
+
+{% if council.area_rules %}
+<h2>Rules across {{ short }}</h2>
+{{ area_rules(council) }}
 {% endif %}
 
 <h2>Where its planning documents are</h2>

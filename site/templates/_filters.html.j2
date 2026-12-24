@@ -79,6 +79,28 @@
         {% endfor %}
       </select>
     </div>
+    {% if filters.hours %}
+    <div class="filter">
+      <label for="filter-hours">When it is open</label>
+      <select id="filter-hours" name="hours">
+        <option value="">Any</option>
+        {% for key in filters.hours %}
+        <option value="{{ key }}">{{ labels.hours[key] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+    {% if filters.has %}
+    <div class="filter">
+      <label for="filter-has">What is there</label>
+      <select id="filter-has" name="has">
+        <option value="">Anything</option>
+        {% for key in filters.has %}
+        <option value="{{ key }}">{{ labels.has[key] }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
     {% if filters.levels %}
     <div class="filter">
       <label for="filter-level">Level</label>

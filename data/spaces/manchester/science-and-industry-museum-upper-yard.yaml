@@ -19,11 +19,14 @@ access:
   basis: unknown
   free_to_enter: "yes"
   booking: recommended
+  hours_kind: set
   hours: The museum is open 10am to 5pm daily. No separate hours were found for the yard
   closures: >-
     The museum closes from 24 to 26 December and on 1 January. The 1830 viaduct, station
     and warehouse are closed for repairs
   step_free: "yes"
+  step_free_note: An October 2025 report says the yard now gives accessible routes
+  step_free_source: s6
   sources: [s4, s5, s6, s7, s8]
 sources:
   s1:

@@ -194,7 +194,25 @@ def test_site_checked_needs_a_site_visit():
     data["verification"]["level"] = "site_checked"
     del data["sources"]["s2"]
     data["access"]["rules"] = []
+    data["features"] = []
     refused(data, "site_checked needs a site_visit")
+
+
+def test_step_free_hours_and_features_need_a_source():
+    data = copy.deepcopy(WALK)
+    del data["access"]["step_free_source"]
+    refused(data, "step-free access needs step_free_source")
+    data["access"]["step_free_source"] = "s9"
+    refused(data, "access.step_free_source names source 's9'")
+    data = copy.deepcopy(WALK)
+    data["access"]["hours_kind"] = "always"
+    refused(data, "need a source id in sources")
+    data = square()
+    data["features"][0]["source"] = "s9"
+    refused(data, "features names source 's9'")
+    data = square()
+    data["features"][0]["kind"] = data["features"][1]["kind"]
+    refused(data, "features lists the same kind twice")
 
 
 # Rule 4: organisations only.

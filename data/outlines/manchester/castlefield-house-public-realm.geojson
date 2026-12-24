@@ -1,0 +1,61 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/castlefield-house-public-realm",
+  "osm": [
+   "way/29449838",
+   "way/616643053"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.252834,
+     53.476409
+    ],
+    [
+     -2.252954,
+     53.47623
+    ],
+    [
+     -2.252562,
+     53.476086
+    ],
+    [
+     -2.252457,
+     53.476104
+    ],
+    [
+     -2.252447,
+     53.47612
+    ],
+    [
+     -2.252537,
+     53.476143
+    ],
+    [
+     -2.252463,
+     53.476245
+    ],
+    [
+     -2.252768,
+     53.476322
+    ],
+    [
+     -2.252723,
+     53.476386
+    ],
+    [
+     -2.252834,
+     53.476409
+    ]
+   ]
+  ]
+ }
+}

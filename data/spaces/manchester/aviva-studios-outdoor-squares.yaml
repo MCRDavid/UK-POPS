@@ -7,11 +7,18 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/1089886229
+  osm_point: way/1185821484
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Aviva Studios
-    (way 1089886229, read 22 December 2026), the building the squares belong to, not at the
-    squares themselves
+    Placed on the open ground between Aviva Studios and the River Irwell, where River Square
+    is. City Square is on the other side of the building
+  accuracy: exact
+  outline:
+    osm: [way/1089886229, way/1507754168, way/1369685227]
+    source: s3
+    how_drawn: >-
+      Approximate: the open ground between Aviva Studios and the River Irwell (River Square)
+      and the paved area mapped east of the building (City Square)
+    approximate: true
 ownership:
   type: public_body
   how_known: applicant
@@ -52,10 +59,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Aviva Studios (OpenStreetMap way 1089886229)
+    title: Map of River Square and City Square, Aviva Studios (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1089886229
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47817/-2.25881
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision on details for application CDN/23/0381 (Factory, now Aviva Studios)

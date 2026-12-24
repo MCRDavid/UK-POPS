@@ -21,6 +21,7 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  hours_kind: daylight
   hours: Daylight hours, as described in a council report of early 2025
   sources: [s3]
 sources:

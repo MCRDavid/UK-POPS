@@ -6,10 +6,11 @@ status: approved
 space_type: route
 level: ground
 location:
-  point: [-2.239114, 53.470933]
+  osm_point: way/1510264814
   how_placed: >-
-    Placed at the centre of postcode M15 6BH, the address on the decision notice
-    (postcodes.io, read 13 December 2026), not at the public realm itself
+    Placed on the site where the library is being built, between the Mancunian Way and All
+    Saints Park (OpenStreetMap way 1510264814). The public realm will be around the building
+  accuracy: nearby
 ownership:
   type: university
   sources: [s4]
@@ -67,6 +68,12 @@ sources:
     publisher: Manchester Metropolitan University
     url: https://www.mmu.ac.uk/about-us/our-campus/investment/our-new-library
     checked: 2026-12-23
+  s8:
+    kind: openstreetmap
+    title: Map of the area (OpenStreetMap way 1510264814)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1510264814
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

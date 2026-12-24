@@ -15,8 +15,10 @@ access:
   basis: customers_only
   free_to_enter: "no"
   booking: recommended
+  hours_kind: set
   hours: "10:00 to 22:00 every day"
   step_free: "yes"
+  step_free_source: l1
   sources: [l1]
 sources:
   l1:

@@ -21,8 +21,12 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  hours_kind: always
   hours: Open at all times (s1)
   step_free: "no"
+  step_free_note: >-
+    Steep paths make access hard for wheelchair users, says the charity that runs it
+  step_free_source: s1
   rules:
     - text: Dogs must be kept under effective control.
       source: s1

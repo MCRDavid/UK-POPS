@@ -7,11 +7,17 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/325259852
+  osm_point: way/1118893549
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Brennock
-    Close (way 325259852, read 23 December 2026), beside the site, not at the park
-    itself
+    Placed in the middle of the small park mapped at the corner of Bell Crescent and
+    Brennock Close (OpenStreetMap way 1118893549)
+  accuracy: exact
+  outline:
+    osm: [way/1118893549]
+    source: s2
+    how_drawn: >-
+      The small park mapped in OpenStreetMap at the corner of Bell Crescent and Brennock
+      Close
 ownership:
   type: private
   how_known: applicant
@@ -34,10 +40,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Brennock Close (OpenStreetMap way 325259852)
+    title: Brennock Close pocket park, Beswick (OpenStreetMap way 1118893549)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/325259852
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1118893549
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24
