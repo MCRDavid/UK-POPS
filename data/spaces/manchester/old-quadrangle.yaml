@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/old-quadrangle
 name: Old Quadrangle, University of Manchester
 council: manchester
@@ -12,9 +12,11 @@ location:
     Building (way 79714496, read 23 December 2026), the building beside the quadrangle
 ownership:
   type: unknown
+  manager: The University of Manchester's estates team
+  sources: [s1]
 access:
   basis: unknown
-  sources: []
+  sources: [s5]
 sources:
   s1:
     kind: other
@@ -41,12 +43,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/79714496
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: Old Quad upgrade and improvement works over the coming weeks
+    publisher: The University of Manchester (StaffNet)
+    url: https://www.staffnet.manchester.ac.uk/news/display/?id=33775
+    document_date: 2026-03-26
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   The university's oldest courtyard, reached under the arch on Oxford Road. It was a car
   park for more than 70 years and reopened on 21 June 2024 with a lawn, 16 new trees and
-  seats. The university says it hopes the space will benefit staff, students and the wider
-  community who visit. Whether it is closed at certain times was not checked. The pages read
-  do not say who owns it or state a legal right of public access.
+  seats, in a project run by the university's estates team. The university says it hopes
+  the space will benefit staff, students and the wider community who visit. During
+  planting work in spring 2026 the main footpaths stayed open. The pages read do not say
+  who owns the land, whether the gates are ever closed, or state a legal right of public
+  access.

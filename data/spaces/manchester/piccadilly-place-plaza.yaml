@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/piccadilly-place-plaza
 name: Piccadilly Place plaza
@@ -14,8 +14,8 @@ location:
 ownership:
   type: private
   how_known: applicant
-  manager: A property company (as of 2017)
-  sources: [s1, s2]
+  manager: Property Alliance Group (asset manager for Piccadilly Place in 2021)
+  sources: [s1, s2, s6]
 access:
   basis: unknown
   sources: []
@@ -57,9 +57,22 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/450777090
     checked: 2026-12-22
+  s6:
+    kind: news
+    title: Ares finally offloads £143m Piccadilly Place
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/ares-finally-offloads-143m-piccadilly-place/
+    document_date: 2021-07-28
+    checked: 2026-12-23
+  s7:
+    kind: listing
+    title: Traditional office to let in Piccadilly Place, Manchester
+    publisher: Rightmove (letting agent's particulars)
+    url: https://rightmove.co.uk/properties/80013800
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A paved square between the office blocks of Piccadilly Place, crossed by tram tracks.
   A footbridge over London Road links it to Piccadilly station. The council approved new
@@ -67,4 +80,6 @@ summary: >-
   maintenance strategy for the area was agreed. The applicant was a company, and its
   planning statement calls the plaza a key area of public realm and says the company
   manages it. The statement also says no public rights of way affect the site. The
-  documents read do not set a legal right of public access.
+  offices changed hands in 2021, and a more recent letting advert calls the plaza a
+  privately managed outdoor space for the people who work there. The documents read do
+  not set a legal right of public access.

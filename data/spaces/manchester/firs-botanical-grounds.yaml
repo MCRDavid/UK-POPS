@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/firs-botanical-grounds
 name: The Firs Botanical Grounds, Fallowfield
 council: manchester
@@ -13,10 +13,13 @@ location:
     as the address, not at the garden itself
 ownership:
   type: unknown
+  manager: The University of Manchester
+  sources: [s4]
 access:
   basis: unknown
+  free_to_enter: "yes"
   hours: Open days only, such as 24 April 2026, 10am to 3pm
-  sources: [s1]
+  sources: [s1, s4, s5]
 sources:
   s1:
     kind: other
@@ -38,11 +41,26 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/23014096
     checked: 2026-12-22
+  s4:
+    kind: listing
+    title: "Lost Gardens of Fallowfield: Botanical Grounds open days"
+    publisher: The University of Manchester
+    url: https://events.manchester.ac.uk/event/event:z217-m988hkvm-nqm6wd
+    document_date: 2025-04-25
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Lost gardens of Fallowfield
+    publisher: The University of Manchester
+    url: https://www.socialresponsibility.manchester.ac.uk/all-news/lost-gardens-of-fallowfield/
+    document_date: 2024-05-22
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A university research garden in Fallowfield with greenhouses and an old plant collection.
-  The public can visit on open days, and the university says it hopes to turn the site into
-  a botanical garden for the city. The pages read do not state a legal right of public
-  access.
+  A university research garden in Fallowfield with greenhouses and an old plant
+  collection. The public can visit on free open days, such as 24 April 2026, and the
+  university gives a contact for arranging a visit at other times. It says it hopes to
+  turn the site into a botanical garden for the city. The pages read do not say who owns
+  the land or state a legal right of public access.

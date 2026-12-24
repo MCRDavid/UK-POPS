@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/blackfriars-riverside-terrace
 name: Riverside terrace and walkway by the Renaissance Hotel site (approved)
@@ -16,11 +16,7 @@ ownership:
   type: private
   sources: [s3]
 access:
-  basis: unknown
-  hours: >-
-    Hours not published yet. Condition 8(h) asks for a strategy that sets when the
-    walkway and public realm would be open to people who do not live there. The
-    committee report expects lockable gates to close the walkway at night
+  basis: planning_condition
   sources: [s1, s2]
 sources:
   s1:
@@ -51,20 +47,31 @@ sources:
     clause: Recital 2 (who holds the land)
     checked: 2026-12-22
   s4:
+    kind: news
+    title: PAG secures Gateway 2 nod for One Cathedral Square
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/pag-secures-gateway-2-nod-for-one-cathedral-square/
+    document_date: 2026-02-05
+    checked: 2026-12-23
+  s5:
     kind: openstreetmap
     title: Map of the area (OpenStreetMap way 1004787143)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1004787143
     checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   A river terrace and walkway approved on 28 February 2023 with 300 flats north of the
   Renaissance Hotel on Blackfriars Street (132088/FO/2021). The committee report
   describes a publicly accessible terrace beside the River Irwell and a walkway to
-  Victoria Bridge Street, with steps, lifts and gates that can be locked at night. The
-  homes may not be occupied until the walkway and public realm are finished. The section
-  106 agreement says a company holds the site on a long underlease and the council owns
-  the freehold. That agreement covers affordable housing, not access. Whether building
-  has started was not checked.
+  Victoria Bridge Street, with steps, lifts and gates that can be locked at night.
+  Condition 8(h) asks for a strategy that sets the hours when the walkway and public
+  realm would be open to people who do not live there, and who would manage them. Those
+  hours were not found. The homes may not be occupied until the walkway and public realm
+  are finished, and condition 29 asks for full disabled access. The section 106
+  agreement says a company holds the site on a long underlease and the council owns the
+  freehold. That agreement covers affordable housing, not access. In February 2026 the
+  scheme, now called One Cathedral Square, had building safety approval but had not
+  started.

@@ -1,8 +1,8 @@
-# Sources read on 13 December 2026 from the council's own register; linked, never copied.
+# Sources read in December 2026 (each source gives its date).
 id: manchester/piccadilly-gardens
 name: Piccadilly Gardens
 council: manchester
-status: unknown
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -22,7 +22,10 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    Fenced off for rebuilding. About half was closed from 9 March 2026 and the rest was
+    due to close later that year. The council expects to finish in 2027
+  sources: [s4, s5, s6, s7]
 sources:
   s1:
     kind: decision_notice
@@ -45,13 +48,51 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/3485876
     checked: 2026-12-14
+  s4:
+    kind: news
+    title: Piccadilly Gardens to be fenced off for 18 months
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/piccadilly-gardens-to-be-fenced-off-for-18-months/
+    document_date: 2026-01-28
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Transformation of Piccadilly Gardens set to begin
+    publisher: About Manchester
+    url: https://aboutmanchester.co.uk/transformation-of-piccadilly-gardens-set-to-begin/
+    document_date: 2026-03-10
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Work starts on Piccadilly Gardens overhaul
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/work-starts-on-piccadilly-gardens-overhaul/
+    document_date: 2026-11-30
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: >-
+      Can Manchester put the gardens back into Piccadilly Gardens? This is how it could
+      look in 2027
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/piccadilly-gardens-redevelopment-timeline
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: November start for Piccadilly Gardens revamp
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/november-start-for-piccadilly-gardens-revamp/
+    document_date: 2026-09-25
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-13
+  last_reviewed: 2026-12-24
 summary: >-
-  A city centre open space. On 25 September 2026 the council approved its own application
-  to redevelop the gardens, with public open space, events, play space, a lawn and new
-  landscaping, and the removal of the fountain. Conditions require a 30-year landscape
-  management plan, full disabled access to the walkways and lawn, and an event management
-  strategy with hours for events. The decision notice does not say who owns the land or
-  set general opening hours. Whether works have started is not known.
+  A city centre open space of about 2.3 acres. On 25 September 2026 the council approved
+  its own application (PLA-2026-001348) to redevelop the gardens, with public open
+  space, events, play space, a lawn and new landscaping, and the removal of the
+  fountain. Work was under way by the end of November 2026, and the council expects to
+  finish in 2027. Conditions require a 30-year landscape management plan, full disabled
+  access to the walkways and lawn, and an event management strategy with hours for
+  events. The decision notice does not say who owns the land or set general opening
+  hours.
