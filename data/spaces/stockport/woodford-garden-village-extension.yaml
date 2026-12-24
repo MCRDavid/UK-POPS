@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/woodford-garden-village-extension
 name: Open space planned at the Woodford Garden Village extension
 council: stockport
@@ -12,11 +12,13 @@ location:
     Garden Village (node 9499135620, read 23 December 2026), so this point is only a
     rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: A management company, still to be set up
+  sources: [s3]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  sources: [s3, s4]
 sources:
   s1:
     kind: news
@@ -32,11 +34,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/9499135620
     checked: 2026-12-23
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for land at Woodford Aerodrome, 13 February 2026
+    publisher: Stockport Council and the landowner (copy in the inquiry library)
+    url: https://programmeofficers.co.uk/Woodford/InquiryDocs/ID18.pdf
+    planning_reference: DC/094533
+    clause: Schedule 4, paragraphs 1 to 3; clause 1, Public Open Space
+    document_date: 2026-02-13
+    checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: >-
+      Appeal decision: land at Woodford Aerodrome, Stockport
+    publisher: Planning Inspectorate (copy in the inquiry library)
+    url: https://programmeofficers.co.uk/Woodford/WoodfordAppealDecision.pdf
+    planning_reference: APP/C4235/W/25/3373210
+    clause: Paragraphs 52, 73 and 74
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  About 36 acres of public open space planned with 540 homes next to Woodford Garden
-  Village. A planning inspector allowed the scheme on appeal. In November 2026 the
-  council lost a further court hearing about that decision and was considering what to
-  do next.
+  Public open space planned with 540 homes next to Woodford Garden Village, about 14.65
+  hectares (36 acres) including two allotment areas. A planning inspector allowed the
+  scheme on appeal. The planning agreement says the open space for each stage must be
+  laid out and ready to use within 12 months of the first home there being lived in. A
+  management company must look after it for good, and the landowner must do so if there
+  is no company. The agreement leaves the details to a strategy that the council must
+  approve for each stage. In November 2026 the council lost a further court hearing
+  about the decision and was considering what to do next. Nothing is open yet.

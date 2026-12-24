@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/weir-mill-squares
 name: Weir Mill squares
 council: stockport
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -11,8 +11,9 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Weir Mill
     (way 951660317, read 23 December 2026), the mill beside the squares
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  sources: [s4]
 access:
   basis: unknown
   sources: []
@@ -40,11 +41,33 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/951660317
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: First commercial operators open at Weir Mill
+    publisher: Marketing Stockport
+    url: https://marketingstockport.co.uk/news/first-commercial-operators-open-at-weir-mill/
+    document_date: 2026-08-21
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Capital & Centric confirms Stockport mill purchase
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/capital-centric-confirms-stockport-mill-purchase/
+    document_date: 2020-05-19
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: Weir Mill
+    publisher: Stockport Mayoral Development Corporation
+    url: https://stockportmdc.co.uk/projects/weir-mill/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   New squares at a restored mill beside the River Mersey and Stockport's viaduct. The
-  developer describes a courtyard with trees and places to eat, and a second square by
-  the water that opens up access to the river. The homes were being let when the page
-  was read.
+  first bars and businesses opened in August 2026, along with new courtyards, riverside
+  spaces and public areas. The main one, Weaver's Square, sits under the viaduct and
+  keeps the iron columns of the old weaving shed. It is planned as a place for live
+  music, markets, street food and eating outside. A private developer bought the mill in
+  2020.

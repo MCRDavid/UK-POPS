@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/stockport-exchange-square
 name: Stockport Exchange square
 council: stockport
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -12,8 +12,9 @@ location:
     Exchange (way 1258441382, read 23 December 2026), so this point is only a rough
     guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s3, s4]
 access:
   basis: unknown
   sources: []
@@ -31,11 +32,35 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1258441382
     checked: 2026-12-23
+  s3:
+    kind: council_report
+    title: Statement of Case, Stockport Exchange compulsory purchase order
+    publisher: Stockport Council
+    url: https://live-iag-static-assets.s3.eu-west-1.amazonaws.com/pdf/Stockport+Exchange+CPO/SE+CPO+Statement+of+Case/D+Compulsory+purchase+order+and+related+documents/D7+Statement+of+Case.pdf
+    clause: Paragraphs 4.4, 4.14, 5.1 and 6.5.3
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Vitality signs largest Stockport Exchange deal to date
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/vitality-signs-largest-stockport-exchange-deal-to-date/
+    document_date: 2025-12-16
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: >-
+      Stockport’s town centre transformation: for all of us, across the borough
+    publisher: Stockport Council
+    url: https://www.stockport.gov.uk/news/stockports-town-centre-transformation-for-all-of-us-across-the-borough
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A public square and outdoor spaces at the Stockport Exchange offices, next to the
-  railway station. In 2024 the developer asked people how the square could be used, for
-  example for live music, food and drink, or sitting in green space. The council is a
-  partner in the scheme, so the land may be council owned.
+  railway station. The council bought most of the site in 2011 and has worked with a
+  private developer on it since 2012. Four of the eight stages are finished, with
+  offices, a hotel, car parks and outdoor space, and the council lists the new public
+  square among them. In 2024 the developer asked people how the square could be used,
+  for example for live music, food and drink, or sitting in green space. Another square
+  is planned with the fifth stage.

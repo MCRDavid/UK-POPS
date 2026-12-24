@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/stopford-park-art-park
 name: Art Park, Stopford Park
 council: stockport
@@ -32,11 +32,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/239086714
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Cityheart completes first 62 flats of £145m Stopford Park
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/cityheart-completes-first-62-flats-of-145m-stopford-park/
+    document_date: 2026-12-02
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped Art Park planned between four buildings on the former Stockport College
   site. The developer, which bought the site in 2023, said the gardens would be there
-  for everyone to enjoy. In July 2024 it expected the scheme to open in stages during
-  2026.
+  for everyone to enjoy. The first 62 flats were finished by December 2026, with more
+  due in early 2027. The Art Park was still to come.
