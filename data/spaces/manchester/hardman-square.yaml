@@ -23,7 +23,7 @@ location:
     approximate: true
 ownership:
   type: private
-  manager: Spinningfields Management Company (as described in 2017)
+  manager: The Spinningfields estate's management company (as described in 2017)
   sources: [s6, s4, s5]
 access:
   basis: unknown

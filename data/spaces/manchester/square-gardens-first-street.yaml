@@ -16,7 +16,9 @@ location:
 ownership:
   type: private
   how_known: applicant
-  sources: [s1, s2, s3]
+  manager: >-
+    The building manager's own team, with outside contractors (as planned in 2025)
+  sources: [s1, s2, s3, s4]
 access:
   basis: unknown
   step_free_note: >-
@@ -24,13 +26,6 @@ access:
     Not checked on site
   step_free_source: s1
   sources: [s10]
-features:
-  - kind: planting
-    note: Trees and open green space, as planned
-    source: s7
-  - kind: seating
-    note: As planned
-    source: s7
 sources:
   s1:
     kind: decision_notice

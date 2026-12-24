@@ -26,21 +26,13 @@ ownership:
   sources: [s4, s5]
 access:
   basis: unknown
+  step_free_note: >-
+    A 2022 design statement says level access across the square would be kept
+  step_free_source: s8
   rules:
     - text: Dogs must be on a lead (the estate's rule for its gardens)
       source: s5
   sources: [s5]
-features:
-  - kind: seating
-    source: s2
-  - kind: planting
-    source: s2
-  - kind: lighting
-    note: New lighting columns, in the plans approved in 2023
-    source: s1
-  - kind: cycle_parking
-    note: In the plans approved in 2023
-    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -92,6 +84,14 @@ sources:
     url: https://www.placenorthwest.co.uk/angel-square-landscape-takes-shape/
     document_date: 2012-09-03
     checked: 2026-12-23
+  s8:
+    kind: planning_application
+    title: Design and access statement for 135551/FO/2022 (Angel Square)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNlSQIA1
+    planning_reference: 135551/FO/2022
+    clause: Access
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

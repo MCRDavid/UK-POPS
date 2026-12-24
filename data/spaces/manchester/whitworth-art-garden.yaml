@@ -20,7 +20,7 @@ location:
     approximate: true
 ownership:
   type: university
-  manager: The Whitworth, part of the University of Manchester
+  manager: The university's art gallery, which stands beside it
   sources: [s4, s5]
 access:
   basis: unknown

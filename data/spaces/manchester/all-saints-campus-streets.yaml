@@ -1,0 +1,110 @@
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/all-saints-campus-streets
+name: Cavendish Street and Ormond Street, All Saints campus
+other_names:
+  - Lower Ormond Street
+  - Higher Ormond Street
+council: manchester
+status: open
+space_type: route
+level: ground
+location:
+  osm_point: way/187813120
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Lower
+    Ormond Street (way 187813120, read 24 December 2026)
+  accuracy: exact
+ownership:
+  type: unknown
+  sources: [s2]
+access:
+  basis: unknown
+  step_free: "yes"
+  step_free_note: >-
+    Planned in 2020 with every route no steeper than 1 in 21, so that no ramps are
+    needed
+  step_free_source: s4
+  sources: [s1, s2, s3, s7]
+features:
+  - kind: seating
+    note: Tiered seats and benches along the walking areas, says the maker
+    source: s5
+sources:
+  s1:
+    kind: decision_notice
+    title: >-
+      Decision notice for application 128485/FO/2020 (All Saints Park and nearby
+      streets)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Prq97IAB
+    planning_reference: 128485/FO/2020
+    clause: Condition 25 (publicly accessible routes)
+    document_date: 2021-06-02
+    checked: 2026-12-24
+  s2:
+    kind: planning_application
+    title: Covering letter of 20 May 2021 for application 128485/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrUz0IAF
+    planning_reference: 128485/FO/2020
+    clause: Stopping up of the streets and the proposed condition
+    document_date: 2021-05-20
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: >-
+      Public Accessible Routes plan (drawing 1958-PLA-01-XX-DR-L-0004) for
+      128485/FO/2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrvA3IAJ
+    planning_reference: 128485/FO/2020
+    clause: >-
+      Key: routes to be kept open by the university
+    checked: 2026-12-24
+  s4:
+    kind: planning_application
+    title: >-
+      Design and access statement for 128485/FO/2020 (All Saints Park and nearby
+      streets)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PrlV4IAJ
+    planning_reference: 128485/FO/2020
+    clause: Levels and accessibility
+    checked: 2026-12-24
+  s5:
+    kind: other
+    title: All Saints Park, Manchester (case study)
+    publisher: Bailey Street Furniture Group
+    url: https://www.bsfg.co.uk/casestudy/all-saints-park-manchester
+    checked: 2026-12-24
+  s6:
+    kind: openstreetmap
+    title: Lower Ormond Street (OpenStreetMap way 187813120)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/187813120
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: Cambridge Halls redevelopment
+    publisher: Manchester Metropolitan University
+    url: https://www.mmu.ac.uk/about-us/our-campus/investment/cambridge-halls
+    document_date: 2026-02-09
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  Streets beside All Saints Park, in the middle of Manchester Metropolitan University's
+  All Saints campus, that were closed to most traffic and laid out for walking. They
+  were part of the scheme for the park that the council approved on 2 June 2021
+  (128485/FO/2020), and the makers of the new seats describe former roads turned into
+  landscaped areas for people on foot, finished in October 2024. The university planned
+  to end the streets' status as public roads, so that they could be in private
+  ownership. After comments from footpath societies it offered to keep routes open
+  instead. Condition 25 says these publicly accessible routes will be kept in
+  perpetuity, which means for good, to keep the right of public access across the site.
+  The plan it names shows the routes on Cavendish Street west of Oxford Road, Lower
+  Ormond Street and Higher Ormond Street. No page was found that shows whether the
+  change of ownership has been completed. The part of Cavendish Street west of Lower
+  Ormond Street is a different stretch, closed until September 2030 for building work.
