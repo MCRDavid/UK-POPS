@@ -12,7 +12,7 @@ the owner. Keep entries short and factual.
 - Managers are now given as a kind of organisation where naming one could point to the
   owner.
 - No new access basis in this part.
-- Next: about 50 planning records are still unread, and 45 Manchester spaces still have an
+- Next: 36 planning records are still unread, and 45 Manchester spaces still have an
   unknown status.
 
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
