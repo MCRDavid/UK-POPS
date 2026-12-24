@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/catalan-square
 name: Catalan Square, Castlefield
 council: manchester
@@ -14,7 +14,7 @@ ownership:
   type: unknown
 access:
   basis: unknown
-  sources: []
+  sources: [s4, s5]
 sources:
   s1:
     kind: other
@@ -37,12 +37,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/28027260
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Brunch spot Layla's opens in Manchester
+    publisher: Skiddle
+    url: https://www.skiddle.com/news/all/Brunch-spot-Laylas-opens-in-Manchester/61538/amp.html
+    document_date: 2026-04-02
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Historic Castlefield walk
+    publisher: National Trust
+    url: https://www.nationaltrust.org.uk/visit/cheshire-greater-manchester/castlefield-viaduct/historic-castlefield-walk
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A paved canalside square from 1995, with bars around it. The Merchants' Bridge footbridge
-  joins it to Slate Wharf across the Bridgewater Canal. A walking guide by the Manchester
-  Geographical Society leads people through the square. A 2022 article says one estate
+  A paved canalside square from 1995, with bars around it. The Merchants' Bridge
+  footbridge joins it to Slate Wharf across the Bridgewater Canal. Walking guides by the
+  Manchester Geographical Society and the National Trust lead people through or past the
+  square, and a new cafe opened beside it in April 2026. A 2022 article says one estate
   company owns much of the land south of the railway viaducts, but does not name this
-  square. No legal right of public access is stated.
+  square. The pages read do not say who looks after it or state a legal right of public
+  access.

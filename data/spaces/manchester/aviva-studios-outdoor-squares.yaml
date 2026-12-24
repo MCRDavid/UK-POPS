@@ -1,6 +1,7 @@
-# Sources read on 22 and 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/aviva-studios-outdoor-squares
 name: River Square and City Square, Aviva Studios
+other_names: [Festival Square]
 council: manchester
 status: open
 space_type: square
@@ -12,13 +13,30 @@ location:
     (way 1089886229, read 22 December 2026), the building the squares belong to, not at the
     squares themselves
 ownership:
-  type: unknown
-  manager: The estate management team for St John's
-  sources: [s6]
+  type: public_body
+  how_known: applicant
+  manager: >-
+    The St John's estate management team. The estate's website names Form Property as
+    manager (read 23 December 2026)
+  sources: [s6, s4, s7]
 access:
   basis: unknown
+  free_to_enter: "yes"
   hours: The venue's manual says the two squares will generally be open for public use
-  sources: [s5]
+  closures: >-
+    Events can take up the squares, such as the Manchester International Festival site
+    in July
+  rules:
+    - text: >-
+        Smoking only in the marked smoking areas, and not under the building or next to
+        the venue doors
+      source: s6
+    - text: >-
+        Professional or commercial filming and photography needs a permit from the St
+        John's estate team. Tourists and hobbyists with a handheld camera do not need
+        one
+      source: s9
+  sources: [s5, s8, s2, s10]
 sources:
   s1:
     kind: other
@@ -66,18 +84,51 @@ sources:
     clause: >-
       Section 1.2.2 (who looks after the public realm)
     checked: 2026-12-23
+  s7:
+    kind: other
+    title: St. John's - Manchester (estate website)
+    publisher: St John's Estate Limited / Allied London
+    url: https://www.stjohnsmanchester.com/
+    checked: 2026-12-23
+  s8:
+    kind: other
+    title: Festival Square MIF25
+    publisher: Factory International
+    url: https://factoryinternational.org/whats-on/festival-square-mif25
+    checked: 2026-12-23
+  s9:
+    kind: management_plan
+    title: St John's Estate Handbook, phase 2 (April 2023)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNBQQIA5
+    planning_reference: CDN/23/0381
+    clause: Sections 4 (services) and 10 (filming and photography)
+    checked: 2026-12-24
+  s10:
+    kind: other
+    title: Summer at Aviva Studios (2 July to 6 September 2026)
+    publisher: Factory International
+    url: https://factoryinternational.org/whats-on/summer-factory
+    checked: 2026-12-23
+  s11:
+    kind: other
+    title: Access Information
+    publisher: Factory International
+    url: https://factoryinternational.org/aviva-studios/access
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Outdoor spaces around the Aviva Studios arts venue: River Square beside the River
   Irwell, City Square on the side facing the rest of St John's, and a covered area below
-  the building called the Undercroft. The venue's operations manual says the two squares
-  will generally be open for public use, and are also designed for performances and
-  activities. It describes Water Street, which runs under the building, as adopted
-  highway (a road the council looks after) that is closed to through traffic. The manual
-  says the St John's estate managers look after the surfaces, lighting, planting and
-  litter. The council approved the public realm management details in October 2024 under
-  condition 21 of permission 130034/JO/2021. The venue also hires the spaces out for
-  events, filming and pop-up shops. The documents read do not say who owns the squares
-  or state a legal right of public access.
+  the building called the Undercroft. The venue also calls the riverside space Festival
+  Square. Its operations manual says the two squares will generally be open for public
+  use, and are also designed for performances and activities. It describes Water Street,
+  which runs under the building, as adopted highway (a road the council looks after)
+  that is closed to through traffic. The manual says the St John's estate managers look
+  after the surfaces, lighting, planting and litter. The council made the planning
+  applications for the venue and approved the public realm management details in October
+  2024, under condition 21 of permission 130034/JO/2021. A 2026 guide says the squares
+  are often open to the public for free, even without a show ticket. The documents read
+  do not say who owns the squares or state a legal right of public access.

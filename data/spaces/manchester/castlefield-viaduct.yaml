@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/castlefield-viaduct
 name: Castlefield Viaduct sky park
 council: manchester
@@ -11,12 +11,24 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Castlefield
     Viaduct (relation 18881992, read 22 December 2026)
 ownership:
-  type: unknown
+  type: public_body
+  manager: >-
+    The National Trust runs the garden, and National Highways looks after the structure
+  sources: [s3]
 access:
   basis: unknown
+  free_to_enter: "yes"
+  booking: none
   closures: >-
-    Closed for maintenance works when the National Trust's page was read on 22 December 2026
-  sources: [s1]
+    Closed for maintenance works when the National Trust's page was read on 23 December
+    2026. No reopening date was given
+  step_free: "yes"
+  rules:
+    - text: No cycling on the viaduct
+      source: s1
+    - text: Dogs must be on a lead
+      source: s1
+  sources: [s1, s4]
 sources:
   s1:
     kind: other
@@ -30,12 +42,45 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/relation/18881992
     checked: 2026-12-22
+  s3:
+    kind: other
+    title: "Project profile: Castlefield Viaduct"
+    publisher: National Highways
+    url: https://nationalhighways.co.uk/our-work/historical-railways-estate/project-profiles/castlefield-viaduct/
+    checked: 2026-12-23
+  s4:
+    kind: news
+    title: Castlefield Viaduct Is Reopening Tomorrow With A New Community Workshop Space
+    publisher: Secret Manchester
+    url: https://secretmanchester.com/castlefield-viaduct-reopening/
+    document_date: 2024-02-09
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: >-
+      Castlefield Viaduct 'sky park' receives £2.75m funding towards major extension
+    publisher: National Trust
+    url: https://www.nationaltrust.org.uk/services/media/major-extension-for-castlefield-viaduct
+    document_date: 2025-07-09
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: CyanLines reveals next route on first anniversary
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/cyanlines-reveals-next-route-on-first-anniversary/
+    document_date: 2026-09-08
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A garden on a disused railway viaduct in Castlefield, run by the National Trust. Its
-  visitor page says people can walk up without booking when it is open, but that it is
-  closed for maintenance works. The entrance is near Deansgate-Castlefield tram stop, which
-  has stairs and a lift. The page read does not say who owns the viaduct or state a legal
-  right of public access.
+  A garden on a disused railway viaduct in Castlefield. The National Trust opened it as
+  a pilot in July 2022. Its visitor page says entry needs no booking when it is open,
+  and that there is level access throughout, but that the garden is closed for
+  maintenance works. The entrance is near Deansgate-Castlefield tram stop, which has
+  stairs and a lift; the page warns that some lifts there are out of order. National
+  Highways says it looks after the structure for the owner, a government department, and
+  that a charity called Railway Paths will take over the project from the National
+  Trust. A longer version of the park, along the full 330 metres, has planning
+  permission, and in September 2026 the Trust was still raising money for it. The pages
+  read do not state a legal right of public access.

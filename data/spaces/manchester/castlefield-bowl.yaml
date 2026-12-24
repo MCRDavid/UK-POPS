@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/castlefield-bowl
 name: Castlefield Bowl
 council: manchester
@@ -14,7 +14,11 @@ ownership:
   type: unknown
 access:
   basis: unknown
-  sources: []
+  free_to_enter: "yes"
+  closures: >-
+    Closed to the public on concert days, such as Sounds of the City each July, with
+    less access while the stage is built and taken down
+  sources: [s5, s1]
 sources:
   s1:
     kind: news
@@ -42,12 +46,29 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/480681874
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: Sounds of the City 2026, details for residents
+    publisher: Event organiser, shared by Castlefield Forum
+    url: https://1f808c86-d4b3-438d-84e1-e16c487f9d5f.usrfiles.com/ugd/1f808c_9c9d721a67d04fee9aa8a225e9881b3b.pdf
+    document_date: 2026-06-02
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Castlefield Forum annual report 2024
+    publisher: Castlefield Forum
+    url: https://www.ourcastlefield.co.uk/_files/ugd/1f808c_14fad748300e4535895eac70595f75cd.pdf
+    document_date: 2025-02-01
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   An outdoor events space with stepped seating by the canals and railway viaducts. A
-  government-backed development corporation made it in the early 1990s on old derelict land.
-  A July 2026 article says people are free to walk through or sit on the steps when no event
-  is on. It also hosts ticketed concerts and festivals. The pages read do not say who owns
-  it or state a legal right of public access.
+  government-backed development corporation made it on old derelict land, and it opened
+  in 1993. A July 2026 article says people are free to walk through, or sit on the
+  steps, when no event is on. It also hosts ticketed concerts and festivals, and the
+  space is then closed to people without tickets. For the July 2026 concerts, the
+  organiser told residents there would be no public access on show days. The council's
+  events team works with a local group on a strategy for events there. The pages read do
+  not say who owns it or state a legal right of public access.

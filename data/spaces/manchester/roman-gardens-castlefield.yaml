@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/roman-gardens-castlefield
 name: Roman Gardens, Castlefield
@@ -19,7 +19,7 @@ ownership:
   sources: [s2]
 access:
   basis: unknown
-  sources: []
+  sources: [s4]
 sources:
   s1:
     kind: decision_notice
@@ -44,15 +44,42 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/171661488
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Historic Castlefield walk
+    publisher: National Trust
+    url: https://www.nationaltrust.org.uk/visit/cheshire-greater-manchester/castlefield-viaduct/historic-castlefield-walk
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Castlefield Forum minutes, 24 February 2026
+    publisher: Castlefield Forum
+    url: https://www.ourcastlefield.co.uk/_files/ugd/1f808c_0e605765d2d04a46b55f6bae94117080.pdf
+    document_date: 2026-02-24
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Castlefield Forum annual report 2025
+    publisher: Castlefield Forum
+    url: https://www.ourcastlefield.co.uk/_files/ugd/1f808c_c968db1d2945416db758c1be82a7499a.pdf
+    document_date: 2026-02-01
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: Roman Gardens
+    publisher: Castlefield Forum
+    url: https://www.ourcastlefield.co.uk/roman-gardens
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A public garden in Castlefield, on the site of part of Manchester's Roman past. The
-  management strategy says the City Council owns it and would sweep paths, empty bins
-  and cut the grass, while a volunteer Friends group and local businesses help with
-  gardening. On 6 November 2023 the council approved improvements to the paths, planting
-  and heritage displays (136246/FO/2023). The strategy describes the aim as a new
-  gateway to Castlefield. The documents read do not set opening hours or state a legal
-  right of public access. Whether the improvement works have started was not checked.
-  The legal basis for public access is not yet confirmed.
+  A public garden in Castlefield, on the site of part of Manchester's Roman past, with a
+  rebuilt Roman gateway. The management strategy says the City Council owns it and would
+  sweep paths, empty bins and cut the grass, while a volunteer Friends group and local
+  businesses help with gardening. On 6 November 2023 the council approved improvements
+  to the paths, planting and heritage displays (136246/FO/2023). Castlefield Forum, the
+  local group leading the project, says the work is being done in stages. Its minutes
+  from February 2026 say the main works had not formally started. The council did
+  clearance work in late 2025. A National Trust walk goes through the gardens. The
+  documents read do not set opening hours or state a legal right of public access.
