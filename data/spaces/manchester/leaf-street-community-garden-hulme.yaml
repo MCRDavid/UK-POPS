@@ -1,0 +1,77 @@
+# Sources read on 24 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/leaf-street-community-garden-hulme
+name: Leaf Street Community Garden, Hulme
+council: manchester
+status: open
+space_type: community_garden
+level: ground
+location:
+  osm_point: way/1429709188
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Leaf Street
+    Community Garden (way 1429709188, read 24 December 2026)
+  accuracy: exact
+ownership:
+  type: private
+  sources: [s3]
+access:
+  basis: unknown
+  sources: [s1, s2]
+features:
+  - kind: planting
+    note: Fruit, herbs and wildflowers
+    source: s1
+  - kind: play
+    note: Timber play equipment, as approved in 2011
+    source: s3
+sources:
+  s1:
+    kind: other
+    title: >-
+      Case Study: Leaf St Garden
+    publisher: network23
+    url: https://network23.org/?p=722
+    checked: 2026-12-24
+  s2:
+    kind: other
+    title: Community Gardens in Manchester
+    publisher: On Me Bike (blog)
+    url: https://kfonmebike.blogspot.com/2009/05/community-gardens-in-manchester.html
+    document_date: 2009-05-06
+    checked: 2026-12-24
+  s3:
+    kind: planning_application
+    title: Location plan for 094741/FO/2010/S1 (Leaf Street play area)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Q0JJyIAN
+    planning_reference: 094741/FO/2010/S1
+    clause: >-
+      Key: land ownership
+    checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Decision notice for application 094741/FO/2010/S1
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PzijXIAR
+    planning_reference: 094741/FO/2010/S1
+    document_date: 2011-01-11
+    checked: 2026-12-24
+  s5:
+    kind: openstreetmap
+    title: Leaf Street Community Garden (OpenStreetMap way 1429709188)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1429709188
+    checked: 2026-12-24
+verification:
+  level: unverified
+  last_reviewed: 2026-12-24
+summary: >-
+  A long garden between two rows of flats on the Bentley House estate, known as the
+  Redbricks. It was a road until the council laid grass over it in 1990. Residents began
+  planning a garden in 1999 and planted fruit, herbs and wildflowers. A case study with
+  no date calls it a publicly accessible community garden, and a visitor in 2009 found
+  it completely open to the public, as people could still walk through. A plan of 2010
+  shows a housing trust as owner of the estate, garden included. In January 2011 the
+  council approved new timber play equipment in the garden. No page was found that says
+  why the public may use it, or gives any hours.
