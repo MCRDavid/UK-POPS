@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/st-catherines-wood
 name: St Catherine's Wood
 council: manchester
@@ -17,9 +17,14 @@ location:
     how_drawn: The park named St Catherine's Wood in OpenStreetMap
 ownership:
   type: unknown
+  manager: >-
+    The developer's neighbourhood management team, for the partnership behind Victoria
+    North
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  step_free: partly
+  sources: [s4, s5]
 sources:
   s1:
     kind: news
@@ -41,12 +46,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/159202154
     checked: 2026-12-22
+  s4:
+    kind: news
+    title: First phase of 113-acre Manchester park opens
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/first-phase-of-113-acre-manchester-park-opens/
+    document_date: 2026-07-27
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: St Catherine's Wood opens in Manchester's Victoria North
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/st-catherines-wood-manchester-victoria-north
+    document_date: 2026-07-26
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A woodland park beside the River Irk, reached by a bridge from Collyhurst Road. It opened
-  to the public in July 2026 as the first green space of the Victoria North regeneration,
-  which the City Council is carrying out in a joint venture with a developer. Paths lead up
-  to a flat area for resting and small events. The pages read do not say who owns the park,
-  set opening hours or state a legal right of public access.
+  A woodland park of 2.7 acres beside the River Irk, reached by a bridge from Collyhurst
+  Road. It opened to the public on 24 July 2026 as the first green space of the Victoria
+  North regeneration, which the City Council is carrying out in a joint venture with a
+  developer. A report describes accessible paths up through the wood, and circular
+  walkways with steps, leading to a flat area for resting and small events. The
+  developer's own team looks after the park for the joint venture. The pages read do not
+  say who owns the land, set opening hours or state a legal right of public access.

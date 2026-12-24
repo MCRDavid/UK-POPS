@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/ancoats-green
 name: Ancoats Green
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -19,10 +19,11 @@ location:
 ownership:
   type: public_body
   how_known: applicant
-  sources: [s1]
+  manager: Manchester City Council for the most part (as planned in the application)
+  sources: [s1, s5]
 access:
   basis: unknown
-  sources: []
+  sources: [s6]
 sources:
   s1:
     kind: council_report
@@ -54,15 +55,40 @@ sources:
     clause: Condition 16 (landscape management)
     document_date: 2025-04-14
     checked: 2026-12-17
+  s5:
+    kind: planning_application
+    title: >-
+      Design and access statement for application 136141/VO/2023 (Ancoats Green, Jersey
+      Green and Prussia Street arm)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QOJ2kIAH
+    planning_reference: 136141/VO/2023
+    clause: Management and maintenance strategy, page 46
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Ancoats Green reopens after major refurbishment
+    publisher: Manchester Wire
+    url: https://manchesterwire.co.uk/ancoats-green-reopens-after-major-refurbishment/
+    document_date: 2025-05-16
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: Manchester opens refreshed Ancoats Green
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/manchester-opens-refreshed-ancoats-green/
+    document_date: 2025-05-19
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-24
 summary: >-
-  A public open space in Ancoats, off Wadeford Close and Portugal Street. On 27 March 2023
-  the council approved its own scheme to improve Ancoats Green and two nearby areas, with
-  new planting, informal children's play equipment, boundaries, wayfinding and better
-  links to Jersey Street. The report says the whole park would close while the first phase
-  of works is built. Landscaping and landscape management details were approved on
-  14 April 2025.
-  The documents read do not say who owns the land, set opening hours or state a legal
-  right of public access to it.
+  A park in Ancoats, off Wadeford Close and Portugal Street. It reopened in May 2025
+  after a refurbishment, with play areas, wide footpaths, open grass, wildflowers and
+  room for small events. The council had approved its own scheme on 27 March 2023,
+  covering Ancoats Green and two nearby areas (136141/VO/2023). The design statement
+  says the council would look after most of the site, including the lighting, play
+  equipment and planting. It says the smooth paths and the play mound were designed for
+  wheelchairs and prams. Landscape management details were approved on 14 April 2025.
+  The council made the application, so it is likely to own the land. The documents read
+  do not set opening hours or state a legal right of public access.

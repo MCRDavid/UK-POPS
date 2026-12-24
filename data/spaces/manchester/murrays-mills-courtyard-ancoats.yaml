@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/murrays-mills-courtyard-ancoats
 name: Murrays' Mills courtyard, Ancoats
@@ -36,17 +36,31 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1250858271
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Murrays' Mills
+    publisher: Architecture Today
+    url: https://architecturetoday.co.uk/murrays-mills/
+    document_date: 2020-08-23
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: Inside Murrays' Mills
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/?p=54135
+    document_date: 2019-08-09
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A landscaped courtyard inside the former Murrays' Mills cotton mills on Redhill
   Street, Ancoats, where a canal basin used to be. The 2015 permission
-  (108566/FO/2015/N2) for turning the mills into flats describes changes to the public
-  realm, including filling in the basin to make the courtyard. Condition 10 asks for
-  details of a vehicle gate on Bengal Street and a pedestrian gate on Murray Street.
-  Condition 24 asks for a display about the site's history, including the courtyard and
-  basin. The notice does not say when the gates are open or whether visitors can walk
-  in. Companies made the application, so the owner is likely private. Whether the
-  courtyard is open to everyone was not checked. The legal basis for public access is
-  not yet confirmed.
+  (108566/FO/2015/N2) for turning the mills into flats includes filling in the basin to
+  make the courtyard. An August 2020 article shows it was built: a garden enclosed by
+  the mills and one new building. Condition 10 asks for details of a vehicle gate on
+  Bengal Street and a pedestrian gate on Murray Street. A 2019 report says the original
+  main entrance, with its metal gate, reopened to residents. No page was found that says
+  visitors can walk in, so whether the courtyard is open to everyone is not known.
+  Companies made the application, so the owner is likely private. The legal basis for
+  public access is not yet confirmed.

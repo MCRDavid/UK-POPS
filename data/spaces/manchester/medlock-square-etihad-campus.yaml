@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/medlock-square-etihad-campus
 name: Medlock Square, Etihad Campus
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -15,7 +15,7 @@ ownership:
   type: unknown
 access:
   basis: unknown
-  sources: []
+  sources: [s5]
 sources:
   s1:
     kind: news
@@ -44,12 +44,37 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/node/6990397522
     checked: 2026-12-23
+  s5:
+    kind: other
+    title: >-
+      Medlock Square: World Class Entertainment & Dining Destination
+    publisher: Medlock Square
+    url: https://www.medlocksquare.com
+    document_date: 2026-09-10
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: The Medlock Hotel opens in heart of new East Manchester entertainment hub
+    publisher: Manchester Wire
+    url: https://manchesterwire.co.uk/the-medlock-hotel-opens-in-heart-of-new-east-manchester-entertainment-hub/
+    document_date: 2026-09-07
+    checked: 2026-12-24
+  s7:
+    kind: other
+    title: Privacy Policy - Medlock Square
+    publisher: Medlock Square
+    url: https://www.medlocksquare.com/privacy-policy
+    document_date: 2026-03-03
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A new square with cafes, restaurants and a covered events space for 3,000 people, between
-  the Etihad Stadium and the Co-op Live arena. Those behind it say it is meant for everyday
-  visitors as well as event crowds. A museum there opened in December 2026. Whether the
-  square is open all the time, and what happens on event days, was not confirmed. The pages
-  read do not say who owns it or state a legal right of public access.
+  A new square with cafes, restaurants and a covered events space for 3,000 people,
+  between the Etihad Stadium and the Co-op Live arena. A hotel and the first food and
+  drink businesses there were open by September 2026, and a museum opened in December
+  2026. Those behind it say it is meant for everyday visitors as well as event crowds.
+  The square's website is run by companies in the football club's group. It does not say
+  who looks after the outdoor space, whether the space is open at all hours, or what
+  happens on event days. The pages read do not say who owns the land or state a legal
+  right of public access.
