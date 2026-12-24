@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/hazelhurst-farm-village-green",
   "osm": "way/74925533",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.3654363,
-   53.505897
+   -2.3652857,
+   53.5078733
   ]
  }
 }

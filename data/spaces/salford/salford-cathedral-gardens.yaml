@@ -6,11 +6,15 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/263690203
+  osm_point: way/310950499
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Salford
-    Cathedral (way 263690203, read 22 December 2026), which the gardens are beside, not at
-    the gardens themselves
+    Placed in the gardens mapped beside Salford Cathedral (OpenStreetMap way 310950499)
+  accuracy: exact
+  outline:
+    osm: [way/310950499]
+    source: s2
+    how_drawn: >-
+      The gardens mapped in OpenStreetMap on the west and north sides of Salford Cathedral
 ownership:
   type: unknown
 access:
@@ -32,10 +36,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Salford Cathedral (OpenStreetMap way 263690203)
+    title: Cathedral Gardens, Chapel Street (OpenStreetMap way 310950499)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/263690203
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/310950499
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: Report to the planning panel on application 09/57950/EIAHYB (Salford Central)

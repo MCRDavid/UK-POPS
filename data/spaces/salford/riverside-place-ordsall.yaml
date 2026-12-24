@@ -10,8 +10,9 @@ level: ground
 location:
   osm_point: way/438307977
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Riverside
-    Retail Park (way 438307977, read 22 December 2026), the site of the planned scheme
+    Placed on the river side of Riverside Retail Park (OpenStreetMap way 438307977), where
+    the planned steps and slopes lead down to the riverside walkway
+  accuracy: nearby
 ownership:
   type: private
   sources: [s4]

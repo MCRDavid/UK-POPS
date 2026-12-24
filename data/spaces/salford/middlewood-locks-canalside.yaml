@@ -12,6 +12,14 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Lockside Lane mapped as a walking and cycling route beside the canal (way 688858165,
     read 21 December 2026). The edges of the public areas were not checked
+  accuracy: exact
+  outline:
+    osm: [way/792244162, way/688858165, way/799717906]
+    source: s3
+    how_drawn: >-
+      Approximate: the green strip beside the canal mapped in OpenStreetMap, with the paths
+      on both sides of it
+    approximate: true
 ownership:
   type: private
   how_known: applicant
@@ -45,10 +53,10 @@ sources:
     checked: 2026-12-21
   s3:
     kind: openstreetmap
-    title: Lockside Lane (OpenStreetMap way 688858165)
+    title: Map of Middlewood Locks canalside (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/688858165
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/#map=18/53.48023/-2.26406
+    checked: 2026-12-24
   s4:
     kind: land_registry
     title: >-

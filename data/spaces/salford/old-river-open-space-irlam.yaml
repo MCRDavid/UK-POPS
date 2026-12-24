@@ -7,11 +7,16 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/201775590
+  osm_point: way/199675790
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Old River
-    footpath (way 201775590, read 23 December 2026), beside the old course of the River
-    Irwell. The edges of the open space were not checked against the plans
+    Placed on the Old River footpath, beside the old course of the River Irwell
+    (OpenStreetMap way 199675790)
+  accuracy: exact
+  outline:
+    osm: [way/199675790, way/201775590]
+    source: s2
+    how_drawn: >-
+      The Old River footpath mapped in OpenStreetMap. The open space around it is not mapped
 ownership:
   type: unknown
 access:
@@ -39,10 +44,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Old River footpath (OpenStreetMap way 201775590)
+    title: Map of Old River open space, Irlam (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/201775590
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.44364/-2.41534
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

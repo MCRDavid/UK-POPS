@@ -8,11 +8,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.294542, 53.471322]
+  osm_point: way/33718156
   how_placed: >-
-    Placed at the centre of postcode M50 3UB (postcodes.io, read 22 December 2026), the
-    postcode the council gives for the site. The line of the walkway was not checked
-    against the approved plans
+    Placed on the walkway mapped between the shopping centre and the Manchester Ship Canal
+    (OpenStreetMap way 33718156)
+  accuracy: exact
+  outline:
+    osm: [way/33718156, way/1237811668]
+    source: s5
+    how_drawn: >-
+      The two paths mapped in OpenStreetMap between the shopping centre and the Manchester
+      Ship Canal
 ownership:
   type: unknown
 access:
@@ -62,6 +68,12 @@ sources:
     planning_reference: 18/72343/FUL
     clause: Condition 9 (public realm management strategy)
     checked: 2026-12-22
+  s5:
+    kind: openstreetmap
+    title: Map of Quayside MediaCity waterside walkway (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.46986/-2.29372
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

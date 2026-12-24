@@ -6,10 +6,17 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/570246725
+  osm_point: relation/13450827
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Trinity Bridge
-    (way 570246725, read 23 December 2026), the footbridge that lands in the space
+    Placed in the middle of the paved area mapped as Clermont-Ferrand Square (OpenStreetMap
+    relation 13450827)
+  accuracy: exact
+  outline:
+    osm: [relation/13450827]
+    source: s3
+    how_drawn: >-
+      The paved area mapped in OpenStreetMap as Clermont-Ferrand Square, at the Salford end
+      of Trinity Bridge
 ownership:
   type: unknown
 access:
@@ -36,10 +43,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Trinity Bridge (OpenStreetMap way 570246725)
+    title: Clermont-Ferrand Square (OpenStreetMap relation 13450827)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/570246725
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/relation/13450827
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

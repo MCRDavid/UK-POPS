@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/mediacity-dock-terrace",
-  "osm": "node/2166333912",
-  "read": "2026-12-22",
+  "osm": "relation/8412723",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2971436,
-   53.4721415
+   -2.2972629,
+   53.4719289
   ]
  }
 }

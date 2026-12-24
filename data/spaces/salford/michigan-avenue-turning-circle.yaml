@@ -8,11 +8,11 @@ status: approved
 space_type: route
 level: ground
 location:
-  point: [-2.294181, 53.475871]
+  osm_point: way/64794923
   how_placed: >-
-    Placed at the centre of postcode M50 2GY (postcodes.io, read 20 December 2026), the
-    postcode the council gives for the site. The exact edges were not checked against the
-    approved plans.
+    Placed at the southern end of Michigan Avenue (OpenStreetMap way 64794923), near Harbour
+    City tram stop, where the plans put the turning circle
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -65,6 +65,12 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000mOi6JIAS
     planning_reference: PA/2024/0864
     checked: 2026-12-20
+  s5:
+    kind: openstreetmap
+    title: Michigan Avenue (OpenStreetMap way 64794923)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/64794923
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-24

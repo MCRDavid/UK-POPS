@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/springfield-lane-riverside-pocket-park",
-  "osm": "way/47441314",
-  "read": "2026-12-22",
+  "osm": "way/680390353",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2511515,
-   53.4890458
+   -2.2517977,
+   53.4900598
   ]
  }
 }

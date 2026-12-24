@@ -1,0 +1,46 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/irwell-riverside-route",
+  "osm": [
+   "way/778516778",
+   "way/886633212"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2510255,
+     53.4892122
+    ],
+    [
+     -2.2506511,
+     53.4892143
+    ],
+    [
+     -2.2502349,
+     53.4892136
+    ],
+    [
+     -2.2498231,
+     53.4892137
+    ]
+   ],
+   [
+    [
+     -2.2493917,
+     53.489204
+    ],
+    [
+     -2.2497593,
+     53.4892045
+    ]
+   ]
+  ]
+ }
+}

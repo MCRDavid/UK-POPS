@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/east-philip-street-riverside-space",
-  "osm": "way/165515233",
-  "read": "2026-12-23",
+  "osm": "way/570246734",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2530197,
-   53.4899437
+   -2.2523571,
+   53.4901144
   ]
  }
 }

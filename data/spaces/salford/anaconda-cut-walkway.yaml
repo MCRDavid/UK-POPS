@@ -6,10 +6,16 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/722893550
+  osm_point: way/781765509
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Anaconda Cut
-    (way 722893550, read 23 December 2026), the building the walkway passes through
+    Placed on the footpath mapped beside Anaconda Cut (OpenStreetMap way 781765509)
+  accuracy: exact
+  outline:
+    osm: [way/781765509, way/781765510]
+    source: s2
+    how_drawn: >-
+      The footpath and steps mapped in OpenStreetMap beside Anaconda Cut, from Greengate
+      towards the river
 ownership:
   type: unknown
 access:
@@ -24,10 +30,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Anaconda Cut (OpenStreetMap way 722893550)
+    title: Map of Walkway through Anaconda Cut, Greengate (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/722893550
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48781/-2.24918
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

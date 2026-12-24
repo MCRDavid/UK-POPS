@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/slate-yard-public-realm",
   "osm": "way/1280233312",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2574237,
-   53.4802287
+   -2.2575047,
+   53.4801832
   ]
  }
 }

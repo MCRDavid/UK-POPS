@@ -6,11 +6,17 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/136318485
+  osm_point: relation/19804101
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for St Philip's
-    Church (way 136318485, read 22 December 2026), which the development is next to, not at
-    the square itself
+    Placed on the paved space mapped between the two rows of houses beside St Philip's
+    Church (OpenStreetMap relation 19804101)
+  accuracy: exact
+  outline:
+    osm: [relation/19804101]
+    source: s2
+    how_drawn: >-
+      The paved space with planted beds mapped in OpenStreetMap between the two rows of
+      houses beside St Philip's Church
 ownership:
   type: unknown
 access:
@@ -28,10 +34,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: St Philip's Church (OpenStreetMap way 136318485)
+    title: Timekeepers Square (OpenStreetMap relation 19804101)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/136318485
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/relation/19804101
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

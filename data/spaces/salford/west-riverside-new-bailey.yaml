@@ -8,12 +8,18 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/354200309
+  osm_point: way/1436208204
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Bailey
-    Street, postcode M3 5EU (way 354200309, read 17 December 2026). The decision notice
-    gives the site only as West Riverside, New Bailey Street, beside the River Irwell; its
-    exact position is not yet known
+    Placed on the paved riverside area mapped between New Bailey Street and the
+    Spinningfields footbridge (OpenStreetMap way 1436208204)
+  accuracy: exact
+  outline:
+    osm: [way/1436208204]
+    source: s2
+    how_drawn: >-
+      Approximate: the paved riverside area mapped in OpenStreetMap from New Bailey Street
+      to the Spinningfields footbridge. The map does not name it
+    approximate: true
 ownership:
   type: private
   sources: [s4, s12]
@@ -47,10 +53,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: New Bailey Street (OpenStreetMap way 354200309)
+    title: Map of West Riverside public space, New Bailey Street (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/354200309
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/#map=18/53.48173/-2.25392
+    checked: 2026-12-24
   s3:
     kind: planning_application
     title: Planning register record for application 10/59710/FUL (names the applicant)

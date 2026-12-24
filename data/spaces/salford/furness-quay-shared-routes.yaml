@@ -13,6 +13,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
     named Furness Quay (way 37685667, read 23 December 2026), beside the site
+  accuracy: nearby
 ownership:
   type: private
   sources: [s1]

@@ -6,10 +6,16 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/526744925
+  osm_point: relation/18434818
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Ordsall
-    Chord (way 526744925, read 23 December 2026), the railway bridge above the space
+    Placed on the paved area mapped at the Salford end of the footbridge (OpenStreetMap
+    relation 18434818)
+  accuracy: exact
+  outline:
+    osm: [relation/18434818, way/1185825299]
+    source: s4
+    how_drawn: >-
+      The two paved areas mapped in OpenStreetMap on the Salford side of the footbridge
 ownership:
   type: unknown
 access:
@@ -43,10 +49,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Ordsall Chord (OpenStreetMap way 526744925)
+    title: Map of Riverside space at the Ordsall Chord footbridge (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/526744925
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47829/-2.26006
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

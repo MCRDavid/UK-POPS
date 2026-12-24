@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Burgess Farm
     bus stop on Hilton Lane (node 533846232, read 23 December 2026). The two parks were
     planned to the west and south of the new homes near here
+  accuracy: rough
 ownership:
   type: private
   sources: [s1]

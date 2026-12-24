@@ -6,11 +6,18 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: node/9705806078
+  osm_point: way/1052657751
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the shop at 101
-    Embankment, Cathedral Approach (node 9705806078, read 22 December 2026), next to the
-    square, not at the square itself
+    Placed in the middle of the paved area mapped between Greengate and Salford Approach
+    (OpenStreetMap way 1052657751)
+  accuracy: exact
+  outline:
+    osm: [way/1052657751]
+    source: s2
+    how_drawn: >-
+      Approximate: the paved area mapped in OpenStreetMap between Greengate and Salford
+      Approach. The map does not name it
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -32,10 +39,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: the shop at 101 Embankment (OpenStreetMap node 9705806078)
+    title: Map of Embankment West Square (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/9705806078
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.48573/-2.24738
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

@@ -11,13 +11,16 @@ level: ground
 location:
   osm_point: relation/8412723
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
-    square named The Piazza (relation 8412723, read 21 December 2026)
+    Placed on the paved square, inside the area mapped as The Piazza (OpenStreetMap relation
+    8412723)
   accuracy: exact
   outline:
-    osm: [relation/8412723]
+    osm: [relation/8412723, relation/8412761]
     source: s3
-    how_drawn: The square named The Piazza in OpenStreetMap
+    how_drawn: >-
+      Approximate: the area mapped in OpenStreetMap as The Piazza, leaving out the park and
+      the dock terrace, which have their own entries
+    approximate: true
 ownership:
   type: private
   manager: The MediaCity estate's own team
@@ -61,10 +64,10 @@ sources:
     checked: 2026-12-21
   s3:
     kind: openstreetmap
-    title: The Piazza, MediaCityUK (OpenStreetMap relation 8412723)
+    title: Map of The Piazza, MediaCity (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/relation/8412723
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/#map=18/53.47216/-2.29879
+    checked: 2026-12-24
   s4:
     kind: land_registry
     title: >-

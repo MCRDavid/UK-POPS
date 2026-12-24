@@ -8,11 +8,17 @@ status: approved
 space_type: route
 level: ground
 location:
-  point: [-2.255655, 53.481047]
+  osm_point: way/535611785
   how_placed: >-
-    Placed at the centre of postcode M60 9HL (postcodes.io, read 22 December 2026), the
-    postcode the council gives for the site. The line of the path was not checked against
-    the approved plans
+    Placed on the riverside path mapped at the edge of the site (OpenStreetMap way
+    535611785)
+  accuracy: exact
+  outline:
+    osm: [way/275732231, way/535611785]
+    source: s7
+    how_drawn: >-
+      The existing riverside path mapped in OpenStreetMap at the edge of the site. The new
+      terrace is not built yet
 ownership:
   type: private
   sources: [s4]
@@ -69,6 +75,12 @@ sources:
     planning_reference: 21/78277/FUL
     clause: Site description and access
     document_date: 2022-12-08
+    checked: 2026-12-24
+  s7:
+    kind: openstreetmap
+    title: Map of Ralli Quays river terrace and riverside path (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.48128/-2.25483
     checked: 2026-12-24
 verification:
   level: document_checked

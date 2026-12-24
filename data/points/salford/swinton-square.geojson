@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/swinton-square",
-  "osm": "node/533846072",
-  "read": "2026-12-22",
+  "osm": "way/222491930",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.3393099,
-   53.5118372
+   -2.3390105,
+   53.5119917
   ]
  }
 }

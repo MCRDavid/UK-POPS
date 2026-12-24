@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/boothstown-marina",
   "osm": "way/148831622",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
    -2.4120183,
-   53.4993388
+   53.4993387
   ]
  }
 }

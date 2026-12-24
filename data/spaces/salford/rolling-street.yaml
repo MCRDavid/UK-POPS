@@ -8,11 +8,13 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/799717908
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
-    Rolling Street mapped as a pedestrian street at New Maker Yards (way 799717908, read 17
-    December 2026)
+  osm_point: way/403936562
+  how_placed: Placed on Rolling Street (OpenStreetMap way 403936562)
+  accuracy: exact
+  outline:
+    osm: [way/799717908, way/403936562]
+    source: s2
+    how_drawn: Rolling Street as mapped in OpenStreetMap
 ownership:
   type: private
   sources: [s3]
@@ -38,10 +40,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: Rolling Street (OpenStreetMap way 799717908)
+    title: Map of Rolling Street, Middlewood Locks (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/799717908
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/#map=18/53.47961/-2.26438
+    checked: 2026-12-24
   s3:
     kind: planning_application
     title: Application form for 21/77560/FUL (redacted copy on the register)

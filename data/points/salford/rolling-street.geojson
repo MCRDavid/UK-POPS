@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/rolling-street",
-  "osm": "way/799717908",
-  "read": "2026-12-17",
+  "osm": "way/403936562",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2630352,
-   53.4795871
+   -2.2643829,
+   53.4796116
   ]
  }
 }

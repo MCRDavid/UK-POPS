@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/peru-street-pocket-parks",
-  "osm": "way/171932877",
-  "read": "2026-12-22",
+  "osm": "way/311368503",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2634952,
-   53.4859223
+   -2.2638265,
+   53.4863265
   ]
  }
 }

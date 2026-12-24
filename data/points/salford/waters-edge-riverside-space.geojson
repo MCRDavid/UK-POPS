@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/waters-edge-riverside-space",
-  "osm": "way/797035173",
-  "read": "2026-12-23",
+  "osm": "way/979861124",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2773513,
-   53.4677354
+   -2.2766298,
+   53.4673884
   ]
  }
 }

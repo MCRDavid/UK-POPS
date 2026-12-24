@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/new-bailey-square",
-  "osm": "way/893908557",
-  "read": "2026-12-22",
+  "osm": "relation/14046433",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2559047,
-   53.4814795
+   -2.2554488,
+   53.4817003
   ]
  }
 }

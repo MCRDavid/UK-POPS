@@ -1,0 +1,54 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/embankment-west-square",
+  "osm": [
+   "way/1052657751"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiPolygon",
+  "coordinates": [
+   [
+    [
+     [
+      -2.247862,
+      53.485555
+     ],
+     [
+      -2.247314,
+      53.485701
+     ],
+     [
+      -2.247269,
+      53.485638
+     ],
+     [
+      -2.247045,
+      53.485701
+     ],
+     [
+      -2.247093,
+      53.485754
+     ],
+     [
+      -2.247382,
+      53.485948
+     ],
+     [
+      -2.2475,
+      53.485928
+     ],
+     [
+      -2.247862,
+      53.485555
+     ]
+    ]
+   ]
+  ]
+ }
+}

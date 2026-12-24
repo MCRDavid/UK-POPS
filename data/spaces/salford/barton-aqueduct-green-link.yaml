@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Barton Swing
     Aqueduct (way 591877688, read 23 December 2026). The route crosses the boundary between
     Salford and Trafford here; the Salford part is on the north side
+  accuracy: nearby
 ownership:
   type: unknown
 access:

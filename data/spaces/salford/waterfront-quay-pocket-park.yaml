@@ -11,9 +11,10 @@ level: ground
 location:
   osm_point: way/438309387
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
-    area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026),
-    not at the pocket park itself, whose position within the site is not yet known
+    Placed on the short pier between St Louis Basin and St Peter Basin, where the plan in
+    the section 106 agreement puts the park. The site is mapped as Waterfront Quay
+    (OpenStreetMap way 438309387)
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s1]

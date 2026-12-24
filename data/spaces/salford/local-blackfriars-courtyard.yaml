@@ -6,11 +6,15 @@ status: unknown
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/1052533886
+  osm_point: way/1244238159
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Black Friar
-    pub, which was restored as part of the development (way 1052533886, read 23 December
-    2026), the pub, not the courtyard itself
+    Placed in the middle of the courtyard garden mapped between the two blocks
+    (OpenStreetMap way 1244238159)
+  accuracy: exact
+  outline:
+    osm: [way/1244238159]
+    source: s2
+    how_drawn: The courtyard garden mapped in OpenStreetMap between the two blocks of flats
 ownership:
   type: unknown
 access:
@@ -26,10 +30,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: The Black Friar (OpenStreetMap way 1052533886)
+    title: Courtyard at Local Blackfriars, Trinity Way (OpenStreetMap way 1244238159)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1052533886
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1244238159
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

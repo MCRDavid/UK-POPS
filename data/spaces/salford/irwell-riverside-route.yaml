@@ -6,11 +6,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/47441314
+  osm_point: way/778516778
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Springfield
-    Lane in Lower Broughton (way 47441314, read 23 December 2026), a street beside the
-    homes, not at the route itself
+    Placed on East Reservoir Street (OpenStreetMap way 778516778), which leads through the
+    town houses to the riverside path
+  accuracy: exact
+  outline:
+    osm: [way/778516778, way/886633212]
+    source: s3
+    how_drawn: >-
+      East Reservoir Street and the footway from its end to the riverside path, as mapped in
+      OpenStreetMap
 ownership:
   type: unknown
 access:
@@ -31,10 +37,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Springfield Lane (OpenStreetMap way 47441314)
+    title: Map of Route to the river, Irwell Riverside (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/47441314
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48921/-2.25042
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

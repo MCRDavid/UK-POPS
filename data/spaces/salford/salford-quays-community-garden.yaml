@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Salford
     Watersports Centre (way 877685214, read 22 December 2026), which the garden was to be
     south of, not at the garden itself
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s3]

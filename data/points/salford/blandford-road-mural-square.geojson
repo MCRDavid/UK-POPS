@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/blandford-road-mural-square",
-  "osm": "way/27948461",
-  "read": "2026-12-23",
+  "osm": "way/1467980194",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2752295,
-   53.4959871
+   -2.2758812,
+   53.4961311
   ]
  }
 }

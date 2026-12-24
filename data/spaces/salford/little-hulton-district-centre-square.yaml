@@ -6,11 +6,14 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/62747280
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Haysbrook
-    Avenue (way 62747280, read 23 December 2026), the street beside the centre, not at the
-    square itself
+  osm_point: way/900802354
+  how_placed: Placed on the paved ground between the rows of shops
+  accuracy: exact
+  outline:
+    osm: [way/900802354]
+    source: s2
+    how_drawn: "Approximate: the paved ground between the rows of shops, beside the car park"
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -30,10 +33,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Haysbrook Avenue (OpenStreetMap way 62747280)
+    title: Map of Square at Little Hulton District Centre (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/62747280
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.53015/-2.42261
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

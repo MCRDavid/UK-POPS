@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/ordsall-chord-riverside-space",
-  "osm": "way/526744925",
-  "read": "2026-12-23",
+  "osm": "relation/18434818",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2594849,
-   53.4781132
+   -2.2600562,
+   53.4782852
   ]
  }
 }

@@ -7,11 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/1060052035
+  osm_point: way/935733019
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Adelphi Wharf 1
-    (way 1060052035, read 22 December 2026), a building beside the walk, not at the walk
-    itself
+    Placed on the walking route mapped through the middle of the site, near the river
+    (OpenStreetMap way 935733019)
+  accuracy: exact
+  outline:
+    osm: [way/781764696, way/935733019, way/935733020, way/935733025]
+    source: s6
+    how_drawn: >-
+      The riverside path mapped in OpenStreetMap beside Adelphi Wharf, and the walking route
+      through the middle of the site to Adelphi Street
 ownership:
   type: private
   how_known: applicant
@@ -70,10 +76,10 @@ sources:
     checked: 2026-12-22
   s6:
     kind: openstreetmap
-    title: Adelphi Wharf 1 (OpenStreetMap way 1060052035)
+    title: Map of Adelphi Wharf riverside walkway and central route (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1060052035
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.48664/-2.26522
+    checked: 2026-12-24
   s7:
     kind: s106_agreement
     title: Section 106 agreement for 15/66520/FUL (filed 19 April 2018)

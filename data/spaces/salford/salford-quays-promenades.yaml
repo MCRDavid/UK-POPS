@@ -7,11 +7,46 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/37739380
+  osm_point: way/37685660
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ontario Basin
-    (way 37739380, read 23 December 2026), one of the docks the promenades run beside, not
-    the promenades themselves
+    Placed on the promenade mapped on the south side of Ontario Basin (OpenStreetMap way
+    37685660)
+  accuracy: exact
+  outline:
+    osm:
+      - way/798130578
+      - way/122044875
+      - way/133191062
+      - way/1378635576
+      - way/977164014
+      - way/133191080
+      - way/807560909
+      - way/1131172518
+      - way/976486944
+      - way/952805399
+      - way/802290444
+      - way/133217952
+      - way/133194321
+      - way/881411524
+      - way/37685662
+      - way/37739404
+      - way/947916669
+      - way/37739402
+      - way/122044867
+      - way/1131172519
+      - way/747364020
+      - way/37685660
+      - way/37739382
+      - way/122044873
+      - way/1259647161
+      - way/1259647162
+      - way/163500609
+      - way/953041359
+      - way/37739393
+    source: s4
+    how_drawn: >-
+      The paths mapped in OpenStreetMap along the edges of Huron and Ontario Basins and the
+      smaller basins to the south. Some stretches may be missing
 ownership:
   type: public_body
   manager: Salford City Council
@@ -64,10 +99,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Ontario Basin (OpenStreetMap way 37739380)
+    title: Map of Waterfront promenades, Salford Quays (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/37739380
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.47042/-2.28734
+    checked: 2026-12-24
   s5:
     kind: other
     title: Salford Quays Circular

@@ -7,11 +7,14 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/133217967
+  osm_point: way/37739391
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Erie Basin
-    (way 133217967, read 17 December 2026), the dock the walkway runs beside, not at the
-    walkway itself
+    Placed on the dockside path mapped beside the Duet flats (OpenStreetMap way 37739391)
+  accuracy: exact
+  outline:
+    osm: [way/37739391]
+    source: s2
+    how_drawn: The dockside path mapped in OpenStreetMap beside the Duet flats
 ownership:
   type: unknown
 access:
@@ -42,10 +45,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: Erie Basin (OpenStreetMap way 133217967)
+    title: Erie Basin dockside walkway (OpenStreetMap way 37739391)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/133217967
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/way/37739391
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: Planning officer's report on application 16/69216/FUL (Erie Basin)

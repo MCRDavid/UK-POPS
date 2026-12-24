@@ -13,6 +13,7 @@ location:
     Placed at the mapped point of the Eagle Inn, Collier Street (OpenStreetMap node
     2207129152, read 22 December 2026). The plan in the 2022 section 106 agreement shows
     the square beside this pub; the square itself is not named in OpenStreetMap
+  accuracy: nearby
 ownership:
   type: private
   manager: A neighbourhood management company (not named)

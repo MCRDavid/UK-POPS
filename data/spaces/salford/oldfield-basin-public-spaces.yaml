@@ -7,10 +7,11 @@ status: under_construction
 space_type: other
 level: ground
 location:
-  osm_point: way/256408651
+  osm_point: way/1539738511
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent Trading
-    Estate (way 256408651, read 22 December 2026), the site being redeveloped
+    Placed on the building site mapped off Oldfield Road, the former Regent Trading Estate
+    (OpenStreetMap way 1539738511). The new street and yard are not mapped yet
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s6]
@@ -43,10 +44,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Regent Trading Estate (OpenStreetMap way 256408651)
+    title: Building site, Oldfield Road (OpenStreetMap way 1539738511)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/256408651
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1539738511
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision notice for application PA/2024/1152 (Regent Trading Estate)

@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the closed
     Swinton Park Golf Club (way 32774248, read 23 December 2026), the middle of the site
+  accuracy: rough
 ownership:
   type: unknown
 access:

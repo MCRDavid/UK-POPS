@@ -6,11 +6,15 @@ status: partly_open
 space_type: community_garden
 level: ground
 location:
-  osm_point: relation/8514093
+  osm_point: way/930198919
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cleavley
-    Athletics Track (relation 8514093, read 23 December 2026), the running track next to the
-    garden
+    Placed in the middle of the garden mapped as Cleaveley Community Forest Garden
+    (OpenStreetMap way 930198919)
+  accuracy: exact
+  outline:
+    osm: [way/930198919]
+    source: s4
+    how_drawn: The garden mapped in OpenStreetMap as Cleaveley Community Forest Garden
 ownership:
   type: public_body
   sources: [s5]
@@ -51,10 +55,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Cleavley Athletics Track (OpenStreetMap relation 8514093)
+    title: Cleavley Community Forest Garden, Winton (OpenStreetMap way 930198919)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/relation/8514093
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/930198919
+    checked: 2026-12-24
   s5:
     kind: committee_report
     title: Planning officer's report on application 21/77586/FUL (Cleavley Community Forest Garden)

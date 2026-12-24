@@ -11,6 +11,12 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Bridgewater
     Way (way 50315636, read 23 December 2026), one stretch of the towpath, beside the RHS
     garden
+  accuracy: exact
+  outline:
+    osm: [way/50315636, way/183853056, way/1497399836, way/5064982]
+    source: s4
+    how_drawn: >-
+      The parts of the Bridgewater Way mapped in OpenStreetMap from Boothstown to Worsley
 ownership:
   type: private
   how_known: document
@@ -44,10 +50,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Bridgewater Way (OpenStreetMap way 50315636)
+    title: Map of Bridgewater Canal towpath, Worsley to Boothstown (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/50315636
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.49571/-2.40294
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

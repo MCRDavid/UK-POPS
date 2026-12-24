@@ -6,10 +6,11 @@ status: proposed
 space_type: park
 level: ground
 location:
-  osm_point: way/159132016
+  osm_point: way/209385174
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Upper Wharf
-    Street (way 159132016, read 23 December 2026), a street beside the site
+    Placed on the line of the filled-in canal beside Upper Wharf Street (OpenStreetMap way
+    209385174)
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -25,10 +26,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Upper Wharf Street (OpenStreetMap way 159132016)
+    title: Manchester, Bolton and Bury Canal (OpenStreetMap way 209385174)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/159132016
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/209385174
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/gore-street-public-square",
-  "osm": "way/30076065",
-  "read": "2026-12-22",
+  "osm": "way/945031656",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2562041,
-   53.4827821
+   -2.256749,
+   53.4829873
   ]
  }
 }

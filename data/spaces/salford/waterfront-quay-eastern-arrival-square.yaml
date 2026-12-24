@@ -15,6 +15,7 @@ location:
     (node 5813636479, read 17 December 2026), because the section 106 agreement describes
     the square as linking the tram stop with the quayside promenade. Its exact position is
     not yet known
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s1]

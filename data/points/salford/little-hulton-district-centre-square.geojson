@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/little-hulton-district-centre-square",
-  "osm": "way/62747280",
-  "read": "2026-12-23",
+  "osm": "way/900802354",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.4235393,
-   53.5295088
+   -2.4226076,
+   53.5301466
   ]
  }
 }

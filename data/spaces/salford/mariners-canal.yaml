@@ -7,11 +7,34 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/133191061
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Watersports
-    Centre (way 133191061, read 22 December 2026), at the south end of the canal, not at the
-    canal itself
+  osm_point: way/1378635576
+  how_placed: Placed on one of the paths mapped beside Mariners Canal
+  accuracy: exact
+  outline:
+    osm:
+      - way/1378635576
+      - way/163500605
+      - way/911080642
+      - way/977164014
+      - way/163293018
+      - way/37685681
+      - way/163293030
+      - way/911080627
+      - way/163292989
+      - way/911082062
+      - way/1246163727
+      - way/911082060
+      - way/911081717
+      - way/911081718
+      - way/37739416
+      - way/911080603
+      - way/911080602
+      - way/911080618
+      - way/911080617
+      - way/37685672
+      - way/37739411
+    source: s4
+    how_drawn: The paths mapped in OpenStreetMap on both sides of Mariners Canal
 ownership:
   type: public_body
   manager: Salford City Council
@@ -51,10 +74,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: the Watersports Centre (OpenStreetMap way 133191061)
+    title: Map of Mariner's Canal, Salford Quays (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/133191061
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47085/-2.28853
+    checked: 2026-12-24
   s5:
     kind: other
     title: Salford Quays PSPO

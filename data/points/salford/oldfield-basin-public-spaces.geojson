@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/oldfield-basin-public-spaces",
-  "osm": "way/256408651",
-  "read": "2026-12-22",
+  "osm": "way/1539738511",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2639679,
-   53.4813774
+   -2.2644273,
+   53.4813562
   ]
  }
 }

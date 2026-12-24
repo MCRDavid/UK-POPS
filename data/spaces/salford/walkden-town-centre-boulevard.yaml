@@ -7,11 +7,11 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/510443440
+  osm_point: way/1486798493
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the shopping
-    centre mapped as the Ellesmere Centre (way 510443440, read 23 December 2026). The
-    boulevard's own line was not checked against the plans
+    Placed on the building site mapped beside the Ellesmere Centre (OpenStreetMap way
+    1486798493), where part of the shopping centre has come down
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -36,10 +36,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Ellesmere Centre (OpenStreetMap way 510443440)
+    title: Building site, Walkden town centre (OpenStreetMap way 1486798493)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/510443440
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1486798493
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

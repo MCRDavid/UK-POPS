@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/regent-park-ordsall",
   "osm": "way/438307773",
-  "read": "2026-12-22",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2662507,
-   53.4772357
+   -2.2649254,
+   53.4767147
   ]
  }
 }

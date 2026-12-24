@@ -7,10 +7,11 @@ status: approved
 space_type: other
 level: ground
 location:
-  osm_point: way/27930114
+  osm_point: way/1425790137
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Winders Way
-    (way 27930114, read 23 December 2026), the street beside the site
+    Placed at the northern end of the bridge mapped as Salford Rise (OpenStreetMap way
+    1425790137), beside Winders Way
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -38,10 +39,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Winders Way (OpenStreetMap way 27930114)
+    title: Salford Rise (OpenStreetMap way 1425790137)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27930114
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1425790137
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -6,10 +6,11 @@ status: unknown
 space_type: waterside
 level: ground
 location:
-  osm_point: way/136853140
+  osm_point: way/122044849
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Copthorne
-    Hotel (way 136853140, read 23 December 2026), the hotel beside the space
+    Placed on the quayside path at the corner of South Bay beside the hotel (OpenStreetMap
+    way 122044849)
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -35,10 +36,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: The Copthorne Hotel (OpenStreetMap way 136853140)
+    title: Quayside path, South Bay (OpenStreetMap way 122044849)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/136853140
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/122044849
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

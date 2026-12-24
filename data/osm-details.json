@@ -734,12 +734,31 @@
     "unpaved"
    ]
   },
+  "salford/adelphi-wharf-riverside-walk": {
+   "outline": 894833448,
+   "read": "2026-12-24",
+   "shows": [
+    "steps"
+   ]
+  },
+  "salford/anaconda-cut-walkway": {
+   "outline": 2997780662,
+   "read": "2026-12-24",
+   "shows": [
+    "steps"
+   ]
+  },
   "salford/ashtons-field": {
    "outline": 911084409,
    "read": "2026-12-24",
    "shows": [
     "art"
    ]
+  },
+  "salford/bankside-boulevard-greengate": {
+   "outline": 3734233924,
+   "read": "2026-12-24",
+   "shows": []
   },
   "salford/bexley-square": {
    "outline": 713021073,
@@ -750,11 +769,44 @@
     "art"
    ]
   },
+  "salford/blue-canalside-walkway-and-pocket-park": {
+   "outline": 812331593,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
   "salford/blue-peter-garden": {
    "outline": 351985112,
    "read": "2026-12-24",
    "shows": [
     "art"
+   ]
+  },
+  "salford/boothstown-marina": {
+   "outline": 1421500606,
+   "read": "2026-12-24",
+   "shows": [
+    "unlit",
+    "unpaved"
+   ]
+  },
+  "salford/bridgewater-canal-towpath": {
+   "outline": 3477459026,
+   "read": "2026-12-24",
+   "shows": [
+    "unlit",
+    "unpaved",
+    "steps",
+    "seats"
+   ]
+  },
+  "salford/bridgewater-community-garden": {
+   "outline": 2181108289,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
    ]
   },
   "salford/bridgewater-park-boothstown": {
@@ -764,8 +816,87 @@
     "unpaved"
    ]
   },
+  "salford/castle-irwell-public-realm": {
+   "outline": 1944869852,
+   "read": "2026-12-24",
+   "shows": [
+    "unpaved",
+    "steps",
+    "play"
+   ]
+  },
+  "salford/chapel-wharf-boulevard": {
+   "outline": 3427928575,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/cleavley-community-forest-garden": {
+   "outline": 882164960,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/clippers-quay-public-space": {
+   "outline": 2914927173,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats",
+    "cycle_parking"
+   ]
+  },
+  "salford/derwent-street-riverside-walkway": {
+   "outline": 1655611853,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "salford/embankment-west-square": {
+   "outline": 3529361475,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
+  "salford/erie-basin-dockside-walkway": {
+   "outline": 170124913,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
   "salford/greengate-park": {
    "outline": 52946250,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/greengate-public-realm": {
+   "outline": 792922303,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "salford/horsham-street-community-garden": {
+   "outline": 4287735317,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/hulton-square-pocket-park": {
+   "outline": 3403450220,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "salford/irwell-riverside-route": {
+   "outline": 1471770398,
    "read": "2026-12-24",
    "shows": []
   },
@@ -775,6 +906,13 @@
    "shows": [
     "unpaved",
     "steps"
+   ]
+  },
+  "salford/little-hulton-district-centre-square": {
+   "outline": 4015979070,
+   "read": "2026-12-24",
+   "shows": [
+    "seats"
    ]
   },
   "salford/little-woolden-moss": {
@@ -800,6 +938,11 @@
     "narrow_gates"
    ]
   },
+  "salford/local-blackfriars-courtyard": {
+   "outline": 2626794976,
+   "read": "2026-12-24",
+   "shows": []
+  },
   "salford/lowry-plaza": {
    "outline": 1916573333,
    "read": "2026-12-24",
@@ -810,8 +953,42 @@
     "cycle_parking"
    ]
   },
+  "salford/mariners-canal": {
+   "outline": 1967931233,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats",
+    "art"
+   ]
+  },
+  "salford/mediacity-dock-terrace": {
+   "outline": 2478564266,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats",
+    "cycle_parking",
+    "art"
+   ]
+  },
+  "salford/mediacity-media-park": {
+   "outline": 1789905019,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats",
+    "drinking_water",
+    "art"
+   ]
+  },
   "salford/mediacity-piazza": {
-   "outline": 4045988533,
+   "outline": 1655213182,
    "read": "2026-12-24",
    "shows": [
     "lit",
@@ -823,6 +1000,22 @@
     "art"
    ]
   },
+  "salford/middlewood-locks-canalside": {
+   "outline": 1787643571,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps"
+   ]
+  },
+  "salford/new-bailey-square": {
+   "outline": 2233810090,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
   "salford/new-moss-wood": {
    "outline": 2796729142,
    "read": "2026-12-24",
@@ -831,10 +1024,135 @@
     "narrow_gates"
    ]
   },
+  "salford/old-river-open-space-irlam": {
+   "outline": 1869681337,
+   "read": "2026-12-24",
+   "shows": [
+    "narrow_gates"
+   ]
+  },
+  "salford/ordsall-chord-riverside-space": {
+   "outline": 2678886062,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "steps"
+   ]
+  },
+  "salford/quayside-mediacity-waterside-walkway": {
+   "outline": 2128388224,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps"
+   ]
+  },
+  "salford/rolling-street": {
+   "outline": 2093273007,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved"
+   ]
+  },
+  "salford/salford-cathedral-gardens": {
+   "outline": 819975231,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/salford-quays-promenades": {
+   "outline": 1332960285,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats",
+    "picnic_tables"
+   ]
+  },
   "salford/salford-rise": {
    "outline": 4197963501,
    "read": "2026-12-24",
    "shows": []
+  },
+  "salford/slate-yard-public-realm": {
+   "outline": 1953716929,
+   "read": "2026-12-24",
+   "shows": [
+    "paved",
+    "steps",
+    "seats"
+   ]
+  },
+  "salford/st-clements-drive-riverside-route": {
+   "outline": 2602961709,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats"
+   ]
+  },
+  "salford/stanley-street-public-realm": {
+   "outline": 1711006767,
+   "read": "2026-12-24",
+   "shows": [
+    "paved"
+   ]
+  },
+  "salford/swinton-square": {
+   "outline": 4081551521,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/theatre-square-pendleton": {
+   "outline": 774821989,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/timekeepers-square": {
+   "outline": 175796105,
+   "read": "2026-12-24",
+   "shows": [
+    "seats",
+    "art"
+   ]
+  },
+  "salford/trinity-bridge-riverside-space": {
+   "outline": 3094175393,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats"
+   ]
+  },
+  "salford/waters-edge-riverside-space": {
+   "outline": 2619488650,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "seats"
+   ]
+  },
+  "salford/west-riverside-new-bailey": {
+   "outline": 1498280352,
+   "read": "2026-12-24",
+   "shows": []
+  },
+  "salford/wilburn-basin-riverside-walkway": {
+   "outline": 1809338954,
+   "read": "2026-12-24",
+   "shows": [
+    "lit",
+    "paved",
+    "steps",
+    "seats"
+   ]
   },
   "trafford/stamford-square-altrincham": {
    "outline": 757294494,

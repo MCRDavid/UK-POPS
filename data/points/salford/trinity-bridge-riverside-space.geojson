@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/trinity-bridge-riverside-space",
-  "osm": "way/570246725",
-  "read": "2026-12-23",
+  "osm": "relation/13450827",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2509704,
-   53.4826145
+   -2.250972,
+   53.4827561
   ]
  }
 }
