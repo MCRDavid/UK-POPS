@@ -242,7 +242,7 @@ def test_nothing_jumps_while_a_page_loads(visit, site, path):
 def test_what_is_typed_while_the_page_loads_is_not_lost(visit, site):
     v = visit()
     waiting = []
-    v.page.route("**/space-index.json", waiting.append)
+    v.page.route("**/space-index.json*", waiting.append)
     v.page.goto(site + "spaces/", wait_until="commit")
     v.page.get_by_label("Search name, postcode or area").fill("sky park")
     v.page.wait_for_function("() => true")
@@ -409,7 +409,7 @@ def test_a_search_of_the_list_shows_the_best_matches_first(visit, site):
     v = visit()
     filters = (ROOT / "site/assets/js/filters.js").read_text(encoding="utf-8")
     v.page.route(
-        "**/filters.js",
+        "**/filters.js*",
         lambda route: route.fulfill(
             body=filters.replace("SUGGESTIONS = 6", "SUGGESTIONS = 2"),
             content_type="text/javascript",
@@ -625,6 +625,18 @@ def test_near_me_says_so_when_it_cannot_help(visit, site):
     assert refused.errors == [] and far.errors == []
 
 
+def test_every_file_a_page_loads_has_a_fingerprint(visit, site):
+    # So that a browser never pairs a new page with styles or scripts it kept from before.
+    v = visit()
+    v.page.goto(site)
+    _wait_for_map(v.page)
+    v.page.goto(site + "spaces/")
+    own = {url for url in v.requests if url.startswith(site) and "offline-style" not in url}
+    loaded = {url for url in own if re.search(r"\.(css|js|mjs|json|geojson)(\?|$)", url)}
+    assert len(loaded) >= 9, loaded
+    assert [url for url in loaded if not re.search(r"\?v=[0-9a-f.]+$", url)] == []
+
+
 def test_choosing_an_area_moves_the_map_to_it(visit, site):
     v = visit(reduced_motion="reduce")
     v.page.goto(site + "#14/53.9/-2.9")
@@ -687,7 +699,7 @@ def test_a_route_drawn_as_a_line_can_be_selected(visit, site):
                 feature["geometry"] = {"type": "LineString", "coordinates": line}
         route.fulfill(json=data)
 
-    v.page.route("**/osm-geometry.geojson", with_line)
+    v.page.route("**/osm-geometry.geojson*", with_line)
     v.page.goto(site + "#17/53.4700/-2.2400")
     _wait_for_map(v.page)
     v.page.wait_for_timeout(500)
@@ -698,7 +710,7 @@ def test_a_route_drawn_as_a_line_can_be_selected(visit, site):
 
 def test_without_a_map_the_list_shows_every_match(visit, site):
     v = visit()
-    v.page.route("**/maplibre-gl.mjs", lambda route: route.abort())
+    v.page.route("**/maplibre-gl.mjs*", lambda route: route.abort())
     v.page.goto(site)
     expect(v.page.locator("#map-status")).to_have_text("The map could not be loaded.")
     expect(v.page.locator("#results-count")).to_have_text("5 spaces match.")

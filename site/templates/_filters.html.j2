@@ -2,7 +2,7 @@
    Written with its counts, so nothing moves when JavaScript takes over; without
    JavaScript, no-script.css hides it. Only filters that could change something are written
    (filter_choices in pipeline/build_site.py). #}
-<form class="finder" id="filters" aria-labelledby="filters-heading" data-index="{{ root }}assets/space-index.json" data-page="{{ finder_page }}">
+<form class="finder" id="filters" aria-labelledby="filters-heading" data-index="{{ root }}assets/space-index.json?v={{ fingerprint }}" data-page="{{ finder_page }}">
   <h2 id="filters-heading" class="visually-hidden">Find a space</h2>
   <div class="finder-row">
     <div class="finder-search">
