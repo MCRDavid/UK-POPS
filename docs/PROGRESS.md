@@ -14,6 +14,7 @@ the owner. Keep entries short and factual.
   has changed.
 
 Next: 44 Manchester spaces still have no source that says whether they are open.
+
 ## 2026-12-24 (evening): missing facts for Salford, part 2
 
 - 25 more Salford spaces were researched: New Bailey, Chapel Street, Greengate, MediaCity,
