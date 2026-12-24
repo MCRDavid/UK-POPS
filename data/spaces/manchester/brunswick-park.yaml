@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Brunswick Park
     (way 1064716303, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1064716303]
+    source: s3
+    how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: unknown
 access:

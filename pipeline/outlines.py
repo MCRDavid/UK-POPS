@@ -11,8 +11,13 @@ data/outlines/<council-id>/<slug>.geojson. The OpenStreetMap editing API is not 
 usage policy says it is for editing, not for read-only use (read 14 December 2026, see
 docs/research/outlines-2026-12-14.md).
 
-An outline drawn by hand from a visit is written as the same kind of file, on an open base
-map, never traced from a council plan or drawing (those are copyright).
+A route is often mapped as a line, not an area, so an outline may be a line. When every
+element is an open way the file holds a LineString or MultiLineString.
+
+An approximate outline (`approximate: true`) is not fetched. It is worked out from the
+buildings, water, streets and paths mapped around the space, and its file says so
+(ADR 0008). An outline drawn by hand from a visit is written as the same kind of file, on
+an open base map, never traced from a council plan or drawing (those are copyright).
 
 The same file is checked by pipeline.validate (check_outline) and read by the site build.
 Requests are rare and one at a time, with a pause between them. Tests never contact
@@ -145,16 +150,38 @@ def polygons(element: dict) -> list[list[list[list[float]]]]:
     raise OutlineError(f"cannot make an outline from a {kind}")
 
 
+def line(element: dict) -> list[list[float]] | None:
+    """An open way as a list of positions, or None for anything else. A route is often
+    mapped as a line."""
+    if element.get("type") != "way":
+        return None
+    positions = _rounded(_positions(element.get("geometry", [])))
+    return positions if len(positions) >= 2 and positions[0] != positions[-1] else None
+
+
+def element_geometry(elements: list[dict]) -> dict:
+    """The GeoJSON geometry for a space's elements: areas, or lines when all are lines."""
+    lines = [line(element) for element in elements]
+    if elements and all(lines):
+        if len(lines) == 1:
+            return {"type": "LineString", "coordinates": lines[0]}
+        return {"type": "MultiLineString", "coordinates": lines}
+    shapes = [shape for element in elements for shape in polygons(element)]
+    if len(shapes) == 1:
+        return {"type": "Polygon", "coordinates": shapes[0]}
+    return {"type": "MultiPolygon", "coordinates": shapes}
+
+
 def overpass_query(elements: list[str]) -> str:
     parts = "".join(f"{kind}({number});" for kind, number in (e.split("/") for e in elements))
     return f"[out:json][timeout:60];({parts});out geom;"
 
 
-def fetch_overpass(elements: list[str]) -> dict:
+def fetch_overpass(elements: list[str], url: str = OVERPASS_URL) -> dict:
     """Ask Overpass for the elements' shapes. The only network access in this module."""
     body = urllib.parse.urlencode({"data": overpass_query(elements)}).encode()
     request = urllib.request.Request(
-        OVERPASS_URL, data=body, headers={"User-Agent": USER_AGENT}, method="POST"
+        url, data=body, headers={"User-Agent": USER_AGENT}, method="POST"
     )
     with urllib.request.urlopen(request, timeout=120) as response:
         return json.load(response)
@@ -166,16 +193,10 @@ def outline_feature(
     """The GeoJSON file for one space, from Overpass's answer."""
     outline = space.location.outline
     found = {f"{e['type']}/{e['id']}": e for e in answer.get("elements", [])}
-    shapes = []
     for name in outline.osm:
         if name not in found:
             raise OutlineError(f"OpenStreetMap has no {name} (deleted, or a typing mistake)")
-        shapes.extend(polygons(found[name]))
-    geometry = (
-        {"type": "Polygon", "coordinates": shapes[0]}
-        if len(shapes) == 1
-        else {"type": "MultiPolygon", "coordinates": shapes}
-    )
+    geometry = element_geometry([found[name] for name in outline.osm])
     feature = {
         "type": "Feature",
         "properties": {
@@ -193,12 +214,19 @@ def outline_feature(
     return feature
 
 
-def _rings(geometry: dict) -> list[list[list[list[float]]]]:
-    if geometry.get("type") == "Polygon":
-        return [geometry.get("coordinates", [])]
-    if geometry.get("type") == "MultiPolygon":
-        return geometry.get("coordinates", [])
-    return []
+AREAS = ("Polygon", "MultiPolygon")
+LINES = ("LineString", "MultiLineString")
+
+
+def _parts(geometry: dict) -> list[list[list[list[float]]]]:
+    """The outline's parts, each a list of rings (outer ring first) or a single line."""
+    kind = geometry.get("type")
+    coordinates = geometry.get("coordinates", [])
+    if kind == "LineString":
+        return [[coordinates]]
+    if kind == "MultiLineString":
+        return [[positions] for positions in coordinates]
+    return [coordinates] if kind == "Polygon" else coordinates
 
 
 def check_outline(
@@ -208,21 +236,22 @@ def check_outline(
     if not isinstance(feature, dict) or feature.get("type") != "Feature":
         return ["must be one GeoJSON Feature"]
     geometry = feature.get("geometry") or {}
-    if geometry.get("type") not in ("Polygon", "MultiPolygon"):
-        return ["geometry must be a Polygon or MultiPolygon"]
-    shapes = _rings(geometry)
-    if not shapes or not all(isinstance(p, list) and p for p in shapes):
+    if geometry.get("type") not in AREAS + LINES:
+        return ["geometry must be a Polygon, MultiPolygon, LineString or MultiLineString"]
+    is_line = geometry["type"] in LINES
+    parts = _parts(geometry)
+    if not parts or not all(isinstance(p, list) and p for p in parts):
         return ["geometry has no rings"]
     problems = []
-    point = point or space.location.point
-    if point is None:
-        return problems
-    for polygon in shapes:
-        for ring in polygon:
-            if not isinstance(ring, list) or len(ring) < 4 or ring[0] != ring[-1]:
+    for part in parts:
+        for positions in part:
+            if not isinstance(positions, list) or len(positions) < 2:
+                problems.append("every line needs at least two positions")
+                continue
+            if not is_line and (len(positions) < 4 or positions[0] != positions[-1]):
                 problems.append("every ring needs at least four positions and must be closed")
                 continue
-            for position in ring:
+            for position in positions:
                 if not (
                     isinstance(position, list)
                     and len(position) == 2
@@ -234,16 +263,24 @@ def check_outline(
                     break
     if problems:
         return sorted(set(problems))
+    outline = space.location.outline
     properties = feature.get("properties") or {}
     if properties.get("id") != space.id:
         problems.append(f"properties.id must be '{space.id}'")
-    if properties.get("osm", []) != list(space.location.outline.osm):
+    if properties.get("osm", []) != list(outline.osm):
         problems.append("properties.osm must match location.outline.osm in the space file")
-    if space.location.outline.osm and properties.get("attribution") != CREDIT:
+    if outline.osm and properties.get("attribution") != CREDIT:
         problems.append(f"properties.attribution must be '{CREDIT}'")
-    for polygon in shapes:
-        xs = [p[0] for p in polygon[0]]
-        ys = [p[1] for p in polygon[0]]
+    if bool(properties.get("approximate", False)) != outline.approximate:
+        problems.append("properties.approximate must match location.outline.approximate")
+    point = point or space.location.point
+    if point is None:
+        return problems
+    # A route may be mapped as many short lines, so its lines are checked together.
+    outer = [[p for part in parts for p in part[0]]] if is_line else [p[0] for p in parts]
+    for positions in outer:
+        xs = [p[0] for p in positions]
+        ys = [p[1] for p in positions]
         near = (
             min(xs) - NEAR <= point[0] <= max(xs) + NEAR
             and min(ys) - NEAR <= point[1] <= max(ys) + NEAR
@@ -280,12 +317,16 @@ def fetch_all(
     pause: float = PAUSE_SECONDS,
     points: dict[str, tuple[float, float]] | None = None,
 ) -> tuple[list[str], list[str]]:
-    """Write an outline file for every space whose outline comes from OpenStreetMap.
-    Returns the lines written and the problems found."""
+    """Write an outline file for every space whose outline is an OpenStreetMap shape, not
+    an approximate one. Returns the lines written and the problems found."""
     today = today or date.today()
     fetch = fetch or patiently(fetch_overpass)
     written, problems = [], []
-    wanted = [s for s in spaces if s.location.outline and s.location.outline.osm]
+    wanted = [
+        s
+        for s in spaces
+        if s.location.outline and s.location.outline.osm and not s.location.outline.approximate
+    ]
     for number, space in enumerate(wanted):
         if number and pause:
             time.sleep(pause)
@@ -309,6 +350,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data", type=Path, default=DATA, help="data folder (default: data/)")
     parser.add_argument("--out", type=Path, help="folder to write outlines/ into (default: --data)")
     parser.add_argument("--space", action="append", help="only this space id (repeatable)")
+    parser.add_argument("--server", default=OVERPASS_URL, help="Overpass address to ask")
     args = parser.parse_args(argv)
     # Validate without the outline files, which are what this run makes.
     result = validate(args.data, check_outlines=False)
@@ -316,7 +358,8 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(f"Error: {e}" for e in result.errors), file=sys.stderr)
         return 1
     spaces = [s for s in result.spaces.values() if not args.space or s.id in args.space]
-    written, problems = fetch_all(spaces, args.out or args.data, points=result.points)
+    fetch = patiently(lambda elements: fetch_overpass(elements, args.server))
+    written, problems = fetch_all(spaces, args.out or args.data, fetch, points=result.points)
     for line in written:
         print(f"wrote {line}")
     for line in problems:

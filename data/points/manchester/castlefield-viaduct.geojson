@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/castlefield-viaduct",
-  "osm": "relation/18881992",
-  "read": "2026-12-22",
+  "osm": "way/1066894506",
+  "read": "2026-12-23",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.258513,
-   53.474827
+   -2.2584312,
+   53.4748397
   ]
  }
 }

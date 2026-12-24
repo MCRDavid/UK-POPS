@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Alan Gilbert
     Square (way 1069346495, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1069346495]
+    source: s2
+    how_drawn: The area named Alan Gilbert Square in OpenStreetMap
 ownership:
   type: unknown
 access:

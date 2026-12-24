@@ -10,6 +10,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Kersal Wetlands
     (way 886175742, read 23 December 2026), the wetland itself
+  accuracy: exact
+  outline:
+    osm: [way/886175742]
+    source: s3
+    how_drawn: The nature reserve as mapped in OpenStreetMap
 ownership:
   type: unknown
 access:
