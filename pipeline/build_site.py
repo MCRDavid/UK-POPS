@@ -693,6 +693,8 @@ def index_entry(space: Space, place: dict | None = None) -> dict:
         entry["near"] = " ".join(word for word in words if word)
     if space.location.accuracy in LOCATION_NOTES:
         entry["where"] = LOCATION_NOTES[space.location.accuracy]
+    if space.location.accuracy == "rough":
+        entry["rough"] = True
     if space.location.point:
         entry["point"] = list(space.location.point)
     return entry

@@ -15,10 +15,11 @@
 // which is OpenFreeMap on the live site and nothing at all in tests. Nothing is stored on
 // the device: no cookies, no local or session storage, no IndexedDB, no Cache Storage and
 // no service worker. The map's position lives in the page address after the #, and the
-// selected space in ?space=.
+// selected space in ?space=. "Near me" asks the browser for the person's position; it stays
+// in this page's memory.
 
 import { loadIndex } from "./space-index.js";
-import { labels as spaceLabels, place } from "./space-label.js";
+import { distance, labels as spaceLabels, place } from "./space-label.js";
 
 const STEP = 100; // pixels moved by each press of a pan button
 const TOUCH = 14; // pixels around a tap or click that still count as on a space
@@ -26,6 +27,11 @@ const SAME_SPOT = 25; // metres within which spaces are offered together
 const CLOSE_UP = 16; // zoom for one chosen space
 const SYMBOL_ZOOM = 13.5; // dots become symbols
 const NAME_ZOOM = 15; // names appear
+const SHORT_WALK = 800; // metres
+const ROUGH = 200; // metres: a position less certain than this gets a warning
+const TOO_FAR = 80000; // metres: "Near me" does not move the map to a space beyond this
+const PLACE = /^#(\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)/;
+const NOT_SHARED = "Your browser did not share where you are. Search for a postcode instead.";
 
 const container = document.getElementById("map");
 const card = document.getElementById("space-details");
@@ -112,16 +118,15 @@ async function start() {
   const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
   const configBase = new URL(container.dataset.config, window.location.href);
   const chosen = new URLSearchParams(window.location.search).get("space");
-  const placed = /^#[\d.]+\/-?[\d.]+\/-?[\d.]+/.test(window.location.hash);
+  const placed = readPlace();
 
   try {
     map = new maplibre.Map({
       container,
       style: new URL(dark ? config.darkStyle : config.style, configBase).href,
-      center: config.center,
-      zoom: config.zoom,
+      center: placed?.center ?? config.center,
+      zoom: placed?.zoom ?? config.zoom,
       maxBounds: config.maxBounds,
-      hash: true,
       transformRequest: requestGuard(config.origins ?? []),
       attributionControl: { compact: false },
       dragRotate: false,
@@ -147,6 +152,7 @@ async function start() {
     "pan-left": () => map.panBy([-STEP, 0], options),
     "pan-right": () => map.panBy([STEP, 0], options),
     fit: () => fit(shown ?? [...spaces.keys()]),
+    "near-me": nearMe,
   };
   for (const button of buttons) {
     button.addEventListener("click", () => actions[button.dataset.map]?.());
@@ -166,7 +172,13 @@ async function start() {
     container.scrollIntoView({ block: "nearest", behavior: reducedMotion ? "auto" : "smooth" });
   });
   document.addEventListener("space-point-at", (event) => ring("pointed", event.detail.id));
+  map.on("style.load", flatten);
   map.on("moveend", sendView);
+  map.on("moveend", writePlace);
+  window.addEventListener("hashchange", () => {
+    const linked = readPlace();
+    if (linked) map.jumpTo(linked);
+  });
   map.on("resize", putAway);
 
   map.on("load", async () => {
@@ -181,6 +193,7 @@ async function start() {
     }
     document.dispatchEvent(new CustomEvent("spaces-ask"));
     showOnly();
+    writePlace();
     setButtons(true);
     say("Map loaded. The list beside it shows the spaces on screen.", { quiet: true });
     if (chosen && spaces.has(chosen)) goTo(chosen, { move: !placed, focus: false });
@@ -200,6 +213,16 @@ async function start() {
   map.on("mousemove", (event) => {
     container.classList.toggle("map-pointer", Boolean(nearest(event.point, 4)));
   });
+}
+
+// The light background map draws buildings standing up, with dark sides that lie over the
+// squares and lanes between them. Draw them flat, which is also less work for a phone.
+function flatten() {
+  if (!map.getLayer("building-3d") || !map.getLayer("building")) return;
+  map.setLayoutProperty("building-3d", "visibility", "none");
+  map.setLayerZoomRange("building", map.getLayer("building").minzoom ?? 13, 24);
+  map.setPaintProperty("building", "fill-color", "#e2ddd5");
+  map.setPaintProperty("building", "fill-outline-color", "#bdb4a5");
 }
 
 // Our facts and the OpenStreetMap points and outlines are separate files under separate
@@ -413,29 +436,130 @@ function sendView() {
   if (!map) return;
   const bounds = map.getBounds();
   const { lng, lat } = map.getCenter();
-  const ids = [...spaces.values()]
+  const from = here && bounds.contains(here) ? here : [lng, lat];
+  const found = [...spaces.values()]
     .filter((space) => isShown(space.id) && bounds.contains(space.at))
-    .sort((a, b) => metres(a.at, [lng, lat]) - metres(b.at, [lng, lat]))
-    .map((space) => space.id);
-  document.dispatchEvent(new CustomEvent("map-view", { detail: { ids } }));
+    .map((space) => [space.id, metres(space.at, from)])
+    .sort((a, b) => a[1] - b[1]);
+  const detail = { ids: found.map(([id]) => id), away: from === here ? new Map(found) : null };
+  document.dispatchEvent(new CustomEvent("map-view", { detail }));
 }
 
 function move(camera) {
   map.easeTo({ ...camera, duration: 600, animate: !reducedMotion });
 }
 
+// The smallest box that holds every point.
+function around(points) {
+  const across = points.map(([x]) => x);
+  const up = points.map(([, y]) => y);
+  return [
+    [Math.min(...across), Math.min(...up)],
+    [Math.max(...across), Math.max(...up)],
+  ];
+}
+
 // Move the map so every given space is on it.
 function fit(ids) {
   const places = ids.map((id) => spaces.get(id)?.at).filter(Boolean);
   if (!places.length) return;
-  const across = places.map(([x]) => x);
-  const up = places.map(([, y]) => y);
-  const box = [
-    [Math.min(...across), Math.min(...up)],
-    [Math.max(...across), Math.max(...up)],
-  ];
-  const camera = map.cameraForBounds(box, { padding: 48, maxZoom: CLOSE_UP });
+  const camera = map.cameraForBounds(around(places), { padding: 48, maxZoom: CLOSE_UP });
   if (camera) move(camera);
+}
+
+// The map's position goes in the page address after the #, as zoom/latitude/longitude, so
+// a link can be shared. After "Near me" it is left out, because it would say roughly where
+// the person is.
+function readPlace() {
+  const [, zoom, lat, lng] = (PLACE.exec(window.location.hash) ?? []).map(Number);
+  return Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? { zoom, center: [lng, lat] } : null;
+}
+
+function writePlace() {
+  if (here) return;
+  const { lng, lat } = map.getCenter();
+  const zoom = Number(map.getZoom().toFixed(2));
+  window.history.replaceState(null, "", `#${zoom}/${lat.toFixed(5)}/${lng.toFixed(5)}`);
+}
+
+// Ask the browser where the person is, only when they press "Near me". The position is
+// used here, on their own device: it is not sent, stored or put in the page address.
+let here = null;
+
+function nearMe() {
+  if (!navigator.geolocation) {
+    say(NOT_SHARED);
+    return;
+  }
+  say("Finding where you are...");
+  navigator.geolocation.getCurrentPosition(({ coords }) => arrive(coords), () => say(NOT_SHARED), {
+    enableHighAccuracy: true,
+    timeout: 15000,
+    maximumAge: 60000,
+  });
+}
+
+function arrive({ longitude, latitude, accuracy }) {
+  const at = [longitude, latitude];
+  const near = [...spaces.values()]
+    .filter((space) => isShown(space.id))
+    .map((space) => ({ at: space.at, away: metres(space.at, at) }))
+    .sort((a, b) => a.away - b.away);
+  if (!near.length) {
+    say("No spaces match your search and filters, so there are none to show near you.");
+    return;
+  }
+  if (near[0].away > TOO_FAR) {
+    say(`The nearest space is ${distance(near[0].away)} from you, so the map has not moved.`);
+    return;
+  }
+  here = at;
+  const { pathname, search } = window.location;
+  window.history.replaceState(null, "", `${pathname}${search}`);
+  showPerson();
+  // The closest three, or up to twelve within about ten minutes' walk.
+  const some = near.filter((space, order) => order < 3 || space.away < SHORT_WALK).slice(0, 12);
+  move(map.cameraForBounds(around([at, ...some.map((space) => space.at)]), {
+    padding: 60,
+    maxZoom: CLOSE_UP,
+  }));
+  if (accuracy > ROUGH) {
+    say(`Your device is only sure of your position to ${distance(accuracy)}, so distances are rough.`);
+  } else say("The map shows where you are. The list has the nearest spaces first.", { quiet: true });
+}
+
+function showPerson() {
+  const data = { type: "Feature", geometry: { type: "Point", coordinates: here }, properties: {} };
+  if (map.getSource("person")) {
+    map.getSource("person").setData(data);
+    return;
+  }
+  map.addSource("person", { type: "geojson", data });
+  const circle = (id, paint) => map.addLayer({ id, type: "circle", source: "person", paint });
+  circle("person-halo", { "circle-radius": 24, "circle-color": "#0b57d0", "circle-opacity": 0.22 });
+  circle("person", {
+    "circle-radius": 8,
+    "circle-color": "#0b57d0",
+    "circle-stroke-color": "#ffffff",
+    "circle-stroke-width": 3,
+  });
+  // The words, so that the dot is not taken for a space.
+  if (!map.getStyle().glyphs) return;
+  map.addLayer({
+    id: "person-name",
+    type: "symbol",
+    source: "person",
+    layout: {
+      "text-field": "You",
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 14,
+      "text-anchor": "bottom",
+      "text-offset": [0, -0.9],
+      "text-allow-overlap": true,
+      "text-ignore-placement": true,
+    },
+    paint: { "text-color": "#0b3d91", "text-halo-color": "#ffffff", "text-halo-width": 2.5 },
+  });
 }
 
 let waiting = null;
@@ -558,7 +682,7 @@ function writeNeighbours(box, space) {
 // put away until it closes, so nothing is half covered.
 function putAway() {
   const box = card.open ? card.getBoundingClientRect() : null;
-  for (const control of container.parentElement.querySelectorAll(".map-key, .map-zoom")) {
+  for (const control of container.parentElement.querySelectorAll(".map-key, .map-zoom, .map-here")) {
     control.classList.remove("covered");
     const own = control.getBoundingClientRect();
     const apart =

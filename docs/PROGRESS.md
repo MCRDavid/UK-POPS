@@ -42,6 +42,15 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
 
+## 2026-12-24 (afternoon): "Near me", and buildings drawn flat
+
+- A "Near me" button on the map shows where you are and lists the nearest spaces first, with
+  distances. The position is used only in the page and is kept out of the address (ADR
+  0015). The privacy notice explains it.
+- Buildings on the light map are drawn flat, so the squares and lanes between them show.
+
+Next: a fresh look at the pages once the missing facts are in.
+
 ## 2026-12-24 (afternoon): what proves each answer
 
 - On a space's page, "What keeps it open" now cites only the documents that can prove it.
