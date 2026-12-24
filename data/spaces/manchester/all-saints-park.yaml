@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/all-saints-park
 name: All Saints Park
 council: manchester
@@ -16,7 +16,9 @@ location:
     source: s3
     how_drawn: The park as mapped in OpenStreetMap
 ownership:
-  type: unknown
+  type: public_body
+  manager: Manchester Metropolitan University
+  sources: [s4, s1]
 access:
   basis: unknown
   hours: Dawn to dusk every day, as given by Manchester Metropolitan University
@@ -41,12 +43,29 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/4819651
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: All Saints Park, Manchester (case study)
+    publisher: Bailey Street Furniture Group
+    url: https://www.bsfg.co.uk/casestudy/all-saints-park-manchester
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: All Saints Park Reopens at Manchester Metropolitan University
+    publisher: Safer Sphere
+    url: https://safersphere.co.uk/all-saints-park-reopens-at-manchester-metropolitan-university/
+    document_date: 2024-09-03
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A park at the centre of Manchester Metropolitan University's All Saints campus, with
-  university buildings on three sides. The university's page says the park was improved over
-  18 months and is meant for students, staff and the local community. It gives opening times
-  of dawn to dusk each day and says the university may close the park without notice. The
-  pages read do not say who owns the land or state a legal right of public access.
+  university buildings on three sides. It was once a burial ground, and later a public
+  park. A supplier's case study says the university leased the site from Manchester City
+  Council in the 1990s. The lease was not found, so what it says about public use was
+  not checked. The council approved improvements to the park and nearby streets in 2021,
+  and it reopened by September 2024 after about 18 months of work. The university's page
+  says the park is meant for students, staff and the local community. It gives opening
+  times of dawn to dusk each day and says the university may close the park without
+  notice. The pages read do not state a legal right of public access.

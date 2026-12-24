@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/whitworth-art-garden
 name: Art Garden, the Whitworth
 council: manchester
@@ -12,10 +12,12 @@ location:
     (way 79713962, read 22 December 2026), the gallery the garden belongs to, not at the
     garden itself
 ownership:
-  type: unknown
+  type: university
+  manager: The Whitworth, part of the University of Manchester
+  sources: [s4, s5]
 access:
   basis: unknown
-  sources: []
+  sources: [s6]
 sources:
   s1:
     kind: other
@@ -35,11 +37,40 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/79713962
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: Whitworth Park
+    publisher: Manchester History
+    url: https://manchesterhistory.net/manchester/tours/tour11/area11page19.html
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Art Garden
+    publisher: The Whitworth
+    url: https://www.whitworth.manchester.ac.uk/whats-on/creativespaces/artgarden/
+    checked: 2026-12-23
+  s6:
+    kind: other
+    title: Bloomtown 2026
+    publisher: The Whitworth
+    url: https://www.whitworth.manchester.ac.uk/getinvolved/nchs/bloomtown2026/
+    document_date: 2026-05-31
+    checked: 2026-12-23
+  s7:
+    kind: other
+    title: The Gallery in the Park
+    publisher: The Whitworth
+    url: https://www.whitworth.manchester.ac.uk/whats-on/creativespaces/thegalleryinthepark
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A garden in the grounds of the Whitworth, the university's art gallery on Oxford Road. The
-  gallery's pages invite people to visit it and to follow an outdoor sculpture trail through
-  the gardens and Whitworth Park next door, which has its own entry. The pages read do not
-  set opening hours or state a legal right of public access.
+  A garden in the grounds of the Whitworth, the university's art gallery on Oxford Road.
+  It was laid out when the gallery was rebuilt in 2015. The gallery's pages invite
+  people to visit it and to follow an outdoor sculpture trail through the gardens and
+  Whitworth Park next door, which has its own entry. A free family event used the garden
+  on 31 May 2026. The gallery accepts assistance animals only on its site, though its
+  page does not say whether that covers the garden. A local history website says the
+  gallery and the park belong to the university. The pages read do not set opening hours
+  or state a legal right of public access.

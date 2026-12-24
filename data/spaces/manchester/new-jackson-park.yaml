@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/new-jackson-park
 name: New Jackson Park
 council: manchester
@@ -17,7 +17,10 @@ ownership:
   sources: [s5, s7]
 access:
   basis: unknown
-  sources: [s1, s6]
+  rules:
+    - text: No smoking
+      source: s2
+  sources: [s1, s6, s2]
 sources:
   s1:
     kind: news
@@ -80,13 +83,15 @@ sources:
     checked: 2026-12-22
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A park of just over an acre between the residential towers at Crown Street, with lawns,
-  paths, a children's play area and a dog park. The council approved the towers, a school
-  and a public park on 3 August 2020 (126668/FO/2020). The management strategy sent with the
-  application says the park would be fully public, with its upkeep staying with the estate's
-  owner. The developer announced in August 2023 that it was open to residents and the wider
-  city, and asks visitors not to smoke. A news report says the council's agreement with the
-  developer required a public park. That agreement has not been read. The documents read do
-  not set opening hours or a legal right of public access.
+  A park of just over an acre between the residential towers at Crown Street, with
+  lawns, paths, a children's play area and a separate dog park. The council approved the
+  towers, a school and a public park on 3 August 2020 (126668/FO/2020). The management
+  strategy sent with the application says the park would be fully public, with its
+  upkeep staying with the estate's owner. The developer announced in August 2023 that it
+  was open to residents and the wider city. The neighbourhood's website still describes
+  it as a smoke-free public park for residents and the wider community (page changed in
+  November 2026). A news report says the council's agreement with the developer required
+  a public park. That agreement has not been read. The documents read do not set opening
+  hours or a legal right of public access.

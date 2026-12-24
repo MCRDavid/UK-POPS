@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/the-green-portugal-street-east
 name: The Green, Portugal Street East (approved)
@@ -54,15 +54,23 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/27928387
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: Practical Completion at The Fairfax
+    publisher: Olympian Homes
+    url: https://olympianhomes.com/?p=7961
+    document_date: 2026-03-02
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A public park with lawns, trees, seating, paths and natural play, approved on 16 March
   2021 with 488 homes near Piccadilly station (121099/FO/2018). Condition 44 says the
-  homes may not be lived in until the park is finished. The committee report says a
-  temporary layout may come first because of plans for the HS2 railway. The section 106
-  agreement says a company, a public transport body and the council each own parts of
-  the site. It does not say who owns the park. The documents read do not set opening
-  hours or a legal right of public access, and whether the park has opened was not
-  checked.
+  homes may not be lived in until the park is finished. The developer said the homes,
+  now called The Fairfax, were finished on 2 March 2026 with public realm, but its page
+  does not mention the park, so whether it has opened was not confirmed. The committee
+  report says a temporary layout may come first because of plans for the HS2 railway.
+  The section 106 agreement says a company, a public transport body and the council each
+  own parts of the site. It does not say who owns the park. The documents read do not
+  set opening hours or a legal right of public access.

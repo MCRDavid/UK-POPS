@@ -1,9 +1,10 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/pall-mall-court-piazza
-name: Pall Mall Court piazza
+name: Pollen Square
+other_names: [Pall Mall Court piazza]
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -19,11 +20,10 @@ location:
       The area mapped in OpenStreetMap as the pedestrian area named Pall Mall Court
 ownership:
   type: private
-  how_known: applicant
-  sources: [s3]
+  sources: [s3, s7]
 access:
   basis: unknown
-  sources: []
+  sources: [s8]
 sources:
   s1:
     kind: decision_notice
@@ -74,16 +74,32 @@ sources:
     clause: Section 1 (introduction) and section 2.1 (existing building)
     document_date: 2009-06-12
     checked: 2026-12-23
+  s7:
+    kind: news
+    title: Bruntwood SciTech completes £33m Pall Mall overhaul
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bruntwood-scitech-completes-33m-pall-mall-overhaul/
+    document_date: 2026-03-23
+    checked: 2026-12-23
+  s8:
+    kind: other
+    title: Bruntwood SciTech Unveils £33m Transformation Of Grade II Listed Pall Mall
+    publisher: Bruntwood SciTech
+    url: https://bruntwood.co.uk/news/bruntwood-scitech-unveils-33m-transformation-of-grade-ii-listed-pall-mall-creating-manchesters-newest-sustainable-workspace/
+    document_date: 2026-03-23
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A paved piazza behind Pall Mall Court, a listed 1960s office building on King Street,
-  next to the pedestrianised Pall Mall. In 2009 it stood behind hoardings. The building
-  owner proposed to take them down and open the space for use by the general public and
-  the building's occupants. The council gave listed building consent that year for gates
-  at the south east corner and more CCTV. On 24 October 2022 the council approved a
-  refurbishment with a new entrance from the piazza. Its conditions ask for disabled
+  A paved square behind Pall Mall, a listed 1960s office building on King Street that
+  was called Pall Mall Court. In 2009 the space stood behind hoardings. The building
+  owner proposed to take them down and open it for use by the general public and the
+  building's occupants. The council gave listed building consent that year for gates at
+  the south east corner and more CCTV. On 24 October 2022 the council approved a
+  refurbishment with a new entrance from the square. Its conditions ask for disabled
   access to all areas of public realm and for a strategy to manage the public realm next
-  to the piazza. A 2025 officer report calls the space Pollen Square. The documents read
-  do not set its opening hours or state a legal right of public access to it.
+  to it. The work was finished in March 2026, with new greenery and seating. The owner
+  says the square, now called Pollen Square, is open and inviting for customers,
+  neighbours and visitors alike. The documents read do not set its opening hours or
+  state a legal right of public access to it.

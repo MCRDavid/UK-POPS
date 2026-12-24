@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/dakota-hotel-canal-link-ducie-street
 name: Ducie Street to canal basin link, Dakota Hotel
@@ -13,8 +13,8 @@ location:
     Manchester hotel (way 770753616, read 23 December 2026). The route is beside the
     hotel's eastern side, not at this point
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  sources: [s6]
 access:
   basis: unknown
   sources: [s1]
@@ -62,9 +62,16 @@ sources:
     planning_reference: 114818/FO/2016
     clause: Section 25, Certificate C (who was told as an owner)
     checked: 2026-12-23
+  s6:
+    kind: news
+    title: Burlington House completes
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/burlington-house-completes/
+    document_date: 2019-05-13
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A paved walking route with steps, terraced seating walls, trees and rain gardens
   beside the Dakota Hotel, linking Ducie Street with the canal basin on the Rochdale
@@ -72,7 +79,8 @@ summary: >-
   place to sit by the water. It says the maintenance schedule stays in operation for
   good. The council approved it on 23 July 2019 under condition 16 of permission
   114818/FO/2016. The same decision lets the external seating areas run only between
-  08:00 and midnight. The documents read do not say who owns the route, when it is open
-  to walk through, or state a legal right of public access. Whether it was built as
-  shown was not checked. The 2016 application form lists a company and the council's
-  highways service among the owners who were told about the plans.
+  08:00 and midnight. A 2019 report says a company holds a long lease of the hotel site
+  from another company. The 2016 application form also lists the council's highways
+  service among the owners who were told about the plans. The documents read do not say
+  when the route is open to walk through, or state a legal right of public access.
+  Whether it was built as shown was not checked.

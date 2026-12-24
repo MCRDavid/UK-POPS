@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/one-port-street-garden
 name: Urban garden, One Port Street
 council: manchester
@@ -36,12 +36,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1579299692
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Hotel approval in Manchester
+    publisher: re-form landscape architecture
+    url: https://re-formlandscape.com/data/?a=getAll
+    document_date: 2017-04-18
+    checked: 2026-12-23
+  s5:
+    kind: news
+    title: Select completes 33-storey Manchester tower
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/select-completes-33-storey-manchester-tower/
+    document_date: 2026-01-30
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A planted garden at the foot of a block of flats that opened in early 2026, near Great
-  Ancoats Street. Reports speak of about 22,000 square feet of public green space there in
-  all, but one also lists the garden with the residents' facilities. Which parts anyone can
-  use was not confirmed. The pages read do not say who owns it or state a legal right of
-  public access.
+  A planted garden at the foot of a block of 477 flats that opened in January 2026, near
+  Great Ancoats Street. Its landscape designers describe an urban garden for residents
+  and the public, planted with more than 50 trees. Reports speak of about 22,000 square
+  feet of public green space there in all, but one also lists the garden with the
+  residents' facilities. Which parts anyone can use was not confirmed. The pages read do
+  not say who owns it or state a legal right of public access.

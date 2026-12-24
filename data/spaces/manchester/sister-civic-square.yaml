@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/sister-civic-square
-name: Public square at Sister, Altrincham Street (planned)
+name: Public square at Sister, Altrincham Street (approved)
 council: manchester
-status: proposed
+status: approved
 space_type: square
 level: ground
 location:
@@ -12,10 +12,11 @@ location:
     Street (way 187813142, read 22 December 2026), a street through the site, not at the
     square itself
 ownership:
-  type: unknown
+  type: university
+  sources: [s5]
 access:
   basis: unknown
-  sources: []
+  sources: [s6, s7, s8]
 sources:
   s1:
     kind: other
@@ -42,12 +43,52 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/187813142
     checked: 2026-12-22
+  s5:
+    kind: s106_agreement
+    title: Section 106 agreement for Sister Plot C (143024/FO/2025)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Ux8bnIAB
+    planning_reference: 143024/FO/2025
+    clause: Background, paragraphs A to C (freehold owners and the planned lease)
+    checked: 2026-12-24
+  s6:
+    kind: decision_notice
+    title: Decision notice for application 143024/FO/2025 (Sister Plot C)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Ux4BYIAZ
+    planning_reference: 143024/FO/2025
+    clause: Conditions 23 (30 year landscape plan) and 60 (event management strategy)
+    document_date: 2026-03-06
+    checked: 2026-12-24
+  s7:
+    kind: committee_report
+    title: Committee report for application 143024/FO/2025 (Sister Plot C)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Ux3vTIAR
+    planning_reference: 143024/FO/2025
+    clause: Sections on the proposal and on construction
+    document_date: 2025-11-20
+    checked: 2026-12-24
+  s8:
+    kind: management_plan
+    title: Outline operational management strategy for Sister Plot C
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKdzCIAT
+    planning_reference: 143024/FO/2025
+    clause: Cleaning (external public realm)
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A new square planned at Sister, the redevelopment of the former university campus south of
-  Piccadilly Station. The developer's pages describe a civic square for large outdoor events
-  and say a planning application for this part of the site has been submitted. The wider
-  plan has nine acres of public space. The decision on the application was not checked. The
-  pages read do not say who owns it or state a legal right of public access.
+  A new civic square planned on Altrincham Street at Sister, the redevelopment of the
+  former university campus south of Piccadilly Station. The council approved the first
+  offices and the square on 6 March 2026 (143024/FO/2025). The committee report expects
+  the square and the first building to be finished by December 2029. The developer's
+  pages describe a square for large outdoor events. Condition 23 asks for a 30 year plan
+  for looking after the public realm, and condition 60 for a plan for managing events.
+  The section 106 agreement says the university holds the freehold of the site, with the
+  council holding the freehold of some of it, and that the university will grant the
+  joint venture developer a 250 year lease. An outline strategy says the landlord will
+  clean the outdoor public realm. The documents read do not set opening hours or state a
+  legal right of public access.

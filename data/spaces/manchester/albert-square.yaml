@@ -1,9 +1,9 @@
-# Sources read on 17 December 2026. Council documents were read from the council's own
+# Sources read in December 2026 (each source gives its date). Council documents were read from the council's own
 # register; they are linked, never copied.
 id: manchester/albert-square
 name: Albert Square
 council: manchester
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -22,7 +22,9 @@ ownership:
   sources: [s4]
 access:
   basis: unknown
-  sources: []
+  closures: >-
+    Entry is controlled and numbers are limited at large events, such as New Year's Eve
+  sources: [s5, s6]
 sources:
   s1:
     kind: decision_notice
@@ -53,14 +55,48 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QL3gqIAD
     planning_reference: 141671/VO/2024
     checked: 2026-12-17
+  s5:
+    kind: news
+    title: >-
+      Manchester's free New Year's Eve firework spectacular will return to welcome in
+      2027
+    publisher: Secret Manchester
+    url: https://secretmanchester.com/free-new-years-eve-fireworks-manchester-city-centre/
+    document_date: 2026-12-18
+    checked: 2026-12-23
+  s6:
+    kind: news
+    title: Manchester Town Hall's £500m restoration is months away from completion
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/manchester-town-halls-500m-restoration
+    document_date: 2026-07-28
+    checked: 2026-12-23
+  s7:
+    kind: news
+    title: Albert Square set to become Christmas hub 2027 with brand-new attractions
+    publisher: I Love Manchester
+    url: https://ilovemanchester.com/albert-square-christmas-hub-2027
+    document_date: 2026-09-14
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: Albert Square to be ready for Christmas programme, says Manchester
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/albert-square-to-be-ready-for-christmas-programme-says-manchester/
+    document_date: 2025-02-27
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-17
+  last_reviewed: 2026-12-24
 summary: >-
-  The civic square in front of Manchester Town Hall. Permission 124918/VO/2019 allowed the
-  refurbishment and expansion of the square, including its continued use for temporary
-  events through the year, with new drainage, trees, lighting, signs, street furniture and
-  a line of security bollards. On 30 April 2026 the council approved the details for
-  disabled access, cycle parking, servicing and landscaping; servicing must follow a public
-  realm management and maintenance strategy received in July 2025. The documents read do
-  not say who owns the square, set opening hours or state a legal right of public access.
+  The civic square in front of Manchester Town Hall. It was closed for the Town Hall
+  works, with part of it used for Christmas 2025, and reopened to the public in April
+  2026. A July 2026 report said the Town Hall restoration was months from completion.
+  Permission 124918/VO/2019 allowed the refurbishment and expansion of the square,
+  including its continued use for temporary events through the year, with new drainage,
+  trees, lighting, signs, street furniture and a line of security bollards. On 30 April
+  2026 the council approved the details for disabled access, cycle parking, servicing
+  and landscaping; servicing must follow a public realm management and maintenance
+  strategy received in July 2025. The council plans Christmas attractions there for
+  three years from 2027. The documents read do not say who owns the square, set opening
+  hours or state a legal right of public access.
