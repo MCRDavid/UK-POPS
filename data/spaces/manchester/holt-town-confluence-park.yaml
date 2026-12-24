@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
     called Holt Town (way 1457219510, read 23 December 2026), a street in the area, so this
     point is only a rough guide
+  accuracy: rough
 ownership:
   type: unknown
 access:

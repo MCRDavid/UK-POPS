@@ -7,11 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/693555191
+  osm_point: way/1222354323
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Boundary
-    Street West (way 693555191, read 23 December 2026), where the route starts, not at
-    the route itself
+    Placed on the route mapped beside the School of Digital Arts (OpenStreetMap way
+    1222354323)
+  accuracy: exact
+  outline:
+    osm: [way/1222354323]
+    source: s5
+    how_drawn: >-
+      The walking and cycling route mapped in OpenStreetMap as Higher Chatham Street,
+      between Boundary Street West and Rosamond Street West
 ownership:
   type: university
   manager: The university, using its own maintenance plans
@@ -69,10 +75,12 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Boundary Street West (OpenStreetMap way 693555191)
+    title: >-
+      School of Digital Arts pedestrian route, Boundary Street West (OpenStreetMap way
+      1222354323)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/693555191
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1222354323
+    checked: 2026-12-24
   s6:
     kind: other
     title: SODA School of Digital Arts, Manchester (case study)

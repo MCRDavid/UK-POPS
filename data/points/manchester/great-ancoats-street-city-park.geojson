@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/great-ancoats-street-city-park",
-  "osm": "way/1341944715",
-  "read": "2026-12-22",
+  "osm": "way/1581208489",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2263779,
-   53.4823521
+   -2.2241303,
+   53.4816369
   ]
  }
 }

@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/gorton-curve-path-fallowfield-loop",
   "osm": "way/150342014",
-  "read": "2026-12-22",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.1588041,
-   53.4644326
+   -2.1589456,
+   53.4643785
   ]
  }
 }

@@ -1,0 +1,49 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/hulme-campus-walkway",
+  "osm": [
+   "way/419461794"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.2414942,
+    53.46799
+   ],
+   [
+    -2.2414485,
+    53.4680043
+   ],
+   [
+    -2.2412403,
+    53.4680585
+   ],
+   [
+    -2.2408014,
+    53.4681728
+   ],
+   [
+    -2.2402029,
+    53.4683787
+   ],
+   [
+    -2.2401876,
+    53.4683839
+   ],
+   [
+    -2.2401646,
+    53.4683923
+   ],
+   [
+    -2.2400771,
+    53.4684176
+   ]
+  ]
+ }
+}

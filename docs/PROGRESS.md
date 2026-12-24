@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (morning): places and outlines, Manchester part 2
+
+The rest of the Manchester spaces, and four in Oldham and Rochdale, were checked against
+their sources, OpenStreetMap and aerial photographs (looked at only, never copied).
+- 107 spaces now say how good their point is: 38 in the space, 55 nearby and 14 rough.
+- 38 spaces gained an outline. 25 are shapes already mapped in OpenStreetMap. 13 were
+  worked out from the mapped buildings, water and streets around the space, and are
+  marked approximate.
+- Several points moved off a nearby street or postcode centre and onto the space or its
+  site.
+- Next: Salford, the other councils, and entries that describe the same place twice.
+
 ## 2026-12-24 (morning): missing facts for Manchester, part 2
 
 - 91 more Manchester space files filled in the same way: the Northern Quarter,

@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Stocktons
     shop (node 11090435163, read 22 December 2026), on the site
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

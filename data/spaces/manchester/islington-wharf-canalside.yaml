@@ -8,8 +8,15 @@ level: ground
 location:
   osm_point: way/1135485499
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Islington Wharf
-    (way 1135485499, read 23 December 2026), one of the buildings beside the canal
+    Placed on the ground between the Islington Wharf buildings and the Ashton Canal
+  accuracy: exact
+  outline:
+    osm: [way/1135485499, way/1385343767, way/672875376, way/262140326]
+    source: s3
+    how_drawn: >-
+      Approximate: the ground between the Islington Wharf buildings and the Ashton Canal,
+      from Great Ancoats Street to the canal branch
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -36,10 +43,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Islington Wharf (OpenStreetMap way 1135485499)
+    title: Map of Islington Wharf canalside, Ancoats (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1135485499
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48038/-2.22255
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

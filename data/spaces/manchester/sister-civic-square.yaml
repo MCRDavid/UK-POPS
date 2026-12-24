@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Altrincham
     Street (way 187813142, read 22 December 2026), a street through the site, not at the
     square itself
+  accuracy: rough
 ownership:
   type: university
   sources: [s5]

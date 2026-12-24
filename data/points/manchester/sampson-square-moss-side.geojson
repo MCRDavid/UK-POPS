@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/sampson-square-moss-side",
   "osm": "way/1229989808",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2401874,
-   53.4591596
+   -2.2401318,
+   53.4592589
   ]
  }
 }

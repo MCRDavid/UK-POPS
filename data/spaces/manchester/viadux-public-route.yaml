@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Viadux (way
     1301001892, read 23 December 2026), the tower the route runs beside
+  accuracy: nearby
 ownership:
   type: unknown
 access:

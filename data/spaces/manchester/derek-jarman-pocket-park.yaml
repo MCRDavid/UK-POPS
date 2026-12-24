@@ -6,11 +6,11 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/30957808
+  osm_point: way/363735801
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester Art
-    Gallery (way 30957808, read 22 December 2026), which the garden is in front of, not at
-    the garden itself
+    Placed on the path mapped along the front of Manchester Art Gallery on Mosley Street
+    (OpenStreetMap way 363735801), by the main entrance. The garden's edges are not mapped
+  accuracy: nearby
 ownership:
   type: unknown
   manager: Volunteers from Pride in Ageing, a programme for older LGBTQ+ people
@@ -43,10 +43,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Manchester Art Gallery (OpenStreetMap way 30957808)
+    title: Path in front of Manchester Art Gallery (OpenStreetMap way 363735801)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/30957808
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/363735801
+    checked: 2026-12-24
   s4:
     kind: other
     title: "Derek Jarman Pocket Park: a garden oasis in Manchester"

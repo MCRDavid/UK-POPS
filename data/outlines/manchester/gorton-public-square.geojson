@@ -1,0 +1,50 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/gorton-public-square",
+  "osm": [
+   "way/244173554",
+   "way/1460249466",
+   "way/1344429206"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.173441,
+     53.462553
+    ],
+    [
+     -2.173411,
+     53.462166
+    ],
+    [
+     -2.173305,
+     53.462175
+    ],
+    [
+     -2.173049,
+     53.462373
+    ],
+    [
+     -2.172974,
+     53.462427
+    ],
+    [
+     -2.173004,
+     53.462566
+    ],
+    [
+     -2.173441,
+     53.462553
+    ]
+   ]
+  ]
+ }
+}

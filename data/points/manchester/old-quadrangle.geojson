@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/old-quadrangle",
-  "osm": "way/79714496",
-  "read": "2026-12-23",
+  "osm": "way/637864916",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2343961,
-   53.4652819
+   -2.2339555,
+   53.4654927
   ]
  }
 }

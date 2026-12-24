@@ -7,10 +7,16 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/30342473
+  osm_point: way/1003382206
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    pedestrian street mapped as Crown Square (way 30342473, read 21 December 2026)
+    Placed on the paved square mapped as Crown Square (OpenStreetMap way 1003382206)
+  accuracy: exact
+  outline:
+    osm: [way/1003382206, way/1003382210]
+    source: s3
+    how_drawn: >-
+      The paved square mapped in OpenStreetMap as Crown Square, with the seating area in the
+      middle of it
 ownership:
   type: private
   sources: [s2, s4]
@@ -44,10 +50,10 @@ sources:
     checked: 2026-12-21
   s3:
     kind: openstreetmap
-    title: Crown Square (OpenStreetMap way 30342473)
+    title: Map of Crown Square, Spinningfields (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/30342473
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/#map=18/53.48055/-2.25127
+    checked: 2026-12-24
   s4:
     kind: land_registry
     title: >-

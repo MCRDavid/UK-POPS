@@ -1,0 +1,51 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/gorton-monastery-gardens",
+  "osm": [
+   "way/256290568"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.1870996,
+     53.4684981
+    ],
+    [
+     -2.1872202,
+     53.4682871
+    ],
+    [
+     -2.1868809,
+     53.4682184
+    ],
+    [
+     -2.186839,
+     53.4683159
+    ],
+    [
+     -2.1868015,
+     53.4683818
+    ],
+    [
+     -2.1867703,
+     53.4683756
+    ],
+    [
+     -2.1867417,
+     53.4684256
+    ],
+    [
+     -2.1870996,
+     53.4684981
+    ]
+   ]
+  ]
+ }
+}

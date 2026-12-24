@@ -8,8 +8,9 @@ level: ground
 location:
   osm_point: way/4956657
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pym Street (way
-    4956657, read 22 December 2026), beside the site, not at the planned square itself
+    Placed between Pym Street and Hartley Street, by Moston Lane, where the report puts the
+    planned square
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s4]

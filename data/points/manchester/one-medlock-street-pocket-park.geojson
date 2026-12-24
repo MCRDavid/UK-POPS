@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/one-medlock-street-pocket-park",
-  "osm": "way/4794840",
-  "read": "2026-12-23",
+  "osm": "way/114490766",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2470018,
-   53.4712975
+   -2.2479685,
+   53.4712245
   ]
  }
 }

@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Wythenshawe
     Town Centre tram stop (node 6524144472, read 22 December 2026), next to the town centre,
     not at the square itself
+  accuracy: rough
 ownership:
   type: unknown
 access:
