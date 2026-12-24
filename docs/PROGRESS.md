@@ -4,6 +4,15 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): two Manchester spaces show a planning condition
+
+- Cavendish Street and Ormond Street, All Saints campus: condition 25 of the permission of
+  2 June 2021 (128485/FO/2020), which keeps the routes open to the public for good.
+- The courtyard planned at 20 to 36 High Street: condition 7(e) of the permission of
+  2 October 2020 (121375/FO/2018), which asks for the hours when it would be open.
+
+Next: the hours for the High Street courtyard, which have not been found.
+
 ## 2026-12-24 (afternoon): two access bases, Salford
 
 - Ashtons Field: planning obligation, from the 2004 section 106 agreement (Schedule 2,

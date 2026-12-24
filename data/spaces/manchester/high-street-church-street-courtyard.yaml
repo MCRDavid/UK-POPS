@@ -17,7 +17,7 @@ ownership:
   type: unknown
   sources: []
 access:
-  basis: unknown
+  basis: planning_condition
   sources: [s1]
 sources:
   s1:
@@ -27,8 +27,8 @@ sources:
     url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PsVCyIAN
     planning_reference: 121375/FO/2018
     clause: >-
-      Description (new public realm and pedestrian route) and the landscape condition,
-      item (e) (hours for the courtyard and routes)
+      Condition 7(e) (hours when the courtyard and the routes through it would be open to
+      the public), and the description (new public realm and pedestrian route)
     document_date: 2020-10-02
     checked: 2026-12-23
   s2:
@@ -46,13 +46,13 @@ sources:
     url: https://www.openstreetmap.org/way/268589349
     checked: 2026-12-23
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-24
 summary: >-
   A courtyard with walking routes through it, approved on 2 October 2020 as part of a 22
   storey block of 361 flats on High Street, Church Street and Birchin Lane in the
   Northern Quarter (121375/FO/2018). Condition 7(e) asks for a management strategy that
   sets the hours when the courtyard and the routes through it would be open to the
-  public. The hours have not been found. The section 106 agreement (a legal agreement
-  made with a planning permission) says a company and the council each own parts of the
-  site.
+  public, and the access basis shown is that condition. The hours have not been found.
+  The section 106 agreement (a legal agreement made with a planning permission) says a
+  company and the council each own parts of the site.
