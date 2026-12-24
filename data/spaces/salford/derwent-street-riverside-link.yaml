@@ -17,10 +17,13 @@ ownership:
   sources: [s1]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
-    At all times once the route is finished. Short closures are allowed for emergencies,
-    repairs, cleaning or public safety (2022 section 106 agreement, Schedule 6,
+    At all times once the route is finished (2022 section 106 agreement, Schedule 6,
     paragraph 4)
+  closures: >-
+    Short closures are allowed for emergencies, repairs, cleaning or public safety (same
+    paragraph)
   sources: [s1]
 sources:
   s1:

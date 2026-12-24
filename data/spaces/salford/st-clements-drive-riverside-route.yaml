@@ -21,9 +21,11 @@ access:
   basis: planning_obligation
   hours_kind: always
   hours: >-
-    At all times once the route is finished. Short closures are allowed for emergencies,
-    repairs, cleaning or public safety (section 106 agreements of 2018 and 2020,
+    At all times once the route is finished (section 106 agreements of 2018 and 2020,
     Schedule 6, paragraph 3.1 in each)
+  closures: >-
+    Short closures are allowed for emergencies, repairs, cleaning or public safety (same
+    paragraphs)
   sources: [s1, s2]
 features:
   - kind: seating

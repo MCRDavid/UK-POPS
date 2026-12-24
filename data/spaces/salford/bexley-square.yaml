@@ -19,7 +19,7 @@ location:
 ownership:
   type: unknown
 access:
-  basis: public_highway
+  basis: unknown
   free_to_enter: "yes"
   sources: [s4]
 features:

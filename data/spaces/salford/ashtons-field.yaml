@@ -24,7 +24,7 @@ ownership:
   manager: The Wildlife Trust for Lancashire, Manchester and North Merseyside
   sources: [s3, s4]
 access:
-  basis: planning_obligation
+  basis: unknown
   free_to_enter: "yes"
   hours_kind: always
   hours: Open access, with no set hours given
