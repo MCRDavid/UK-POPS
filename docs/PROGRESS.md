@@ -4,6 +4,20 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (morning): missing facts for Manchester, part 2
+
+- 91 more Manchester space files filled in the same way: the Northern Quarter,
+  Ancoats, New Islington, north, east and south Manchester, and the rest of the
+  universities, Castlefield and First Street.
+- Where a page was looked for and not found, the summary now says so instead of "not
+  checked".
+- Step-free notes say where the claim comes from and whether it is a plan. Kinds of opening
+  hours, and what a visitor would find there, are filled in for some of them.
+- No new access basis in this part.
+
+Next: planning documents still in the queue (management plans, hours and owners), then a
+second look at what is still missing.
+
 ## 2026-12-24 (early): missing facts for Manchester, part 1
 
 - 74 Manchester space files filled in from planning documents and recent web pages: whether
