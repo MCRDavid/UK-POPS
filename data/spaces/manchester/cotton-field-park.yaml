@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/cotton-field-park
 name: Cotton Field Park
 council: manchester
@@ -17,8 +17,11 @@ location:
     how_drawn: The park as mapped in OpenStreetMap
 ownership:
   type: unknown
+  manager: Plumlife Management, the estate's managing agent (contract to 2030)
+  sources: [s1]
 access:
   basis: unknown
+  hours_kind: daylight
   hours: Daylight hours, as described in a council report of early 2025
   sources: [s3]
 sources:
@@ -52,15 +55,32 @@ sources:
     clause: Proposal and condition 18 (access for disabled people to all areas)
     document_date: 2005-09-02
     checked: 2026-12-22
+  s5:
+    kind: other
+    title: >-
+      15 years of Cotton Fields Park: landscape at the heart of regeneration
+    publisher: Grant Associates
+    url: https://grant-associates.uk.com/news/15-years-of-cotton-field-park-landscape-at-the-heart-of-regeneration
+    document_date: 2026-02-18
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: Management contract out for New Islington
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/?p=477398
+    document_date: 2017-03-08
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A park beside New Islington Marina, between the Rochdale and Ashton canals. The managing
-  agent says the park and the marina make up the New Islington Estate, that the estate is
-  open to the public, and that residents of about 1,000 nearby homes pay for its upkeep,
-  with other income. Its management contract runs until 2030. The page read does not say who
-  owns the park or state a legal right of public access. A council report on the new park
-  approved next door says Cotton Field Park is open to the public during daylight hours.
-  The council approved a water park here on 2 September
-  2005, with new canal arms and public open space (075470/FO/2005/N1).
+  A park beside New Islington Marina, between the Rochdale and Ashton canals. It opened
+  in 2011. The managing agent says the park and the marina make up the New Islington
+  Estate, that the estate is open to the public, and that residents of about 1,000
+  nearby homes pay for its upkeep, with other income. Its management contract runs until
+  2030. A council report on the new park approved next door says Cotton Field Park is
+  open to the public during daylight hours. The council approved a water park here on 2
+  September 2005, with new canal arms and public open space (075470/FO/2005/N1).
+  Condition 18 of that permission covers access for disabled people. A 2017 report says
+  an estate management company was behind the search for a managing agent, but does not
+  say who owns the park. The pages read do not state a legal right of public access.

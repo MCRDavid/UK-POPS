@@ -1,4 +1,4 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/north-manchester-hospital-village-green
 name: Village Green, North Manchester General Hospital (planned)
 council: manchester
@@ -31,12 +31,21 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/138016620
     checked: 2026-12-22
+  s3:
+    kind: news
+    title: Outpatient centre at forefront of new hospital construction
+    publisher: Manchester University NHS Foundation Trust
+    url: https://mft.nhs.uk/transforming-the-future-at-north-manchester-general-hospital/2026/08/05/outpatient-centre-at-forefront-of-new-hospital-construction-creating-jobs-and-kickstarting-regeneration-in-north-manchester/
+    document_date: 2026-08-05
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A green planned at the centre of the redeveloped North Manchester General Hospital. The
-  landscape architect describes a large civic space, publicly accessible, for patients,
-  staff, visitors and the local community, with sensory gardens, lawns, play areas and room
-  for events. Whether it has planning permission or has been started was not checked. The
-  page read does not set opening hours or state a legal right of public access.
+  A green planned at the centre of the redeveloped North Manchester General Hospital.
+  The landscape architect describes a large civic space, publicly accessible, for
+  patients, staff, visitors and the local community, with sensory gardens, lawns, play
+  areas and room for events. In August 2026 the hospital trust hoped to start its new
+  outpatient centre in 2027, with the green not mentioned. No planning permission for
+  the green was found. The pages read do not set opening hours or state a legal right of
+  public access.

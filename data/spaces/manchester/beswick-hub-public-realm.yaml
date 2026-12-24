@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/beswick-hub-public-realm
 name: Public space at Beswick Hub, Grey Mare Lane
 council: manchester
-status: unknown
+status: open
 space_type: other
 level: ground
 location:
@@ -41,11 +41,20 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.47812/-2.19628
     checked: 2026-12-24
+  s3:
+    kind: news
+    title: New leisure centre opens at Beswick community hub
+    publisher: Sport England
+    url: https://www.sportengland.org/news/new-leisure-centre-opens-at-beswick-community-hub
+    document_date: 2014-11-07
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Outdoor space linking a library, a public swimming pool, a school and a sports science
-  institute in Beswick. The landscape designers describe it as public space and a focus for
-  the community. How it can be used today was not checked. The page read does not say who
-  owns it or state a legal right of public access.
+  institute in Beswick. The landscape designers describe the finished scheme as public
+  space and a focus for the community. The leisure centre opened in November 2014, as
+  part of a 16 acre development with a new public realm area. The pages read do not say
+  who owns or manages the outdoor space, set opening hours or state a legal right of
+  public access.

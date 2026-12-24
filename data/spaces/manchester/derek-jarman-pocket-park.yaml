@@ -1,8 +1,8 @@
-# Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/derek-jarman-pocket-park
 name: Derek Jarman Pocket Park, Manchester Art Gallery
 council: manchester
-status: unknown
+status: open
 space_type: park
 level: ground
 location:
@@ -13,9 +13,15 @@ location:
     the garden itself
 ownership:
   type: unknown
+  manager: Volunteers from Pride in Ageing, a programme for older LGBTQ+ people
+  sources: [s4]
 access:
   basis: unknown
-  sources: []
+  step_free: "yes"
+  step_free_note: >-
+    Organisers of a 2025 walk said there is wheelchair access from Nicholas Street
+  step_free_source: s5
+  sources: [s5, s4]
 sources:
   s1:
     kind: news
@@ -37,12 +43,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/30957808
     checked: 2026-12-22
+  s4:
+    kind: other
+    title: "Derek Jarman Pocket Park: a garden oasis in Manchester"
+    publisher: Royal Horticultural Society
+    url: https://rhs.org.uk/shows-events/rhs-urban-show/urban-gardening/jarman-garden-manchester
+    checked: 2026-12-24
+  s5:
+    kind: listing
+    title: >-
+      Remember Nature 2025: Nature Remembered Walk, Manchester Art Gallery
+    publisher: Castlefield Gallery
+    url: https://www.tickettailor.com/events/castlefieldgallery/1887149
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A small garden in front of the main entrance of Manchester Art Gallery, officially opened
-  in June 2022. Volunteers from a programme for older LGBTQ+ people designed and planted it
-  with the gallery, inspired by the garden of the artist and film-maker Derek Jarman. A
-  report described it as a space for visitors to enjoy. Its state today was not checked. The
-  pages read do not say who owns it or state a legal right of public access.
+  A small garden in front of Manchester Art Gallery, officially opened in June 2022.
+  Volunteers from a programme for older LGBTQ+ people designed and planted it with the
+  gallery, inspired by the garden of the artist and film-maker Derek Jarman. The Royal
+  Horticultural Society says anyone in Manchester can use it, and that the volunteers
+  still look after it and hold community events there. A walk started from the garden in
+  November 2025, and its organisers said there is wheelchair access from Nicholas
+  Street. The pages read do not say who owns it, set opening hours or state a legal
+  right of public access.

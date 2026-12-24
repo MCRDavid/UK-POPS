@@ -1,6 +1,7 @@
-# Sources read on 22 December 2026. Pages and council documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and council documents are linked, never copied.
 id: manchester/abercrombie-square-st-michaels
-name: Abercrombie Square, St Michael's
+name: Abercromby Square, St Michael's
+other_names: [Abercrombie Square]
 council: manchester
 status: unknown
 space_type: square
@@ -17,8 +18,8 @@ ownership:
 access:
   basis: unknown
   hours: >-
-    The document sent to the council in 2024 says the street level public realm will be open
-    to the public 24 hours a day, 7 days a week
+    The document sent to the council in 2024 says the street level public realm will be
+    open to the public 24 hours a day, 7 days a week
   sources: [s4, s5]
 sources:
   s1:
@@ -82,19 +83,32 @@ sources:
       Recitals B and C (who owns parts of the site)
     document_date: 2021-02-09
     checked: 2026-12-22
+  s8:
+    kind: other
+    title: Work | St. Michael's
+    publisher: St Michael's
+    url: https://www.st-michaels.com/no-1-st-michaels
+    checked: 2026-12-24
+  s9:
+    kind: news
+    title: St Michael's Flagship Office Building Open for Business
+    publisher: Invest in Manchester
+    url: https://www.investinmanchester.com/?p=1693
+    document_date: 2025-11-06
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
   A square in the St Michael's development of offices, a hotel and flats off Deansgate.
-  The planning documents describe a street level public square reached from Bootle
-  Street and from Jackson's Row through an archway, with trees and benches. Condition 31
-  of the June 2020 permission (125549/JO/2019) says the hours of all public realm must
-  be agreed with the council, and that the areas must not open outside them. A document
-  sent to the council in 2024 for the first building, No. 1 St Michael's, says the
-  street level space will be open to the public 24 hours a day. The council approved the
-  details for condition 31 on 20 September 2024, though its notice does not name that
-  document. The section 106 agreement of February 2021 says a company and the council
-  each own parts of the site. It does not say who owns the square. Whether all of the
-  square is finished was not checked. No legal right of public access has been
-  confirmed.
+  The first building beside it, No. 1 St Michael's, opened in November 2025. The
+  planning documents describe a street level public square reached from Bootle Street
+  and from Jackson's Row through an archway, with trees and benches. Condition 31 of the
+  June 2020 permission (125549/JO/2019) says the hours of all public realm must be
+  agreed with the council, and that the areas must not open outside them. A document
+  sent to the council in 2024 for No. 1 says the street level space will be open to the
+  public 24 hours a day. The council approved the details for condition 31 on 20
+  September 2024, though its notice does not name that document. The section 106
+  agreement of February 2021 says a company and the council each own parts of the site.
+  It does not say who owns the square. No page found says whether all of the square is
+  finished. No legal right of public access has been confirmed.

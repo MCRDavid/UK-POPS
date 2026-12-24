@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/room2-piccadilly-roof-terrace
 name: Roof terrace planned at 12 to 16 Piccadilly
 council: manchester
@@ -37,12 +37,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/75313240
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: Approval expected to rescue Union Bank with £78m hotel
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/approval-expected-to-rescue-union-bank-with-78m-hotel/
+    document_date: 2024-08-21
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: THING OF THE WEEK
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/thing-of-the-week-438/
+    document_date: 2026-02-27
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  A planted roof terrace planned on a 34-storey hotel tower. An August 2024 report said the
-  council had approved it, that the terrace would be open to the public as well as hotel
-  guests, and that the hotel was due to open in late 2027. Whether people would have to buy
-  something or book was not said. Whether building has started was not checked. The pages
-  read do not say who owns it or state a legal right of public access.
+  A planted roof terrace planned on a 34-storey hotel tower. An August 2024 report said
+  the council had approved it, that the terrace would be open to the public as well as
+  hotel guests, and that the hotel was due to open in late 2027. Another report that
+  month listed a rooftop bar among the uses open to the public. Whether people would
+  have to buy something or book was not said. In February 2026 the empty former bank on
+  the site was about to get a temporary mural, which suggests building had not started.
+  The pages read do not say who owns it or state a legal right of public access.

@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Pages and documents are linked, never copied.
 id: manchester/whitworth-street-west-tower-public-realm
 name: Planned public space, Whitworth Street West tower
 council: manchester
@@ -44,12 +44,18 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/155768981
     checked: 2026-12-23
+  s5:
+    kind: news
+    title: M&G to back Glenbrook's 44-storey Manchester BTR
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/mg-to-back-glenbrooks-44-storey-manchester-btr/
+    document_date: 2026-10-05
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Planted space with trees and seats planned around the foot of a 44 storey block of flats.
-  The designers say it is for residents and the public to relax in. Councillors approved the
-  scheme in April 2025, and an October 2026 report said the plans had passed a building
-  safety check. The pages read do not say who owns it or state a legal right of public
-  access.
+  Planted space with trees and seats planned around the foot of a 44 storey block of 364
+  flats (141773/FO/2024). The designers say it is for residents and the public to relax
+  in. Councillors approved the scheme in April 2025. An October 2026 report said the
+  plans had passed a building safety check and that work should start in 2027.
