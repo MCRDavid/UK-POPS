@@ -312,6 +312,7 @@ button:disabled {
 /* The map page. On a phone: search, map, then the spaces on the map. On a wide screen the
    map stays in view on the right while the rest scrolls on the left. */
 .explore-map {
+  position: relative;
   margin: 0.5rem 0;
 }
 
@@ -426,6 +427,18 @@ button:disabled {
 .map-status {
   margin: 0.5rem 0 0;
   color: var(--muted);
+}
+
+/* Over the empty map while it loads, so nothing below moves when it is gone. */
+.map-loading {
+  position: absolute;
+  top: 9rem;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  margin: 0;
+  text-align: center;
+  pointer-events: none;
 }
 
 /* The key, in a panel that opens over the map's top left corner. */

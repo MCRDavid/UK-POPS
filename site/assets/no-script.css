@@ -1,0 +1,11 @@
+/* Loaded only when JavaScript is off (base.html.j2). It hides the parts of the page that
+   need it: the search and filters, the map and the list that follows it. The full list of
+   spaces and every space's page work without JavaScript. */
+
+.finder,
+.map-frame,
+.map-tools,
+#map-status,
+#results-panel {
+  display: none !important;
+}

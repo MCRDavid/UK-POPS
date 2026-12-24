@@ -953,6 +953,31 @@ def nearby(
     return [(other, f"{about_distance(away)} away") for away, other in close[:NEARBY_COUNT]]
 
 
+FIRST_LIST = 12  # as many as results.js shows at a time
+
+
+def first_list(spaces: list[Space], points: dict[str, tuple[float, float]]) -> list[Space]:
+    """What the list beside the map holds before the map has loaded: the open spaces nearest
+    the middle of it, in the order results.js will use, so nothing jumps when it takes over."""
+    return sorted(
+        spaces, key=lambda s: (s.status not in OPEN_STATUSES, metres(CENTRE, points[s.id]))
+    )[:FIRST_LIST]
+
+
+def choice_counts(spaces: list[Space]) -> dict[tuple[str, str], int]:
+    """How many spaces each quick filter finds, by (filter, value). filters.js keeps the
+    counts up to date once it runs."""
+    found: dict[tuple[str, str], int] = {}
+    for space in spaces:
+        for key in (
+            ("status", group_of(STATUS_GROUPS, space.status)),
+            ("type", space.space_type),
+            ("basis", basis_group(space.access.basis)),
+        ):
+            found[key] = found.get(key, 0) + 1
+    return found
+
+
 STOP_LABELS = {"tram": "{} tram stop", "rail": "{} station", "bus": "{} bus stop"}
 
 
@@ -1172,6 +1197,8 @@ def build(
         "visit_answer": visit_answer,
         "not_yet_known": not_yet_known,
         "facts_known": facts_known,
+        "counts": choice_counts(spaces),
+        "council_names": {council.id: council_short(council.name) for council in councils.values()},
         "directions": directions,
         "level_groups": LEVEL_GROUPS,
         "status_groups": STATUS_GROUPS,
@@ -1221,6 +1248,7 @@ def build(
             description=description,
             spaces=spaces,
             by_council=by_council,
+            first_list=first_list(spaces, checked.points),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")

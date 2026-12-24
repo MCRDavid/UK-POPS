@@ -1,5 +1,5 @@
 {% extends "base.html.j2" %}
-{% from "macros.html.j2" import marker, icon %}
+{% from "macros.html.j2" import marker, icon, space_row with context %}
 {% block head %}
 <link rel="stylesheet" href="{{ root }}vendor/maplibre-gl/maplibre-gl.css">
 <script type="module" src="{{ root }}assets/js/filters.js"></script>
@@ -81,14 +81,19 @@
       <button type="button" data-map="pan-right">{{ icon("right") }}<span class="visually-hidden">Move right</span></button>
     </div>
   </div>
-  <p id="map-status" class="map-status" role="status">The map needs JavaScript and a browser that supports WebGL2.</p>
+  <p id="map-status" class="map-status map-loading" role="status">Loading the map...</p>
+  <noscript><p>The map and the search need JavaScript. The <a href="{{ root }}spaces/">list of all {{ spaces | length }} spaces</a> does not.</p></noscript>
 </section>
 
 <section class="explore-results" aria-labelledby="results-heading">
-  <div id="results-panel" hidden>
+  <div id="results-panel">
     <h2 id="results-heading">Spaces on the map</h2>
-    <p id="results-count" class="results-count" role="status"></p>
-    <ul id="results" class="space-list"></ul>
+    <p id="results-count" class="results-count" role="status">Open ones first, nearest the middle of the map.</p>
+    <ul id="results" class="space-list">
+      {% for space in first_list %}
+      {{ space_row(root, space, area=True) }}
+      {% endfor %}
+    </ul>
     <button type="button" id="results-more" class="button-secondary" hidden>Show more</button>
   </div>
   <h2>By area</h2>

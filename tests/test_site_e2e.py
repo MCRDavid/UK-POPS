@@ -215,6 +215,43 @@ def test_without_javascript_every_page_still_works(visit, site):
         v.page.goto(site + path)
         expect(v.page.get_by_role("heading", level=1)).to_be_visible()
         expect(v.page.get_by_role("contentinfo")).to_contain_text("not legal advice")
+    v.page.goto(site)
+    for part in ("#filters", ".map-frame", "#map-status", "#results-panel"):
+        expect(v.page.locator(part)).to_be_hidden()
+    v.page.get_by_role("link", name="list of all 5 spaces").click()
+    expect(v.page.locator("#filters")).to_be_hidden()
+    assert len(_shown(v.page)) == 5
+
+
+@pytest.mark.parametrize("path", ["", "spaces/", "spaces/example/example-square/"])
+def test_nothing_jumps_while_a_page_loads(visit, site, path):
+    v = visit()
+    v.page.add_init_script(
+        "window.moved = 0; new PerformanceObserver((list) => { for (const e of list.getEntries())"
+        " if (!e.hadRecentInput) window.moved += e.value })"
+        ".observe({ type: 'layout-shift', buffered: true })"
+    )
+    v.page.goto(site + path)
+    if path == "":
+        _wait_for_map(v.page)
+        expect(v.page.locator("#results-count")).to_contain_text("on this part of the map")
+    v.page.wait_for_timeout(300)
+    assert v.page.evaluate("() => window.moved") < 0.02
+
+
+def test_what_is_typed_while_the_page_loads_is_not_lost(visit, site):
+    v = visit()
+    waiting = []
+    v.page.route("**/space-index.json", waiting.append)
+    v.page.goto(site + "spaces/", wait_until="commit")
+    v.page.get_by_label("Search name, postcode or area").fill("sky park")
+    v.page.wait_for_function("() => true")
+    expect(v.page.locator("#filter-count")).to_have_text("All 5 spaces")
+    while not waiting:
+        v.page.wait_for_timeout(20)
+    waiting[0].continue_()
+    expect(v.page.locator("#filter-count")).to_have_text("1 of 5 spaces")
+    assert _shown(v.page) == ["example/example-gardens"]
 
 
 def test_keyboard_skip_link_comes_first_and_every_control_is_reachable(visit, site):

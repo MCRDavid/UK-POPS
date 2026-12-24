@@ -7,7 +7,6 @@ import { loadIndex } from "./space-index.js";
 import { item } from "./space-label.js";
 
 const PAGE = 12;
-const panel = document.getElementById("results-panel");
 const list = document.getElementById("results");
 const count = document.getElementById("results-count");
 const more = document.getElementById("results-more");
@@ -15,7 +14,7 @@ const root = new URL("../../", import.meta.url);
 
 let index = null;
 let matching = null; // ids that match the filters, best first
-let onScreen = null; // ids on the map; null when there is no map
+let onScreen; // ids on the map; null when there is no map, undefined until it is known
 let size = PAGE;
 let drawn = "";
 
@@ -33,6 +32,8 @@ function rows() {
 
 function draw() {
   if (!index || !matching) return;
+  // The page comes with the list for the map's first view. Keep it until the map answers.
+  if (onScreen === undefined && matching.all && !drawn) return;
   const found = rows();
   const some = found.slice(0, size);
   const key = some.map((space) => space.id).join();
@@ -50,7 +51,6 @@ function draw() {
   }
   more.hidden = found.length <= size;
   more.textContent = `Show ${Math.min(PAGE, found.length - size)} more`;
-  panel.hidden = false;
 }
 
 document.addEventListener("spaces-filtered", (event) => {

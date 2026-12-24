@@ -383,7 +383,11 @@ def test_the_map_page_has_its_parts_in_order(built):
     places = [html.index(part) for part in order]
     assert places == sorted(places)
     assert 'data-index="./assets/space-index.json"' in html
-    assert "data-id=" not in html  # the full list is on its own page
+    # The list starts with the open spaces nearest the middle; the full one has its own page.
+    first = re.findall(r'data-id="([^"]+)"', html)
+    assert first[0] == "example/example-square" and len(first) <= build_site.FIRST_LIST
+    assert "All 5 spaces" in html
+    assert 'data-value="open" aria-pressed="false">Open <span data-count>4</span>' in html
 
 
 def test_filters_that_could_change_nothing_are_left_out(built):
