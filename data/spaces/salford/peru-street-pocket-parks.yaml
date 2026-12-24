@@ -1,4 +1,5 @@
 # Sources read on 22 December 2026. Pages and documents are linked, never copied.
+# More facts read and added on 24 December 2026.
 id: salford/peru-street-pocket-parks
 name: Pocket parks at Peru Street (approved)
 council: salford
@@ -12,30 +13,58 @@ location:
     (OpenStreetMap way 311368503). The parks are not mapped yet
   accuracy: nearby
 ownership:
-  type: unknown
+  type: university
+  sources: [s3]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Green spaces and 83 more trees, as planned
+    source: s5
 sources:
-  s1:
-    kind: news
-    title: Plans for 263 homes on former Salford university site move a step closer
-    publisher: Salford Now
-    url: https://www.salfordnow.co.uk/2026/12/21/hundreds-of-homes-approved-on-former-university-site-in-blackfriars-and-trinity/
-    document_date: 2026-12-21
-    checked: 2026-12-22
   s2:
     kind: openstreetmap
     title: Adelphi Village (OpenStreetMap way 311368503)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/311368503
     checked: 2026-12-24
+  s3:
+    kind: s106_agreement
+    title: Section 106 agreement for PA/2025/1422
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000qPw9QIAS
+    planning_reference: PA/2025/1422
+    clause: Background B (freehold ownership)
+    document_date: 2026-12-15
+    checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Decision notice for application PA/2025/1422
+    publisher: Salford City Council
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Tv00000qPmoJIAS
+    planning_reference: PA/2025/1422
+    clause: Condition 24 (site history in the public realm)
+    document_date: 2026-12-15
+    checked: 2026-12-24
+  s5:
+    kind: planning_application
+    title: Planning statement for application PA/2025/1422
+    publisher: Salford City Council (planning register)
+    url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq00000j34tGIAQ
+    planning_reference: PA/2025/1422
+    clause: Paragraphs 3.9 and 4.33 to 4.35 (landscape and public realm)
+    document_date: 2026-04-02
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-22
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
   Small parks and shared green spaces planned with 263 homes on the site of two
   demolished university buildings, between Peru Street, Adelphi Street and Cannon
-  Street. A December 2026 report said the scheme had been approved and that details
-  required by its planning conditions were with the council. It does not say which of
-  the green spaces the public could use.
+  Street. The council approved the scheme on 15 December 2026 (PA/2025/1422). The
+  planning statement describes planted areas, 83 more trees and a shared walking and
+  cycling route along Peru Street. It says pocket parks are part of the council's plan
+  for this area. Condition 24 asks for something in the public realm that marks the
+  site's history. The section 106 agreement (a legal agreement tied to the permission)
+  covers money for open space and other things, not who may use the green spaces.

@@ -1,9 +1,10 @@
 # Sources read on 17 December 2026 from Salford City Council's own register; linked, never
 # copied.
+# More facts read and added on 24 December 2026.
 id: salford/salford-rise
 name: Salford Rise
 council: salford
-status: unknown
+status: under_construction
 space_type: route
 level: elevated
 location:
@@ -20,11 +21,21 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free_note: >-
+    A November 2026 report says campus paths need more work before wheelchair users can
+    reach all of the bridge. Not checked on site.
+  step_free_source: s5
   sources: []
 features:
   - kind: planting
-    note: A planted bridge
-    source: s4
+    note: Gardens along the bridge
+    source: s5
+  - kind: seating
+    note: Benches
+    source: s5
+  - kind: art
+    note: Painted artwork at the foot of the bridge
+    source: s5
 sources:
   s1:
     kind: council_report
@@ -58,15 +69,22 @@ sources:
     planning_reference: PA/2026/0783
     clause: Description of the site (progress on Salford Rise)
     checked: 2026-12-23
+  s5:
+    kind: news
+    title: Salford Rise bridge nears completion ahead of opening
+    publisher: Brit Brief
+    url: https://britbrief.co.uk/business/property/salford-rise-bridge-nears-completion-ahead-of-opening.html
+    document_date: 2026-11-15
+    checked: 2026-12-24
 verification:
-  level: unverified
-  last_reviewed: 2026-12-23
+  level: document_checked
+  last_reviewed: 2026-12-24
 summary: >-
-  A planted bridge for walking and cycling, about 90 metres long and 10 metres wide,
-  over Frederick Road, approved in May 2022 (planning permission 22/79440/FUL). The same
+  A planted bridge for walking and cycling over Frederick Road, approved in May 2022
+  (planning permission 22/79440/FUL). A report of 15 November 2026 said it was nearly
+  finished, was due to open before the end of the year, and had not yet been handed over
+  to the council. No report of it opening was found by 24 December 2026. The same
   permission covers a terraced public realm to the north, called Salford Steps, with
   plazas and open space that could host events, and a walking and cycling route along
   Wynne Street. In June 2026 the council approved the landscape management and
-  maintenance plan for phase 1, for the lifetime of the development. A council report
-  from summer 2026 says building was at an advanced stage and due to finish later in the
-  year; whether it has opened was not checked.
+  maintenance plan for phase 1, for the lifetime of the development.
