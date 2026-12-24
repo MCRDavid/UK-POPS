@@ -3,13 +3,13 @@
  "properties": {
   "id": "salford/michigan-walk",
   "osm": "node/5813634101",
-  "read": "2026-12-22",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2950101,
+   -2.2941065,
    53.4748038
   ]
  }

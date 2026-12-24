@@ -1,0 +1,42 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/anaconda-cut-walkway",
+  "osm": [
+   "way/781765509",
+   "way/781765510"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2493361,
+     53.4876461
+    ],
+    [
+     -2.2492838,
+     53.4877004
+    ],
+    [
+     -2.2490188,
+     53.4879753
+    ]
+   ],
+   [
+    [
+     -2.2490188,
+     53.4879753
+    ],
+    [
+     -2.2488901,
+     53.4880719
+    ]
+   ]
+  ]
+ }
+}

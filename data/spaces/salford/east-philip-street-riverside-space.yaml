@@ -6,10 +6,11 @@ status: proposed
 space_type: waterside
 level: ground
 location:
-  osm_point: way/165515233
+  osm_point: way/570246734
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for East Philip
-    Street (way 165515233, read 23 December 2026), the street that leads to the footbridge
+    Placed at the south end of the East Philip Street footbridge (OpenStreetMap way
+    570246734), where the space is suggested
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -31,10 +32,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: East Philip Street (OpenStreetMap way 165515233)
+    title: East Philip Street footbridge (OpenStreetMap way 570246734)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/165515233
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/570246734
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

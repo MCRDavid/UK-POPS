@@ -1,0 +1,45 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/one-greengate-riverside-footpath",
+  "osm": [
+   "way/256474191",
+   "way/353073915"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.247683,
+     53.487623
+    ],
+    [
+     -2.247708,
+     53.487602
+    ],
+    [
+     -2.247005,
+     53.487283
+    ],
+    [
+     -2.246949,
+     53.487326
+    ],
+    [
+     -2.247656,
+     53.487646
+    ],
+    [
+     -2.247683,
+     53.487623
+    ]
+   ]
+  ]
+ }
+}

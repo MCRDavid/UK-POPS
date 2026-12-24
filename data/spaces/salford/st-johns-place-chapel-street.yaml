@@ -13,6 +13,7 @@ location:
     postcode the council gives for the site at 311 to 313 Chapel Street. The square is at
     the front of the building, by Chapel Street and Islington Way; its edges were not
     checked against the plans
+  accuracy: nearby
 ownership:
   type: unknown
 access:

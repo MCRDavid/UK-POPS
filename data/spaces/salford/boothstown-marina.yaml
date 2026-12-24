@@ -10,6 +10,12 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Boothstown
     Marina (way 148831622, read 23 December 2026), the water, not the paths around it
+  accuracy: exact
+  outline:
+    osm: [way/148831622]
+    source: s2
+    how_drawn: >-
+      The marina water as mapped in OpenStreetMap. The paths around it are not included
 ownership:
   type: unknown
 access:

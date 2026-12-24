@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/walkden-town-centre-boulevard",
-  "osm": "way/510443440",
-  "read": "2026-12-23",
+  "osm": "way/1486798493",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.4005559,
-   53.5252797
+   -2.400312,
+   53.5247568
   ]
  }
 }

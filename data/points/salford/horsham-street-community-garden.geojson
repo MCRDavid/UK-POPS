@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/horsham-street-community-garden",
-  "osm": "way/32338328",
-  "read": "2026-12-23",
+  "osm": "way/1174564575",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2966104,
-   53.4834402
+   -2.2966966,
+   53.4837836
   ]
  }
 }

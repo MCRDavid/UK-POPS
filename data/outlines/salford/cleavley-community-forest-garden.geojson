@@ -1,0 +1,47 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/cleavley-community-forest-garden",
+  "osm": [
+   "way/930198919"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.3711112,
+     53.4886065
+    ],
+    [
+     -2.3715338,
+     53.4883279
+    ],
+    [
+     -2.3712683,
+     53.487458
+    ],
+    [
+     -2.3704801,
+     53.4878233
+    ],
+    [
+     -2.3703802,
+     53.4883415
+    ],
+    [
+     -2.3706688,
+     53.4884461
+    ],
+    [
+     -2.3711112,
+     53.4886065
+    ]
+   ]
+  ]
+ }
+}

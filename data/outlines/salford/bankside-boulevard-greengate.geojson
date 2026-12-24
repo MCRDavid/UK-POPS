@@ -1,0 +1,58 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/bankside-boulevard-greengate",
+  "osm": [
+   "way/1589195391",
+   "way/248991968"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2500303,
+     53.487345
+    ],
+    [
+     -2.2506935,
+     53.4874293
+    ],
+    [
+     -2.2507989,
+     53.4874529
+    ],
+    [
+     -2.2511635,
+     53.4874985
+    ],
+    [
+     -2.2512107,
+     53.4875057
+    ]
+   ],
+   [
+    [
+     -2.2489856,
+     53.487158
+    ],
+    [
+     -2.249033,
+     53.487166
+    ],
+    [
+     -2.2490689,
+     53.4871711
+    ],
+    [
+     -2.2500492,
+     53.4872955
+    ]
+   ]
+  ]
+ }
+}

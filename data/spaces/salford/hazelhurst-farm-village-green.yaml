@@ -9,9 +9,9 @@ level: ground
 location:
   osm_point: way/74925533
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Cartmel Grove
-    (way 74925533, read 23 December 2026), one of the ways into the site. The green and the
-    park lie further into the site and are not mapped yet
+    Placed on the farmland north of Cartmel Grove, where the homes and open spaces are
+    planned. The green and the park are not mapped yet
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

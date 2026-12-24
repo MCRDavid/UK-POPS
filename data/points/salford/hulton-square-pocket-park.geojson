@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/hulton-square-pocket-park",
-  "osm": "way/252932847",
-  "read": "2026-12-22",
+  "osm": "way/878699499",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2775703,
-   53.4728157
+   -2.2778268,
+   53.4727856
   ]
  }
 }

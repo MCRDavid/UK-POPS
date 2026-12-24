@@ -8,11 +8,17 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/796491377
+  osm_point: way/781927760
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Clippers
-    Quay flats, Trafford Road (way 796491377, read 21 December 2026), not at the public
-    space itself
+    Placed on the footpath mapped through the middle of the flats (OpenStreetMap way
+    781927760)
+  accuracy: exact
+  outline:
+    osm: [way/781927759, way/781927760, way/781927761, way/891126852, way/46275482]
+    source: s3
+    how_drawn: >-
+      The footpaths mapped in OpenStreetMap through the middle of the flats and beside the
+      canal
 ownership:
   type: private
   how_known: applicant
@@ -49,10 +55,10 @@ sources:
     checked: 2026-12-21
   s3:
     kind: openstreetmap
-    title: Clippers Quay (OpenStreetMap way 796491377)
+    title: Map of Clippers Quay public space and canalside (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/796491377
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/#map=18/53.46666/-2.28501
+    checked: 2026-12-24
   s4:
     kind: land_registry
     title: >-

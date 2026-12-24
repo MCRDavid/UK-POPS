@@ -11,9 +11,9 @@ level: ground
 location:
   osm_point: node/5813634101
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Broadway tram
-    stop (node 5813634101, read 22 December 2026), which the site faces, not at the walk
-    itself
+    Placed between the new apartment buildings, just east of Broadway tram stop
+    (OpenStreetMap node 5813634101), on the line described for the walk
+  accuracy: nearby
 ownership:
   type: private
   how_known: document

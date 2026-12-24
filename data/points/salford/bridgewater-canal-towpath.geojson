@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/bridgewater-canal-towpath",
   "osm": "way/50315636",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.4022921,
-   53.495765
+   -2.40294,
+   53.4957091
   ]
  }
 }

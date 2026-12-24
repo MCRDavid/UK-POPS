@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/robert-hall-street-parks",
-  "osm": "way/23937358",
-  "read": "2026-12-23",
+  "osm": "way/136033446",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2739098,
-   53.4741395
+   -2.274299,
+   53.473157
   ]
  }
 }

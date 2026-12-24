@@ -7,10 +7,18 @@ status: open
 space_type: waterside
 level: ground
 location:
-  osm_point: way/797035173
+  osm_point: way/979861124
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Waters Edge
-    Business Park (way 797035173, read 23 December 2026), the business park beside the space
+    Placed on the wide paved part of the riverside path mapped beside the business park
+    (OpenStreetMap way 979861124)
+  accuracy: exact
+  outline:
+    osm: [way/979861124]
+    source: s3
+    how_drawn: >-
+      Approximate: the wide paved part of the riverside path mapped in OpenStreetMap beside
+      the business park
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -36,10 +44,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Waters Edge Business Park (OpenStreetMap way 797035173)
+    title: Map of Riverside space by Waters Edge, Ordsall Lane (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/797035173
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.46739/-2.27663
+    checked: 2026-12-24
   s4:
     kind: other
     title: Salford City Council highway status map

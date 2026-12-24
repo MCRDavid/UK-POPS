@@ -7,11 +7,17 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/893908557
+  osm_point: relation/14046433
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the office
-    building Two New Bailey (way 893908557, read 22 December 2026), next to the square, not
-    at the square itself
+    Placed in the middle of the square mapped between the office buildings (OpenStreetMap
+    relation 14046433)
+  accuracy: exact
+  outline:
+    osm: [relation/14046433]
+    source: s3
+    how_drawn: >-
+      The square mapped in OpenStreetMap between the office buildings, on the north side of
+      Stanley Street
 ownership:
   type: public_body
   manager: The New Bailey estate management company (not named)
@@ -43,10 +49,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Two New Bailey (OpenStreetMap way 893908557)
+    title: New Bailey Square (OpenStreetMap relation 14046433)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/893908557
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/relation/14046433
+    checked: 2026-12-24
   s4:
     kind: other
     title: Salford City Council land and property ownership map

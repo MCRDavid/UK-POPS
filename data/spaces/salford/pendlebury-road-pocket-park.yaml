@@ -6,10 +6,11 @@ status: proposed
 space_type: park
 level: ground
 location:
-  osm_point: way/170515509
+  osm_point: way/561898160
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pendlebury Road
-    (way 170515509, read 23 December 2026), the street the site is off
+    Placed on the large warehouse mapped on the east side of Pendlebury Road beside the
+    railway (OpenStreetMap way 561898160), which matches the site described in the reports
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -25,10 +26,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Pendlebury Road (OpenStreetMap way 170515509)
+    title: Warehouse, Pendlebury Road (OpenStreetMap way 561898160)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/170515509
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/561898160
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

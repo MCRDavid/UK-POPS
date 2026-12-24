@@ -1,0 +1,33 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/erie-basin-dockside-walkway",
+  "osm": [
+   "way/37739391"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.2868794,
+    53.4742741
+   ],
+   [
+    -2.2869201,
+    53.4742644
+   ],
+   [
+    -2.2869929,
+    53.4742466
+   ],
+   [
+    -2.2885671,
+    53.4738626
+   ]
+  ]
+ }
+}

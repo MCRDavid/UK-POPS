@@ -7,12 +7,12 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/100822207
+  osm_point: relation/19828638
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
-    Cockcroft Road mapped as a pedestrian street, postcode M5 4BR (way 100822207, read 17
-    December 2026), which the permission names with Chapman Square; the square itself is
-    not yet placed
+    Placed on the paved area mapped between the Chapman building, New Adelphi and the
+    Clifford Whitworth Library (OpenStreetMap relation 19828638). The map does not name the
+    square
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -29,10 +29,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: Cockcroft Road (OpenStreetMap way 100822207)
+    title: Paved area at Peel Park campus (OpenStreetMap relation 19828638)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/100822207
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/relation/19828638
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-17

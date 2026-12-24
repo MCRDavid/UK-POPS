@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/pendlebury-road-pocket-park",
-  "osm": "way/170515509",
-  "read": "2026-12-23",
+  "osm": "way/561898160",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.3341619,
-   53.5118825
+   -2.3316055,
+   53.5133451
   ]
  }
 }

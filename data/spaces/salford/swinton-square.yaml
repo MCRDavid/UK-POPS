@@ -7,11 +7,21 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: node/533846072
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Swinton
-    Civic Centre bus stop on Chorley Road (node 533846072, read 22 December 2026), the
-    nearest mapped point found, not at the precinct itself
+  osm_point: way/222491930
+  how_placed: Placed on a walkway mapped inside the precinct (OpenStreetMap way 222491930)
+  accuracy: exact
+  outline:
+    osm:
+      - way/965396525
+      - way/222491924
+      - way/1261502278
+      - way/222491930
+      - way/222491927
+      - way/222491929
+    source: s7
+    how_drawn: >-
+      Approximate: Fountain Square, and the walkways between the shops drawn 6 metres wide
+    approximate: true
 ownership:
   type: private
   manager: An on-site centre management team (company not named)
@@ -87,6 +97,12 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/sfc/servlet.shepherd/version/download/068Sq000000QyF1IAK
     planning_reference: 14/64283/FUL
     clause: Description of proposal
+    checked: 2026-12-24
+  s7:
+    kind: openstreetmap
+    title: Map of Swinton Square shopping precinct (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.51199/-2.33901
     checked: 2026-12-24
 verification:
   level: document_checked

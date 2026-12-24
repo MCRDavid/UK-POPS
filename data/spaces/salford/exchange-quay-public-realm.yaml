@@ -10,9 +10,9 @@ level: podium
 location:
   osm_point: way/796497976
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Exchange
-    Quay office estate (way 796497976, read 22 December 2026). The edges of the plaza and
-    paths were not checked against the approved plans
+    Placed on the open ground in the middle of the Exchange Quay office buildings
+    (OpenStreetMap way 796497976). The edges of the plaza and paths were not worked out
+  accuracy: nearby
 ownership:
   type: private
   manager: Till AM

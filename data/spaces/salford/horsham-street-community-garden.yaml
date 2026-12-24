@@ -6,10 +6,15 @@ status: unknown
 space_type: community_garden
 level: ground
 location:
-  osm_point: way/32338328
+  osm_point: way/1174564575
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Horsham Street
-    (way 32338328, read 23 December 2026), the street the garden is on
+    Placed in the middle of the garden mapped as Horsham Street Community Garden
+    (OpenStreetMap way 1174564575)
+  accuracy: exact
+  outline:
+    osm: [way/1174564575]
+    source: s2
+    how_drawn: The garden mapped in OpenStreetMap as Horsham Street Community Garden
 ownership:
   type: unknown
 access:
@@ -29,10 +34,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Horsham Street (OpenStreetMap way 32338328)
+    title: Horsham Street community garden, Langworthy (OpenStreetMap way 1174564575)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/32338328
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1174564575
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

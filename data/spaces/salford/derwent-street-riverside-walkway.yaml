@@ -14,6 +14,14 @@ location:
     path mapped as Irwell River Park (way 971631017, read 21 December 2026). That path runs
     past more than one development; the part at Derwent Street was not checked against the
     approved plans
+  accuracy: exact
+  outline:
+    osm: [way/971631017]
+    source: s2
+    how_drawn: >-
+      Approximate: the part of the riverside path mapped beside the flats between Derwent
+      Street and South Hall Street
+    approximate: true
 ownership:
   type: private
   how_known: document
@@ -50,10 +58,10 @@ sources:
     checked: 2026-12-21
   s2:
     kind: openstreetmap
-    title: Irwell River Park path (OpenStreetMap way 971631017)
+    title: Map of Derwent Street riverside walkway (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/971631017
-    checked: 2026-12-21
+    url: https://www.openstreetmap.org/#map=18/53.47386/-2.26426
+    checked: 2026-12-24
   s3:
     kind: land_registry
     title: >-

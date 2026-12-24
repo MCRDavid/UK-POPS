@@ -6,10 +6,11 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: way/27948461
+  osm_point: way/1467980194
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Blandford Road
-    in Charlestown (way 27948461, read 23 December 2026), the street the site is off
+    Placed at the Tree of Knowledge mural mapped by the new homes (OpenStreetMap way
+    1467980194), which the square is planned beside
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +33,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Blandford Road (OpenStreetMap way 27948461)
+    title: The Tree of Knowledge (OpenStreetMap way 1467980194)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27948461
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1467980194
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

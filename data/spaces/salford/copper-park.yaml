@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: way/1564559613
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Broughton Lane
-    (way 1564559613, read 22 December 2026), the road on the north side of the planned park,
-    so this point is only a rough guide
+    Placed in the middle of the land the plan describes, between Broughton Lane, Great
+    Clowes Street and the River Irwell. The edges were not worked out
+  accuracy: rough
 ownership:
   type: unknown
 access:

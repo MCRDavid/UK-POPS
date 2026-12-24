@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/old-river-open-space-irlam",
-  "osm": "way/201775590",
-  "read": "2026-12-23",
+  "osm": "way/199675790",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.4173311,
-   53.4423702
+   -2.4153396,
+   53.4436437
   ]
  }
 }

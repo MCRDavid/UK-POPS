@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/mariners-canal",
-  "osm": "way/133191061",
-  "read": "2026-12-22",
+  "osm": "way/1378635576",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2892774,
-   53.4708416
+   -2.2885298,
+   53.4708515
   ]
  }
 }

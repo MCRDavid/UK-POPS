@@ -6,10 +6,15 @@ status: open
 space_type: other
 level: ground
 location:
-  osm_point: relation/14273616
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Castle Irwell
-    (relation 14273616, read 23 December 2026), the middle of the estate
+  osm_point: way/1046879098
+  how_placed: Placed in the middle of Castle Irwell Park (OpenStreetMap way 1046879098)
+  accuracy: exact
+  outline:
+    osm: [way/1046879098]
+    source: s3
+    how_drawn: >-
+      Castle Irwell Park, the largest open space on the estate, as mapped in OpenStreetMap.
+      Smaller green areas and paths are not included
 ownership:
   type: unknown
 access:
@@ -42,10 +47,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Castle Irwell (OpenStreetMap relation 14273616)
+    title: Paths and play areas, Castle Irwell (OpenStreetMap way 1046879098)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/relation/14273616
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1046879098
+    checked: 2026-12-24
   s4:
     kind: committee_report
     title: Planning officer's report on application 22/80381/REM (Castle Irwell, phase 3)

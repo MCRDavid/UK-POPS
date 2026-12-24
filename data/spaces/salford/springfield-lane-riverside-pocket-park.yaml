@@ -7,11 +7,12 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/47441314
+  osm_point: way/680390353
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Springfield
-    Lane (way 47441314, read 22 December 2026), the street the development is off, not at
-    the park itself
+    Placed on the riverside path between the end of Springfield Lane and the East Philip
+    Street footbridge (OpenStreetMap way 680390353), which runs through the strip planned as
+    the park
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s5]
@@ -35,10 +36,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Springfield Lane (OpenStreetMap way 47441314)
+    title: Riverside path (OpenStreetMap way 680390353)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/47441314
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/680390353
+    checked: 2026-12-24
   s3:
     kind: s106_agreement
     title: Section 106 agreement for 22/80643/FULEIA (Springfield Lane), August 2025

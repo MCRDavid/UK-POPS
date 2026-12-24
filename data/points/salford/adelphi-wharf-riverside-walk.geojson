@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/adelphi-wharf-riverside-walk",
-  "osm": "way/1060052035",
-  "read": "2026-12-22",
+  "osm": "way/935733019",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2651828,
-   53.4864735
+   -2.2652159,
+   53.4866376
   ]
  }
 }

@@ -7,11 +7,11 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/85070673
+  osm_point: way/518845036
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the street
-    named The Moorings (way 85070673, read 23 December 2026), one of the two streets into
-    the site. The walkway itself is not mapped yet
+    Placed on Waters Way (OpenStreetMap way 518845036), the street beside the canal. The
+    walkway itself is not mapped
+  accuracy: nearby
 ownership:
   type: private
   how_known: document
@@ -43,10 +43,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: The Moorings (OpenStreetMap way 85070673)
+    title: Waters Way (OpenStreetMap way 518845036)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/85070673
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/518845036
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

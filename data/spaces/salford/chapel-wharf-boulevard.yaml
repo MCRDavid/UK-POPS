@@ -7,11 +7,16 @@ status: unknown
 space_type: route
 level: ground
 location:
-  point: [-2.250424, 53.483215]
-  how_placed: >-
-    Placed at the centre of postcode M3 5LH (postcodes.io, read 22 December 2026), the
-    postcode the council gives for the whole site. The route's exact line, between two of
-    the blocks from Chapel Street towards the river, was not checked against the plans
+  osm_point: way/893908556
+  how_placed: Placed on the planted walking street between Bradshaw House and Chapman House
+  accuracy: exact
+  outline:
+    osm: [way/893908556, way/256472973, way/893908555]
+    source: s5
+    how_drawn: >-
+      Approximate: the planted walking street between Bradshaw House, Chapman House and
+      Doodson House
+    approximate: true
 ownership:
   type: private
   how_known: document
@@ -58,6 +63,12 @@ sources:
     clause: Conditions 8 and 20
     document_date: 2020-08-21
     checked: 2026-12-22
+  s5:
+    kind: openstreetmap
+    title: Map of Chapel Wharf boulevard (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.48377/-2.25053
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

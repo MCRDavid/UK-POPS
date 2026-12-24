@@ -13,6 +13,13 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     park named Clarendon Park, postcode M6 5BU (way 289548690, read 22 December 2026). The
     permission changes the park's layout, so its future shape may differ from the map
+  accuracy: exact
+  outline:
+    osm: [way/289548690]
+    source: s3
+    how_drawn: >-
+      Clarendon Park as mapped in OpenStreetMap. The approved scheme changes its layout, so
+      its future shape may differ
 ownership:
   type: unknown
 access:

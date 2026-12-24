@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
     part of Church Street, Eccles (way 28043566, read 23 December 2026), the street the
     square is planned for
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s5, s6]

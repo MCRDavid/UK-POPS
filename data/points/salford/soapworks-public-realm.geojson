@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/soapworks-public-realm",
-  "osm": "way/147864101",
-  "read": "2026-12-22",
+  "osm": "way/750297630",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.27988,
-   53.4668246
+   -2.2787545,
+   53.4665669
   ]
  }
 }

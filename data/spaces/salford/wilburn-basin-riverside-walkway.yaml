@@ -7,11 +7,17 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/122044888
+  osm_point: way/839898574
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wilburn Basin
-    (way 122044888, read 18 December 2026), the basin the walkway runs beside, not at the
-    walkway itself
+    Placed on the footpath mapped around Wilburn Basin (OpenStreetMap way 839898574)
+  accuracy: exact
+  outline:
+    osm: [way/971631017, way/839898574, way/839898584, way/122044884]
+    source: s3
+    how_drawn: >-
+      Approximate: the footpaths mapped in OpenStreetMap along the river and around Wilburn
+      Basin
+    approximate: true
 ownership:
   type: public_body
   sources: [s4]
@@ -59,10 +65,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Wilburn Basin (OpenStreetMap way 122044888)
+    title: Map of Wilburn Basin riverside walkway (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/122044888
-    checked: 2026-12-18
+    url: https://www.openstreetmap.org/#map=18/53.47748/-2.26268
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-23

@@ -1,0 +1,57 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/theatre-square-pendleton",
+  "osm": [
+   "way/1268216997",
+   "way/1268216998",
+   "way/1268216999",
+   "way/1268217000",
+   "way/746240569",
+   "way/746240571"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.283381,
+     53.482435
+    ],
+    [
+     -2.283193,
+     53.482685
+    ],
+    [
+     -2.283246,
+     53.482705
+    ],
+    [
+     -2.283616,
+     53.48282
+    ],
+    [
+     -2.283846,
+     53.482521
+    ],
+    [
+     -2.283829,
+     53.482508
+    ],
+    [
+     -2.2835,
+     53.482442
+    ],
+    [
+     -2.283381,
+     53.482435
+    ]
+   ]
+  ]
+ }
+}

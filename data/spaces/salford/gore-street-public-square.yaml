@@ -7,11 +7,11 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/30076065
+  osm_point: way/945031656
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gore Street
-    (way 30076065, read 22 December 2026), the street beside the development, not at the
-    square itself
+    Placed on the walking route mapped between the apartment blocks, from Chapel Street to
+    Gore Street (OpenStreetMap way 945031656). The edges of the square were not worked out
+  accuracy: nearby
 ownership:
   type: private
   sources: [s5]
@@ -48,10 +48,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Gore Street (OpenStreetMap way 30076065)
+    title: Map of the area (OpenStreetMap way 945031656)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/30076065
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/945031656
+    checked: 2026-12-24
   s5:
     kind: s106_agreement
     title: >-

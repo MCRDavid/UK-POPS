@@ -7,10 +7,12 @@ status: under_construction
 space_type: park
 level: ground
 location:
-  osm_point: way/23937358
+  osm_point: way/136033446
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Robert Hall
-    Street (way 23937358, read 23 December 2026), the street the site is off
+    Placed on the south side of the building site off Robert Hall Street (OpenStreetMap way
+    136033446), where the plans show the new wetland pocket park. The second space, the park
+    at Tatton Street, is to the north
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s4]
@@ -47,10 +49,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Robert Hall Street (OpenStreetMap way 23937358)
+    title: Building site, Robert Hall Street (OpenStreetMap way 136033446)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/23937358
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/136033446
+    checked: 2026-12-24
   s4:
     kind: other
     title: Salford City Council land and property ownership map

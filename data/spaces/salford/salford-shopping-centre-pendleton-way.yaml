@@ -13,6 +13,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     shopping centre (way 31476192, read 23 December 2026). The squares on the former line
     of Pendleton Way were not placed exactly
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

@@ -9,9 +9,9 @@ level: ground
 location:
   osm_point: way/438307773
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Regent Retail
-    Park (way 438307773, read 22 December 2026), the site of the scheme, not at the park
-    itself
+    Placed in the south-east part of Regent Retail Park (OpenStreetMap way 438307773), where
+    the plans put the park
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s1]

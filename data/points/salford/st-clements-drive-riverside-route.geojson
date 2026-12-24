@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/st-clements-drive-riverside-route",
-  "osm": "way/995910847",
-  "read": "2026-12-23",
+  "osm": "way/1043581914",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2739216,
-   53.470427
+   -2.2728261,
+   53.4705837
   ]
  }
 }

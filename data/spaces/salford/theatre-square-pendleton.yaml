@@ -7,11 +7,24 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.283695, 53.482809]
+  osm_point: way/1268216997
   how_placed: >-
-    Placed at the centre of postcode M5 4BS (postcodes.io, read 23 December 2026), the
-    postcode the council gives for the Salford Arts Theatre. The square lies between the
-    theatre and Liverpool Street
+    Placed among the planted beds and paths mapped between Liverpool Street and the Salford
+    Arts Theatre
+  accuracy: exact
+  outline:
+    osm:
+      - way/1268216997
+      - way/1268216998
+      - way/1268216999
+      - way/1268217000
+      - way/746240569
+      - way/746240571
+    source: s3
+    how_drawn: >-
+      Approximate: the planted beds and paths mapped between Liverpool Street and the
+      theatre
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -47,6 +60,12 @@ sources:
     planning_reference: 14/65584/FUL
     document_date: 2015-04-09
     checked: 2026-12-23
+  s3:
+    kind: openstreetmap
+    title: Map of Theatre Square, Liverpool Street (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.48260/-2.28352
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

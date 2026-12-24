@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Islington Mill
     (way 256408644, read 23 December 2026), the mill beside the garden
+  accuracy: nearby
 ownership:
   type: unknown
 access:

@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Mona Street
     (way 173180766, read 22 December 2026), the street the garden is on, not at the garden
     itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:

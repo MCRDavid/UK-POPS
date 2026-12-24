@@ -9,11 +9,24 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/151594725
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Blue Peter
-    Garden (way 151594725, read 22 December 2026), a mapped garden by the tram stop, close
-    to where the approved plans show the park
+  osm_point: relation/8412761
+  how_placed: Placed on the green mapped beside the Piazza (OpenStreetMap relation 8412761)
+  accuracy: exact
+  outline:
+    osm:
+      - relation/8412761
+      - way/136486477
+      - way/136486478
+      - way/136486480
+      - way/136486481
+      - way/525157193
+      - way/525157189
+      - way/525157191
+    source: s6
+    how_drawn: >-
+      Approximate: the green and the planted beds mapped in OpenStreetMap beside the Piazza,
+      joined up. The Blue Peter Garden has its own entry
+    approximate: true
 ownership:
   type: private
   manager: The MediaCity estate's own team
@@ -85,10 +98,10 @@ sources:
     checked: 2026-12-22
   s6:
     kind: openstreetmap
-    title: Blue Peter Garden (OpenStreetMap way/151594725)
+    title: The Green (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/151594725
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47239/-2.29728
+    checked: 2026-12-24
   s7:
     kind: other
     title: MediaCityUK opens (designer's news page)

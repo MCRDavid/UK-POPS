@@ -10,11 +10,15 @@ status: open
 space_type: terrace
 level: ground
 location:
-  osm_point: node/2166333912
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the MediaCityUK
-    tram stop (node 2166333912, read 22 December 2026). The terrace lies just south of it,
-    along the edge of the dock
+  osm_point: relation/8412723
+  how_placed: Placed on the terrace between the Piazza and the edge of the dock
+  accuracy: exact
+  outline:
+    osm: [relation/8412723, way/133217958]
+    source: s10
+    how_drawn: >-
+      Approximate: the ground between the tram line and the dock edge, south of the Piazza
+    approximate: true
 ownership:
   type: private
   manager: The MediaCity estate's own team
@@ -112,6 +116,12 @@ sources:
     publisher: Secret Manchester
     url: https://secretmanchester.com/september-things-to-do-events-manchester/
     document_date: 2026-08-28
+    checked: 2026-12-24
+  s10:
+    kind: openstreetmap
+    title: Map of MediaCity dock terrace (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.47193/-2.29726
     checked: 2026-12-24
 verification:
   level: document_checked

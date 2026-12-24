@@ -10,6 +10,14 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Slate Yard
     (way 1280233312, read 23 December 2026), the middle of the three blocks
+  accuracy: exact
+  outline:
+    osm: [way/1280233312]
+    source: s2
+    how_drawn: >-
+      Approximate: the open ground inside the mapped edge of the Slate Yard, leaving out the
+      buildings and roads. Parts may be for residents only
+    approximate: true
 ownership:
   type: unknown
 access:
@@ -27,10 +35,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: The Slate Yard (OpenStreetMap way 1280233312)
+    title: Map of Public space at the Slate Yard, New Bailey (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1280233312
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48018/-2.25750
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

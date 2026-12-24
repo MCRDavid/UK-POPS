@@ -14,6 +14,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026),
     not at the play park itself, whose position within the site is not yet known
+  accuracy: rough
 ownership:
   type: public_body
   sources: [s1]

@@ -8,11 +8,12 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/400043027
+  osm_point: way/1046362242
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Bridge
-    Street (way 400043027, read 23 December 2026), the street beside the site. The exact
-    line of the walkways is not yet mapped here
+    Placed in the middle of the building site mapped at the corner of New Bridge Street and
+    Greengate (OpenStreetMap way 1046362242). The exact line of the walkways is not yet
+    mapped
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -44,10 +45,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: New Bridge Street (OpenStreetMap way 400043027)
+    title: Waterloo Place (OpenStreetMap way 1046362242)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/400043027
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1046362242
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-23

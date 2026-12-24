@@ -9,11 +9,16 @@ status: unknown
 space_type: route
 level: ground
 location:
-  osm_point: way/995910847
+  osm_point: way/1043581914
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Bridgewater
-    Wharf, 257 Ordsall Lane (way 995910847, read 23 December 2026), the building on the
-    south-west side of the route
+    Placed on the route mapped between the two housing sites (OpenStreetMap way 1043581914)
+  accuracy: exact
+  outline:
+    osm: [way/1043581914]
+    source: s5
+    how_drawn: >-
+      The route mapped in OpenStreetMap between the two housing sites, from Ordsall Lane
+      towards the river. The pocket park is not mapped
 ownership:
   type: private
   sources: [s1, s2]
@@ -72,10 +77,12 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Bridgewater Wharf (OpenStreetMap way 995910847)
+    title: >-
+      Shared route and pocket park, Ordsall Lane to the River Irwell (OpenStreetMap way
+      1043581914)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/995910847
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1043581914
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-23

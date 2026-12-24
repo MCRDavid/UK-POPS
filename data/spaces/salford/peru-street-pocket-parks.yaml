@@ -6,11 +6,11 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/171932877
+  osm_point: way/311368503
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Peru Street
-    (way 171932877, read 22 December 2026), the street the site is on, not at the parks
-    themselves
+    Placed on the building site mapped between Peru Street, Adelphi Street and Cannon Street
+    (OpenStreetMap way 311368503). The parks are not mapped yet
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -26,10 +26,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Peru Street (OpenStreetMap way 171932877)
+    title: Adelphi Village (OpenStreetMap way 311368503)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/171932877
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/311368503
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

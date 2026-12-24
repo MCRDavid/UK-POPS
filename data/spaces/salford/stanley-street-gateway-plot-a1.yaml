@@ -8,11 +8,11 @@ status: under_construction
 space_type: square
 level: ground
 location:
-  osm_point: way/512389284
+  osm_point: way/1076412968
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
-    Irwell Street in postcode M3 5AY (way 512389284, read 23 December 2026), the street on
-    the edge of the site
+    Placed on the building site mapped at the corner of Trinity Way and Stanley Street
+    (OpenStreetMap way 1076412968). The public space is not mapped yet
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s5]
@@ -45,10 +45,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Irwell Street (OpenStreetMap way 512389284)
+    title: Building site at Trinity Way and Stanley Street (OpenStreetMap way 1076412968)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/512389284
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1076412968
+    checked: 2026-12-24
   s4:
     kind: news
     title: ECF resi clears Gateway 2 hurdle

@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the northern part
     of Wallness Lane (way 1318053823, read 23 December 2026), a street beside the site, not
     at the planned plaza itself
+  accuracy: rough
 ownership:
   type: unknown
 access:

@@ -3,14 +3,14 @@
  "properties": {
   "id": "salford/stanley-street-public-realm",
   "osm": "way/38144870",
-  "read": "2026-12-17",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2553861,
-   53.4814212
+   -2.2553874,
+   53.4814207
   ]
  }
 }

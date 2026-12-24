@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/upper-wharf-street-linear-park",
-  "osm": "way/159132016",
-  "read": "2026-12-23",
+  "osm": "way/209385174",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.266134,
-   53.4816086
+   -2.2662846,
+   53.4812493
   ]
  }
 }

@@ -11,6 +11,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Lumns Lane,
     Clifton (way 32861964, read 23 December 2026), the road beside the site
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant

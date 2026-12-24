@@ -9,11 +9,17 @@ status: open
 space_type: route
 level: ground
 location:
-  point: [-2.301118, 53.472519]
+  osm_point: way/998026477
   how_placed: >-
-    Placed at the centre of postcode M50 2AD (postcodes.io, read 23 December 2026), which
-    covers part of the street named Blue. The walkway runs along the Manchester Ship Canal
-    side of the plots; its exact line is not yet mapped here
+    Placed on the ground mapped between the two apartment buildings, beside the canal
+  accuracy: exact
+  outline:
+    osm: [way/998026477, way/998026478, way/998026479]
+    source: s9
+    how_drawn: >-
+      Approximate: the ground between the two apartment buildings and the path along the
+      Manchester Ship Canal
+    approximate: true
 ownership:
   type: private
   manager: The MediaCity estate's own team
@@ -114,6 +120,12 @@ sources:
     publisher: MediaCity
     url: https://www.mediacityuk.co.uk/drone-policy
     document_date: 2023-03-07
+    checked: 2026-12-24
+  s9:
+    kind: openstreetmap
+    title: Map of Blue canalside walkway and pocket park, MediaCity (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.47239/-2.30146
     checked: 2026-12-24
 verification:
   level: document_checked

@@ -4,6 +4,28 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): map points and outlines, Salford
+
+- 100 Salford space files now say how good their map point is. Of all 111 Salford
+  spaces, 58
+
+  points are on the space itself, 44 are beside it and 9 are only rough.
+- 45 more Salford spaces have an outline, 16 of them approximate. The shapes are made
+  only
+
+  from OpenStreetMap features. Aerial photographs and planning drawings were looked at to
+
+  understand where a space starts and stops, not copied.
+- Many points moved from a nearby street or postcode centre onto the space itself.
+- MediaCity: the Piazza, the park and the dock terrace now each have their own shape and
+  no
+
+  longer overlap.
+
+
+
+Next: the other councils, the last of Manchester, then duplicate entries.
+
 ## 2026-12-24 (afternoon): two Manchester spaces show a planning condition
 
 - Cavendish Street and Ormond Street, All Saints campus: condition 25 of the permission of

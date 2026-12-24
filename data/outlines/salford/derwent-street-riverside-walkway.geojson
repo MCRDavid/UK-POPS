@@ -1,0 +1,54 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/derwent-street-riverside-walkway",
+  "osm": [
+   "way/971631017"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.264725,
+    53.473309
+   ],
+   [
+    -2.264623,
+    53.473398
+   ],
+   [
+    -2.264544,
+    53.473467
+   ],
+   [
+    -2.26448,
+    53.473536
+   ],
+   [
+    -2.264366,
+    53.47368
+   ],
+   [
+    -2.264261,
+    53.473853
+   ],
+   [
+    -2.264097,
+    53.474254
+   ],
+   [
+    -2.264064,
+    53.474371
+   ],
+   [
+    -2.264035,
+    53.474476
+   ]
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/bridgewater-community-garden",
+  "osm": [
+   "way/1053381266"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.2528028,
+     53.4900266
+    ],
+    [
+     -2.2528036,
+     53.4901113
+    ],
+    [
+     -2.2529673,
+     53.490139
+    ],
+    [
+     -2.2532686,
+     53.490162
+    ],
+    [
+     -2.2535103,
+     53.4901655
+    ],
+    [
+     -2.253487,
+     53.4899277
+    ],
+    [
+     -2.2534482,
+     53.4899221
+    ],
+    [
+     -2.2528028,
+     53.4900266
+    ]
+   ]
+  ]
+ }
+}

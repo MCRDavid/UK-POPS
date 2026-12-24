@@ -6,11 +6,16 @@ status: open
 space_type: community_garden
 level: ground
 location:
-  osm_point: way/165515233
+  osm_point: way/1053381266
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for East Philip
-    Street (way 165515233, read 22 December 2026), where the garden has an entrance, not at
-    the garden itself
+    Placed in the middle of the garden mapped between Bridgewater Street and East Philip
+    Street (OpenStreetMap way 1053381266)
+  accuracy: exact
+  outline:
+    osm: [way/1053381266]
+    source: s2
+    how_drawn: >-
+      The garden mapped in OpenStreetMap between Bridgewater Street and East Philip Street
 ownership:
   type: public_body
   sources: [s1]
@@ -33,10 +38,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: East Philip Street (OpenStreetMap way 165515233)
+    title: Bridgewater Community Garden (OpenStreetMap way 1053381266)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/165515233
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1053381266
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

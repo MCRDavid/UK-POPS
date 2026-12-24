@@ -12,11 +12,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     park named Greengate Park (way 1046362241, read 20 December 2026)
+  accuracy: exact
   outline:
     osm: [way/1046362241]
     source: s6
-    how_drawn: >-
-      The area mapped in OpenStreetMap as the park named Greengate Park
+    how_drawn: The area mapped in OpenStreetMap as the park named Greengate Park
 ownership:
   type: private
   manager: A neighbourhood management company (not named)

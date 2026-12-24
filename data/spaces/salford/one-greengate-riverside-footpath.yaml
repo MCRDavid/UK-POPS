@@ -10,10 +10,15 @@ space_type: route
 level: ground
 location:
   osm_point: way/256474191
-  how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the site named
-    One Greengate (way 256474191, read 23 December 2026). The footpath runs along the river
-    edge of the site
+  how_placed: Placed on the river edge of the One Greengate site, where the footpath runs
+  accuracy: exact
+  outline:
+    osm: [way/256474191, way/353073915]
+    source: s3
+    how_drawn: >-
+      Approximate: a strip 6 metres wide along the river edge of the One Greengate site. The
+      path itself is not mapped
+    approximate: true
 ownership:
   type: private
   sources: [s1]
@@ -49,10 +54,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: One Greengate (OpenStreetMap way 256474191)
+    title: Map of One Greengate riverside footpath (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/256474191
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48746/-2.24733
+    checked: 2026-12-24
   s4:
     kind: planning_application
     title: Design and access statement for application 23/82208/FULEIA (Gorton Street), July 2024

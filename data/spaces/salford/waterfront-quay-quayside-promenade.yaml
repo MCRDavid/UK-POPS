@@ -9,12 +9,26 @@ status: approved
 space_type: route
 level: ground
 location:
-  osm_point: way/438309387
+  osm_point: way/947916669
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
-    area named Waterfront Quay, postcode M50 3XW (way 438309387, read 17 December 2026).
-    The promenade and routes run around the edges of the site beside Ontario Basin and the
-    smaller basins; their exact line is not yet mapped here
+    Placed on the quay edge path mapped beside St Francis and St Louis Basins (OpenStreetMap
+    way 947916669)
+  accuracy: exact
+  outline:
+    osm:
+      - way/798130578
+      - way/813676454
+      - way/133217952
+      - way/133194321
+      - way/881411524
+      - way/947916669
+      - way/37739402
+      - way/37685660
+      - way/1259647161
+    source: s4
+    how_drawn: >-
+      The quay edge paths mapped in OpenStreetMap around the Waterfront Quay site today. The
+      new promenade is not built yet
 ownership:
   type: public_body
   sources: [s1, s6]
@@ -61,10 +75,10 @@ sources:
     checked: 2026-12-17
   s4:
     kind: openstreetmap
-    title: Waterfront Quay (OpenStreetMap way 438309387)
+    title: Map of Quayside promenade and routes, Waterfront Quay (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/438309387
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/#map=18/53.46954/-2.28791
+    checked: 2026-12-24
   s5:
     kind: committee_report
     title: Delegated report on PA/2024/0675 (lawful start of permission 19/74411/HYBEIA)

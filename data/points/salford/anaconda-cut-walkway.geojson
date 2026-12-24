@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/anaconda-cut-walkway",
-  "osm": "way/722893550",
-  "read": "2026-12-23",
+  "osm": "way/781765509",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2494004,
-   53.4879527
+   -2.2491775,
+   53.4878107
   ]
  }
 }

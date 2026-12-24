@@ -7,10 +7,11 @@ status: proposed
 space_type: waterside
 level: ground
 location:
-  osm_point: way/797574580
+  osm_point: way/973307442
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for The Foundry,
-    Ordsall Lane (way 797574580, read 23 December 2026), the units the space would be beside
+    Placed on the riverside path across Ordsall Lane from Ordsall Hall (OpenStreetMap way
+    973307442), beside The Foundry
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s4]
@@ -33,10 +34,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: The Foundry (OpenStreetMap way 797574580)
+    title: Irwell River Park (OpenStreetMap way 973307442)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/797574580
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/973307442
+    checked: 2026-12-24
   s4:
     kind: other
     title: Salford City Council land and property ownership map

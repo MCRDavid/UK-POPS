@@ -1,0 +1,46 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "salford/ralli-quays-river-terrace",
+  "osm": [
+   "way/275732231",
+   "way/535611785"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T15:49:48Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "MultiLineString",
+  "coordinates": [
+   [
+    [
+     -2.2556677,
+     53.4808941
+    ],
+    [
+     -2.2554305,
+     53.4810017
+    ],
+    [
+     -2.2551421,
+     53.4811362
+    ]
+   ],
+   [
+    [
+     -2.2551421,
+     53.4811362
+    ],
+    [
+     -2.255048,
+     53.4811826
+    ],
+    [
+     -2.2545149,
+     53.4814246
+    ]
+   ]
+  ]
+ }
+}

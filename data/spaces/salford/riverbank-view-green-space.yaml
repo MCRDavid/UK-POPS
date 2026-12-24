@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Balfour Street
     (way 83808974, read 23 December 2026), the street at the western end of the estate. The
     exact position of the play park was not found
+  accuracy: rough
 ownership:
   type: unknown
 access:

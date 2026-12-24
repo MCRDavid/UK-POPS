@@ -13,6 +13,13 @@ location:
     Greengate mapped as a living street, postcode M3 7GG (way 213931006, read 17 December
     2026). The permission covers spaces along Greengate between the River Irwell and the
     railway viaduct; their exact outlines are not yet known
+  accuracy: exact
+  outline:
+    osm: [way/213931006, way/1046500682]
+    source: s2
+    how_drawn: >-
+      The walking route along Greengate mapped in OpenStreetMap, under the railway and on to
+      Chapel Street. The squares are not included
 ownership:
   type: unknown
 access:
@@ -34,10 +41,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: Greengate (OpenStreetMap way 213931006)
+    title: Map of Greengate public realm (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/213931006
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/#map=18/53.48638/-2.24747
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-17

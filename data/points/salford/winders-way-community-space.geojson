@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/winders-way-community-space",
-  "osm": "way/27930114",
-  "read": "2026-12-23",
+  "osm": "way/1425790137",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2763503,
-   53.4931215
+   -2.2760642,
+   53.49287
   ]
  }
 }

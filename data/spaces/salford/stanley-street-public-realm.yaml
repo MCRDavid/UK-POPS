@@ -13,6 +13,13 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the part of
     Stanley Street mapped as a living street, postcode M60 9LA (way 38144870, read 17
     December 2026), between New Bailey Street and Irwell Street
+  accuracy: exact
+  outline:
+    osm: [way/38144870, way/1052328487, way/945036113, way/403952814]
+    source: s2
+    how_drawn: >-
+      The traffic-calmed part of Stanley Street mapped in OpenStreetMap, between New Bailey
+      Street and Irwell Street
 ownership:
   type: public_body
   manager: The New Bailey estate management company (not named)
@@ -39,10 +46,10 @@ sources:
     checked: 2026-12-17
   s2:
     kind: openstreetmap
-    title: Stanley Street (OpenStreetMap way 38144870)
+    title: Map of Stanley Street public realm, New Bailey (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/38144870
-    checked: 2026-12-17
+    url: https://www.openstreetmap.org/#map=18/53.48142/-2.25539
+    checked: 2026-12-24
   s3:
     kind: committee_report
     title: Planning officer's report on application 20/75571/FUL (Plot B7, New Bailey)

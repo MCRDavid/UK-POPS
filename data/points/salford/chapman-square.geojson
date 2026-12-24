@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "salford/chapman-square",
-  "osm": "way/100822207",
-  "read": "2026-12-17",
+  "osm": "relation/19828638",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2738156,
-   53.4865073
+   -2.2739361,
+   53.4871721
   ]
  }
 }

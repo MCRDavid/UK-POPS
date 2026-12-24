@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Broadway tram
     stop (node 5813634101, read 23 December 2026), the stop the new square would be linked
     to, so this point is only a rough guide
+  accuracy: rough
 ownership:
   type: private
   sources: [s1]
