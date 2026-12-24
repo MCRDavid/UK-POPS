@@ -18,8 +18,11 @@ ownership:
   manager: A management company, or the owner. Not yet named
   sources: [s4]
 access:
-  basis: unknown
-  sources: []
+  basis: planning_obligation
+  closures: >-
+    May be closed for one day a year, and for a time for emergencies, cleaning, repairs or
+    building work (clauses 7.3.2 and 7.3.3)
+  sources: [s4]
 features:
   - kind: play
     note: Play equipment planned
@@ -55,7 +58,7 @@ sources:
     publisher: Rochdale Borough Council
     url: https://account.rochdale.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000WM2IhIAL
     planning_reference: 24/01007/FUL
-    clause: Clauses 6 and 7
+    clause: Clause 7.3 (public access), with clauses 6 and 7.1
     document_date: 2026-05-28
     checked: 2026-12-24
   s5:
@@ -66,13 +69,14 @@ sources:
     document_date: 2026-08-25
     checked: 2026-12-24
 verification:
-  level: unverified
+  level: document_checked
   last_reviewed: 2026-12-24
 summary: >-
   Public open space and a walking link to the Rochdale Canal towpath, planned with 158
   affordable homes off Manchester Road, Castleton. Rochdale Borough Council gave
   permission on 16 July 2026, after a planning agreement was signed on 28 May 2026. The
-  agreement says the last five homes cannot be lived in until the council confirms that
-  the open space is finished. A management company or the owner must then look after it
-  for good. A condition on the permission asks for a timetable for the open space and
-  the canal link before work starts.
+  agreement says the owner must allow public access to the open space, under any safety
+  rules that the council has approved. The last five homes cannot be lived in until the
+  council confirms that the open space is finished. A management company or the owner must
+  then look after it for good. A condition on the permission asks for a timetable for the
+  open space and the canal link before work starts.
