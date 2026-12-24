@@ -37,6 +37,13 @@ Next: the other 66 Salford spaces.
 
 Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 
+## 2026-12-24 (afternoon): access basis for Woodford Garden Village extension
+
+- The planned open space at the Woodford Garden Village extension, Stockport, now shows a
+  planning obligation as its access basis. The source is the signed section 106 agreement
+  of 13 February 2026, Schedule 4, paragraphs 1 to 3.
+- The agreement gives no opening hours, so none are shown. The space is not built yet.
+
 ## 2026-12-24 (afternoon): missing facts for Manchester, part 3
 
 - 17 Manchester space files improved from planning documents read overnight: who owns or
