@@ -311,23 +311,61 @@ Basis = Literal[
 ]
 
 
+class Feature(Model):
+    """Something a visitor would find there, such as seats or a play area."""
+
+    kind: Literal[
+        "seating",
+        "lighting",
+        "toilets",
+        "play",
+        "sport",
+        "food_and_drink",
+        "water",
+        "planting",
+        "art",
+        "events",
+        "cycle_parking",
+    ]
+    note: Text | None = Field(
+        default=None, max_length=120, description="A few words more, when they help"
+    )
+    source: str = Field(pattern=SOURCE_ID)
+
+
 class Access(Model):
     basis: Basis = "unknown"
     free_to_enter: YesNoUnknown = "unknown"
     booking: Literal["none", "required", "recommended", "unknown"] = "unknown"
+    hours_kind: Literal["always", "daylight", "set", "unknown"] = Field(
+        default="unknown",
+        description="Open at all times, in daylight only, or at set hours. Give the exact "
+        "words of the hours in hours, where a source has them",
+    )
     hours: Text | None = None
     closures: Text | None = None
     step_free: StepFree = "unknown"
+    step_free_note: Text | None = Field(
+        default=None,
+        max_length=200,
+        description="What the source says. Say so when it is a plan or a condition, not "
+        "something seen on site",
+    )
+    step_free_source: str | None = Field(default=None, pattern=SOURCE_ID)
     rules: list[Rule] = []
     sources: list[Annotated[str, Field(pattern=SOURCE_ID)]] = []
 
     @model_validator(mode="after")
     def _sourced(self):
-        claims = self.basis != "unknown" or self.hours or self.closures
+        claims = (
+            self.basis != "unknown" or self.hours or self.hours_kind != "unknown" or self.closures
+        )
         if claims and not self.sources:
             raise ValueError(
                 "claims about the access basis, hours or closures need a source id in sources"
             )
+        if (self.step_free != "unknown" or self.step_free_note) and not self.step_free_source:
+            raise ValueError("a claim about step-free access needs step_free_source")
         return self
 
 
@@ -359,12 +397,16 @@ class Space(Model):
         "roof_garden",
         "viewing_gallery",
         "atrium",
+        "community_garden",
+        "waterside",
+        "nature",
         "other",
     ]
     level: Literal["ground", "podium", "elevated", "rooftop", "indoor", "unknown"]
     location: Location
     ownership: Ownership
     access: Access
+    features: list[Feature] = []
     sources: dict[Annotated[str, Field(pattern=SOURCE_ID)], Source] = Field(min_length=1)
     verification: Verification
     summary: Text = Field(max_length=1200)
@@ -383,11 +425,17 @@ class Space(Model):
             ("ownership.sources", self.ownership.sources),
             ("access.sources", self.access.sources),
             ("access.rules", [rule.source for rule in self.access.rules]),
+            ("access.step_free_source", [self.access.step_free_source or ""]),
+            ("features", [feature.source for feature in self.features]),
         ]
         for where, ids in references:
             for source_id in ids:
-                if source_id not in self.sources:
+                if source_id and source_id not in self.sources:
                     raise ValueError(f"{where} names source '{source_id}', which is not listed")
+
+        kinds_listed = [feature.kind for feature in self.features]
+        if len(set(kinds_listed)) != len(kinds_listed):
+            raise ValueError("features lists the same kind twice")
 
         # ADR 0010: a likely owner type needs a planning source that names the applicant.
         if self.ownership.how_known == "applicant" and not any(
@@ -482,6 +530,17 @@ class CouncilSource(Model):
     checked: date
 
 
+class AreaRule(Model):
+    """A rule that covers a whole council area, such as a public spaces protection order. It
+    is written once here and shown on the council's page and on the pages of its spaces."""
+
+    title: Text = Field(description="What the rule is about, in a word or two")
+    text: Text = Field(description="The rule in our own words, and where it does not apply")
+    url: Url
+    checked: date
+    until: date | None = Field(default=None, description="The day it ends, when a source says")
+
+
 class Council(Model):
     id: str = Field(pattern=SLUG)
     name: Text
@@ -492,5 +551,6 @@ class Council(Model):
     planning_register_url: Url | None = None
     document_terms: Text | None = None
     s106_publications: list[Url] = []
+    area_rules: list[AreaRule] = []
     notes: Text | None = None
     sources: list[CouncilSource] = Field(min_length=1)

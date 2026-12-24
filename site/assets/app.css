@@ -916,7 +916,108 @@ button:disabled {
 }
 
 .sources > li {
-  margin-bottom: 1rem;
+  max-width: 44rem;
+  margin-bottom: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.source-facts {
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.ref {
+  display: inline-block;
+  min-width: 24px;
+  margin-left: 0.15rem;
+  padding: 0 0.3rem;
+  font-size: 0.85rem;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.3rem;
+}
+
+:target {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+
+/* The answers most people come for, at the top of a space's page. */
+.space-place {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.glance {
+  margin: 0 0 1rem;
+  max-width: 44rem;
+}
+
+.glance > div {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--tag, var(--border));
+  border-radius: 0.35rem;
+}
+
+.glance > div + div {
+  margin-top: 0.4rem;
+}
+
+.glance dt {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.glance dd {
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .glance > div {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .glance > div {
+    border-left-color: color-mix(in srgb, var(--tag, var(--border)) 60%, #ffffff);
+  }
+}
+
+.missing {
+  max-width: 44rem;
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-radius: 0.5rem;
+}
+
+.more {
+  max-width: 44rem;
+  margin: 1rem 0;
+}
+
+.more summary {
+  min-height: 44px;
+  padding: 0.55rem 0;
+  font-weight: 600;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.more summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
 }
 
 /* MapLibre's attribution must stay readable in both themes. */

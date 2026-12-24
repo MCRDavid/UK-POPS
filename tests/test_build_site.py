@@ -440,6 +440,76 @@ def test_space_page_shows_sources_dates_and_the_out_of_date_note(built):
     assert "December 2026" in square  # the site visit, by month only
 
 
+def space_html(built, space_id):
+    return (built / "spaces" / space_id / "index.html").read_text(encoding="utf-8")
+
+
+def test_space_page_starts_with_the_answers_and_numbers_its_sources(built):
+    html = space_html(built, "example/example-square")
+    glance = html.split('<dl class="glance">')[1].split("</dl>")[0]
+    for text in (
+        "Yes, as far as the sources show.",
+        "07:00 to 23:00 every day.",
+        "Public access secured by a planning agreement.",
+        "Example Estate Management Ltd.",
+        "Seating (benches along the north side)",
+        "What is there",
+    ):
+        assert text in glance, text
+    assert '<a class="ref" href="#source-s2"><span class="visually-hidden">Source </span>2</a>' in (
+        glance
+    )
+    assert 'id="source-s2"' in html
+    assert 'href="../../../?space=example/example-square"' in html
+    assert "destination=53.48000%2C-2.24000" in html
+    walk = space_html(built, "example/example-walk")
+    assert "Partly. Steps at the west end; a ramp at the east end." in walk
+    assert "Above ground level" in walk or build_site.LEVEL_LABELS["elevated"] in walk
+
+
+def test_space_page_says_once_what_is_not_known(built):
+    walk = space_html(built, "example/example-walk")
+    assert "<strong>Not yet known:</strong> who owns it, what keeps it open, " in walk
+    assert "its opening hours, who looks after it." in walk
+    square = space_html(built, "example/example-square")
+    assert "<strong>Not yet known:</strong> whether it is step-free." in square
+    assert "Not known." not in square
+
+
+def test_a_planned_space_has_no_directions_or_missing_hours():
+    space = build_site.validate(FIXTURES).spaces["example/example-walk"]
+    planned = space.model_copy(update={"status": "approved"})
+    assert build_site.not_yet_known(planned) == ["who owns it", "what keeps it open"]
+    assert "may not be built" in build_site.visit_answer(planned)
+
+
+def test_rules_for_a_council_area_show_on_its_page_and_its_spaces(built):
+    council = (built / "councils" / "example" / "index.html").read_text(encoding="utf-8")
+    space = space_html(built, "example/example-walk")
+    for html in (council, space):
+        assert "Keep dogs on a lead on roads." in html
+        assert 'href="https://example.invalid/council/dogs"' in html
+        assert "in force until 1 October 2029" in html
+    assert "Rules across Example: dogs" in space
+    assert "Rules across" not in space_html(built, "sample/sample-yard")
+
+
+def test_nearby_spaces_and_distances(built):
+    assert build_site.about_distance(20) == "next to it"
+    assert build_site.about_distance(212) == "about 200 metres away"
+    assert build_site.about_distance(990) == "about 1 kilometre away"
+    assert round(build_site.distance((-2.24, 53.48), (-2.24, 53.489))) == 1001
+    html = space_html(built, "example/example-square")
+    assert "Close by" in html and "About 150 metres away" in html
+
+
+def test_a_summary_becomes_short_paragraphs_with_no_words_changed():
+    summary = "A square by St. Peter's Church. " + "It has seats and trees. " * 20 + "The end."
+    parts = build_site.paragraphs(summary)
+    assert len(parts) > 1 and all(len(p) <= build_site.PARAGRAPH_LENGTH for p in parts)
+    assert " ".join(parts) == summary
+
+
 def test_text_from_data_is_escaped_in_pages(tmp_path):
     need_node_modules()
     data = tmp_path / "data"

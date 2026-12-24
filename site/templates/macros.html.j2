@@ -20,12 +20,22 @@
 {% macro tags(space, type=False) %}<span class="tags">{% if type %}<span class="space-meta">{{ labels.type[space.space_type] }}</span> {% endif %}<span class="tag tag-status-{{ group_of(status_groups, space.status) }}">{{ labels.status_short[space.status] }}</span>{% if space.access.basis != "unknown" %} <span class="tag tag-{{ basis_group(space.access.basis) }}">{{ labels.basis_short[space.access.basis] }}</span>{% endif %}{% if space.ownership.type != "unknown" %} <span class="tag tag-owner-{{ owner_group(space.ownership) }}">{{ owner_groups[owner_group(space.ownership)].short }}</span>{% endif %}</span>{% endmacro %}
 
 {# One space in a list. #}
-{% macro space_row(root, space) %}
+{% macro space_row(root, space, note=None) %}
 <li class="space-item" data-id="{{ space.id }}">
   {{ marker(root, marker_name(space), 28) }}
   <div>
     <a href="{{ root }}{{ space_path(space) }}">{{ space.name }}</a>
     {{ tags(space, type=True) }}
+    {% if note %}<span class="space-meta">{{ note[0] | upper }}{{ note[1:] }}</span>{% endif %}
   </div>
 </li>
+{% endmacro %}
+
+{# Rules that cover a whole council area. #}
+{% macro area_rules(council) %}
+<ul>
+  {% for rule in council.area_rules %}
+  <li><strong>{{ rule.title }}.</strong> {{ rule.text }} <a href="{{ rule.url }}">{{ council.name }}'s page on {{ rule.title | lower }}</a>, checked {{ rule.checked | long_date }}{% if rule.until %}, in force until {{ rule.until | long_date }}{% endif %}.</li>
+  {% endfor %}
+</ul>
 {% endmacro %}
