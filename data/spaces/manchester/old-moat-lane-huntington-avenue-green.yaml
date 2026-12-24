@@ -18,6 +18,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Grass and trees
+    source: s2
+  - kind: play
+    note: Play boulders, approved in 2012
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -52,6 +59,4 @@ summary: >-
   the homes. A housing trust applied to add planting, stone paths, two small paved areas
   and play boulders, and the council gave planning permission on 20 December 2012.
   Nothing was planned that would stop people walking across it. The point on the map is
-  on Old Moat Lane. Whether the work was done as planned was not checked. The documents
-  read do not confirm who owns the land, set opening hours or state a legal right of
-  public access.
+  on Old Moat Lane.

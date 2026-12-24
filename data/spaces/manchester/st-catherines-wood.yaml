@@ -20,6 +20,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Woodland
+    source: s1
+  - kind: water
+    note: Beside the River Irk
+    source: s1
+  - kind: events
+    note: Small events
+    source: s1
 sources:
   s1:
     kind: news
@@ -45,8 +55,7 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A woodland park beside the River Irk, reached by a bridge from Collyhurst Road. It opened
-  to the public in July 2026 as the first green space of the Victoria North regeneration,
-  which the City Council is carrying out in a joint venture with a developer. Paths lead up
-  to a flat area for resting and small events. The pages read do not say who owns the park,
-  set opening hours or state a legal right of public access.
+  A woodland park beside the River Irk, reached by a bridge from Collyhurst Road. It
+  opened to the public in July 2026 as the first green space of the Victoria North
+  regeneration, which the City Council is carrying out in a joint venture with a
+  developer. Paths lead up to a flat area for resting and small events.

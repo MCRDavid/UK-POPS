@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s1
 sources:
   s1:
     kind: news
@@ -49,8 +53,7 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  Public space planned around five office buildings by the Ashton Canal, on the grassland
-  known as New Islington Green. The developer promised between two and two and a half acres
-  of public green space. Reports in autumn 2022 said ground works had begun. Whether the
-  buildings or the green space have been finished was not confirmed. The pages read do not
-  say who owns it or state a legal right of public access.
+  Public space planned around five office buildings by the Ashton Canal, on the
+  grassland known as New Islington Green. The developer promised between two and two and
+  a half acres of public green space. Reports in autumn 2022 said ground works had
+  begun.

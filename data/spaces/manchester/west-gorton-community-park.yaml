@@ -20,6 +20,22 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Play features and a climbing wall
+    source: s2
+  - kind: seating
+    note: Seats and a picnic area
+    source: s2
+  - kind: planting
+    note: Woodland, meadow, orchard trees and a growing space
+    source: s2
+  - kind: events
+    note: An events space
+    source: s2
+  - kind: water
+    note: Rain gardens that soak up rainwater
+    source: s2
 sources:
   s1:
     kind: research
@@ -47,5 +63,4 @@ summary: >-
   A park designed to soak up rainwater, with woodland, meadow and garden areas, play
   features and a growing space. It opened in 2020 as part of the rebuilding of the West
   Gorton estate. Manchester City Council, a housing association and the University of
-  Manchester were among the partners. The pages read do not say who owns it or state a legal
-  right of public access.
+  Manchester were among the partners.

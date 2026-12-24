@@ -21,6 +21,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A planted bridge
+    source: s4
 sources:
   s1:
     kind: council_report
@@ -58,12 +62,11 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A planted bridge for walking and cycling, about 90 metres long and 10 metres wide, over
-  Frederick Road, approved in May 2022 (planning permission 22/79440/FUL). The same
-  permission covers a terraced public realm to the north, called Salford Steps, with plazas
-  and open space that could host events, and a walking and cycling route along Wynne
-  Street. In June 2026 the council approved the landscape management and maintenance plan
-  for phase 1, for the lifetime of the development. A council report from summer 2026 says
-  building was at an advanced stage and due to finish later in the year; whether it has
-  opened was not checked. The documents read do not say who owns
-  the land or set a legal right of public access.
+  A planted bridge for walking and cycling, about 90 metres long and 10 metres wide,
+  over Frederick Road, approved in May 2022 (planning permission 22/79440/FUL). The same
+  permission covers a terraced public realm to the north, called Salford Steps, with
+  plazas and open space that could host events, and a walking and cycling route along
+  Wynne Street. In June 2026 the council approved the landscape management and
+  maintenance plan for phase 1, for the lifetime of the development. A council report
+  from summer 2026 says building was at an advanced stage and due to finish later in the
+  year; whether it has opened was not checked.

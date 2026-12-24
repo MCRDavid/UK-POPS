@@ -20,7 +20,20 @@ ownership:
   sources: [s1, s4]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2008 plans show steps and a ramp to the dock edge. Not checked on site
+  step_free_source: s3
   sources: []
+features:
+  - kind: seating
+    note: Tiered seats beside the water
+    source: s5
+  - kind: water
+    note: Beside North Bay
+    source: s5
+  - kind: lighting
+    note: Well-lit footpaths, as planned in 2008
+    source: s3
 sources:
   s1:
     kind: decision_notice

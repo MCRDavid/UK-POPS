@@ -3,7 +3,7 @@ id: salford/university-community-growing-space
 name: Community Growing Space, University of Salford
 council: salford
 status: unknown
-space_type: park
+space_type: community_garden
 level: ground
 location:
   osm_point: way/4818853
@@ -15,6 +15,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Benches
+    source: s1
+  - kind: planting
+    note: Planters
+    source: s1
 sources:
   s1:
     kind: news
@@ -32,8 +39,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A small garden behind Clifford Whitworth Library on the University of Salford campus, with
-  planters, benches and a view of Peel Park. The university announced that it was open to
-  members of the public as well as the university. Whether it is open now was not checked.
-  The page read does not say who owns the land, set opening hours or state a legal right of
-  public access.
+  A small garden behind Clifford Whitworth Library on the University of Salford campus,
+  with planters, benches and a view of Peel Park. The university announced that it was
+  open to members of the public as well as the university.

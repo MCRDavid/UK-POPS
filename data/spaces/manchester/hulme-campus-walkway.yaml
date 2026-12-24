@@ -19,6 +19,13 @@ access:
   basis: unknown
   hours: Gates at both ends; the times they are open were still to be agreed in 2014
   sources: [s2]
+features:
+  - kind: planting
+    note: As planned in 2014
+    source: s2
+  - kind: lighting
+    note: At the entrances, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -57,5 +64,4 @@ summary: >-
   can be closed at agreed times of day, and that university security staff look after
   them. Cyclists may use it but it is mainly for walking. The opening times were still
   to be settled with the council, and the permission does not set any. The application
-  form says that others owned at least part of the land in 2014. The documents read do
-  not confirm that the walkway was built or state a legal right of public access.
+  form says that others owned at least part of the land in 2014.

@@ -19,6 +19,10 @@ ownership:
 access:
   basis: unknown
   sources: [s1, s2]
+features:
+  - kind: planting
+    note: Street trees, as planned in 2020
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -71,6 +75,4 @@ summary: >-
   new paving, street trees and planting along Dantzic Street. The permission also brings
   back Bromley Street as part of the public realm. The section 106 agreement (a legal
   agreement made with the permission) says a company owns part of the site and holds a
-  lease on another part. It does not say who owns the square. The documents read do not
-  set opening hours or a legal right of public access. Whether the square is finished
-  and open was not checked.
+  lease on another part.

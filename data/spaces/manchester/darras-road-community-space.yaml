@@ -17,6 +17,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A mound, slide and sand pit, as planned in 2014
+    source: s2
+  - kind: planting
+    note: Raised beds and fruit trees, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -61,5 +68,4 @@ summary: >-
   and a new path to Levenshulme Road. The council gave planning permission on 17
   November 2014 and asked for a long term management plan. The design statement says a
   housing association was the majority landowner. The point on the map is on Darras
-  Road, not on the space itself. Whether it was built as planned was not checked. The
-  documents read do not state a legal right of public access.
+  Road, not on the space itself. Whether it was built as planned was not checked.

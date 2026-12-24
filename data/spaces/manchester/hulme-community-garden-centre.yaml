@@ -3,7 +3,7 @@ id: manchester/hulme-community-garden-centre
 name: Hulme Community Garden Centre
 council: manchester
 status: open
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/655740107
@@ -20,8 +20,19 @@ ownership:
   sources: [s1, s4]
 access:
   basis: unknown
+  hours_kind: set
   hours: Monday to Saturday 10am to 5pm, Sunday 10.30am to 4.30pm
   sources: [s2]
+features:
+  - kind: play
+    note: A wild playground
+    source: s1
+  - kind: water
+    note: A wildlife pond
+    source: s1
+  - kind: planting
+    note: A garden, woodland and plant nursery
+    source: s1
 sources:
   s1:
     kind: other

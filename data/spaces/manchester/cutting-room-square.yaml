@@ -22,7 +22,18 @@ ownership:
   sources: [s1]
 access:
   basis: unknown
+  step_free_note: >-
+    The 2007 permission asked for a scheme for disabled people to reach the square,
+    including its lower part. Not checked on site
+  step_free_source: s4
   sources: []
+features:
+  - kind: food_and_drink
+    note: Restaurants around the square
+    source: s1
+  - kind: art
+    note: Public art, in the 2007 permission
+    source: s4
 sources:
   s1:
     kind: council_report
@@ -73,8 +84,7 @@ summary: >-
   public realm in Ancoats that the City Council manages and maintains, and that the
   council wants enough space kept in it for visitors and residents. The council has let
   nearby businesses put tables and chairs on small parts of the square for set periods.
-  The documents read do not say who owns the square or state a legal right of public
-  access to it. The square was approved on 7 September 2007 as a sunken public square. A
-  2007 statement says a regional public body owned the land then, and that it would pass
+  The square was approved on 7 September 2007 as a sunken public square. A 2007
+  statement says a regional public body owned the land then, and that it would pass
   either to the council, kept separate from the highway, or to a management company paid
-  for by local estate charges. Which one happened was not found.
+  for by local estate charges.

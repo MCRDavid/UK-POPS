@@ -17,6 +17,19 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: As planned in 2014
+    source: s1
+  - kind: art
+    note: Artworks on a theatre theme, as planned in 2014
+    source: s1
+  - kind: cycle_parking
+    note: Bike racks, as planned in 2014
+    source: s1
+  - kind: lighting
+    note: Lighting columns kept, in the 2014 plans
+    source: s1
 sources:
   s1:
     kind: committee_report
@@ -38,10 +51,8 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A small public space between Liverpool Street and the Salford Arts Theatre in Pendleton.
-  Plans approved in April 2015 (14/65584/FUL) turned a grassed area into a square with
-  paths, seating, artwork and bike racks on a theatre theme. The council's planning report
-  says the land was already used as public open space, and that it is a community space, not
-  owned or managed by the theatre. It does not say who does own or manage it. Whether the
-  work was carried out was not checked. The legal basis for public access is not yet
-  confirmed.
+  A small public space between Liverpool Street and the Salford Arts Theatre in
+  Pendleton. Plans approved in April 2015 (14/65584/FUL) turned a grassed area into a
+  square with paths, seating, artwork and bike racks on a theatre theme. The council's
+  planning report says the land was already used as public open space, and that it is a
+  community space, not owned or managed by the theatre.

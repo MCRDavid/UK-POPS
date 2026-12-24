@@ -16,6 +16,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A play park
+    source: s1
+  - kind: sport
+    note: Outdoor gym equipment
+    source: s1
+  - kind: water
+    note: Beside the River Irwell
+    source: s3
 sources:
   s1:
     kind: news
@@ -48,8 +58,7 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A play park, outdoor gym equipment and green areas beside the River Irwell, made with an
-  estate of 430 homes between Littleton Road and Balfour Street. The 2015 plans included 8.5
-  acres of open space, infrastructure and public realm. A 2024 report said the play park had
-  been made. Who may use it, and what state it is in today, were not checked. The pages read
-  do not say who owns it or state a legal right of public access.
+  A play park, outdoor gym equipment and green areas beside the River Irwell, made with
+  an estate of 430 homes between Littleton Road and Balfour Street. The 2015 plans
+  included 8.5 acres of open space, infrastructure and public realm. A 2024 report said
+  the play park had been made.

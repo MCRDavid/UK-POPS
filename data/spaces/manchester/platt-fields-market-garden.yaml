@@ -3,7 +3,7 @@ id: manchester/platt-fields-market-garden
 name: Platt Fields Market Garden, Fallowfield
 council: manchester
 status: partly_open
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/912939661
@@ -20,6 +20,19 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A sandpit and a trail for children
+    source: s1
+  - kind: food_and_drink
+    note: A cafe, closed in winter
+    source: s1
+  - kind: events
+    note: A market on the first Sunday of the month
+    source: s1
+  - kind: planting
+    note: A market garden
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,9 +50,8 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A fenced community market garden on an old bowling green in Platt Fields Park, run by a
-  local growing group. The group's page describes a sandpit, a trail for children, volunteer
-  days, free events and a market on the first Sunday of the month. Its cafe is closed for
-  the winter. It can also be hired for private events. The garden has its own opening times,
-  which may differ from the park's. The page read does not say who owns it or state a legal
-  right of public access.
+  A fenced community market garden on an old bowling green in Platt Fields Park, run by
+  a local growing group. The group's page describes a sandpit, a trail for children,
+  volunteer days, free events and a market on the first Sunday of the month. Its cafe is
+  closed for the winter. It can also be hired for private events. The garden has its own
+  opening times, which may differ from the park's.

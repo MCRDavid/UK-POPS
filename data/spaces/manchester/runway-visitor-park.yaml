@@ -15,6 +15,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: A play area
+    source: s2
+  - kind: seating
+    note: A picnic area
+    source: s2
 sources:
   s1:
     kind: other
@@ -41,6 +48,5 @@ verification:
 summary: >-
   A visitor park beside the runways at Manchester Airport, with a raised viewing area, a
   picnic area, a play area and retired aircraft. A local guide says it is free to enter,
-  with a charge for parking; tours cost extra. It sometimes closes to general visitors, as
-  it did for a day in December 2026. The pages read do not say who owns the park or state a
-  legal right of public access.
+  with a charge for parking; tours cost extra. It sometimes closes to general visitors,
+  as it did for a day in December 2026.

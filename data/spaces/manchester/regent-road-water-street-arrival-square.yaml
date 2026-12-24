@@ -18,6 +18,19 @@ ownership:
 access:
   basis: unknown
   sources: [s1, s2]
+features:
+  - kind: seating
+    note: As planned in 2014
+    source: s2
+  - kind: planting
+    note: As planned in 2014
+    source: s2
+  - kind: water
+    note: Beside the River Irwell
+    source: s2
+  - kind: lighting
+    note: Lit in the evening, as planned in 2014
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -74,7 +87,5 @@ summary: >-
   that stays in force for good. The planning statement says a gated entrance leads
   residents to the riverside walk, and that a continuous public link along the river is
   a longer term aim. The section 106 agreement says a company owned the freehold in
-  2014. The documents read do not set a legal right of public access, and whether the
-  square was built as planned was not checked. The maintenance strategy approved on 12
-  December 2018 says the public realm must be kept in good repair for residents and the
-  general public.
+  2014. The maintenance strategy approved on 12 December 2018 says the public realm must
+  be kept in good repair for residents and the general public.

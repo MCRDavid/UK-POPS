@@ -3,7 +3,7 @@ id: manchester/new-islington-marina
 name: New Islington Marina
 council: manchester
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: node/2286547171
@@ -15,6 +15,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Around a marina
+    source: s1
 sources:
   s1:
     kind: other
@@ -42,10 +46,9 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  The waterside around a marina between the Rochdale and Ashton canals, next to Cotton Field
-  Park. The managing agent says the marina and the park make up the New Islington Estate,
-  which is open to the public, and that residents of about 1,000 nearby homes pay for its
-  upkeep, with other income. The moorings are managed separately. The page read does not say
-  who owns the waterside, set opening hours or state a legal right of public access.
-  The council approved a water park here on 2 September
-  2005, with new canal arms and public open space (075470/FO/2005/N1).
+  The waterside around a marina between the Rochdale and Ashton canals, next to Cotton
+  Field Park. The managing agent says the marina and the park make up the New Islington
+  Estate, which is open to the public, and that residents of about 1,000 nearby homes
+  pay for its upkeep, with other income. The moorings are managed separately. The
+  council approved a water park here on 2 September 2005, with new canal arms and public
+  open space (075470/FO/2005/N1).

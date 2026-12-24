@@ -3,7 +3,7 @@ id: manchester/islington-wharf-canalside
 name: Islington Wharf canalside, Ancoats
 council: manchester
 status: unknown
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/1135485499
@@ -15,6 +15,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s1
 sources:
   s1:
     kind: news
@@ -40,8 +44,7 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Public space along the Ashton Canal, made with 454 homes near Great Ancoats Street. The
-  developer is a joint venture between a property company and the canal charity. In 2022 it
-  said the spaces by the canal were for everyone to enjoy. The last homes were finished in
-  2023. The state of the space today was not checked. The pages read do not say who owns it
-  or state a legal right of public access.
+  Public space along the Ashton Canal, made with 454 homes near Great Ancoats Street.
+  The developer is a joint venture between a property company and the canal charity. In
+  2022 it said the spaces by the canal were for everyone to enjoy. The last homes were
+  finished in 2023. The state of the space today was not checked.

@@ -17,6 +17,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Play equipment, as planned in 2010
+    source: s2
+  - kind: seating
+    note: Benches, noted in 2010
+    source: s2
+  - kind: planting
+    note: Grass and trees
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -51,6 +61,4 @@ summary: >-
   landowner, planned to improve it with new surfaces, planting and play equipment. The
   design statement says the site will be open to the public, with railings to separate
   the front of the homes from the public part. The council gave planning permission on
-  22 July 2010 and asked for a maintenance plan to be followed from then on. Whether the
-  work was done as planned was not checked. The documents read do not set opening hours
-  or state a legal right of public access.
+  22 July 2010 and asked for a maintenance plan to be followed from then on.

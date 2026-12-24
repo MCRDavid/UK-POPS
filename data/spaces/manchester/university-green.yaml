@@ -20,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: food_and_drink
+    note: Cafes, bars and shops around it
+    source: s1
 sources:
   s1:
     kind: other
@@ -37,7 +41,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A green on Oxford Road, on the site of the old precinct, lined with cafes, bars and shops.
-  The University of Manchester lists it among the campus outdoor spaces that it says are
-  open to the general public as well as staff and students. The page read does not say who
-  owns it, set opening hours or state a legal right of public access.
+  A green on Oxford Road, on the site of the old precinct, lined with cafes, bars and
+  shops. The University of Manchester lists it among the campus outdoor spaces that it
+  says are open to the general public as well as staff and students.

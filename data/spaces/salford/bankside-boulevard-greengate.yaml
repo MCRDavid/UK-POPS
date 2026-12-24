@@ -19,11 +19,20 @@ ownership:
   sources: [s1]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     Every day, without restriction, once each part is in use. Short closures are allowed
     for emergencies, repairs, cleaning, safety or antisocial behaviour (2022 section 106
     agreement, Schedule 4, paragraphs 2.1(b), 2.1(c) and 2.2)
+  step_free_note: >-
+    The section 106 agreement covers public access by wheelchair and mobility scooter
+    as well as on foot. Not checked on site
+  step_free_source: s1
   sources: [s1]
+features:
+  - kind: planting
+    note: Trees along the street
+    source: s1
 sources:
   s1:
     kind: s106_agreement
@@ -69,5 +78,4 @@ summary: >-
   the eastern part; the western part, beside Collier Square, is shown for emergency
   vehicles only. The eastern part had to be finished before the first tower was
   occupied, and the western part before the second and third. The council approved the
-  Phase 2 public realm plans in February 2025. Whether every part has been finished was
-  not checked.
+  Phase 2 public realm plans in February 2025.

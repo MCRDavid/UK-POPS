@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (early): tidier summaries, and what is there
+
+- 156 Manchester and Salford spaces: summaries no longer repeat that something is not known,
+  because each page now lists that once.
+- Added from sources already cited: what is there (seats, play areas, planting, water and so
+  on), what a document says about step-free access, and a kind of opening hours. Notes say
+  when a fact comes from a plan and was not checked on site.
+- Woods, nature reserves, community gardens and waterside places now have their own kind.
+- A step-free note now shows even when the answer itself is not known.
+
+Next: the same for the other spaces once their new facts are merged.
+
 ## 2026-12-24: places and outlines, Manchester part 1
 
 - Checked where 33 Manchester spaces are against OpenStreetMap and aerial photographs.

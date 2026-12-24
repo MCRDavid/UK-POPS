@@ -16,6 +16,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Trees
+    source: s1
+  - kind: events
+    note: The designers call it an events space
+    source: s1
 sources:
   s1:
     kind: other
@@ -35,5 +42,4 @@ verification:
 summary: >-
   A square with trees and planting, made as part of the University of Manchester's
   engineering buildings near Oxford Road. The designers describe it as public space for
-  events. Whether anyone can use it at any time was not confirmed. The page read does not
-  say who owns it or state a legal right of public access.
+  events.

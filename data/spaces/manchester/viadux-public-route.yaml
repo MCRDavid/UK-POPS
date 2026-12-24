@@ -14,6 +14,10 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free_note: >-
+    The developer lists stairs and a lift between the tram stop and Watson Street. Not
+    checked on site
+  step_free_source: s1
   sources: []
 sources:
   s1:
@@ -41,7 +45,6 @@ verification:
   last_reviewed: 2026-12-23
 summary: >-
   A landscaped walking route with stairs and a lift, from the Deansgate-Castlefield tram
-  stop down to Watson Street. It was made with a 40-storey tower on an old railway viaduct.
-  In June 2024 the developer said the council would open the route later that summer.
-  Whether it is open now was not checked. The pages read do not say who owns it or state a
-  legal right of public access.
+  stop down to Watson Street. It was made with a 40-storey tower on an old railway
+  viaduct. In June 2024 the developer said the council would open the route later that
+  summer.

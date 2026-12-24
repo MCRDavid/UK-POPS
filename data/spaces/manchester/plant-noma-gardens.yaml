@@ -3,7 +3,7 @@ id: manchester/plant-noma-gardens
 name: Plant NOMA gardens, Dantzic Street
 council: manchester
 status: unknown
-space_type: other
+space_type: community_garden
 level: ground
 location:
   osm_point: way/195773785
@@ -16,6 +16,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: Community gardens
+    source: s1
 sources:
   s1:
     kind: news
@@ -43,7 +47,5 @@ verification:
   last_reviewed: 2026-12-23
 summary: >-
   Community gardens made on spare pieces of land across the NOMA area, north of Victoria
-  station. A gardening group looks after them with the area's developers and local people,
-  and has run gardening sessions open to the public. Which gardens remain, as building work
-  goes on, was not checked. The pages read do not say who owns it or state a legal right of
-  public access.
+  station. A gardening group looks after them with the area's developers and local
+  people, and has run gardening sessions open to the public.

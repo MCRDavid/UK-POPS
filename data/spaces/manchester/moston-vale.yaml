@@ -3,7 +3,7 @@ id: manchester/moston-vale
 name: Moston Vale community woodland
 council: manchester
 status: open
-space_type: park
+space_type: nature
 level: ground
 location:
   osm_point: way/62214094
@@ -20,6 +20,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: sport
+    note: Sports facilities in the eastern half
+    source: s1
+  - kind: planting
+    note: Open woodland in the western half
+    source: s1
 sources:
   s1:
     kind: management_plan
@@ -45,6 +52,5 @@ verification:
 summary: >-
   Open green space on an old landfill site between Church Lane and Monsall Road, looked
   after by Forestry England. The forest plan for 2020 to 2029 says the eastern half has
-  formal recreation facilities and the western half is open woodland. The plan aims to keep
-  the public access and paths. The pages read do not say who owns the land or state a legal
-  right of public access.
+  formal recreation facilities and the western half is open woodland. The plan aims to
+  keep the public access and paths.

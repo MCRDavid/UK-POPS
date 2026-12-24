@@ -23,6 +23,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: More seats, in the plans approved in 2023
+    source: s1
+  - kind: play
+    note: Informal play equipment, in the plans approved in 2023
+    source: s1
+  - kind: planting
+    note: Wildflower lawn and planting, in the plans approved in 2023
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -58,11 +68,9 @@ verification:
   level: unverified
   last_reviewed: 2026-12-17
 summary: >-
-  A public open space in Ancoats, off Wadeford Close and Portugal Street. On 27 March 2023
-  the council approved its own scheme to improve Ancoats Green and two nearby areas, with
-  new planting, informal children's play equipment, boundaries, wayfinding and better
-  links to Jersey Street. The report says the whole park would close while the first phase
-  of works is built. Landscaping and landscape management details were approved on
-  14 April 2025.
-  The documents read do not say who owns the land, set opening hours or state a legal
-  right of public access to it.
+  A public open space in Ancoats, off Wadeford Close and Portugal Street. On 27 March
+  2023 the council approved its own scheme to improve Ancoats Green and two nearby
+  areas, with new planting, informal children's play equipment, boundaries, wayfinding
+  and better links to Jersey Street. The report says the whole park would close while
+  the first phase of works is built. Landscaping and landscape management details were
+  approved on 14 April 2025.

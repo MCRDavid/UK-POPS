@@ -3,7 +3,7 @@ id: salford/new-bailey-trinity-way-garden
 name: Street garden planned by Trinity Way, New Bailey
 council: salford
 status: proposed
-space_type: other
+space_type: park
 level: ground
 location:
   osm_point: way/1280233312
@@ -41,7 +41,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A public garden facing the street, planned with an 18-storey block of 153 flats between
-  the Slate Yard and Trinity Way. A November 2024 report said the plans had been sent to the
-  council (PA/2024/1691). What the council decided was not checked. The pages read do not
-  say who owns it or state a legal right of public access.
+  A public garden facing the street, planned with an 18-storey block of 153 flats
+  between the Slate Yard and Trinity Way. A November 2024 report said the plans had been
+  sent to the council (PA/2024/1691).

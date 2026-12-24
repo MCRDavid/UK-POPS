@@ -17,6 +17,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: Beside Gorton Brook
+    source: s2
 sources:
   s1:
     kind: decision_notice
@@ -55,6 +59,4 @@ summary: >-
   It says its purpose is to make the land available for public use. It required the open
   space to be transferred to the council, and the footpath to be dedicated as a right of
   way for the public on foot. The permission also asks for details of gates at each end
-  of the path. Whether the houses were built, and whether the transfer and dedication
-  happened, was not checked, so the owner today is not known. The legal basis for public
-  access is not yet confirmed.
+  of the path.

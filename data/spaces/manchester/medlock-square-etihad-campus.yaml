@@ -16,6 +16,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: food_and_drink
+    note: Cafes and restaurants
+    source: s2
+  - kind: events
+    note: A covered events space
+    source: s2
 sources:
   s1:
     kind: news
@@ -48,8 +55,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A new square with cafes, restaurants and a covered events space for 3,000 people, between
-  the Etihad Stadium and the Co-op Live arena. Those behind it say it is meant for everyday
-  visitors as well as event crowds. A museum there opened in December 2026. Whether the
-  square is open all the time, and what happens on event days, was not confirmed. The pages
-  read do not say who owns it or state a legal right of public access.
+  A new square with cafes, restaurants and a covered events space for 3,000 people,
+  between the Etihad Stadium and the Co-op Live arena. Those behind it say it is meant
+  for everyday visitors as well as event crowds. A museum there opened in December 2026.

@@ -16,6 +16,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    note: Timber seats
+    source: s1
+  - kind: planting
+    note: Planting and a small lawn
+    source: s1
 sources:
   s1:
     kind: news

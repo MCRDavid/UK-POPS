@@ -3,7 +3,7 @@ id: salford/boothstown-marina
 name: Boothstown Marina
 council: salford
 status: open
-space_type: other
+space_type: waterside
 level: ground
 location:
   osm_point: way/148831622
@@ -15,6 +15,13 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A marina on the Bridgewater Canal
+    source: s1
+  - kind: food_and_drink
+    note: A pub
+    source: s1
 sources:
   s1:
     kind: other
@@ -32,7 +39,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  A marina on the Bridgewater Canal at Boothstown, with moorings, a pub and a walk of about
-  30 minutes along the canal to Worsley. The visitor website recommends it as a place to
-  spend time by the water. It does not say which paths are open at all times. The page read
-  does not say who owns it or state a legal right of public access.
+  A marina on the Bridgewater Canal at Boothstown, with moorings, a pub and a walk of
+  about 30 minutes along the canal to Worsley. The visitor website recommends it as a
+  place to spend time by the water.

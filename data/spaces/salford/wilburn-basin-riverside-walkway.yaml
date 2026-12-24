@@ -17,11 +17,16 @@ ownership:
   sources: [s4]
 access:
   basis: planning_obligation
+  hours_kind: always
   hours: >-
     At all times once the path is finished, unless opening hours are later set with the
     council's written agreement. Short closures are allowed for emergencies, repairs or
     public safety (2015 section 106 agreement, Schedule 4, paragraphs 2.1 and 4)
   sources: [s4]
+features:
+  - kind: water
+    note: Beside the river at Wilburn Basin
+    source: s4
 sources:
   s1:
     kind: decision_notice
@@ -67,5 +72,4 @@ summary: >-
   and the path would then be gated. Signs must say that it is privately owned, used by
   permission and not a public highway. When the agreement was signed the council owned
   the freehold and gave the developer a 250-year lease. A request to confirm the walkway
-  condition was met (18/72083/DISCON) was determined in September 2018. Whether opening
-  hours have been set was not checked.
+  condition was met (18/72083/DISCON) was determined in September 2018.

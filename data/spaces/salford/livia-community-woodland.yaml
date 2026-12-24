@@ -4,7 +4,7 @@ id: salford/livia-community-woodland
 name: LIVIA community woodland, Pendlebury and Clifton
 council: salford
 status: open
-space_type: park
+space_type: nature
 level: ground
 location:
   osm_point: way/271913407
@@ -23,6 +23,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: water
+    note: A large fishing pond
+    source: s4
+  - kind: play
+    note: Play areas, as planned in 2007
+    source: s1
+  - kind: planting
+    note: Woodland
+    source: s4
 sources:
   s1:
     kind: committee_report
@@ -55,12 +65,12 @@ verification:
   level: unverified
   last_reviewed: 2026-12-23
 summary: >-
-  Community woodland in the Irwell valley between Pendlebury and Clifton. The name is short
-  for Lower Irwell Valley Improvement Area, which a 2007 council report says covers about
-  212 hectares. In that year the Forestry Commission, a public body, applied to improve and
-  build paths, play areas and a terraced outdoor events space there (07/54187/FUL, approved
-  in May 2007). The report says routes across the site were already used on foot and by
-  bicycle. Forestry England's plan for 2020 to 2029 aims to keep the public access and paths.
-  It describes a car park, a large fishing pond and a view point at Silverdale, and some
-  steep paths at Clifton Hill. Whether the events space was built, and who owns each part
-  today, were not checked. Forest Bank, by the river, is listed separately. The legal basis for public access is not yet confirmed.
+  Community woodland in the Irwell valley between Pendlebury and Clifton. The name is
+  short for Lower Irwell Valley Improvement Area, which a 2007 council report says
+  covers about 212 hectares. In that year the Forestry Commission, a public body,
+  applied to improve and build paths, play areas and a terraced outdoor events space
+  there (07/54187/FUL, approved in May 2007). The report says routes across the site
+  were already used on foot and by bicycle. Forestry England's plan for 2020 to 2029
+  aims to keep the public access and paths. It describes a car park, a large fishing
+  pond and a view point at Silverdale, and some steep paths at Clifton Hill. Forest
+  Bank, by the river, is listed separately.

@@ -20,6 +20,10 @@ access:
     Condition 3 of the 2002 permission and the 2003 agreement both require locked gates
     at each end until the council asks for the walkway to open
   sources: [s1, s2]
+features:
+  - kind: water
+    note: Over the River Medlock, as planned
+    source: s1
 sources:
   s1:
     kind: decision_notice
@@ -61,5 +65,4 @@ summary: >-
   dated January 2003 says the owner must sign a walkway agreement within 28 days if the
   council asks in writing. A walkway agreement would make it a public footpath. The
   papers read include a draft of that agreement, but nothing shows that the council has
-  asked for it or that it was signed. Whether the walkway was built, and whether it is
-  open, was not checked. The legal basis for public access is not yet confirmed.
+  asked for it or that it was signed.

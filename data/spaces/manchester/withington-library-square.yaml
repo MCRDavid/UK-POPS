@@ -15,6 +15,18 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: planting
+    note: Trees
+    source: s1
+  - kind: events
+    note: Markets and events
+    source: s1
+  - kind: art
+    note: Murals nearby
+    source: s1
 sources:
   s1:
     kind: news
@@ -40,7 +52,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A public square with seating and planting at the edge of Withington village centre, made
-  by the City Council in 2025 with government funding. An April 2026 article described
-  people using it. The pages read do not say who owns it or state a legal right of public
-  access.
+  A public square with seating and planting at the edge of Withington village centre,
+  made by the City Council in 2025 with government funding. An April 2026 article
+  described people using it.

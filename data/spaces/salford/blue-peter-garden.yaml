@@ -20,6 +20,16 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: planting
+    note: A small garden
+    source: s1
+  - kind: water
+    note: A pond
+    source: s1
+  - kind: art
+    note: Prints left by presenters and pets
+    source: s1
 sources:
   s1:
     kind: news
@@ -38,8 +48,6 @@ verification:
   level: unverified
   last_reviewed: 2026-12-22
 summary: >-
-  A small garden outside Dock House at MediaCity, made for the BBC children's programme Blue
-  Peter, with a pond and prints left by presenters and pets. A news report in February 2012
-  said it would be open to the public after its official opening. Whether it is open now was
-  not checked. The page read does not say who owns the land or state a legal right of public
-  access.
+  A small garden outside Dock House at MediaCity, made for the BBC children's programme
+  Blue Peter, with a pond and prints left by presenters and pets. A news report in
+  February 2012 said it would be open to the public after its official opening.

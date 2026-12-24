@@ -15,7 +15,20 @@ ownership:
   type: unknown
 access:
   basis: unknown
+  step_free_note: >-
+    The 2009 plans have no slope steeper than 1 in 20. Not checked on site
+  step_free_source: s3
   sources: []
+features:
+  - kind: sport
+    note: Made for wheeled sports
+    source: s1
+  - kind: water
+    note: Beside the Ashton Canal
+    source: s3
+  - kind: lighting
+    note: Lit walking routes, as planned in 2009
+    source: s3
 sources:
   s1:
     kind: other
@@ -59,6 +72,4 @@ summary: >-
   11 September 2009, with a walking route from Ashton New Road and a new footbridge over
   the canal. The officer report says the aim was a large open space for the community to
   use, with the areas south of the buildings staying open to the public. The permission
-  asks for a long term management plan and says the bridge must be kept. The documents
-  read do not say who owns the land, set opening hours or state a legal right of public
-  access.
+  asks for a long term management plan and says the bridge must be kept.

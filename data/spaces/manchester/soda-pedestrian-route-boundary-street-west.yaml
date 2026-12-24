@@ -18,7 +18,19 @@ ownership:
   sources: [s3, s4]
 access:
   basis: unknown
+  step_free_note: The plans show a level route with no obstacles. Not checked on site
+  step_free_source: s1
   sources: [s1]
+features:
+  - kind: seating
+    note: Stone benches, as planned in 2020
+    source: s1
+  - kind: planting
+    note: Planters, as planned in 2020
+    source: s1
+  - kind: lighting
+    note: As planned in 2020
+    source: s1
 sources:
   s1:
     kind: council_report
@@ -71,5 +83,4 @@ summary: >-
   over. It describes a gap of 7.5 metres between the buildings, with paving, stone
   benches, planters and lighting. The report says the route would be level and free of
   obstacles. The university signed the application form as sole owner. The council
-  approved the maintenance plans on 15 October 2021. The documents read do not set
-  opening hours or state a legal right of public access.
+  approved the maintenance plans on 15 October 2021.

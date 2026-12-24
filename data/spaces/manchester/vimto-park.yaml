@@ -20,6 +20,10 @@ ownership:
 access:
   basis: unknown
   sources: []
+features:
+  - kind: art
+    note: A wooden sculpture of a Vimto bottle
+    source: s2
 sources:
   s1:
     kind: other
@@ -46,7 +50,6 @@ verification:
   last_reviewed: 2026-12-22
 summary: >-
   A small green space off Granby Row on the former university campus, with a wooden
-  sculpture of a Vimto bottle close to where the drink was first made in 1908. The Sister
-  development plans to enhance and extend it, with a clear route from Altrincham Street. A
-  2018 article suggested sitting out there in the sun. Its opening today was not checked.
-  The pages read do not say who owns it or state a legal right of public access.
+  sculpture of a Vimto bottle close to where the drink was first made in 1908. The
+  Sister development plans to enhance and extend it, with a clear route from Altrincham
+  Street. A 2018 article suggested sitting out there in the sun.
