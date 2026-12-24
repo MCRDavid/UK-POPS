@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: stockport/mirrlees-fields
 name: Mirrlees Fields
 council: stockport
@@ -18,7 +18,8 @@ location:
 ownership:
   type: private
   how_known: document
-  sources: [s1]
+  manager: The Land Trust, once the land is handed over (as planned)
+  sources: [s1, s2, s4, s5]
 access:
   basis: unknown
   sources: []
@@ -46,14 +47,28 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/78052012
     checked: 2026-12-23
+  s4:
+    kind: news
+    title: All clear for contentious 200-home Stockport scheme
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/all-clear-for-contentious-200-home-stockport-scheme/
+    document_date: 2025-12-03
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Mirrlees Fields Friends Group home page
+    publisher: Mirrlees Fields Friends Group
+    url: https://mirrleesfields.co.uk/
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Fields between homes in Stockport, crossed by four public rights of way. In January
-  2024 a planning inspector allowed up to 200 homes on part of the land. The decision
-  says a planning agreement would improve 18.3 hectares, pass it to a charity or similar
-  body, and dedicate it as public open space for good. It also says there was no legal
-  public access then, apart from the paths. In January 2026 a local group said the paths
-  had to be built before the land was handed over. The agreement itself has not been
-  read.
+  2024 a planning inspector allowed up to 200 homes on part of the land, and the council
+  approved the details in December 2025. The decision says a planning agreement would
+  improve 18.3 hectares, pass it to a charity or similar body, and dedicate it as public
+  open space for good. The Land Trust, a charity, is due to manage it. The decision also
+  says there was no legal public access then, apart from the paths. In January 2026 a
+  local group said the paths had to be built before the land was handed over. The
+  agreement itself has not been found.
