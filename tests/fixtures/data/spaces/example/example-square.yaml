@@ -30,7 +30,7 @@ access:
   rules:
     - text: No cycling
       source: s2
-  sources: [s1]
+  sources: [s1, s2]
 features:
   - kind: seating
     note: benches along the north side

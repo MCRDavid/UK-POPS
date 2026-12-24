@@ -36,7 +36,7 @@ from pipeline import osm_details, places
 from pipeline.outlines import CREDIT as OSM_CREDIT
 from pipeline.places import metres
 from pipeline.validate import DATA, validate
-from schema.models import BASIS_LABELS, LEGAL_BASES, Ownership, Space
+from schema.models import BASIS_LABELS, LEGAL_BASES, PRIMARY_KINDS, Ownership, Space
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -862,6 +862,15 @@ def spaces_csv(spaces: list[Space]) -> str:
     return buffer.getvalue()
 
 
+def basis_sources(space: Space) -> list[str]:
+    """The sources that prove what keeps a space open. The access sources also cover its
+    hours and closures; for a legal basis only the documents that can prove one count."""
+    kinds = PRIMARY_KINDS.get(space.access.basis)
+    if not kinds:
+        return space.access.sources
+    return [i for i in space.access.sources if space.sources[i].kind in kinds]
+
+
 def facts_known(spaces: list[Space]) -> list[tuple[str, int]]:
     """How many spaces have each fact, for the about page."""
     return [
@@ -1230,6 +1239,7 @@ def build(
         "visit_answer": visit_answer,
         "not_yet_known": not_yet_known,
         "facts_known": facts_known,
+        "basis_sources": basis_sources,
         "counts": choice_counts(spaces),
         "council_names": {council.id: council_short(council.name) for council in councils.values()},
         "directions": directions,

@@ -42,6 +42,15 @@ Next: the other 66 Salford spaces, mostly the Crescent, north and west Salford.
 - Next: Oldham, Rochdale and Tameside, one space in Bolton, two in Bury, and the leads
   left off the map.
 
+## 2026-12-24 (afternoon): what proves each answer
+
+- On a space's page, "What keeps it open" now cites only the documents that can prove it.
+  Before, it also cited every source used for the hours and closures.
+- A source that is a web page is called "Web page" instead of "Other", and a planning
+  reference that is already in a document's title is not repeated.
+
+Next: other ways of showing the map, kept as pictures to choose from.
+
 ## 2026-12-24 (morning): places and outlines, Manchester part 2
 
 The rest of the Manchester spaces, and four in Oldham and Rochdale, were checked against

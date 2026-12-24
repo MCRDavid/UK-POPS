@@ -471,6 +471,15 @@ def test_space_page_starts_with_the_answers_and_numbers_its_sources(built):
     assert "Above ground level" in walk or build_site.LEVEL_LABELS["elevated"] in walk
 
 
+def test_what_keeps_a_space_open_cites_only_what_can_prove_it(built):
+    rows = space_html(built, "example/example-square").split('<dl class="glance">')[1]
+    row = {part.split("</dt>")[0]: part for part in rows.split("</dl>")[0].split("<dt>")[1:]}
+    # The sign gives the hours. Only the agreement can say what keeps the space open.
+    assert "#source-s1" in row["Hours"] and "#source-s2" in row["Hours"]
+    assert "#source-s1" in row["What keeps it open"]
+    assert "#source-s2" not in row["What keeps it open"]
+
+
 def test_space_page_says_once_what_is_not_known(built):
     walk = space_html(built, "example/example-walk")
     assert "<strong>Not yet known:</strong> who owns it, what keeps it open, " in walk
