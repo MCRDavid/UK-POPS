@@ -7,12 +7,12 @@ status: unknown
 space_type: nature
 level: ground
 location:
-  osm_point: node/533846232
+  osm_point: way/626376389
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Burgess Farm
-    bus stop on Hilton Lane (node 533846232, read 23 December 2026). The two parks were
-    planned to the west and south of the new homes near here
-  accuracy: rough
+    Placed on the open land mapped to the west of the new homes (OpenStreetMap way
+    626376389), where one of the two parks was planned. The other is to the south. Neither
+    is named on the map
+  accuracy: nearby
 ownership:
   type: private
   sources: [s1]
@@ -42,10 +42,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Hilton Lane/Burgess Farm bus stop (OpenStreetMap node 533846232)
+    title: Open land west of the new homes (OpenStreetMap way 626376389)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/533846232
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/626376389
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

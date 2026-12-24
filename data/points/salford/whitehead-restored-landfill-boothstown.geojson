@@ -1,16 +1,16 @@
 {
  "type": "Feature",
  "properties": {
-  "id": "manchester/castings-square-piccadilly-east",
-  "osm": "way/27994826",
-  "read": "2026-12-23",
+  "id": "salford/whitehead-restored-landfill-boothstown",
+  "osm": "way/844495267",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.223715,
-   53.4784113
+   -2.4344637,
+   53.4915627
   ]
  }
 }

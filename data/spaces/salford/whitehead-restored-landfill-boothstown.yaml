@@ -8,12 +8,11 @@ status: approved
 space_type: park
 level: ground
 location:
-  point: [-2.425813, 53.499492]
+  osm_point: way/844495267
   how_placed: >-
-    Placed at the centre of postcode M28 1JE on Vicars Hall Lane (postcodes.io, read 23
-    December 2026), near the site. The site lies further along the lane, south of the
-    Bridgewater Canal; its boundary is not yet mapped here
-  accuracy: rough
+    Placed on the scrub mapped at the eastern edge of the former landfill, beside Whitehead
+    Brook (OpenStreetMap way 844495267). The edges of the restored land are not mapped
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -54,6 +53,12 @@ sources:
     url: https://salfordcitycouncil.my.site.com/pr/s/detail/a0kSq0000000qYIIAY?c__r=Arcus_BE_Public_Register
     planning_reference: 23/81328/FUL
     checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Scrub beside the former landfill (OpenStreetMap way 844495267)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/844495267
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

@@ -1,9 +1,9 @@
-# Sources read on 22 December 2026. Council documents were read from the council's own
-# register; they are linked, never copied.
+# Sources read in December 2026 (each source gives its date). Council documents were read
+# from the council's own register; they are linked, never copied.
 id: manchester/portugal-street-east-square
-name: Portugal Street East public square (approved)
+name: Portugal Street East square
 council: manchester
-status: approved
+status: open
 space_type: square
 level: ground
 location:
@@ -22,10 +22,14 @@ ownership:
   type: private
   how_known: applicant
   manager: A management company, as planned in 2020
-  sources: [s2]
+  sources: [s2, s4]
 access:
   basis: unknown
-  sources: [s1, s2]
+  sources: [s1, s2, s4, s5]
+features:
+  - kind: food_and_drink
+    note: Shop and cafe units facing the square, 2024
+    source: s6
 sources:
   s1:
     kind: decision_notice
@@ -49,21 +53,89 @@ sources:
       Applicant (a company) and sections on the proposal, the square and who would own
       and maintain the public realm
     document_date: 2020-01-16
-    checked: 2026-12-22
+    checked: 2026-12-24
   s3:
     kind: openstreetmap
-    title: Portugal Street East public square (approved) (OpenStreetMap way 1581220786)
+    title: Portugal Street East square (OpenStreetMap way 1581220786)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1581220786
     checked: 2026-12-24
+  s4:
+    kind: decision_notice
+    title: Approval of details CDN/19/1042 (landscaping, Adair Street hotel)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PugrIIAR
+    planning_reference: CDN/19/1042
+    clause: Applicant (a company) and condition 11
+    document_date: 2020-03-11
+    checked: 2026-12-24
+  s5:
+    kind: decision_notice
+    title: Decision notice for application 122599/FO/2019 (Adair Street hotel)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Puu9aIAB
+    planning_reference: 122599/FO/2019
+    clause: >-
+      Conditions 11 (landscaping and management of the public realm) and 37 (when each
+      part must be finished)
+    document_date: 2019-09-23
+    checked: 2026-12-24
+  s6:
+    kind: other
+    title: Manchester Build-to-Rent Project Reaches Practical Completion
+    publisher: Gardiner & Theobald
+    url: https://gardiner.com/stories/2024/manchester-build-to-rent-project-reaches-practical-completion
+    document_date: 2024-07-02
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: B&K confirmed for £35m Manchester 'Jenga' hotel
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2020/04/15/bk-confirmed-for-35m-manchester-jenga-hotel/
+    document_date: 2020-04-15
+    checked: 2026-12-23
+  s8:
+    kind: news
+    title: £28m Manchester Piccadilly East flats approved
+    publisher: Construction Enquirer
+    url: https://www.constructionenquirer.com/2022/03/21/28m-manchester-piccadilly-east-flats-approved/
+    document_date: 2022-03-21
+    checked: 2026-12-23
+  s9:
+    kind: news
+    title: Packaged-Fiera JV wins green light for Castings
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/packaged-fiera-jv-wins-green-light-for-castings/
+    document_date: 2021-02-10
+    checked: 2026-12-23
+  s10:
+    kind: other
+    title: Castings, Piccadilly East, Manchester (designer's project list)
+    publisher: re-form landscape architecture
+    url: https://re-formlandscape.com/data/?a=getAll
+    document_date: 2024-04-01
+    checked: 2026-12-23
+  s11:
+    kind: news
+    title: Singapore investors make £78m deal on The Castings
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/singapore-investors-make-78m-deal-on-the-castings/
+    document_date: 2021-08-31
+    checked: 2026-12-23
 verification:
   level: unverified
-  last_reviewed: 2026-12-22
+  last_reviewed: 2026-12-24
 summary: >-
-  A public square planned at the north of the Portugal Street East area, towards Great
-  Ancoats Street and near Piccadilly station. The council approved it on 16 March 2021
-  with new paving, planting and walking and cycling links (121467/FO/2018). The
-  committee report says a management company, not the council, is meant to own and look
-  after the public realm. It describes the square as a place for residents and visitors,
-  with activities and events. A green link along the tram line would join it to a park
-  approved separately.
+  A planted square between the Leonardo Hotel, Victoria House and The Castings, near
+  Piccadilly station. The council approved it on 16 March 2021 with new paving, planting
+  and walking and cycling links (121467/FO/2018). The committee report says a management
+  company, not the council, is meant to own and look after the public realm. It describes
+  a place for residents and visitors, with activities and events, joined to a planned park
+  by a green link along the tram line. The hotel's permission of 23 September 2019
+  (122599/FO/2019) also covers landscaping here, and says when each part had to be
+  finished. The council approved those details on 11 March 2020 (CDN/19/1042). In 2020 the
+  hotel's developer called the square outside space that anyone could enjoy, and a March
+  2022 report said the hotel and square were due to open that spring. A July 2024 report by a firm that
+  worked on The Castings, a block of 352 flats, said a new public square had been provided
+  there, with shop and cafe units facing it. A 2021 report says an investment company
+  bought the land for the flats. No page read gives opening hours for the square.
