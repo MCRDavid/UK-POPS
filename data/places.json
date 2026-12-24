@@ -857,6 +857,16 @@
     "metres": 350
    }
   },
+  "manchester/green-quarter-open-space": {
+   "point": 4088603672,
+   "postcode": "M4 4FS",
+   "ward": "Cheetham",
+   "stop": {
+    "kind": "tram",
+    "name": "Victoria",
+    "metres": 420
+   }
+  },
   "manchester/hardman-square": {
    "point": 2782367413,
    "postcode": "M3 3HG",

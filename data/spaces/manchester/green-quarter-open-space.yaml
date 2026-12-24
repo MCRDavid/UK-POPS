@@ -1,7 +1,7 @@
 # Sources read on 24 December 2026. Council documents were read from the council's own
 # register; they are linked, never copied.
-id: manchester/green-quarter-open-space-lord-street
-name: Green Quarter open space, off Lord Street
+id: manchester/green-quarter-open-space
+name: Green Quarter open space, Cheetham Hill Road
 council: manchester
 status: unknown
 space_type: park
@@ -9,9 +9,9 @@ level: ground
 location:
   osm_point: way/1566328458
   how_placed: >-
-    Placed on a ring of garden paths mapped off Lord Street, inside the Green Quarter
-    site (OpenStreetMap way 1566328458, read 24 December 2026). The documents read do
-    not show where the open space was planned, so this is the likely spot only
+    Placed on a ring of garden paths mapped inside the Green Quarter site (OpenStreetMap
+    way 1566328458, read 24 December 2026). The documents read do not show where the
+    open space was planned, so this is the likely spot only
   accuracy: nearby
 ownership:
   type: unknown
@@ -46,7 +46,7 @@ sources:
     checked: 2026-12-24
   s4:
     kind: openstreetmap
-    title: a garden path off Lord Street, Green Quarter (OpenStreetMap way 1566328458)
+    title: a garden path in the Green Quarter (OpenStreetMap way 1566328458)
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1566328458
     checked: 2026-12-24
@@ -55,9 +55,9 @@ verification:
   last_reviewed: 2026-12-24
 summary: >-
   An open space planned with the homes, offices and hotel of the Green Quarter, between
-  Cheetham Hill Road, Lord Street and Red Bank. Two applications approved in 2004
-  describe the provision of a new public open space. A local history site says more than
-  half of the area was to be public open space, with lawns, tree-lined walkways and
-  water features. The homes were built, but the decision notices do not show where the
-  open space is or say who may use it. No page was found that shows whether the gardens
-  there today are open to everyone.
+  Cheetham Hill Road and Red Bank. Two applications approved in 2004 describe the
+  provision of a new public open space. A local history site says more than half of the
+  area was to be public open space, with lawns, tree-lined walkways and water features.
+  The homes were built, but the decision notices do not show where the open space is or
+  say who may use it. No page was found that shows whether the gardens there today are
+  open to everyone.
