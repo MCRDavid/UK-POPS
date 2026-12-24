@@ -4,6 +4,19 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-24 (afternoon): "What is there" put back on seven Manchester pages
+
+- A merge earlier today dropped the list of what is there from seven Manchester spaces: All
+  Saints Park, Angel Square, Castlefield Viaduct, Crown Square, Gorton public square,
+  Mayfield Park and Square Gardens. The lists are back, word for word.
+- Gorton public square again gives the council's 2025 report on level and ramped access.
+- The High Street courtyard page again says that whether building work has started was not
+  checked.
+- Every Manchester file was compared before and after that day's merges. Nothing else was
+  lost by accident.
+
+Next: nothing left over from this fix.
+
 ## 2026-12-24 (afternoon): map points and outlines, the other councils
 
 - Every space file but one now says how good its map point is. The last one is a duplicate

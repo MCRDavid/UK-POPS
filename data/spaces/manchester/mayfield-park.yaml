@@ -46,6 +46,21 @@ access:
         arranged with the estate team
       source: s6
   sources: [s1, s2, s4, s6, s7]
+features:
+  - kind: seating
+    source: s4
+  - kind: toilets
+    note: Four, all with disabled access, in the 2022 strategy
+    source: s4
+  - kind: play
+    note: Play area with sensory equipment
+    source: s4
+  - kind: lighting
+    note: Lighting columns
+    source: s4
+  - kind: water
+    note: The River Medlock runs through it
+    source: s4
 sources:
   s1:
     kind: decision_notice

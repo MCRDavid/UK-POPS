@@ -26,6 +26,13 @@ access:
     Not checked on site
   step_free_source: s1
   sources: [s10]
+features:
+  - kind: planting
+    note: Trees and open green space, as planned
+    source: s7
+  - kind: seating
+    note: As planned
+    source: s7
 sources:
   s1:
     kind: decision_notice
