@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/trafford-waters-open-space
 name: Trafford Waters open space
 council: trafford
-status: unknown
+status: under_construction
 space_type: park
 level: ground
 location:
@@ -12,11 +12,19 @@ location:
     stage of Trafford Waters (way 1206114468, read 23 December 2026), so this point is
     only a rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: private
+  how_known: document
+  manager: >-
+    Trafford Waters Management Company Limited, once the shared areas are handed over to
+    it
+  sources: [s3, s5]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: play
+    note: Large play spaces, as planned
+    source: s1
 sources:
   s1:
     kind: news
@@ -30,12 +38,51 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1206114468
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Trafford Waters scheme wriggles through Gateway 2 bottleneck
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/trafford-waters-scheme-wriggles-through-gateway-2-bottleneck/
+    document_date: 2026-09-29
+    checked: 2026-12-24
+  s4:
+    kind: news
+    title: First affordable homes completed at Trafford Waters
+    publisher: L&Q
+    url: https://www.lqgroup.org.uk/media-centre/news/first-affordable-homes-completed-at-trafford-waters
+    document_date: 2026-04-23
+    checked: 2026-12-23
+  s5:
+    kind: other
+    title: Articles of association, Trafford Waters Management Company Limited
+    publisher: Companies House
+    url: https://find-and-update.company-information.service.gov.uk/company/14699910/filing-history
+    clause: Articles 1 and 3
+    document_date: 2023-10-07
+    checked: 2026-12-24
+  s6:
+    kind: news
+    title: First affordable housing scheme completes at Trafford Waters
+    publisher: Peel Waters
+    url: https://www.peelwaters.co.uk/news/first-affordable-housing-scheme-completes-at-trafford-waters/
+    document_date: 2026-04-22
+    checked: 2026-12-24
+  s7:
+    kind: news
+    title: >-
+      Reflecting on 2025: Trafford Waters
+    publisher: Peel Waters
+    url: https://www.peelwaters.co.uk/news/trafford-waters-2025-in-review/
+    document_date: 2025-12-17
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Parks, a main square and green routes planned between the Trafford Centre and the
-  Manchester Ship Canal. The developer describes almost 20 acres of new public open
-  space over 15 years, with the first acre in the first stage of work. The council
-  approved the outline plans in 2018. How much has been made so far was not checked. The
-  pages read do not state a legal right of public access.
+  Manchester Ship Canal. The plans have about 20 acres of public open space with 3,000
+  homes, built over many years. The council approved the outline plans in 2018. The
+  first 83 affordable homes were finished in April 2026, with new trees, lawns and seats
+  around them. A care home is also open. The main park and square have not been reported
+  as finished. The land is privately owned, and a management company has been set up to
+  take over the shared areas.

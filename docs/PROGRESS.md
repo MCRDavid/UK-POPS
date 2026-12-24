@@ -4,17 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
-## 2026-12-24 (early): tidier summaries, and what is there
+## 2026-12-24: missing facts for the other eight councils, part 1
 
-- 156 Manchester and Salford spaces: summaries no longer repeat that something is not known,
-  because each page now lists that once.
-- Added from sources already cited: what is there (seats, play areas, planting, water and so
-  on), what a document says about step-free access, and a kind of opening hours. Notes say
-  when a fact comes from a plan and was not checked on site.
-- Woods, nature reserves, community gardens and waterside places now have their own kind.
-- A step-free note now shows even when the answer itself is not known.
+- 21 spaces in Wigan, Trafford and Bolton brought up to date from council pages, the
+  councils' own public maps, company filings and news: whether each is open, being built or
+  only planned, the type of owner and who looks after it.
+- The councils' public maps of adopted roads and council land are read for one fact at a
+  time. They are now listed in DATA_LICENCES.md, with Companies House.
+- Facts already found for all 51 spaces (seats, play areas, water, kinds of place) added.
 
-Next: the same for the other spaces once their new facts are merged.
+Next: Stockport, Bury, Oldham, Rochdale and Tameside, then the leads left off the map.
 
 ## 2026-12-24 (early): missing facts for Manchester, part 1
 
@@ -63,6 +62,18 @@ and draw an approximate outline.
   kinds of space: community garden, waterside, and woodland or nature site.
 
 Next: where a space is in words (nearest postcode and stop), then the about page.
+
+## 2026-12-24 (early): tidier summaries, and what is there
+
+- 156 Manchester and Salford spaces: summaries no longer repeat that something is not known,
+  because each page now lists that once.
+- Added from sources already cited: what is there (seats, play areas, planting, water and so
+  on), what a document says about step-free access, and a kind of opening hours. Notes say
+  when a fact comes from a plan and was not checked on site.
+- Woods, nature reserves, community gardens and waterside places now have their own kind.
+- A step-free note now shows even when the answer itself is not known.
+
+Next: the same for the other spaces once their new facts are merged.
 
 ## 2026-12-24 (early): a map page and lists for hundreds of spaces
 

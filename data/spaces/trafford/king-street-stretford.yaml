@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: trafford/king-street-stretford
 name: King Street and its public square, Stretford
 council: trafford
@@ -12,11 +12,18 @@ location:
     Lane, Stretford, which joins the square (way 1252312627, read 23 December 2026), so
     this point is only a rough guide
 ownership:
-  type: unknown
-  sources: []
+  type: public_private_partnership
+  how_known: document
+  sources: [s1, s5]
 access:
   basis: unknown
   sources: []
+features:
+  - kind: seating
+    source: s1
+  - kind: events
+    note: Space for events
+    source: s1
 sources:
   s1:
     kind: news
@@ -41,13 +48,27 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/1252312627
     checked: 2026-12-23
+  s4:
+    kind: other
+    title: Trafford Council's public map of adopted highways
+    publisher: Trafford Council
+    url: https://maps.trafford.gov.uk/
+    clause: My Maps, Highways, Adopted Highways
+    checked: 2026-12-24
+  s5:
+    kind: news
+    title: Close to 300 Stretford homes up for approval
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/close-to-300-stretford-homes-up-for-approval/
+    document_date: 2026-07-01
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   A street and new public square in Stretford town centre, open since 23 August 2025.
   The street had been closed in by the shopping mall for about 60 years. The square has
-  seats, a large clock and space for events. A joint venture between a developer and the
-  council delivered it. The pages read do not say which of them owns the land, or
-  whether the street is public highway. The pages read do not state a legal right of
-  public access.
+  seats, a large clock and space for events. A 50/50 joint venture between a developer
+  and the council is rebuilding the old shopping mall site and delivered the street. The
+  council's public map of adopted highways, read in December 2026, shows only a short
+  strip at the east end of King Street as public highway.
