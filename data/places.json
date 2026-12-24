@@ -147,33 +147,33 @@
    }
   },
   "manchester/2-and-3-angel-square-public-realm": {
-   "point": "fae5fd26c3",
-   "postcode": "M60 0AG",
+   "point": "a33b6e571f",
+   "postcode": "M4 4GL",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
-    "name": "Victoria",
-    "metres": 210
+    "name": "Shudehill",
+    "metres": 280
    }
   },
   "manchester/abercrombie-square-st-michaels": {
-   "point": "b5e8e7703a",
-   "postcode": "M2 5QJ",
+   "point": "d5b3ddfa99",
+   "postcode": "M2 5NH",
    "ward": "Deansgate",
    "stop": {
     "kind": "tram",
     "name": "St Peter's Square",
-    "metres": 310
+    "metres": 330
    }
   },
   "manchester/adair-street-hotel-square": {
-   "point": "61d3a64049",
-   "postcode": "M4 7BU",
+   "point": "778dc6eda8",
+   "postcode": "M4 7BT",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
     "name": "New Islington",
-    "metres": 300
+    "metres": 310
    }
   },
   "manchester/alan-gilbert-square": {
@@ -207,23 +207,23 @@
    }
   },
   "manchester/albion-works-square-pollard-street": {
-   "point": "30b6c010b3",
-   "postcode": "M4 7AL",
+   "point": "868b0ab143",
+   "postcode": "M4 7AU",
    "ward": "Ancoats & Beswick",
    "stop": {
     "kind": "tram",
     "name": "New Islington",
-    "metres": 170
+    "metres": 150
    }
   },
   "manchester/all-saints-library-public-realm": {
-   "point": "1f61f81d61",
-   "postcode": "M15 6BH",
+   "point": "b860d2f760",
+   "postcode": "M15 6HB",
    "ward": "Hulme",
    "stop": {
     "kind": "rail",
     "name": "Manchester Oxford Road",
-    "metres": 390
+    "metres": 400
    }
   },
   "manchester/all-saints-park": {
@@ -247,13 +247,13 @@
    }
   },
   "manchester/ancoats-mobility-hub-space": {
-   "point": "7fe1b49c64",
+   "point": "91e6ff6d48",
    "postcode": "M4 6NE",
    "ward": "Ancoats & Beswick",
    "stop": {
     "kind": "tram",
     "name": "New Islington",
-    "metres": 710
+    "metres": 680
    }
   },
   "manchester/angel-square": {
@@ -267,23 +267,23 @@
    }
   },
   "manchester/aspin-lane-green-link-angel-meadow": {
-   "point": "14bb963565",
-   "postcode": "M4 4DN",
+   "point": "3bb9259d65",
+   "postcode": "M4 4GT",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
     "name": "Victoria",
-    "metres": 410
+    "metres": 320
    }
   },
   "manchester/aviva-studios-outdoor-squares": {
-   "point": "fd6e1e29bd",
-   "postcode": "M3 4BR",
+   "point": "a5fbfce1da",
+   "postcode": "M3 4EQ",
    "ward": "Deansgate",
    "stop": {
     "kind": "rail",
     "name": "Salford Central",
-    "metres": 580
+    "metres": 610
    }
   },
   "manchester/back-turner-street-pocket-park": {
@@ -307,98 +307,98 @@
    }
   },
   "manchester/baring-street-riverside-walkway-mayfield": {
-   "point": "b69ed12b8c",
+   "point": "08b3f595c1",
    "postcode": "M1 2PY",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
     "name": "Piccadilly",
-    "metres": 370
+    "metres": 360
    }
   },
   "manchester/bentinck-street-square-chester-road": {
-   "point": "3acc9e6e7b",
-   "postcode": "M15 4RS",
+   "point": "6b04d4b3ab",
+   "postcode": "M15 4JE",
    "ward": "Hulme",
    "stop": {
     "kind": "tram",
     "name": "Cornbrook",
-    "metres": 420
+    "metres": 430
    }
   },
   "manchester/beswick-hub-public-realm": {
-   "point": "6e7be512c3",
+   "point": "bc39d4fe45",
    "postcode": "M11 3DR",
    "ward": "Ancoats & Beswick",
    "stop": {
     "kind": "tram",
     "name": "Velopark",
-    "metres": 530
+    "metres": 510
    }
   },
   "manchester/birley-campus-gardens": {
-   "point": "336ec4aada",
+   "point": "b8c8981448",
    "postcode": "M15 6GX",
    "ward": "Hulme",
    "stop": {
     "kind": "rail",
     "name": "Deansgate",
-    "metres": 900
+    "metres": 860
    }
   },
   "manchester/birley-fields-green-space": {
-   "point": "aca18297a7",
-   "postcode": "M15 5JR",
+   "point": "c5704061ad",
+   "postcode": "M15 5GL",
    "ward": "Hulme",
    "stop": {
     "kind": "bus",
-    "name": "Hulme High Street Retail Park",
-    "metres": 30
+    "name": "Phoenix Way",
+    "metres": 50
    }
   },
   "manchester/blackfriars-riverside-terrace": {
-   "point": "102f920e26",
-   "postcode": "M3 2EQ",
+   "point": "2f015748db",
+   "postcode": "M3 1RH",
    "ward": "Deansgate",
    "stop": {
     "kind": "tram",
     "name": "Exchange Square",
-    "metres": 240
+    "metres": 230
    }
   },
   "manchester/boddington-brewery-pocket-park": {
-   "point": "5d58bb0aa1",
-   "postcode": "M3 1RR",
+   "point": "893be69566",
+   "postcode": "M3 1LY",
    "ward": "Cheetham",
    "stop": {
     "kind": "rail",
     "name": "Manchester Victoria",
-    "metres": 310
+    "metres": 360
    }
   },
   "manchester/bothwell-road-pocket-park-miles-platting": {
-   "point": "91a86832ec",
+   "point": "b63e90c8b9",
    "postcode": "M40 7NZ",
    "ward": "Miles Platting & Newton Heath",
    "stop": {
-    "kind": "tram",
-    "name": "Holt Town",
-    "metres": 990
+    "kind": "bus",
+    "name": "Naylor Street",
+    "metres": 100
    }
   },
   "manchester/bramfield-walk-central-square": {
-   "point": "667bafb47a",
-   "postcode": "M15 4HF",
+   "point": "6f7cc2450d",
+   "postcode": "M15 4HJ",
    "ward": "Hulme",
    "stop": {
     "kind": "tram",
     "name": "Cornbrook",
-    "metres": 540
+    "metres": 530
    }
   },
   "manchester/brennock-close-pocket-park-beswick": {
-   "point": "715e90b235",
-   "postcode": "M11 3LD",
+   "point": "4a48f6359d",
+   "postcode": "M11 3TZ",
    "ward": "Ancoats & Beswick",
    "stop": {
     "kind": "rail",
@@ -417,13 +417,13 @@
    }
   },
   "manchester/cambridge-halls-central-space": {
-   "point": "7f2ba4fed9",
+   "point": "b2c6ef95c4",
    "postcode": "M15 6UU",
    "ward": "Hulme",
    "stop": {
     "kind": "rail",
     "name": "Manchester Oxford Road",
-    "metres": 580
+    "metres": 550
    }
   },
   "manchester/carvers-warehouse-square-dale-street": {
@@ -447,13 +447,13 @@
    }
   },
   "manchester/castle-wharf-steps-castlefield": {
-   "point": "7202c118eb",
-   "postcode": "M15 4SA",
+   "point": "65f0a62906",
+   "postcode": "M15 4SD",
    "ward": "Deansgate",
    "stop": {
     "kind": "rail",
     "name": "Deansgate",
-    "metres": 220
+    "metres": 230
    }
   },
   "manchester/castlefield-bowl": {
@@ -467,13 +467,13 @@
    }
   },
   "manchester/castlefield-house-public-realm": {
-   "point": "9f1677060d",
+   "point": "3c2ee39052",
    "postcode": "M3 4SB",
    "ward": "Deansgate",
    "stop": {
     "kind": "tram",
     "name": "Deansgate-Castlefield",
-    "metres": 210
+    "metres": 230
    }
   },
   "manchester/castlefield-viaduct": {
@@ -507,8 +507,8 @@
    }
   },
   "manchester/cathedral-riverside-square": {
-   "point": "cbe3fa8f35",
-   "postcode": "M3 1SU",
+   "point": "301650c331",
+   "postcode": "M3 1SB",
    "ward": "Deansgate",
    "stop": {
     "kind": "tram",
@@ -517,67 +517,67 @@
    }
   },
   "manchester/chain-road-church-garden": {
-   "point": "88c6dcee34",
-   "postcode": "M9 6AJ",
+   "point": "1e7df8bdff",
+   "postcode": "M9 6QL",
    "ward": "Higher Blackley",
    "stop": {
     "kind": "bus",
     "name": "Hill Lane",
-    "metres": 40
+    "metres": 30
    }
   },
   "manchester/charles-street-public-realm": {
-   "point": "08b8c535c6",
+   "point": "15638c00df",
    "postcode": "M1 3BB",
    "ward": "Piccadilly",
    "stop": {
-    "kind": "tram",
-    "name": "Piccadilly",
-    "metres": 410
+    "kind": "rail",
+    "name": "Manchester Oxford Road",
+    "metres": 420
    }
   },
   "manchester/chippenham-road-community-garden": {
-   "point": "f19d83b80e",
-   "postcode": "M4 6BY",
+   "point": "f0ff00abb7",
+   "postcode": "M4 6FF",
    "ward": "Ancoats & Beswick",
    "stop": {
     "kind": "tram",
     "name": "New Islington",
-    "metres": 360
+    "metres": 320
    }
   },
   "manchester/chorlton-community-garden": {
-   "point": "e0038f1bc8",
+   "point": "8cbba01422",
    "postcode": "M21 9PN",
    "ward": "Chorlton",
    "stop": {
     "kind": "tram",
     "name": "Chorlton",
-    "metres": 410
+    "metres": 390
    }
   },
   "manchester/chorlton-square": {
-   "point": "5e134a2651",
-   "postcode": "M21 9BU",
+   "point": "f2170c27b6",
+   "postcode": "M21 9AQ",
    "ward": "Chorlton",
    "stop": {
     "kind": "tram",
     "name": "Chorlton",
-    "metres": 350
+    "metres": 330
    }
   },
   "manchester/church-street-car-park-squares": {
-   "point": "ed4088ab01",
-   "postcode": "M4 1PT",
+   "point": "1c68a8dc7c",
+   "postcode": "M4 1DN",
    "ward": "Piccadilly",
    "stop": {
     "kind": "tram",
     "name": "Market Street",
-    "metres": 170
+    "metres": 210
    }
   },
   "manchester/circle-square-steps-charles-street": {
-   "point": "4b4e8398d1",
+   "point": "45fcf1d951",
    "postcode": "M1 7AW",
    "ward": "Deansgate",
    "stop": {
@@ -587,23 +587,23 @@
    }
   },
   "manchester/coleshill-street-open-space-miles-platting": {
-   "point": "7f1eeb85a0",
-   "postcode": "M40 7BF",
+   "point": "3043d31e15",
+   "postcode": "M40 8EF",
    "ward": "Miles Platting & Newton Heath",
    "stop": {
     "kind": "tram",
     "name": "Etihad Campus",
-    "metres": 820
+    "metres": 840
    }
   },
   "manchester/commercial-street-riverside-walkway": {
-   "point": "9e39c9bb61",
-   "postcode": "M15 4PY",
+   "point": "1fb70c12cc",
+   "postcode": "M15 4PZ",
    "ward": "Deansgate",
    "stop": {
     "kind": "rail",
     "name": "Deansgate",
-    "metres": 110
+    "metres": 180
    }
   },
   "manchester/cotton-field-park": {
