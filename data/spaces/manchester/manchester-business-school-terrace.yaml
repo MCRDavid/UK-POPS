@@ -7,10 +7,11 @@ status: open
 space_type: terrace
 level: unknown
 location:
-  point: [-2.236985, 53.467378]
+  osm_point: way/369586586
   how_placed: >-
-    Placed at the centre of postcode M15 6PB, the address on the decision notice
-    (postcodes.io, read 13 December 2026), not at the terrace itself
+    Placed on the side of the Alliance Manchester Business School that faces University
+    Green (OpenStreetMap way 369586586). Which part is the terrace was not worked out
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -42,6 +43,12 @@ sources:
     publisher: postcodes.io (Ordnance Survey and Office for National Statistics data)
     url: https://api.postcodes.io/postcodes/M15%206PB
     checked: 2026-12-13
+  s3:
+    kind: openstreetmap
+    title: Alliance Manchester Business School (OpenStreetMap way 369586586)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/369586586
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-13

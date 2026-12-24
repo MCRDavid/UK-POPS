@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/river-street-tower-public-realm",
-  "osm": "way/682060630",
-  "read": "2026-12-23",
+  "osm": "way/153214035",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2489916,
-   53.4710183
+   -2.2494943,
+   53.4710735
   ]
  }
 }

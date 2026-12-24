@@ -6,10 +6,11 @@ status: unknown
 space_type: other
 level: ground
 location:
-  osm_point: way/333234114
+  osm_point: relation/19798418
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Corporation
-    Street (way 333234114, read 23 December 2026), the street beside the site
+    Placed in the middle of the New Victoria site beside Victoria station (OpenStreetMap
+    relation 19798418). Which parts are public space was not worked out
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -31,10 +32,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Corporation Street (OpenStreetMap way 333234114)
+    title: New Victoria (OpenStreetMap relation 19798418)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/333234114
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/relation/19798418
+    checked: 2026-12-24
   s4:
     kind: news
     title: PIC completes first build-to-rent project

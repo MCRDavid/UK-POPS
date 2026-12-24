@@ -1,0 +1,25 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/soda-pedestrian-route-boundary-street-west",
+  "osm": [
+   "way/1222354323"
+  ],
+  "fetched": "2026-12-24",
+  "osm_data_as_of": "2026-12-24T08:52:34Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    -2.2390477,
+    53.4687623
+   ],
+   [
+    -2.2386145,
+    53.4682732
+   ]
+  ]
+ }
+}

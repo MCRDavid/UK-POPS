@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Churnet
     Street (way 84012688, read 22 December 2026), which the report says would become a
     path through the park
+  accuracy: nearby
 ownership:
   type: public_body
   how_known: applicant

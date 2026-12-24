@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/engineering-campus-events-square",
-  "osm": "way/1067005194",
-  "read": "2026-12-23",
+  "osm": "way/989863361",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2330954,
-   53.4691751
+   -2.234724,
+   53.4692296
   ]
  }
 }

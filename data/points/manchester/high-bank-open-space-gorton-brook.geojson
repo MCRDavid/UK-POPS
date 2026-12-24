@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/high-bank-open-space-gorton-brook",
-  "osm": "way/165548179",
-  "read": "2026-12-23",
+  "osm": "way/342174027",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.1653511,
-   53.4627778
+   -2.1633097,
+   53.4614823
   ]
  }
 }

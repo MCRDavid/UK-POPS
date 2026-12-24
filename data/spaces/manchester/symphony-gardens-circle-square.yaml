@@ -7,10 +7,17 @@ status: open
 space_type: park
 level: ground
 location:
-  point: [-2.238246, 53.471951]
+  osm_point: way/1581242735
   how_placed: >-
-    Centre of postcode M1 7ED (postcodes.io, read 22 December 2026), the address the
-    register gives for No.3 Circle Square, not the exact middle of the garden
+    Placed in the middle of the garden mapped beside No.3 Circle Square (OpenStreetMap way
+    1581242735)
+  accuracy: exact
+  outline:
+    osm: [way/1581242735]
+    source: s5
+    how_drawn: >-
+      The garden mapped in OpenStreetMap between Newman Street, No.3 Circle Square and
+      Manchester Technology Centre
 ownership:
   type: private
   how_known: applicant
@@ -55,6 +62,12 @@ sources:
     url: https://bruntwood.co.uk/news/circle-squares-free-summer-in-the-city-picnic-full-lineup-revealed/
     document_date: 2026-07-27
     checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Symphony Gardens, Circle Square (OpenStreetMap way 1581242735)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1581242735
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

@@ -12,6 +12,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Birchin
     Lane (way 268589349, read 23 December 2026), the street on one side of the site, not
     at the planned courtyard itself
+  accuracy: nearby
 ownership:
   type: unknown
   sources: []

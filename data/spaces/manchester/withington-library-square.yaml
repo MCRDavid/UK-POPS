@@ -6,10 +6,15 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: way/319634782
+  osm_point: way/1460319414
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Withington
-    Library (way 319634782, read 22 December 2026), which the square is outside
+    Placed on the paved area mapped in front of Withington Library (OpenStreetMap way
+    1460319414)
+  accuracy: exact
+  outline:
+    osm: [way/1460319414]
+    source: s3
+    how_drawn: The paved area mapped in OpenStreetMap in front of the library
 ownership:
   type: unknown
 access:
@@ -40,10 +45,11 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Withington Library (OpenStreetMap way 319634782)
+    title: >-
+      Square outside Withington Library, Rutherford Place (OpenStreetMap way 1460319414)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/319634782
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1460319414
+    checked: 2026-12-24
   s4:
     kind: listing
     title: Our Markets

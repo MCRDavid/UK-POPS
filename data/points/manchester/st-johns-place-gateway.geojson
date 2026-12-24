@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/st-johns-place-gateway",
-  "osm": "node/10207770529",
-  "read": "2026-12-23",
+  "osm": "way/1205159606",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.254643,
-   53.479529
+   -2.2552978,
+   53.4795745
   ]
  }
 }

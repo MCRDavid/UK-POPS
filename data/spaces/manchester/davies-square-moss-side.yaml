@@ -9,8 +9,13 @@ level: ground
 location:
   osm_point: way/1229989807
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Davies
-    Square footpath (way 1229989807, read 23 December 2026)
+    Placed in the middle of the ground inside the footpaths mapped around Davies Square
+  accuracy: exact
+  outline:
+    osm: [way/1229989807, way/1229989803, way/1229989806, way/1229989804]
+    source: s3
+    how_drawn: "Approximate: the ground inside the four footpaths mapped around the square"
+    approximate: true
 ownership:
   type: private
   sources: [s2]
@@ -45,10 +50,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Davies Square footpath (OpenStreetMap way 1229989807)
+    title: Map of Davies Square, Moss Side (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1229989807
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.45996/-2.24011
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

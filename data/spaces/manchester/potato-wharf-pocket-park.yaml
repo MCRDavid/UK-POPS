@@ -12,6 +12,11 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the path
     mapped as Potato Wharf near Dawson Street (way 243048595, read 21 December 2026). The
     pocket park is at the corner of Potato Wharf and New Elm Street, not at this point
+  accuracy: exact
+  outline:
+    osm: [way/243048595]
+    source: s5
+    how_drawn: The footpath mapped in OpenStreetMap. The pocket park itself is not mapped
 ownership:
   type: private
   manager: A private management company

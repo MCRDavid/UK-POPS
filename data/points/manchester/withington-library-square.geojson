@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/withington-library-square",
-  "osm": "way/319634782",
-  "read": "2026-12-22",
+  "osm": "way/1460319414",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2267674,
-   53.4356863
+   -2.2271594,
+   53.4354298
   ]
  }
 }

@@ -6,10 +6,11 @@ status: proposed
 space_type: park
 level: ground
 location:
-  osm_point: way/121040347
+  osm_point: way/610249590
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Ellesmere
-    Street (way 121040347, read 23 December 2026), one of the streets beside the site
+    Placed in the middle of the site mapped for the flats, off Ellesmere Street
+    (OpenStreetMap way 610249590), not at the gardens themselves
+  accuracy: nearby
 ownership:
   type: private
   sources: [s3]
@@ -26,10 +27,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Ellesmere Street (OpenStreetMap way 121040347)
+    title: No1 Castlefield (OpenStreetMap way 610249590)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/121040347
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/610249590
+    checked: 2026-12-24
   s3:
     kind: news
     title: Chatha Capital lodges plans for 46-storey Manchester residential

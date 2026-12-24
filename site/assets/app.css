@@ -424,6 +424,10 @@ button:disabled {
   gap: 0.35rem;
 }
 
+.covered {
+  visibility: hidden;
+}
+
 .map-status {
   margin: 0.5rem 0 0;
   color: var(--muted);
@@ -642,12 +646,6 @@ button:disabled {
   outline-offset: -3px;
 }
 
-.finder label {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 #filter-active {
   min-width: 1.5rem;
   padding: 0 0.35rem;
@@ -702,12 +700,21 @@ button:disabled {
 
 .filter-panel {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
-  gap: 0.6rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr));
+  gap: 0.6rem 0.75rem;
   padding: 0.75rem;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 0.5rem;
+}
+
+.filter-check,
+#filter-done {
+  grid-column: 1 / -1;
+}
+
+#filter-done {
+  justify-self: start;
 }
 
 .filter-check {
@@ -1111,7 +1118,10 @@ button:disabled {
     border-color: ButtonText;
   }
 
-  .chip[aria-pressed="true"] {
+  /* Without this the browser paints its own backing behind the words, and hides them. */
+  .chip[aria-pressed="true"],
+  .chip[aria-pressed="true"] [data-count] {
+    forced-color-adjust: none;
     color: HighlightText;
     background: Highlight;
   }

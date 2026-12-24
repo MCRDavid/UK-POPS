@@ -8,11 +8,12 @@ status: approved
 space_type: route
 level: ground
 location:
-  point: [-2.229673, 53.480326]
+  osm_point: way/684732532
   how_placed: >-
-    Placed at the centre of postcode M1 2JL (postcodes.io, read 23 December 2026), the
-    postcode the council gives for the site. The route was not checked against the
-    approved plans
+    Placed at the canal end of the building site between Ducie Street and the Rochdale Canal
+    (OpenStreetMap way 684732532), where the documents describe the terraces. The exact
+    edges were not worked out
+  accuracy: nearby
 ownership:
   type: private
   manager: The property company that runs Piccadilly Basin
@@ -49,6 +50,12 @@ sources:
     publisher: Town Centre Securities
     url: https://www.tcs-plc.co.uk/portfolio/eider-house
     checked: 2026-12-23
+  s5:
+    kind: openstreetmap
+    title: Map of the area (OpenStreetMap way 684732532)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/684732532
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

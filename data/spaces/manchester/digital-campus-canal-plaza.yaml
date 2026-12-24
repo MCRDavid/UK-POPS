@@ -9,9 +9,10 @@ level: ground
 location:
   osm_point: way/1341944715
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the
-    Manchester Digital Campus site (way 1341944715, read 22 December 2026), not at the
-    plaza itself
+    Placed at the canal end of the site mapped for the Manchester Digital Campus, near Great
+    Ancoats Street (OpenStreetMap way 1341944715), where the plaza is planned. The exact
+    edges were not worked out
+  accuracy: nearby
 ownership:
   type: public_body
   sources: [s2]

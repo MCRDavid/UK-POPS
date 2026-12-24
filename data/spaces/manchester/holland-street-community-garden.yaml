@@ -7,10 +7,15 @@ status: open
 space_type: community_garden
 level: ground
 location:
-  osm_point: way/28038073
+  osm_point: way/726879326
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Wardle
-    Street (way 28038073, read 23 December 2026)
+    Placed in the middle of the garden mapped as Holland Street Community Garden
+    (OpenStreetMap way 726879326)
+  accuracy: exact
+  outline:
+    osm: [way/726879326]
+    source: s3
+    how_drawn: The garden mapped in OpenStreetMap as Holland Street Community Garden
 ownership:
   type: unknown
   manager: A housing association (as planned in 2011)
@@ -51,10 +56,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Wardle Street (OpenStreetMap way 28038073)
+    title: Community garden, Holland Street and Wardle Street (OpenStreetMap way 726879326)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/28038073
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/726879326
+    checked: 2026-12-24
   s4:
     kind: other
     title: Residents Get Growing

@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/moston-lane-square",
   "osm": "way/4956657",
-  "read": "2026-12-22",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.1995175,
-   53.513225
+   -2.1993368,
+   53.5137281
   ]
  }
 }
