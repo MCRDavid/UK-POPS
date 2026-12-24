@@ -1,4 +1,4 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/elton-reservoir-parkland
 name: Elton Reservoir parkland
 council: bury
@@ -30,12 +30,19 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/4787917
     checked: 2026-12-23
+  s3:
+    kind: news
+    title: Bury to progress plans for 6,250 homes on former Green Belt
+    publisher: Place North West
+    url: https://www.placenorthwest.co.uk/bury-to-progress-plans-for-6250-homes-on-former-green-belt/
+    document_date: 2026-02-05
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
   Parkland and green corridors planned around Elton Reservoir with a large new
-  neighbourhood. The council wrote the framework with the main private landowner. It
-  asks for a strategic amount of new open space that the public can use, and notes that
-  public rights of way already cross the site. This is a long-term plan, not a planning
-  permission.
+  neighbourhood of about 3,500 homes. The council wrote the framework with the main
+  private landowner. It asks for a strategic amount of new open space that the public
+  can use, and notes that public rights of way already cross the site. About 284 acres
+  stay in the Green Belt. This is a long-term plan, not a planning permission.

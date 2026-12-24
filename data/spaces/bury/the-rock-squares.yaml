@@ -1,8 +1,8 @@
-# Sources read on 23 December 2026. Pages and documents are linked, never copied.
+# Sources read on 23 and 24 December 2026. Pages and documents are linked, never copied.
 id: bury/the-rock-squares
 name: Squares and streets at The Rock
 council: bury
-status: unknown
+status: open
 space_type: square
 level: ground
 location:
@@ -13,11 +13,29 @@ location:
     only a rough guide
 ownership:
   type: private
-  how_known: applicant
-  sources: [s1]
+  how_known: document
+  sources: [s1, s3]
 access:
   basis: unknown
-  sources: []
+  step_free: "yes"
+  step_free_note: >-
+    The centre says its shop entrances are all on one level, and its car park has lifts
+    to the ground floor
+  step_free_source: s4
+  rules:
+    - text: >-
+        Stop drinking alcohol, and hand over any open container, if an authorised
+        officer asks. Applies across the town centre until 19 April 2029.
+      source: s5
+    - text: >-
+        No amplified sound equipment, such as speakers and microphones. Applies across
+        the town centre until 19 April 2029.
+      source: s5
+  sources: [s4]
+features:
+  - kind: events
+    note: The central square is used for promotions and seasonal events
+    source: s4
 sources:
   s1:
     kind: committee_report
@@ -34,11 +52,35 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/way/264106157
     checked: 2026-12-23
+  s3:
+    kind: committee_report
+    title: Supplementary report to the Planning Control Committee, 18 December 2006
+    publisher: Bury Council
+    url: https://councildecisions.bury.gov.uk/Data/Planning%20Control%20Committee/200612181900/Agenda/att7345.pdf
+    clause: Page 2
+    document_date: 2006-12-18
+    checked: 2026-12-24
+  s4:
+    kind: other
+    title: >-
+      The Rock Bury: find us, opening times and renting space
+    publisher: The Rock Bury
+    url: https://therockbury.com/find-us/
+    checked: 2026-12-24
+  s5:
+    kind: council_report
+    title: Public Spaces Protection Order (Extension) 2026
+    publisher: Bury Council
+    url: https://www.bury.gov.uk/asset-library/bury-mbc-public-splaces-protection-order-extension-2026.pdf
+    clause: Restrictions 1 and 2
+    checked: 2026-12-24
 verification:
   level: unverified
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-24
 summary: >-
-  Open streets and squares planned as part of The Rock shopping area in Bury town
-  centre. The 2007 committee report names St Johns Square and Angouleme Place as the
-  main public spaces, similar in size to Market Place and Kay Gardens. It describes
-  streets for walking that join them.
+  Open streets and squares in The Rock, an outdoor shopping area in Bury town centre.
+  The 2007 committee report names St Johns Square and Angouleme Place as the main public
+  spaces, similar in size to Market Place and Kay Gardens. A 2006 council report says
+  the walking routes inside the development would be private thoroughfares, apart from
+  the older street called The Rock. The centre has no roof or doors across its streets,
+  but shops set their own hours.
