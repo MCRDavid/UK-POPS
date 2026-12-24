@@ -7,10 +7,16 @@ status: open
 space_type: route
 level: ground
 location:
-  osm_point: way/30342931
+  osm_point: way/29419154
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Leftbank
-    (way 30342931, read 23 December 2026)
+    Placed on the riverside path mapped beside the Leftbank flats (OpenStreetMap way
+    29419154)
+  accuracy: exact
+  outline:
+    osm: [way/29419154, way/1264699609, way/1264699608, way/30342931]
+    source: s2
+    how_drawn: >-
+      The riverside path and the walking routes through Leftbank mapped in OpenStreetMap
 ownership:
   type: private
   how_known: applicant
@@ -32,10 +38,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Leftbank (OpenStreetMap way 30342931)
+    title: Map of Leftbank riverside walkway and routes (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/30342931
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48075/-2.25508
+    checked: 2026-12-24
 verification:
   level: document_checked
   last_reviewed: 2026-12-23

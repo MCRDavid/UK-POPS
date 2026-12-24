@@ -7,11 +7,11 @@ status: unknown
 space_type: square
 level: ground
 location:
-  osm_point: way/1220473034
+  osm_point: way/953799597
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Gould
-    Street (way 1220473034, read 23 December 2026), which meets Dantzic Street at the
-    square, not at the square itself
+    Placed at the corner of Dantzic Street and Gould Street, on the building site mapped
+    there (OpenStreetMap way 953799597), where the report puts the square
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -58,10 +58,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: Gould Street (OpenStreetMap way 1220473034)
+    title: Victoria Riverside building site (OpenStreetMap way 953799597)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1220473034
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/953799597
+    checked: 2026-12-24
   s6:
     kind: news
     title: FEC completes 37-storey Manchester tower

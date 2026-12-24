@@ -12,6 +12,15 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the mapped
     pedestrian area named Hardman Square with postcode M3 3EB (way 353926368, read 14
     December 2026). The square is mapped in OpenStreetMap as several parts; this is one
+  accuracy: exact
+  outline:
+    osm: [relation/13448216, way/1003278569, way/1003278571]
+    source: s3
+    how_drawn: >-
+      Approximate: the part of the paved area mapped as The Square that lies between 3
+      Hardman Square, 4 Hardman Square and No. 1 Spinningfields, with the lawns in the
+      middle
+    approximate: true
 ownership:
   type: private
   manager: Spinningfields Management Company (as described in 2017)
@@ -38,10 +47,10 @@ sources:
     checked: 2026-12-14
   s3:
     kind: openstreetmap
-    title: Hardman Square (OpenStreetMap way 353926368)
+    title: Map of Hardman Square (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/353926368
-    checked: 2026-12-14
+    url: https://www.openstreetmap.org/#map=18/53.47952/-2.25188
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision notice for application 117430/FO/2017 (redevelopment of Hardman Square)

@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/old-moat-lane-huntington-avenue-green",
   "osm": "way/142434741",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2365287,
-   53.4358642
+   -2.2360617,
+   53.4358822
   ]
  }
 }

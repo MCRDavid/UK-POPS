@@ -2,15 +2,15 @@
  "type": "Feature",
  "properties": {
   "id": "manchester/new-jackson-park",
-  "osm": "way/682060085",
-  "read": "2026-12-22",
+  "osm": "way/1450715363",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2542606,
-   53.4723198
+   -2.2548121,
+   53.4718448
   ]
  }
 }

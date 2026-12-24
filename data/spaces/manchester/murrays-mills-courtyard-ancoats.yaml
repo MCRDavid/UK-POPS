@@ -7,10 +7,15 @@ status: unknown
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/1250858271
+  osm_point: way/1250928879
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Murrays'
-    Mills (way 1250858271, read 23 December 2026)
+    Placed in the courtyard mapped in the middle of Murrays' Mills (OpenStreetMap way
+    1250928879)
+  accuracy: exact
+  outline:
+    osm: [way/1250928879]
+    source: s2
+    how_drawn: The courtyard mapped in OpenStreetMap in the middle of Murrays' Mills
 ownership:
   type: private
   how_known: applicant
@@ -32,10 +37,10 @@ sources:
     checked: 2026-12-23
   s2:
     kind: openstreetmap
-    title: Murrays' Mills (OpenStreetMap way 1250858271)
+    title: Murrays' Mills courtyard, Ancoats (OpenStreetMap way 1250928879)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1250858271
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1250928879
+    checked: 2026-12-24
   s3:
     kind: news
     title: Murrays' Mills

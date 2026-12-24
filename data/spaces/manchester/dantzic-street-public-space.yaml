@@ -9,10 +9,10 @@ level: ground
 location:
   osm_point: way/353071427
   how_placed: >-
-    Placed on Dantzic Street near Bromley Street, at the point OpenStreetMap's search
-    service (Nominatim) gives for that stretch of the street (way 353071427, read 23
-    December 2026). The site is south of the street, by the River Irk and the railway
-    viaduct, and the space was not placed exactly
+    Placed on the land between Dantzic Street, the River Irk and the railway viaduct, which
+    matches the site in the documents. The position of the public space on the site was not
+    worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: document

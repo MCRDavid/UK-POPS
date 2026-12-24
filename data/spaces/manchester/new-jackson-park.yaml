@@ -6,11 +6,17 @@ status: open
 space_type: park
 level: ground
 location:
-  osm_point: way/682060085
+  osm_point: way/1450715363
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Silvercroft
-    Street (way 682060085, read 22 December 2026), the street the park is next to, not at
-    the park itself
+    Placed in the middle of the lawn mapped between the Crown Street towers (OpenStreetMap
+    way 1450715363)
+  accuracy: exact
+  outline:
+    osm: [way/1450715363, way/1450715362, relation/19838184, way/1450715361]
+    source: s4
+    how_drawn: >-
+      The gardens, paths and play area mapped in OpenStreetMap between the Crown Street
+      towers
 ownership:
   type: private
   how_known: applicant
@@ -43,10 +49,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Silvercroft Street (OpenStreetMap way 682060085)
+    title: Map of New Jackson Park (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/682060085
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.47184/-2.25481
+    checked: 2026-12-24
   s5:
     kind: decision_notice
     title: Decision notice for application 126668/FO/2020 (Crown Street Phase 2)

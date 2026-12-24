@@ -8,10 +8,17 @@ status: open
 space_type: other
 level: ground
 location:
-  osm_point: relation/1846107
+  osm_point: way/747023717
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for John Dalton
-    Building (relation 1846107, read 22 December 2026)
+    Placed on the green area mapped in front of the building, on Chester Street
+    (OpenStreetMap way 747023717)
+  accuracy: exact
+  outline:
+    osm: [way/747023717]
+    source: s4
+    how_drawn: >-
+      The green area mapped in OpenStreetMap in front of the building, on Chester Street.
+      Other parts around the building are not included
 ownership:
   type: university
   manager: The university, using its own staff
@@ -51,10 +58,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: John Dalton Building (OpenStreetMap relation 1846107)
+    title: John Dalton Building public realm (OpenStreetMap way 747023717)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/relation/1846107
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/747023717
+    checked: 2026-12-24
   s5:
     kind: news
     title: MMU opens £45m Dalton building

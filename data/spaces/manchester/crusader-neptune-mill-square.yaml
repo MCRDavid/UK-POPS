@@ -8,9 +8,9 @@ level: ground
 location:
   osm_point: relation/14311254
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Crusader Mill
-    (relation 14311254, read 22 December 2026), the building beside the square, not at the
-    square itself
+    Placed at the western end of Crusader Mill (OpenStreetMap relation 14311254), beside the
+    mill next door that the bridge joins it to. The square itself is not mapped
+  accuracy: nearby
 ownership:
   type: unknown
 access:

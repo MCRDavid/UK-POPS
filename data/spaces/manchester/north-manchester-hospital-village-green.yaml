@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for North
     Manchester General Hospital (way 138016620, read 22 December 2026), not at the planned
     green itself
+  accuracy: rough
 ownership:
   type: unknown
 access:

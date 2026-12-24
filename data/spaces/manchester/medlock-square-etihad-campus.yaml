@@ -6,11 +6,11 @@ status: open
 space_type: square
 level: ground
 location:
-  osm_point: node/6990397522
+  osm_point: relation/2521617
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Etihad
-    Campus tram stop (node 6990397522, read 23 December 2026), which is near the square, not
-    at the square itself
+    Placed on the paved area mapped between the Etihad Stadium and the Co-op Live arena
+    (OpenStreetMap relation 2521617). The new square is not mapped yet
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -40,10 +40,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: Etihad Campus tram stop (OpenStreetMap node 6990397522)
+    title: Paved area at Etihad Stadium (OpenStreetMap relation 2521617)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/6990397522
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/relation/2521617
+    checked: 2026-12-24
   s5:
     kind: other
     title: >-

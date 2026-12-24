@@ -7,11 +7,17 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: way/27928341
+  osm_point: way/1581220786
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Longacre
-    Street (way 27928341, read 22 December 2026), one of the streets that bound the
-    site, not at the square itself
+    Placed in the middle of the paved square mapped between the Leonardo Hotel, Victoria
+    House and The Castings (OpenStreetMap way 1581220786)
+  accuracy: exact
+  outline:
+    osm: [way/1581220786]
+    source: s3
+    how_drawn: >-
+      The paved area mapped in OpenStreetMap between the Leonardo Hotel, Victoria House and
+      The Castings
 ownership:
   type: private
   how_known: applicant
@@ -46,10 +52,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Longacre Street (OpenStreetMap way 27928341)
+    title: Portugal Street East public square (approved) (OpenStreetMap way 1581220786)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27928341
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1581220786
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-22

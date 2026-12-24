@@ -11,6 +11,14 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Fallowfield
     Loop at Abbey Hey (way 150342014, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/163313143, way/150342014, way/150342018, way/38785780]
+    source: s3
+    how_drawn: >-
+      The paths mapped in OpenStreetMap from Vine Street and Abbey Hey Lane to the edge of
+      the borough, as part of the Fallowfield Loop. The ends were not checked against the
+      plan in the agreement
 ownership:
   type: unknown
   manager: A walking and cycling charity, for the Fallowfield Loop as a whole
@@ -41,10 +49,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Fallowfield Loop at Abbey Hey (OpenStreetMap way 150342014)
+    title: Map of Gorton Curve path, Fallowfield Loop at Abbey Hey (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/150342014
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/#map=18/53.46438/-2.15895
+    checked: 2026-12-24
   s4:
     kind: news
     title: >-

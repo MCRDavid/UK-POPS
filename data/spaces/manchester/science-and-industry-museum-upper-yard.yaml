@@ -7,10 +7,11 @@ status: partly_open
 space_type: courtyard
 level: ground
 location:
-  point: [-2.254759, 53.477247]
+  osm_point: way/590377952
   how_placed: >-
-    Placed at the centre of postcode M3 4JP (postcodes.io, read 22 December 2026), the
-    museum's postcode. The edges of the yard were not checked against the approved plans
+    Placed on the open ground between the Great Western Warehouse and the Power Hall, inside
+    the museum site (OpenStreetMap way 590377952). The edges of the yard were not worked out
+  accuracy: nearby
 ownership:
   type: unknown
   manager: The Science and Industry Museum, part of the Science Museum Group
@@ -84,6 +85,12 @@ sources:
     url: https://architectsdatafile.co.uk/?p=381957
     document_date: 2026-07-08
     checked: 2026-12-23
+  s9:
+    kind: openstreetmap
+    title: Science and Industry Museum (OpenStreetMap way 590377952)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/590377952
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

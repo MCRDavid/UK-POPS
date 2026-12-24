@@ -1,0 +1,41 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/tootal-buildings-courtyard",
+  "osm": [
+   "way/100646687",
+   "way/702200294"
+  ],
+  "approximate": true,
+  "drawn": "2026-12-24",
+  "osm_data_as_of": "2026-12-19T00:00:00Z",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.242601,
+     53.475359
+    ],
+    [
+     -2.243022,
+     53.475233
+    ],
+    [
+     -2.242816,
+     53.475004
+    ],
+    [
+     -2.242405,
+     53.475131
+    ],
+    [
+     -2.242601,
+     53.475359
+    ]
+   ]
+  ]
+ }
+}

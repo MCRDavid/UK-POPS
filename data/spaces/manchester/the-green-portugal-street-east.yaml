@@ -7,11 +7,16 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/27928387
+  osm_point: way/1581219579
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Portugal
-    Street East (way 27928387, read 22 December 2026), the street beside the site, not
-    at the park itself
+    Placed in the middle of the park mapped between Heyrod Street, Betley Street and Adair
+    Street (OpenStreetMap way 1581219579)
+  accuracy: exact
+  outline:
+    osm: [way/1581219579]
+    source: s4
+    how_drawn: >-
+      The park mapped in OpenStreetMap between Heyrod Street, Betley Street and Adair Street
 ownership:
   type: unknown
   sources: []
@@ -50,10 +55,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Portugal Street East (OpenStreetMap way 27928387)
+    title: The Green, Portugal Street East (approved) (OpenStreetMap way 1581219579)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/27928387
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1581219579
+    checked: 2026-12-24
   s5:
     kind: other
     title: Practical Completion at The Fairfax

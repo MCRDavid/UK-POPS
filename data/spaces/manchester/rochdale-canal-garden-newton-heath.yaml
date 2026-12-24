@@ -6,11 +6,12 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: node/431208270
+  osm_point: way/37077906
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Newton Heath
-    Library (node 431208270, read 22 December 2026), whose staff helped with the garden. The
-    garden is by the canal between locks 69 and 70, so this point is only a rough guide
+    Placed on the canal between locks 69 and 70, where the page says the garden is
+    (OpenStreetMap way 37077906). Where the garden is along this part of the canal was not
+    worked out
+  accuracy: rough
 ownership:
   type: unknown
 access:
@@ -26,10 +27,10 @@ sources:
     checked: 2026-12-22
   s2:
     kind: openstreetmap
-    title: Newton Heath Library (OpenStreetMap node 431208270)
+    title: Rochdale Canal (OpenStreetMap way 37077906)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/431208270
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/37077906
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

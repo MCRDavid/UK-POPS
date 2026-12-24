@@ -7,10 +7,11 @@ status: approved
 space_type: park
 level: ground
 location:
-  osm_point: way/4955074
+  osm_point: way/289875101
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Hallam Road
-    (way 4955074, read 22 December 2026), beside the site, not at the park itself
+    Placed in the middle of the open land mapped on the former brickworks, next to Hallam
+    Road (OpenStreetMap way 289875101). The park would take up part of it
+  accuracy: nearby
 ownership:
   type: private
   sources: [s3]
@@ -45,10 +46,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Hallam Road (OpenStreetMap way 4955074)
+    title: Map of the area (OpenStreetMap way 289875101)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/4955074
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/289875101
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

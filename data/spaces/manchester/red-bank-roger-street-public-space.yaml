@@ -7,10 +7,11 @@ status: proposed
 space_type: square
 level: ground
 location:
-  osm_point: way/1388056191
+  osm_point: way/1079144627
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Roger
-    Street (way 1388056191, read 23 December 2026)
+    Placed on the small green corner mapped by Roger Street and the railway (OpenStreetMap
+    way 1079144627). The edges of the space were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -41,10 +42,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Roger Street (OpenStreetMap way 1388056191)
+    title: Map of the area (OpenStreetMap way 1079144627)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1388056191
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1079144627
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-23

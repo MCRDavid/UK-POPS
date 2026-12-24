@@ -9,8 +9,8 @@ level: ground
 location:
   osm_point: way/187813150
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Princess
-    Street (way 187813150, read 23 December 2026)
+    Placed beside the River Medlock, south of Charles Street, where the walkway is planned
+  accuracy: nearby
 ownership:
   type: private
   sources: [s2]

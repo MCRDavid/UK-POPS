@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Manchester
     Piccadilly station (node 5064005964, read 22 December 2026). The garden is outside the
     station entrance; its exact position was not checked
+  accuracy: nearby
 ownership:
   type: unknown
 access:

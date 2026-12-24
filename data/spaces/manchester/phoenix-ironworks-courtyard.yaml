@@ -6,10 +6,11 @@ status: under_construction
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/1246946581
+  osm_point: way/1348583311
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Radium Street
-    in Ancoats (way 1246946581, read 23 December 2026), a street beside the site
+    Placed in the middle of the site mapped off Radium Street (OpenStreetMap way
+    1348583311), not at the courtyard itself
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -32,10 +33,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Radium Street (OpenStreetMap way 1246946581)
+    title: Phoenix Ironworks (OpenStreetMap way 1348583311)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1246946581
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1348583311
+    checked: 2026-12-24
   s4:
     kind: council_report
     title: Officer report for application 137346/FO/2023 (Phoenix Ironworks)

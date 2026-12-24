@@ -10,6 +10,7 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the Royal
     Exchange (way 136038229, read 22 December 2026), the building the garden is on
+  accuracy: nearby
 ownership:
   type: private
   sources: [s1]

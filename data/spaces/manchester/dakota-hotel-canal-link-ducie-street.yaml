@@ -9,9 +9,16 @@ level: ground
 location:
   osm_point: way/770753616
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the Dakota
-    Manchester hotel (way 770753616, read 23 December 2026). The route is beside the
-    hotel's eastern side, not at this point
+    Placed on the ground between the eastern side of the Dakota Hotel and the building site
+    next door
+  accuracy: exact
+  outline:
+    osm: [way/770753616, way/684732532, way/770753614]
+    source: s3
+    how_drawn: >-
+      Approximate: the ground between the eastern side of the Dakota Hotel and the building
+      site next door, from Ducie Street to the canal path
+    approximate: true
 ownership:
   type: private
   sources: [s6]
@@ -41,10 +48,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Dakota Manchester (OpenStreetMap way 770753616)
+    title: Map of Ducie Street to canal basin link, Dakota Hotel (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/770753616
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.48049/-2.22991
+    checked: 2026-12-24
   s4:
     kind: decision_notice
     title: Decision notice for application 114818/FO/2016 (Dakota Hotel)

@@ -11,6 +11,13 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for Sampson
     Square footpath (way 1229989808, read 23 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1229989808, way/804679875]
+    source: s3
+    how_drawn: >-
+      Approximate: the grass and trees between the footpaths and the homes around the square
+    approximate: true
 ownership:
   type: private
   sources: [s2]
@@ -45,10 +52,10 @@ sources:
     checked: 2026-12-23
   s3:
     kind: openstreetmap
-    title: Sampson Square footpath (OpenStreetMap way 1229989808)
+    title: Map of Sampson Square, Moss Side (OpenStreetMap)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1229989808
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/#map=18/53.45926/-2.24013
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

@@ -11,6 +11,11 @@ location:
   how_placed: >-
     Placed at the point OpenStreetMap's search service (Nominatim) gives for
     Spinningfields Square (way 30095759, read 22 December 2026)
+  accuracy: exact
+  outline:
+    osm: [way/1003396079]
+    source: s5
+    how_drawn: The paved area mapped in OpenStreetMap beside the John Rylands Library
 ownership:
   type: unknown
   sources: []
@@ -52,10 +57,10 @@ sources:
     checked: 2026-12-22
   s5:
     kind: openstreetmap
-    title: Spinningfields Square (OpenStreetMap way 30095759)
+    title: Spinningfields Square (OpenStreetMap way 1003396079)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/30095759
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/1003396079
+    checked: 2026-12-24
   s6:
     kind: news
     title: Makers market archive

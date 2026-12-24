@@ -8,10 +8,11 @@ status: partly_open
 space_type: square
 level: ground
 location:
-  point: [-2.244902, 53.471443]
+  osm_point: way/1217569813
   how_placed: >-
-    Placed at the centre of postcode M15 6AE, the address of a commercial unit in the
-    development (postcodes.io, read 21 December 2026), not at the square itself
+    Placed beside the Acer building, inside the Square Gardens site (OpenStreetMap way
+    1217569813). The edges of the square and park were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -117,6 +118,12 @@ sources:
     url: https://www.placenorthwest.co.uk/?p=465363
     document_date: 2019-09-26
     checked: 2026-12-23
+  s14:
+    kind: openstreetmap
+    title: Acer, Square Gardens (OpenStreetMap way 1217569813)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/way/1217569813
+    checked: 2026-12-24
 verification:
   level: unverified
   last_reviewed: 2026-12-24

@@ -6,10 +6,15 @@ status: open
 space_type: courtyard
 level: ground
 location:
-  osm_point: way/79714496
+  osm_point: way/637864916
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the John Owens
-    Building (way 79714496, read 23 December 2026), the building beside the quadrangle
+    Placed in the middle of the walking area mapped as The Old Quadrangle (OpenStreetMap way
+    637864916)
+  accuracy: exact
+  outline:
+    osm: [way/637864916]
+    source: s4
+    how_drawn: The walking area mapped in OpenStreetMap as The Old Quadrangle
 ownership:
   type: unknown
   manager: The University of Manchester's estates team
@@ -39,10 +44,10 @@ sources:
     checked: 2026-12-23
   s4:
     kind: openstreetmap
-    title: John Owens Building (OpenStreetMap way 79714496)
+    title: Old Quadrangle, University of Manchester (OpenStreetMap way 637864916)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/79714496
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/637864916
+    checked: 2026-12-24
   s5:
     kind: other
     title: Old Quad upgrade and improvement works over the coming weeks

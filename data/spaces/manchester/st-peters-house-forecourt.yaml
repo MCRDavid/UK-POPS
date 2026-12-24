@@ -7,10 +7,15 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.235076, 53.4682]
+  osm_point: relation/14224891
   how_placed: >-
-    Placed at the centre of postcode M13 9GH (postcodes.io, read 22 December 2026), the
-    postcode the council gives for the site. The edges of the space were not checked
+    Placed on the paved area mapped in front of St Peter's House (OpenStreetMap relation
+    14224891)
+  accuracy: exact
+  outline:
+    osm: [relation/14224891]
+    source: s3
+    how_drawn: The paved area mapped in OpenStreetMap in front of St Peter's House
 ownership:
   type: unknown
   sources: []
@@ -32,6 +37,13 @@ sources:
     publisher: Place North West
     url: https://www.placenorthwest.co.uk/manchester-site-with-pbsa-potential-hits-market-for-6m/
     document_date: 2024-10-16
+    checked: 2026-12-24
+  s3:
+    kind: openstreetmap
+    title: >-
+      Open space in front of St Peter's House, Oxford Road (OpenStreetMap relation 14224891)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/relation/14224891
     checked: 2026-12-24
 verification:
   level: unverified

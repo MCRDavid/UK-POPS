@@ -7,10 +7,11 @@ status: approved
 space_type: square
 level: ground
 location:
-  osm_point: node/10207770529
+  osm_point: way/1205159606
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for New Quay
-    Street bicycle hire stand (node 10207770529, read 23 December 2026)
+    Placed on the walking route mapped between Quay Street and Water Street (OpenStreetMap
+    way 1205159606). The edges of the space were not worked out
+  accuracy: nearby
 ownership:
   type: private
   how_known: applicant
@@ -60,10 +61,10 @@ sources:
     checked: 2026-12-23
   s5:
     kind: openstreetmap
-    title: New Quay Street bicycle hire stand (OpenStreetMap node 10207770529)
+    title: Map of the area (OpenStreetMap way 1205159606)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/node/10207770529
-    checked: 2026-12-23
+    url: https://www.openstreetmap.org/way/1205159606
+    checked: 2026-12-24
   s6:
     kind: other
     title: St. John's - Manchester (estate website)

@@ -7,10 +7,14 @@ status: unknown
 space_type: square
 level: ground
 location:
-  point: [-2.237351, 53.476339]
-  how_placed: >-
-    Centre of postcode M1 3AJ (postcodes.io, read 22 December 2026), beside the
-    development, not the exact middle of the square
+  osm_point: way/1076636558
+  how_placed: Placed on the ground between the Linter, Calico and Carding buildings
+  accuracy: exact
+  outline:
+    osm: [way/927306137, way/927306136, way/927306138, way/1076636558, way/1076636561]
+    source: s5
+    how_drawn: "Approximate: the ground between the Linter, Calico and Carding buildings"
+    approximate: true
 ownership:
   type: private
   how_known: applicant
@@ -54,6 +58,12 @@ sources:
     title: Manchester New Square | SimpsonHaugh
     publisher: SimpsonHaugh
     url: https://www.simpsonhaugh.com/projects/manchester-new-square
+    checked: 2026-12-24
+  s5:
+    kind: openstreetmap
+    title: Map of Manchester New Square (OpenStreetMap)
+    publisher: OpenStreetMap contributors (ODbL 1.0)
+    url: https://www.openstreetmap.org/#map=18/53.47612/-2.23750
     checked: 2026-12-24
 verification:
   level: unverified

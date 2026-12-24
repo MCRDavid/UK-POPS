@@ -6,11 +6,17 @@ status: partly_open
 space_type: other
 level: ground
 location:
-  osm_point: way/23014096
+  osm_point: way/958956810
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Whitworth Lane
-    at postcode M14 6HE (way 23014096, read 22 December 2026), the road the university gives
-    as the address, not at the garden itself
+    Placed in the middle of the area mapped as the Firs Environmental Research Station
+    (OpenStreetMap way 958956810)
+  accuracy: exact
+  outline:
+    osm: [way/958956810]
+    source: s3
+    how_drawn: >-
+      The area mapped in OpenStreetMap as the Firs Environmental Research Station, which
+      holds the greenhouses. Other parts of the grounds may not be included
 ownership:
   type: unknown
   manager: The University of Manchester
@@ -37,10 +43,10 @@ sources:
     checked: 2026-12-22
   s3:
     kind: openstreetmap
-    title: Whitworth Lane (OpenStreetMap way 23014096)
+    title: The Firs Botanical Grounds, Fallowfield (OpenStreetMap way 958956810)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/23014096
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/958956810
+    checked: 2026-12-24
   s4:
     kind: listing
     title: "Lost Gardens of Fallowfield: Botanical Grounds open days"

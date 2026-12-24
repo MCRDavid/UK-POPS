@@ -3,14 +3,14 @@
  "properties": {
   "id": "manchester/dakota-hotel-canal-link-ducie-street",
   "osm": "way/770753616",
-  "read": "2026-12-23",
+  "read": "2026-12-24",
   "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
  },
  "geometry": {
   "type": "Point",
   "coordinates": [
-   -2.2297322,
-   53.4802774
+   -2.2299089,
+   53.480492
   ]
  }
 }

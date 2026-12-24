@@ -8,9 +8,10 @@ level: ground
 location:
   osm_point: way/236429523
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for the walking
-    part of High Street, Northern Quarter (way 236429523, read 23 December 2026), the street
-    beside the old fish market walls, not at the square itself
+    Placed in the middle of the block behind the old fish market walls on High Street,
+    beside the walking part of the street (OpenStreetMap way 236429523). The square itself
+    is not mapped
+  accuracy: nearby
 ownership:
   type: unknown
 access:

@@ -11,6 +11,7 @@ location:
     Placed at the point OpenStreetMap's search service (Nominatim) gives for the southern
     part of Water Street (way 977068566, read 22 December 2026), in the area of the plan,
     not at the planned park itself
+  accuracy: rough
 ownership:
   type: public_body
   sources: [s3]

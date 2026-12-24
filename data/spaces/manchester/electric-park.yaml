@@ -6,11 +6,12 @@ status: unknown
 space_type: park
 level: ground
 location:
-  osm_point: way/1457211229
+  osm_point: way/487151290
   how_placed: >-
-    Placed at the point OpenStreetMap's search service (Nominatim) gives for Pollard Street
-    (way 1457211229, read 22 December 2026), the street the site is on, not at the park
-    itself
+    Placed on the open grass between Pollard Street and the Ashton Canal mapped as part of
+    New Islington Green (OpenStreetMap way 487151290), where the buildings and public green
+    space were planned
+  accuracy: nearby
 ownership:
   type: unknown
 access:
@@ -41,10 +42,10 @@ sources:
     checked: 2026-12-22
   s4:
     kind: openstreetmap
-    title: Pollard Street (OpenStreetMap way 1457211229)
+    title: Map of the area (OpenStreetMap way 487151290)
     publisher: OpenStreetMap contributors (ODbL 1.0)
-    url: https://www.openstreetmap.org/way/1457211229
-    checked: 2026-12-22
+    url: https://www.openstreetmap.org/way/487151290
+    checked: 2026-12-24
   s5:
     kind: news
     title: General Projects gives 350,000 sq ft Manchester office scheme a makeover
