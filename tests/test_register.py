@@ -300,3 +300,51 @@ def test_recent_decisions_search_is_an_advanced_search_address():
 def test_recent_decisions_are_off_unless_set():
     assert register.Settings(keywords=["a"]).recent_days == 0
     assert register.Settings.load().recent_days > 0
+
+
+def test_older_applications_are_searched_by_window_of_valid_dates():
+    url = register.window_search_url(
+        "https://register.example/pr/s/register-view?c__r=Arcus_BE_Public_Register",
+        "walkway",
+        datetime.date(2024, 1, 1),
+        datetime.date(2024, 12, 31),
+    )
+    query = json.loads(base64.b64decode(parse_qs(urlsplit(url).query)["c__q"][0]))
+    values = [
+        (f["fieldDeveloperName"], f["fieldValue"]) for f in query["requests"][0]["searchFilters"]
+    ]
+    assert values == [
+        ("PA_ADV_Proposal", "walkway"),
+        ("PA_ADV_DateValidFrom", "2024-01-01"),
+        ("PA_ADV_DateValidTo", "2024-12-31"),
+    ]
+
+
+def test_backfill_windows_halve_when_full_and_walk_back_to_the_oldest_date():
+    oldest = datetime.date(2005, 10, 1)
+    entry = {"end": "2026-12-25", "days": 365}
+    assert register.window_start(entry, oldest) == datetime.date(2025, 12, 26)
+    # Full: the same window end, half as long, searched again.
+    assert register.next_window(entry, 250, oldest, 365) == {"end": "2026-12-25", "days": 182}
+    # Not full: the next window ends the day before this one began.
+    assert register.next_window(entry, 120, oldest, 365) == {"end": "2025-12-25", "days": 365}
+    # Sparse: the next window may be longer again, up to the longest.
+    short = {"end": "2020-06-30", "days": 91}
+    assert register.next_window(short, 10, oldest, 365) == {"end": "2020-03-31", "days": 182}
+    # The window that reaches the oldest date is the last.
+    last = {"end": "2006-01-31", "days": 365}
+    assert register.window_start(last, oldest) == oldest
+    assert register.next_window(last, 30, oldest, 365)["end"] == "done"
+
+
+def test_backfill_state_is_saved_and_loaded(tmp_path):
+    state = register.State(backfill={"manchester|walkway": {"end": "done", "days": 365}})
+    path = tmp_path / "state.json"
+    state.save(path)
+    assert register.State.load(path).backfill == state.backfill
+
+
+def test_the_config_walks_back_to_when_documents_begin():
+    settings = register.Settings.load()
+    assert settings.backfill_from == "2005-10-01"
+    assert 30 <= settings.backfill_window_days <= 366

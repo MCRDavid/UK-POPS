@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-25 (morning): nightly finder walks back through older applications
+
+- Found that both registers' searches list only the newest 250 results, so older
+  applications for a keyword were never reached.
+- The register finder now, after its other searches, searches each keyword one year of
+  valid dates at a time, walking back to 1 October 2005, halving any window that fills the
+  250. Where each keyword has got to is saved, so each night carries on further back with
+  the spare pages (settings backfill_from and backfill_window_days).
+- Tested live on the Manchester register with a short page limit.
+- Next: check the nightly logs for "older applications" lines and how far back each night
+  gets.
+
 ## 2026-12-25 (morning): nightly finder reads recent decisions first
 
 - Both registers' advanced search can limit a search to applications decided since a date,
