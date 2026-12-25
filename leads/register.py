@@ -280,6 +280,12 @@ class Settings:
     # Before the keyword searches, search each keyword again among applications decided in
     # the last recent_days days (0: off), so new decisions are read first each night.
     recent_days: int = 0
+    # After the other searches, walk back through older applications one window of valid
+    # dates at a time, from today to backfill_from (empty: off). The quick search lists only
+    # the newest 250 results, so older ones are reached only this way. A window that fills
+    # the cap is halved and searched again.
+    backfill_from: str = ""
+    backfill_window_days: int = 365
 
     @classmethod
     def load(cls, path: Path = CONFIG) -> "Settings":
@@ -301,6 +307,9 @@ class State:
     looked_up: list[str] = field(default_factory=list)
     # "council|term" -> the result page the next run starts on (1 is the first).
     cursors: dict[str, int] = field(default_factory=dict)
+    # "council|term" -> {"end": the last valid date of the next window (or "done"),
+    # "days": its length}.
+    backfill: dict[str, dict] = field(default_factory=dict)
 
     @classmethod
     def load(cls, path: Path) -> "State":
@@ -312,6 +321,7 @@ class State:
             pending=data.get("pending", {}),
             looked_up=data.get("looked_up", []),
             cursors=data.get("cursors", {}),
+            backfill=data.get("backfill", {}),
         )
 
     def save(self, path: Path) -> None:
@@ -321,6 +331,7 @@ class State:
             "pending": self.pending,
             "looked_up": self.looked_up,
             "cursors": self.cursors,
+            "backfill": self.backfill,
         }
         path.write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
 
@@ -555,17 +566,15 @@ DECIDED_FROM_FIELD = (
 )
 
 
-def recent_search_url(register_url: str, term: str, since: datetime.date) -> str:
-    """The advanced search for planning applications whose description holds term and
-    whose decision notice was sent on or after since."""
+VALID_FROM_FIELD = ("arcusbuiltenv__Valid_Date__c", "PA_ADV_DateValidFrom")
+VALID_TO_FIELD = ("arcusbuiltenv__Valid_Date__c", "PA_ADV_DateValidTo")
+# Both registers list at most this many results for one search (checked 25 December 2026).
+RESULT_CAP = 250
+
+
+def advanced_search_url(register_url: str, filters: list[tuple[tuple[str, str], str]]) -> str:
+    """The address of an advanced search for planning applications with these filters."""
     parts = urlsplit(register_url)
-    filters = [
-        {"fieldName": name, "fieldValue": value, "fieldDeveloperName": developer}
-        for (name, developer), value in (
-            (DESCRIPTION_FIELD, term),
-            (DECIDED_FROM_FIELD, since.isoformat()),
-        )
-    ]
     query = {
         "register": REGISTER_NAME,
         "requests": [
@@ -574,7 +583,10 @@ def recent_search_url(register_url: str, term: str, since: datetime.date) -> str
                 "searchType": "advanced",
                 "searchName": "Planning_Applications",
                 "advancedSearchName": "PA_ADV_All",
-                "searchFilters": filters,
+                "searchFilters": [
+                    {"fieldName": name, "fieldValue": value, "fieldDeveloperName": developer}
+                    for (name, developer), value in filters
+                ],
             }
         ],
     }
@@ -583,6 +595,55 @@ def recent_search_url(register_url: str, term: str, since: datetime.date) -> str
         f"{parts.scheme}://{parts.netloc}/pr/s/register-view?c__r={REGISTER_NAME}"
         f"&c__q={quote(encoded, safe='')}"
     )
+
+
+def recent_search_url(register_url: str, term: str, since: datetime.date) -> str:
+    """Planning applications whose description holds term and whose decision notice was
+    sent on or after since."""
+    return advanced_search_url(
+        register_url, [(DESCRIPTION_FIELD, term), (DECIDED_FROM_FIELD, since.isoformat())]
+    )
+
+
+def window_search_url(
+    register_url: str, term: str, start: datetime.date, end: datetime.date
+) -> str:
+    """Planning applications whose description holds term, made valid from start to end."""
+    return advanced_search_url(
+        register_url,
+        [
+            (DESCRIPTION_FIELD, term),
+            (VALID_FROM_FIELD, start.isoformat()),
+            (VALID_TO_FIELD, end.isoformat()),
+        ],
+    )
+
+
+def results_total(seen: dict, host: str) -> int:
+    """How many results a search found: the "of N" in "Showing", or the links on a
+    page that does not say."""
+    match = SHOWING.search(seen["text"])
+    return int(match.group(2)) if match else len(_record_links(seen, host))
+
+
+def next_window(entry: dict, total: int, oldest: datetime.date, longest: int) -> dict:
+    """Where a backfill goes after searching a window. A full window (at the cap) is
+    halved and searched again; otherwise the next window ends the day before this one
+    started, and a sparse window lets the next one be twice as long."""
+    days = entry["days"]
+    if total >= RESULT_CAP and days > 1:
+        return {"end": entry["end"], "days": max(1, days // 2)}
+    start = window_start(entry, oldest)
+    if start <= oldest:
+        return {"end": "done", "days": days}
+    if total < RESULT_CAP // 4:
+        days = min(longest, days * 2)
+    return {"end": (start - datetime.timedelta(days=1)).isoformat(), "days": days}
+
+
+def window_start(entry: dict, oldest: datetime.date) -> datetime.date:
+    end = datetime.date.fromisoformat(entry["end"])
+    return max(oldest, end - datetime.timedelta(days=entry["days"] - 1))
 
 
 def _last_results_page(seen: dict) -> bool:
@@ -640,6 +701,62 @@ def _recent_searches(browser, settings, targets, since, state, result, log, prog
                 )
                 if progress:
                     progress(result)
+
+
+def _read_listed(browser, settings, council, records, found_by, state, result, log, progress):
+    for link in records:
+        if link in state.records:
+            result.skipped += 1
+            continue
+        read_record(browser, council, link, found_by, state)
+        latest = result.applications[-1]
+        log(
+            f"[page {result.pages}/{settings.max_pages}] {council} "
+            f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
+            f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
+            f"Read so far: {len(result.applications)}."
+        )
+        if progress:
+            progress(result)
+
+
+def _backfill(browser, settings, targets, today, state, result, log, progress, rng) -> None:
+    """Older applications, one window of valid dates at a time, newest first."""
+    oldest = datetime.date.fromisoformat(settings.backfill_from)
+    work = [(council, url, term) for council, url in targets for term in settings.keywords]
+    rng.shuffle(work)
+    for council, url, term in work:
+        key = f"{council}|{term}"
+        host = urlsplit(url).netloc
+        entry = state.backfill.get(key) or {
+            "end": today.isoformat(),
+            "days": settings.backfill_window_days,
+        }
+        while entry["end"] != "done":
+            start = window_start(entry, oldest)
+            end = datetime.date.fromisoformat(entry["end"])
+            seen = browser.open(window_search_url(url, term, start, end))
+            total = results_total(seen, host)
+            if total >= RESULT_CAP and entry["days"] > 1:
+                entry = next_window(entry, total, oldest, settings.backfill_window_days)
+                state.backfill[key] = entry
+                continue
+            records = list(_record_links(seen, host))
+            while not _last_results_page(seen):
+                seen = browser.click("Next")
+                records += [link for link in _record_links(seen, host) if link not in records]
+            log(
+                f"[page {result.pages}] older applications: {council} | {term} | valid "
+                f"{start.isoformat()} to {end.isoformat()}: {total} listed."
+            )
+            _read_listed(
+                browser, settings, council, records, f"{term} (older)", state, result, log, progress
+            )
+            # Only once the window is read, so a stopped run reads it again next time.
+            entry = next_window(entry, total, oldest, settings.backfill_window_days)
+            state.backfill[key] = entry
+            if progress:
+                progress(result)
 
 
 def find(
@@ -724,6 +841,18 @@ def find(
                 state.cursors[cursor_key] = 1 if last else results_page + 1
             if reference and term in state.pending.get(council, []):
                 state.pending[council].remove(term)
+        if settings.backfill_from:
+            _backfill(
+                browser,
+                settings,
+                targets,
+                today or datetime.date.today(),
+                state,
+                result,
+                log,
+                progress,
+                rng or random.Random(),
+            )
     except Stopped as exc:
         result.stopped = str(exc)
         log(f"Stopped: {exc}")
@@ -755,6 +884,7 @@ def main(argv: list[str] | None = None) -> int:
         settings.max_pages = min(args.max_pages, settings.max_pages)
     if args.no_keywords:
         settings.recent_days = 0
+        settings.backfill_from = ""
     state = State() if args.fresh else State.load(args.state)
     targets = registers(args.councils)
     for path in args.references:

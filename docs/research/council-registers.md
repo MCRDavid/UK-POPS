@@ -125,3 +125,22 @@ housing schemes) and "amenity space" (in almost every residential scheme).
 - Why it matters: on 24 December the quick searches were nearly used up (728 applications
   skipped as already read, about 500 of 1,200 pages unused). A dated search each night
   lists only recent decisions, so new decision notices are read first.
+
+## The 250 result cap and older applications (checked 25 December 2026)
+
+- Both registers' quick search lists at most 250 results, newest first. Manchester
+  "management plan" and "public realm" each showed "Showing 1 to 25 of 250 results"; the
+  first page of "management plan" ran from 21 December back to 4 November 2026. Salford
+  "management plan" also showed 250. So applications older than the newest 250 for a word
+  were never reached by the quick search, however many pages a run had.
+- The advanced search takes "Valid date from" and "Valid date to" (field
+  arcusbuiltenv__Valid_Date__c, PA_ADV_DateValidFrom and PA_ADV_DateValidTo). Manchester,
+  description "management plan", valid 1 January to 31 December 2024: "Showing 1 to 25 of
+  91 results". Description "public realm", valid 2010 to 2012: 20 results, back to March
+  2010. Salford, "public realm", valid 2015 to 2016: 24 results.
+- The description search matches the words of the proposal only, so it finds fewer
+  applications than the quick search for the same words.
+- The finder now walks back one year at a time for each keyword (halving a window that
+  fills the 250), to 1 October 2005, after its other searches. A live test on Manchester
+  with "management plan" listed 106 applications for the year to 25 December 2026 and read
+  them in order until its test page limit.
