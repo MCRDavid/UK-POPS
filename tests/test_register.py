@@ -1,14 +1,18 @@
 """Tests for the council register lead finder. Invented pages only; no council site is
 contacted. The browser test serves a fictional register from this machine."""
 
+import base64
 import csv
+import datetime
 import functools
 import http.server
+import json
 import os
 import shutil
 import threading
 from pathlib import Path
 from typing import ClassVar
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
@@ -272,3 +276,27 @@ def test_reads_planit_references_from_uid_when_reference_is_empty(tmp_path):
         "manchester": ["EX/0001/2020"],
         "salford": ["EX/2"],
     }
+
+
+def test_recent_decisions_search_is_an_advanced_search_address():
+    url = register.recent_search_url(
+        "https://register.example/pr/s/register-view?c__r=Arcus_BE_Public_Register",
+        "pocket park",
+        datetime.date(2026, 12, 11),
+    )
+    parts = urlsplit(url)
+    assert parts.netloc == "register.example" and parts.path == "/pr/s/register-view"
+    query = json.loads(base64.b64decode(parse_qs(parts.query)["c__q"][0]))
+    request = query["requests"][0]
+    assert request["searchType"] == "advanced"
+    assert request["searchName"] == "Planning_Applications"
+    values = {f["fieldDeveloperName"]: f["fieldValue"] for f in request["searchFilters"]}
+    assert values == {
+        "PA_ADV_Proposal": "pocket park",
+        "PA_ADV_DecisionNoticeSentDateFrom": "2026-12-11",
+    }
+
+
+def test_recent_decisions_are_off_unless_set():
+    assert register.Settings(keywords=["a"]).recent_days == 0
+    assert register.Settings.load().recent_days > 0

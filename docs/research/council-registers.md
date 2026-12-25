@@ -105,3 +105,23 @@ housing schemes) and "amenity space" (in almost every residential scheme).
 - The finder now reads a few result pages per search and remembers the next page in its
   state, so the next run carries on from there and starts again at page 1 after the last.
   A live test started at page 4 of that search as expected.
+
+## Advanced search by decision date (checked 25 December 2026)
+
+- Both registers' "Advanced search" for planning applications has a description field and
+  date ranges. Manchester: "Valid date from/to" and "Decision notice sent from/to".
+  Salford: "Valid date from/to" and "Decision date from/to". Read on the register pages
+  https://arcusbe.manchester.gov.uk/pr/s/register-view?c__r=Arcus_BE_Public_Register and
+  https://salfordcitycouncil.my.site.com/pr/s/register-view?c__r=Arcus_BE_Public_Register.
+- A search keeps its form in the address, as base64 JSON in the c__q parameter. On both
+  registers the description field is arcusbuiltenv__Proposal__c (PA_ADV_Proposal) and the
+  decision date from field is arcusbuiltenv__Decision_Notice_Sent_Date_Manual__c
+  (PA_ADV_DecisionNoticeSentDateFrom). An address built with only those two filters and an
+  ISO date (2026-12-01) returned results on both registers.
+- Typing a date into the Manchester form read 01/12/2026 as 12 January, so the finder
+  builds the address itself rather than filling in the form.
+- The description field matches words in the proposal: "landscape" found nothing on
+  Manchester where "landscaping" found 23 decisions since 1 November 2026.
+- Why it matters: on 24 December the quick searches were nearly used up (728 applications
+  skipped as already read, about 500 of 1,200 pages unused). A dated search each night
+  lists only recent decisions, so new decision notices are read first.

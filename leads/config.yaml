@@ -76,6 +76,11 @@ register:
   # run carries on from the page after. Already-read applications cost no pages.
   results_pages_per_search: 4
   max_results_per_search: 25
+  # Before the keyword searches, each keyword is searched again among applications whose
+  # decision notice was sent in the last 14 days (the registers' advanced search, which
+  # both offered on 25 December 2026). New decisions are read first, and applications read
+  # before their decision are read again once decided.
+  recent_days: 14
   # PlanIt leads found only by these keywords are not looked up in the registers.
   # "management plan" matched 810 Manchester and 246 Salford applications on 13 December
   # 2026, mostly construction and other management plans.
