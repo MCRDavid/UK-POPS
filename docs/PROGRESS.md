@@ -4,6 +4,16 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-25 (morning): nightly finder reads recent decisions first
+
+- Both registers' advanced search can limit a search to applications decided since a date,
+  and keeps the search in its address. The register finder now builds that address for
+  each keyword, for decisions in the last 14 days, before its usual searches (setting
+  recent_days in leads/config.yaml). Applications read before their decision are read
+  again once decided. Notes in docs/research/council-registers.md.
+- Tested live on the Manchester register with one keyword and a 10 page limit.
+- Next: check the first nightly run's log for the "recent decisions" lines.
+
 ## 2026-12-25 (morning): more search words for the nightly register finder
 
 - The 24 December run finished every search by 23:15 with about 500 of its 1,200 pages

@@ -5,7 +5,8 @@
 
 For each council in data/councils/*.yaml with a planning_register_url, this types each
 search term from leads/config.yaml (and any application references given) into the
-register's quick search, opens each planning application found, reads its details and
+register's quick search (after an advanced search for each term among applications decided
+in the last recent_days days), opens each planning application found, reads its details and
 its list of files, and flags the files most likely to matter: the decision notice, any
 section 106 or other legal agreement, and management or public realm plans. It writes a
 review queue to leads/output/ (gitignored): register-applications.csv,
@@ -26,8 +27,10 @@ facts come from the council's documents (blueprint section 3.3).
 """
 
 import argparse
+import base64
 import contextlib
 import csv
+import datetime
 import json
 import os
 import random
@@ -37,7 +40,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import yaml
 
@@ -274,6 +277,9 @@ class Settings:
     weak_keywords: list[str] = field(default_factory=list)
     # References to look up once, added by hand (for example to find a space's address).
     lookups: dict[str, list[str]] = field(default_factory=dict)
+    # Before the keyword searches, search each keyword again among applications decided in
+    # the last recent_days days (0: off), so new decisions are read first each night.
+    recent_days: int = 0
 
     @classmethod
     def load(cls, path: Path = CONFIG) -> "Settings":
@@ -528,10 +534,55 @@ def read_record(browser: Browser, council: str, url: str, found_by: str, state: 
             "url": url,
         }
     )
-    state.records[url] = {"status": details.get("Status", ""), "files": len(files)}
+    state.records[url] = {
+        "status": details.get("Status", ""),
+        "files": len(files),
+        "decided": bool(decision_date),
+    }
 
 
 SHOWING = re.compile(r"Showing \d+ to (\d+) of (\d+)")
+
+
+# The registers' advanced search keeps its form in the address (c__q, JSON in base64). The
+# field names are those both registers used on 25 December 2026: the description of the
+# proposal, and the date the decision notice was sent.
+REGISTER_NAME = "Arcus_BE_Public_Register"
+DESCRIPTION_FIELD = ("arcusbuiltenv__Proposal__c", "PA_ADV_Proposal")
+DECIDED_FROM_FIELD = (
+    "arcusbuiltenv__Decision_Notice_Sent_Date_Manual__c",
+    "PA_ADV_DecisionNoticeSentDateFrom",
+)
+
+
+def recent_search_url(register_url: str, term: str, since: datetime.date) -> str:
+    """The advanced search for planning applications whose description holds term and
+    whose decision notice was sent on or after since."""
+    parts = urlsplit(register_url)
+    filters = [
+        {"fieldName": name, "fieldValue": value, "fieldDeveloperName": developer}
+        for (name, developer), value in (
+            (DESCRIPTION_FIELD, term),
+            (DECIDED_FROM_FIELD, since.isoformat()),
+        )
+    ]
+    query = {
+        "register": REGISTER_NAME,
+        "requests": [
+            {
+                "registerName": REGISTER_NAME,
+                "searchType": "advanced",
+                "searchName": "Planning_Applications",
+                "advancedSearchName": "PA_ADV_All",
+                "searchFilters": filters,
+            }
+        ],
+    }
+    encoded = base64.b64encode(json.dumps(query, separators=(",", ":")).encode()).decode()
+    return (
+        f"{parts.scheme}://{parts.netloc}/pr/s/register-view?c__r={REGISTER_NAME}"
+        f"&c__q={quote(encoded, safe='')}"
+    )
 
 
 def _last_results_page(seen: dict) -> bool:
@@ -554,6 +605,43 @@ def search_order(
     return first + rest
 
 
+def _recent_searches(browser, settings, targets, since, state, result, log, progress) -> None:
+    """Each keyword among applications decided since a date: few results, nearly all new."""
+    for council, url in targets:
+        host = urlsplit(url).netloc
+        for term in settings.keywords:
+            seen = browser.open(recent_search_url(url, term, since))
+            records: list[str] = []
+            for read in range(max(1, settings.results_pages_per_search)):
+                if read:
+                    seen = browser.click("Next")
+                links = _record_links(seen, host)[: settings.max_results_per_search]
+                records += [link for link in links if link not in records]
+                if _last_results_page(seen):
+                    break
+            log(
+                f"[page {result.pages}] recent decisions: {council} | {term} | decided since "
+                f"{since.isoformat()}: {len(records)} planning application(s) listed."
+            )
+            for link in records:
+                # Read again if an earlier run read it before its decision: the decision
+                # notice and any agreement are new since then. Older entries have no
+                # "decided" and are taken as read after their decision.
+                if state.records.get(link, {}).get("decided", link in state.records):
+                    result.skipped += 1
+                    continue
+                read_record(browser, council, link, f"{term} (recent)", state)
+                latest = result.applications[-1]
+                log(
+                    f"[page {result.pages}/{settings.max_pages}] {council} "
+                    f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
+                    f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
+                    f"Read so far: {len(result.applications)}."
+                )
+                if progress:
+                    progress(result)
+
+
 def find(
     settings: Settings,
     page,
@@ -566,6 +654,7 @@ def find(
     rng: random.Random | None = None,
     progress: Callable[[Result], None] | None = None,
     clock: Callable[[], float] = time.monotonic,
+    today: datetime.date | None = None,
 ) -> Result:
     result = Result()
     browser = Browser(page, settings, result, log, sleep, clock)
@@ -577,6 +666,9 @@ def find(
         + (f" or {settings.max_minutes:g} minutes." if settings.max_minutes else ".")
     )
     try:
+        if settings.recent_days:
+            since = (today or datetime.date.today()) - datetime.timedelta(settings.recent_days)
+            _recent_searches(browser, settings, targets, since, state, result, log, progress)
         for number, (council, url, term) in enumerate(searches, start=1):
             host = urlsplit(url).netloc
             reference = term in always
@@ -661,6 +753,8 @@ def main(argv: list[str] | None = None) -> int:
     settings = Settings.load(args.config)
     if args.max_pages:
         settings.max_pages = min(args.max_pages, settings.max_pages)
+    if args.no_keywords:
+        settings.recent_days = 0
     state = State() if args.fresh else State.load(args.state)
     targets = registers(args.councils)
     for path in args.references:
