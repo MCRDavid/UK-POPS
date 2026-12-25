@@ -54,6 +54,15 @@ register:
     - plaza
     - piazza
     - pedestrian route
+    # Added 25 December 2026: the searches above had reached their last results pages,
+    # and these words found spaces in the council register searches done by hand.
+    - pocket park
+    - walkway
+    - community garden
+    - community space
+    - play equipment
+    - landscape management
+    - environmental improvements
   # At least 1 second between pages. Neither register publishes a limit and
   # both robots.txt files allowed all crawlers (read 13 December 2026). Pages are still
   # opened one at a time, and the finder stops on HTTP 429 or 503.
