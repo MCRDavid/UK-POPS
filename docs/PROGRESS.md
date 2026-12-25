@@ -4,6 +4,12 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-25 (early): leads from the 24 December night run
+
+- Read the leads from the night run (694 pages, 211 applications, 239 documents). Nothing
+  new to add: the sites were already listed, refused or only had paving around buildings.
+- Notes: docs/research/nightly-leads-2026-12-25.md.
+
 ## 2026-12-24 (late): more of the Manchester planning register, part 3
 
 - New: the courtyard planned at Boulton House (city centre) and the open space at Paxton
