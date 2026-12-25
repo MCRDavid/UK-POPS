@@ -4,6 +4,17 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-25 (morning): more search words for the nightly register finder
+
+- The 24 December run finished every search by 23:15 with about 500 of its 1,200 pages
+  unused. Several searches had reached their last results page, and 728 applications
+  were skipped as already read.
+- Added seven search words that found spaces in the register searches done by hand:
+  pocket park, walkway, community garden, community space, play equipment, landscape
+  management and environmental improvements.
+- Next: check whether either register can limit a search by date, so each night can look
+  at new applications first.
+
 ## 2026-12-25 (early): leads from the 24 December night run
 
 - Read the leads from the night run (694 pages, 211 applications, 239 documents). Nothing
