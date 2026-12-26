@@ -1,0 +1,49 @@
+# Sources read on 26 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/station-green-levenshulme
+name: Open space at Station South, Levenshulme
+council: manchester
+status: unknown
+space_type: park
+level: ground
+location:
+  osm_point: way/619141945
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for Station South,
+    975 to 977 Stockport Road (way 619141945, read 26 December 2026), the former station
+    building beside the open space
+  accuracy: nearby
+ownership:
+  type: unknown
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: committee_report
+    title: Amended delegated officer report for application 125563/FO/2019, 4 September 2020
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000Pt5ldIAB
+    planning_reference: 125563/FO/2019
+    document_date: 2020-09-04
+    checked: 2026-12-26
+  s2:
+    kind: decision_notice
+    title: Decision notice for application 125563/FO/2019
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PtCf1IAF
+    planning_reference: 125563/FO/2019
+    document_date: 2020-09-04
+    checked: 2026-12-26
+verification:
+  level: unverified
+  last_reviewed: 2026-12-26
+summary: >-
+  Open space beside the former Levenshulme station building on Stockport Road, next to the
+  Fallowfield Loop walking and cycling route. Permission 125563/FO/2019, granted on 4
+  September 2020, lets the building become a cafe, events and community space. The
+  officer's report says about half of the open space beside and behind the building would
+  stay open to the public, with links to the Fallowfield Loop, and that the applicant
+  intends the whole site to be publicly accessible. The report says the applicant leases
+  the land and building from the landowners. Whether it is laid out like this today was not
+  checked, and the documents read do not set a legal right of public access.

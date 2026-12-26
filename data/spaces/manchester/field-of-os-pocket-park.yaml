@@ -1,0 +1,41 @@
+# Sources read on 26 December 2026. Council documents were read from the council's own
+# register; they are linked, never copied.
+id: manchester/field-of-os-pocket-park
+name: Field of Os Pocket Park, Chorlton
+council: manchester
+status: open
+space_type: park
+level: ground
+location:
+  osm_point: way/60756826
+  how_placed: >-
+    Placed at the point OpenStreetMap's search service (Nominatim) gives for the park named
+    Field of Os Pocket Park (way 60756826, read 26 December 2026)
+  accuracy: exact
+ownership:
+  type: public_body
+  how_known: applicant
+  sources: [s1]
+access:
+  basis: unknown
+  sources: []
+sources:
+  s1:
+    kind: planning_application
+    title: >-
+      Planning statement (playing field) for application 142986/VO/2025, a City Council
+      Development at the Field of Os, Claridge Road
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QKCS8IAP
+    planning_reference: 142986/VO/2025
+    checked: 2026-12-26
+verification:
+  level: unverified
+  last_reviewed: 2026-12-26
+summary: >-
+  A pocket park with a playing field at the edge of Chorlton district centre, reached from
+  Claridge Road and Fielden Avenue. The council applied for permission 142986/VO/2025,
+  approved on 1 August 2025, to put a modular youth and community building on about 0.18
+  hectares of the playing field. Its planning statement says the park is looked after with
+  the help of a friends group. The council was the applicant, so the owner is likely the
+  council. The documents read do not set opening hours or a legal right of public access.

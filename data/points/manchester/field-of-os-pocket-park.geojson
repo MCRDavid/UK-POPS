@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/field-of-os-pocket-park",
+  "osm": "way/60756826",
+  "read": "2026-12-26",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.2793137,
+   53.4460038
+  ]
+ }
+}
