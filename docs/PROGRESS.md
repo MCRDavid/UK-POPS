@@ -4,6 +4,14 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-26 (early): leads from the 25 December night run
+
+- First run with the new keywords and the recent decisions search: the recent searches
+  used 45 pages; the keyword searches used the rest of the 1,200, so the older
+  applications search did not start yet.
+- Added Station South open space, Levenshulme, and Field of Os Pocket Park, Chorlton.
+- Notes: docs/research/nightly-leads-2026-12-26.md.
+
 ## 2026-12-25 (morning): nightly finder walks back through older applications
 
 - Found that both registers' searches list only the newest 250 results, so older

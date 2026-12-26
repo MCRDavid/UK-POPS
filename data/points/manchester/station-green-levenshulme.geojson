@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/station-green-levenshulme",
+  "osm": "way/619141945",
+  "read": "2026-12-26",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.1882778,
+   53.4407487
+  ]
+ }
+}

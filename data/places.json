@@ -1,6 +1,6 @@
 {
  "about": "Nearest postcode, ward and stop, written by pipeline/places.py",
- "read": "2026-12-24",
+ "read": "2026-12-26",
  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (NaPTAN, Department for Transport). Contains Ordnance Survey data © Crown copyright and database right. Contains Royal Mail data © Royal Mail copyright and database right. Contains National Statistics data © Crown copyright and database right.",
  "places": {
   "bolton/central-street-river-croal": {
@@ -775,6 +775,16 @@
     "kind": "tram",
     "name": "New Islington",
     "metres": 410
+   }
+  },
+  "manchester/field-of-os-pocket-park": {
+   "point": 2518916148,
+   "postcode": "M21 9QE",
+   "ward": "Chorlton",
+   "stop": {
+    "kind": "tram",
+    "name": "Chorlton",
+    "metres": 520
    }
   },
   "manchester/firs-botanical-grounds": {
@@ -1655,6 +1665,16 @@
     "kind": "tram",
     "name": "St Peter's Square",
     "metres": 20
+   }
+  },
+  "manchester/station-green-levenshulme": {
+   "point": 1353370181,
+   "postcode": "M19 2SS",
+   "ward": "Levenshulme",
+   "stop": {
+    "kind": "rail",
+    "name": "Levenshulme",
+    "metres": 480
    }
   },
   "manchester/stocktons-great-ancoats-street": {
