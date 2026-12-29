@@ -139,6 +139,7 @@ STOCK_WORDING = re.compile(
     r"part\s+[1i]\s*:?\s*open\s+to\s+the\s+public|"
     r"(?:alter|divert)\s+a\s+public\s+right\s+of\s+way|"
     r"adjacent\s+to\s+a\s+public\s+right\s+of\s+way|"
+    r"can\s+the\s+site\s+be\s+seen\s+from\s*a\s+publ[il1]c|"
     r"genuine\s+public\s+benefits?",
     re.IGNORECASE,
 )
