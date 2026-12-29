@@ -77,11 +77,11 @@ def test_reads_planning_applications_from_search_results():
     assert found[1]["status"] == "Closed"
 
 
-def test_the_count_under_the_results_is_not_part_of_the_last_entry():
+def test_the_page_footer_is_not_part_of_the_last_entry():
     text = "Planning Applications\nReference\nEX/1\nDecision date\n5/1/2027\n"
-    text += "Showing 1 to 1 of 1 results"
-    (entry,) = register.parse_results(text)
-    assert register.date_of(entry["decision_date"]) == datetime.date(2027, 1, 5)
+    for footer in ("Showing 1 to 1 of 1 results\n1\n2\nNext", "Contact us\nCookies"):
+        (entry,) = register.parse_results(text + footer)
+        assert register.date_of(entry["decision_date"]) == datetime.date(2027, 1, 5)
 
 
 def test_reads_a_record_without_the_names_of_people():
@@ -355,8 +355,8 @@ def test_backfill_state_is_saved_and_loaded(tmp_path):
 def test_the_config_walks_back_to_when_documents_begin():
     settings = register.Settings.load()
     assert settings.backfill_from == "2005-10-01"
-    # Long enough to reach back to the start in one search for a rare word.
-    assert settings.backfill_window_days >= 30
+    # A window longer than a year silently lists fewer results.
+    assert 30 <= settings.backfill_window_days <= 366
 
 
 def test_works_plans_and_planting_drawings_are_not_flagged():
@@ -385,20 +385,32 @@ def test_works_plans_and_planting_drawings_are_not_flagged():
 
 def test_applications_read_by_hand_come_from_the_list_and_the_space_files(tmp_path):
     listed = tmp_path / "already-read.csv"
-    listed.write_text("council,reference,read\nexample,ex/1/2020,2026-12-22\n", encoding="utf-8")
+    listed.write_text(
+        "council,reference,read,decided\n"
+        "example,ex/1/2020,2026-12-22,no\n"
+        "example,EX/4/2020,2026-12-22,yes\n",
+        encoding="utf-8",
+    )
     spaces = tmp_path / "spaces" / "example"
     spaces.mkdir(parents=True)
+    source = "{kind: planning_application, planning_reference: EX/%s/2020, checked: 2026-12-%s}"
     (spaces / "a-square.yaml").write_text(
-        "sources:\n"
-        "  s1: {kind: planning_application, planning_reference: EX/1/2020, checked: 2026-12-24}\n"
-        "  s2: {kind: planning_application, planning_reference: EX/2/2020, checked: 2026-12-20}\n"
+        f"status: open\nsources:\n  s1: {source % (1, 24)}\n  s2: {source % (2, 20)}\n"
         "  s3: {kind: site_visit, checked: 2026-12}\n",
         encoding="utf-8",
     )
+    (spaces / "b-square.yaml").write_text(
+        f"status: proposed\nsources:\n  s1: {source % (3, 21)}\n  s2: {source % (4, 21)}\n",
+        encoding="utf-8",
+    )
+    read, day = register.HandRead, datetime.date
     assert register.already_read(listed, tmp_path / "spaces") == {
         "example": {
-            "EX/1/2020": datetime.date(2026, 12, 24),  # the later of the two days
-            "EX/2/2020": datetime.date(2026, 12, 20),
+            # The later of the two days, and the list's word on the decision.
+            "EX/1/2020": read(day(2026, 12, 24), decided=False),
+            "EX/2/2020": read(day(2026, 12, 20), decided=True),
+            "EX/3/2020": read(day(2026, 12, 21), decided=False),
+            "EX/4/2020": read(day(2026, 12, 22), decided=True),
         }
     }
 
@@ -406,35 +418,50 @@ def test_applications_read_by_hand_come_from_the_list_and_the_space_files(tmp_pa
 def test_the_list_of_applications_read_by_hand_holds_references_only():
     with register.ALREADY_READ.open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
-    assert rows and set(rows[0]) == {"council", "reference", "read"}
+    assert rows and set(rows[0]) == {"council", "reference", "read", "decided"}
     councils = {council for council, _ in register.registers()}
     for row in rows:
         assert row["council"] in councils
         assert re.fullmatch(r"[A-Z0-9/-]+", row["reference"])
+        assert row["decided"] in ("yes", "no")
         datetime.date.fromisoformat(row["read"])
     assert len({(row["council"], row["reference"]) for row in rows}) == len(rows)
 
 
 def test_an_application_already_read_is_opened_again_only_once_decided():
-    by_hand = {"EX/1/2020": datetime.date(2026, 12, 24)}
+    day = datetime.date(2026, 12, 24)
+    by_hand = {
+        "EX/1/2020": register.HandRead(day),
+        "EX/2/2020": register.HandRead(day, decided=False),
+    }
 
-    def worth(entry, records=None, **extra):
-        return register.worth_opening("link", entry, records or {}, by_hand, **extra)
+    def worth(number, records=None, search_decided=False, **entry):
+        entry = {"reference": f"EX/{number}/2020", **entry} if number else {}
+        return register.worth_opening("link", entry, records or {}, by_hand, search_decided)
 
-    # Read by hand: decided before that, still undecided, then decided since.
-    assert not worth({"reference": "EX/1/2020", "decision_date": "1/9/2020"})
-    assert not worth({"reference": "EX/1/2020"})
-    assert worth({"reference": "EX/1/2020", "decision_date": "5/1/2027"})
+    # Read by hand once decided. A later decision date means a new decision.
+    assert not worth(1, status="Final")
+    assert not worth(1, search_decided=True)
+    assert not worth(1, decision_date="1/9/2020")
+    assert worth(1, decision_date="5/1/2027")
+    # Read by hand while undecided: opened again once any part of the results says decided.
+    assert not worth(2, status="Under Consultation")
+    assert worth(2, status="Final")  # Manchester gives no decision date
+    assert worth(2, search_decided=True)
+    assert worth(2, status="Decision Made", decision_date="5/1/2027")
+    assert not worth(2, status="Decision Made", decision_date="1/12/2026")
     # Never read, or a link whose entry could not be matched.
-    assert worth({"reference": "EX/2/2020", "decision_date": "1/9/2020"})
-    assert worth({})
+    assert worth(3, status="Final") and worth(None)
     # Read by an earlier run, before and after its decision.
     undecided, decided = {"link": {"decided": False}}, {"link": {"decided": True}}
-    assert not worth({"reference": "EX/3/2020"}, undecided)
-    assert worth({"reference": "EX/3/2020", "decision_date": "5/1/2027"}, undecided)
-    assert worth({}, undecided, decided=True)  # a search that lists only decided ones
-    assert not worth({"reference": "EX/3/2020", "decision_date": "5/1/2027"}, decided)
-    assert not worth({}, {"link": {"status": "Final", "files": 3}}, decided=True)
+    assert not worth(3, undecided, status="Under Consideration")
+    assert worth(3, undecided, status="Final")
+    assert worth(3, undecided, decision_date="5/1/2027")
+    assert worth(None, undecided, search_decided=True)
+    assert not worth(3, decided, decision_date="5/1/2027")
+    # Entries from before "decided" was kept have only their status.
+    assert not worth(None, {"link": {"status": "Final", "files": 3}}, search_decided=True)
+    assert worth(3, {"link": {"status": "Under Consultation", "files": 3}}, status="Final")
 
 
 def test_each_link_is_matched_to_its_own_entry_in_the_results():
@@ -524,7 +551,7 @@ def search_once(page, state, day, by_hand=None):
 def test_a_search_opens_only_applications_nobody_has_read():
     day = datetime.date(2026, 12, 29)
     page = FakeRegister(4, {2: "5/1/2020", 3: "28/12/2026"})
-    read = dict.fromkeys(("EX/1", "EX/2", "EX/3"), datetime.date(2026, 12, 24))
+    read = dict.fromkeys(("EX/1", "EX/2", "EX/3"), register.HandRead(datetime.date(2026, 12, 24)))
     result = search_once(page, register.State(), day, read)
     # 1 is undecided and 2 was decided before it was read by hand; 3 was decided since.
     assert page.opened == [4, 3]

@@ -76,6 +76,12 @@ RESULT_LABELS = (
     "Valid Date",
     "Decision date",
 )
+# These hold one line each. The page's footer follows the last entry with no gap, so any
+# line after the first is not part of the value.
+ONE_LINE_LABELS = {"Reference", "Application type", "Status", "Valid Date", "Decision date"}
+# Statuses of an application that has a decision, as both registers showed them on
+# 29 December 2026. Manchester's results give this but not the decision date.
+DECIDED_STATUSES = {"final", "decision made", "decided", "closed"}
 # Words in a file's description that suggest it matters. First match wins.
 FILE_KINDS = (
     ("decision notice", re.compile(r"decision notice|decision letter|\bdecision\b", re.I)),
@@ -185,6 +191,8 @@ def parse_results(text: str) -> list[dict]:
             continue
         if found and label and line:
             key = label.lower().replace(" ", "_")
+            if label in ONE_LINE_LABELS and key in found[-1]:
+                continue
             found[-1][key] = f"{found[-1].get(key, '')}, {line}".lstrip(", ")
     return [item for item in found if item.get("reference")]
 
@@ -386,54 +394,84 @@ class State:
             self.looked_up += [f"{council}/{r}" for r in new]
 
 
+@dataclass
+class HandRead:
+    """An application read outside these runs: the day, and whether it was decided then."""
+
+    day: datetime.date
+    decided: bool = True
+
+
 def already_read(
     listed: Path = ALREADY_READ, spaces: Path = SPACES
-) -> dict[str, dict[str, datetime.date]]:
-    """Applications read outside these runs: council -> reference -> the day it was read.
+) -> dict[str, dict[str, HandRead]]:
+    """Applications read outside these runs: council -> reference -> when it was read.
 
-    They come from two places: leads/already-read.csv (read by hand and not used) and the
-    planning applications that the space files cite, with the day each was checked."""
-    found: dict[str, dict[str, datetime.date]] = {}
-
-    def add(council: str, reference: str, day: datetime.date) -> None:
-        read = found.setdefault(council, {})
-        key = reference.strip().upper()
-        read[key] = max(day, read.get(key, day))
-
+    They come from two places: the planning applications that the space files cite, with the
+    day each was checked, and leads/already-read.csv, for those read by hand and not used
+    and those that were undecided when read. An application cited by a proposed space counts
+    as undecided unless the list says otherwise."""
+    found: dict[str, dict[str, HandRead]] = {}
+    for path in sorted(spaces.glob("*/*.yaml")):
+        space = load_yaml(path) or {}
+        for source in space.get("sources", {}).values():
+            if not source.get("planning_reference") or len(str(source["checked"])) != 10:
+                continue
+            read = HandRead(
+                datetime.date.fromisoformat(str(source["checked"])),
+                space.get("status") != "proposed",
+            )
+            council = found.setdefault(path.parent.name, {})
+            earlier = council.get(source["planning_reference"].upper(), read)
+            council[source["planning_reference"].upper()] = HandRead(
+                max(read.day, earlier.day), read.decided and earlier.decided
+            )
     if listed.exists():
         with listed.open(newline="", encoding="utf-8") as handle:
             for row in csv.DictReader(handle):
-                add(row["council"], row["reference"], datetime.date.fromisoformat(row["read"]))
-    for path in sorted(spaces.glob("*/*.yaml")):
-        for source in (load_yaml(path) or {}).get("sources", {}).values():
-            if source.get("planning_reference") and len(str(source["checked"])) == 10:
-                day = datetime.date.fromisoformat(str(source["checked"]))
-                add(path.parent.name, source["planning_reference"], day)
+                council = found.setdefault(row["council"], {})
+                read = HandRead(
+                    datetime.date.fromisoformat(row["read"]), row["decided"].strip() != "no"
+                )
+                earlier = council.get(row["reference"].upper(), read)
+                council[row["reference"].upper()] = HandRead(
+                    max(read.day, earlier.day), read.decided
+                )
     return found
+
+
+def listed_as_decided(entry: dict) -> bool:
+    """Whether an entry in the results shows that the application has been decided."""
+    return bool(date_of(entry.get("decision_date", ""))) or (
+        entry.get("status", "").lower() in DECIDED_STATUSES
+    )
 
 
 def worth_opening(
     link: str,
-    listed: dict,
+    entry: dict,
     records: dict[str, dict],
-    by_hand: dict[str, datetime.date],
+    by_hand: dict[str, HandRead],
     decided: bool = False,
 ) -> bool:
-    """False for an application already read, unless it has been decided since.
+    """False for an application already read, unless it has been decided since: its
+    decision notice and any agreement are new.
 
-    listed is its entry in the search results; decided is True when the search itself only
-    lists decided applications."""
-    decision = date_of(listed.get("decision_date", ""))
+    entry is what the search results say about it; decided is True when the search itself
+    lists only decided applications."""
+    decided = decided or listed_as_decided(entry)
     record = records.get(link)
     if record is not None:
-        # The decision notice and any agreement are new since an application was read
-        # before its decision. Entries from before 25 December 2026 have no "decided" and
-        # are taken as read after it.
-        return not record.get("decided", True) and (decided or decision is not None)
-    read = by_hand.get(listed.get("reference", "").upper())
+        # Entries from before 25 December 2026 have no "decided", only the status.
+        then = record.get("status", "").lower() in DECIDED_STATUSES
+        return decided and not record.get("decided", then)
+    read = by_hand.get(entry.get("reference", "").upper())
     if read is None:
         return True
-    return decision is not None and decision > read
+    decision = date_of(entry.get("decision_date", ""))
+    if decision:
+        return decision > read.day
+    return decided and not read.decided
 
 
 @dataclass
@@ -799,7 +837,7 @@ class Reader:
                 result.skipped_by_hand += link not in self.state.records
                 continue
             read_record(self.browser, council, link, found_by, self.state)
-            if decided or date_of(entry.get("decision_date", "")):
+            if decided or listed_as_decided(entry):
                 # The results say it is decided, even if its own page shows no date for the
                 # decision, so it is not opened again every night.
                 self.state.records[link]["decided"] = True
@@ -893,7 +931,7 @@ def find(
     progress: Callable[[Result], None] | None = None,
     clock: Callable[[], float] = time.monotonic,
     today: datetime.date | None = None,
-    by_hand: dict[str, dict[str, datetime.date]] | None = None,
+    by_hand: dict[str, dict[str, HandRead]] | None = None,
 ) -> Result:
     result = Result()
     browser = Browser(page, settings, result, log, sleep, clock)

@@ -11,11 +11,13 @@ the owner. Keep entries short and factual.
   read by hand: 19 to 41 of those a night were opened again in the runs of 25 to 27
   December, 6% to 14% of each run's pages.
 - Now also skipped: applications a space file cites, and the references in
-  leads/already-read.csv (read by hand and not used). An application read before its
-  decision is opened again once the results show a later decision date.
+  leads/already-read.csv (read by hand and not used). An application that was undecided when
+  read is opened again once the results show it has been decided.
 - Fewer empty searches: a keyword search that has reached its last page stops at the first
-  page with nothing new for the next 14 days, and older applications are searched in long
-  windows (halved when full) instead of one year at a time.
+  page with nothing new for the next 14 days.
+- Tried on both live registers. Long date windows for older applications would have saved
+  more pages, but the registers silently list fewer results for them, so the walk back
+  keeps to one year at a time (docs/research/council-registers.md).
 - Found and fixed: files flagged beyond the reader's nightly limit were reported as "left
   for another run" but never read, because their applications were then skipped. They now
   wait in a queue between runs. 1,893 files were missed this way in the seven runs to

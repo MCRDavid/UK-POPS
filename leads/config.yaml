@@ -41,7 +41,7 @@ planit:
 register:
   # Typed into each register's quick search. Applications already read are skipped: by an
   # earlier run, by hand (leads/already-read.csv) or for a space page that cites them.
-  # They are read again once if they have been decided since.
+  # They are opened again if they have been decided since.
   keywords:
     # Access wording first, so it is searched before the page limit is reached.
     - open to the public
@@ -85,16 +85,16 @@ register:
   # both offered on 25 December 2026). New decisions are read first, and applications read
   # before their decision are read again once decided.
   recent_days: 14
-  # After the other searches, each keyword is searched among older applications, walking
-  # back to backfill_from, up to backfill_window_days of valid dates at a time. Both
-  # registers' searches list only the newest 250 results (checked 25 December 2026), so
-  # older applications are not reached otherwise. A window that fills the 250 is halved and
-  # searched again. Long windows save pages: with one year at a time (until 28 December
-  # 2026) a rare word took about 22 searches, most of them empty. Where each search has got
-  # to is kept in the state, so each night carries on further back.
+  # After the other searches, each keyword is searched among older applications, one year
+  # of valid dates at a time, walking back to backfill_from. Both registers' searches list
+  # only the newest 250 results (checked 25 December 2026), so older applications are not
+  # reached otherwise. A window that fills the 250 is halved and searched again. Where each
+  # search has got to is kept in the state, so each night carries on further back.
   # Manchester's register has documents for applications from 1 October 2005.
+  # Do not use longer windows to save pages: a long one silently lists fewer results
+  # (checked 29 December 2026, docs/research/council-registers.md).
   backfill_from: "2005-10-01"
-  backfill_window_days: 8000
+  backfill_window_days: 365
   # PlanIt leads found only by these keywords are not looked up in the registers.
   # "management plan" matched 810 Manchester and 246 Salford applications on 13 December
   # 2026, mostly construction and other management plans.
