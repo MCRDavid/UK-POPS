@@ -116,6 +116,7 @@ NOT_ABOUT_PUBLIC_USE = re.compile(
 )
 ABOUT_PUBLIC_USE = re.compile(r"public (?:realm|access|open space|space)|open space", re.I)
 FILE_ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\t(.*?)\t(Download \((\w+), ([^)]+)\))\s*$")
+SHOWING = re.compile(r"Showing \d+ to (\d+) of (\d+)")
 BOT_CHECK = re.compile(
     r"verify (that )?you are (a )?human|are you a robot|captcha|access denied|"
     r"unusual traffic|request blocked",
@@ -174,6 +175,9 @@ def parse_results(text: str) -> list[dict]:
     for line in lines[start + 1 :]:
         if line in ("Planning Appeals", "Planning Enforcements", "Building Control Applications"):
             break
+        if SHOWING.search(line):
+            label = None  # the count under the list, not part of the last entry
+            continue
         if line in RESULT_LABELS:
             label = line
             if label == "Reference":
@@ -646,9 +650,6 @@ def read_record(browser: Browser, council: str, url: str, found_by: str, state: 
         "files": len(files),
         "decided": bool(decision_date),
     }
-
-
-SHOWING = re.compile(r"Showing \d+ to (\d+) of (\d+)")
 
 
 # The registers' advanced search keeps its form in the address (c__q, JSON in base64). The

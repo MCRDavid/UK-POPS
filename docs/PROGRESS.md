@@ -4,6 +4,27 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-29 (early): nightly finder skips what was read by hand, and loses no documents
+
+- The owner asked whether the runs can skip applications already read. They already skipped
+  everything an earlier run had read (1,401 skipped on 27 December), but not applications
+  read by hand: 19 to 41 of those a night were opened again in the runs of 25 to 27
+  December, 6% to 14% of each run's pages.
+- Now also skipped: applications a space file cites, and the references in
+  leads/already-read.csv (read by hand and not used). An application read before its
+  decision is opened again once the results show a later decision date.
+- Fewer empty searches: a keyword search that has reached its last page stops at the first
+  page with nothing new for the next 14 days, and older applications are searched in long
+  windows (halved when full) instead of one year at a time.
+- Found and fixed: files flagged beyond the reader's nightly limit were reported as "left
+  for another run" but never read, because their applications were then skipped. They now
+  wait in a queue between runs. 1,893 files were missed this way in the seven runs to
+  27 December, mostly landscape drawings, with 235 decision notices among them.
+- The reader now stops after 90 minutes or 700 files instead of 250 files, and plans about
+  building works, waste, traffic or planting are no longer flagged.
+- Next: read the missed decision notices and management plans, and check the first run's
+  log for "waiting for the next run". Decision letters saved as Word files are still not read.
+
 ## 2026-12-26 (early): leads from the 25 December night run
 
 - First run with the new keywords and the recent decisions search: the recent searches

@@ -77,6 +77,13 @@ def test_reads_planning_applications_from_search_results():
     assert found[1]["status"] == "Closed"
 
 
+def test_the_count_under_the_results_is_not_part_of_the_last_entry():
+    text = "Planning Applications\nReference\nEX/1\nDecision date\n5/1/2027\n"
+    text += "Showing 1 to 1 of 1 results"
+    (entry,) = register.parse_results(text)
+    assert register.date_of(entry["decision_date"]) == datetime.date(2027, 1, 5)
+
+
 def test_reads_a_record_without_the_names_of_people():
     details = register.parse_details(RECORD)
     assert details["Status"] == "Final"
@@ -513,7 +520,7 @@ def search_once(page, state, day, by_hand=None):
     )
 
 
-def test_a_search_opens_only_applications_nobody_has_read(monkeypatch):
+def test_a_search_opens_only_applications_nobody_has_read():
     day = datetime.date(2026, 12, 29)
     page = FakeRegister(4, {2: "5/1/2020", 3: "28/12/2026"})
     read = dict.fromkeys(("EX/1", "EX/2", "EX/3"), datetime.date(2026, 12, 24))
