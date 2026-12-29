@@ -144,3 +144,20 @@ housing schemes) and "amenity space" (in almost every residential scheme).
   fills the 250), to 1 October 2005, after its other searches. A live test on Manchester
   with "management plan" listed 106 applications for the year to 25 December 2026 and read
   them in order until its test page limit.
+
+## What the results say about decisions, and long date windows (checked 29 December 2026)
+
+- Read on both registers' search pages (addresses above) with a few searches.
+- Each result links to its record with the reference as the link's text, so a reference
+  read before can be recognised without opening the record.
+- Salford's results give a decision date. Manchester's give the valid date and a status but
+  no decision date; the status is "Final" once decided (1,649 of the 1,650 Manchester
+  records with that status read from 21 to 27 December had a decision date). So the finder
+  treats either as a sign that an application has been decided.
+- The footer of the page follows the last result with no gap in its text, so single line
+  values are cut at one line.
+- A long window of valid dates silently lists too few results. Manchester, description
+  "community space", 1 October 2005 to 28 December 2026: 1 result, where the same years
+  searched one at a time listed 8. January 2009 to December 2013: 2, against 4. One year
+  windows look complete: "public realm" in 2024 listed 21, and its two halves 11 and 10.
+  So the walk back through older applications keeps to one year at a time.

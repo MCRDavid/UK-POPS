@@ -39,7 +39,9 @@ planit:
 
 # The councils' own planning registers (leads/register.py, docs/research/council-registers.md).
 register:
-  # Typed into each register's quick search. Applications already read are skipped.
+  # Typed into each register's quick search. Applications already read are skipped: by an
+  # earlier run, by hand (leads/already-read.csv) or for a space page that cites them.
+  # They are opened again if they have been decided since.
   keywords:
     # Access wording first, so it is searched before the page limit is reached.
     - open to the public
@@ -73,7 +75,9 @@ register:
   max_pages: 1200
   max_minutes: 150
   # Each keyword search reads this many pages of results (25 to a page), then the next
-  # run carries on from the page after. Already-read applications cost no pages.
+  # run carries on from the page after. Already-read applications cost no pages. Once a
+  # search has reached its last page, it stops at the first page with nothing new for the
+  # next recent_days days.
   results_pages_per_search: 4
   max_results_per_search: 25
   # Before the keyword searches, each keyword is searched again among applications whose
@@ -87,6 +91,8 @@ register:
   # reached otherwise. A window that fills the 250 is halved and searched again. Where each
   # search has got to is kept in the state, so each night carries on further back.
   # Manchester's register has documents for applications from 1 October 2005.
+  # Do not use longer windows to save pages: a long one silently lists fewer results
+  # (checked 29 December 2026, docs/research/council-registers.md).
   backfill_from: "2005-10-01"
   backfill_window_days: 365
   # PlanIt leads found only by these keywords are not looked up in the registers.
@@ -103,7 +109,10 @@ register:
       - PLA-2026-002206
 
 documents:
-  # Files flagged by the register finder, read one at a time (at least 1 s).
+  # Files flagged by the register finder, read one at a time (at least 1 s), about 8
+  # seconds each. Files a run does not reach wait for the next one, likeliest evidence
+  # first. The time limit keeps the finder and the reader inside the job's own limit.
   gap_seconds: 1
-  max_files: 250
+  max_files: 700
+  max_minutes: 90
   max_megabytes: 30

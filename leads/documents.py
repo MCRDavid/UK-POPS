@@ -2,6 +2,9 @@
 
     uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output
 
+Files a run does not get to wait in cache/document-queue.csv (--queue) and are read by the
+next run, because the register finder does not open their applications again.
+
 For each file flagged by leads.register (decision notices, legal agreements, management and
 public realm plans), this downloads the PDF from the council's own register, one file at a
 time with a gap between files, reads its text in memory and lists the passages that talk
@@ -26,7 +29,7 @@ word confidence; OCR text below LOW_CONFIDENCE percent is marked for extra check
 every OCR passage must be checked against the council's own copy before it is used.
 
 Polite access as leads.register: an honest User-Agent with the contact address, a gap
-between downloads (at least 1 second), a cap on files per run, and a stop on
+between downloads (at least 1 second), a cap on files and minutes per run, and a stop on
 HTTP 401, 403, 429 or 503.
 """
 
@@ -49,9 +52,10 @@ import yaml
 from pypdf import PdfReader
 
 from leads import ownership
-from leads.register import CONFIG, MIN_GAP_SECONDS, finder_user_agent, redact
+from leads.register import CONFIG, FILE_COLUMNS, MIN_GAP_SECONDS, finder_user_agent, redact
 
 ROOT = Path(__file__).resolve().parent.parent
+QUEUE = ROOT / "cache" / "document-queue.csv"
 SNIPPET_LIMIT = 300
 PASSAGES_PER_FILE = 10
 LOW_CONFIDENCE = 80  # mean OCR word confidence, in per cent
@@ -191,6 +195,8 @@ class Stopped(Exception):
 class Settings:
     gap_seconds: float = 10
     max_files: int = 40
+    # Stop cleanly after this many minutes (0: no limit). What is left waits in the queue.
+    max_minutes: float = 0
     max_megabytes: float = 30
     ocr_max_pages: int = 40
 
@@ -213,6 +219,8 @@ class Result:
     not_pdf: int = 0
     failed: int = 0
     left: int = 0
+    # The files not reached, for the next run.
+    waiting: list[dict] = field(default_factory=list)
     stopped: str = ""
 
 
@@ -397,17 +405,44 @@ def read_pages(
     return pages, unread
 
 
-def read_files_csv(path: Path) -> list[dict]:
-    with path.open(newline="", encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
-    # Agreements first, then decision notices, then plans: the likeliest evidence first.
-    order = {
-        "legal agreement": 0,
-        "ownership certificate or application form": 1,
-        "decision notice": 1,
-        "decision notice (by date)": 1,
-    }
-    return sorted(rows, key=lambda row: order.get(row.get("kind", ""), 2))
+# The likeliest evidence first: agreements, then decision notices and ownership
+# certificates, then plans about managing or using public space, then landscape drawings.
+READING_ORDER = {
+    "legal agreement": 0,
+    "ownership certificate or application form": 1,
+    "decision notice": 1,
+    "decision notice (by date)": 1,
+}
+USEFUL_PLAN = re.compile(
+    r"manage(?:ment)?|strategy|public (?:realm|access|open space|space)|open space", re.I
+)
+
+
+def reading_order(row: dict) -> int:
+    kind = row.get("kind", "")
+    if kind in READING_ORDER:
+        return READING_ORDER[kind]
+    return 2 if USEFUL_PLAN.search(row.get("description", "")) else 3
+
+
+def read_files_csv(*paths: Path) -> list[dict]:
+    """The files listed in these CSVs, each address once, the likeliest evidence first and
+    then in the order given (so put the queue from earlier runs first)."""
+    rows: dict[str, dict] = {}
+    for path in paths:
+        if path.exists():
+            with path.open(newline="", encoding="utf-8") as handle:
+                for row in csv.DictReader(handle):
+                    rows.setdefault(row["url"], row)
+    return sorted(rows.values(), key=reading_order)
+
+
+def write_queue(rows: list[dict], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=FILE_COLUMNS, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(redact(rows))
 
 
 # ---------------------------------------------------------------------------------------
@@ -421,18 +456,30 @@ def read_all(
     log: Callable[[str], None] = print,
     sleep: Callable[[float], None] = time.sleep,
     ocr: Callable[[bytes, int], Page] | None = None,
+    clock: Callable[[], float] = time.monotonic,
+    progress: Callable[[list[dict]], None] | None = None,
 ) -> Result:
+    """Read the files in order. Before each one, progress is given those after it, so a run
+    that is cut off loses one file at most and never tries the same bad file every night."""
     result = Result()
+    started = clock()
     todo = [row for row in files if (row.get("format") or "PDF").upper() == "PDF"]
     result.not_pdf = len(files) - len(todo)
-    result.left = max(0, len(todo) - settings.max_files)
+    result.waiting = todo[settings.max_files :]
     todo = todo[: settings.max_files]
     log(
         f"Starting: {len(todo)} PDF file(s) to read, {settings.gap_seconds:g} seconds apart "
         f"(about {round(len(todo) * (settings.gap_seconds + 3) / 60)} minute(s)). "
-        f"{result.not_pdf} file(s) are not PDFs; {result.left} left for another run."
+        f"{result.not_pdf} file(s) are not PDFs; {len(result.waiting)} left for another run."
     )
+    over = result.waiting
     for number, row in enumerate(todo, start=1):
+        result.waiting = todo[number - 1 :] + over  # this file and those after it
+        if settings.max_minutes and (clock() - started) / 60 >= settings.max_minutes:
+            log(f"Stopped at the time limit of {settings.max_minutes:g} minutes for one run.")
+            break
+        if progress:
+            progress(result.waiting[1:])
         if number > 1:
             sleep(settings.gap_seconds)
         label = f"[{number}/{len(todo)}] {row['council']} {row['reference']}: {row['description']}"
@@ -444,7 +491,6 @@ def read_all(
             continue
         if status in (401, 403, 429, 503):
             result.stopped = f"{urlsplit(row['url']).netloc} answered HTTP {status}"
-            result.left += len(todo) - number + 1
             log(f"Stopped: {result.stopped}. Nothing is worked round.")
             break
         if status != 200 or not data.startswith(b"%PDF"):
@@ -510,6 +556,9 @@ def read_all(
                     },
                 }
             )
+    else:
+        result.waiting = over
+    result.left = len(result.waiting)
     return result
 
 
@@ -522,7 +571,7 @@ def summary_text(result: Result) -> str:
         f"Ownership facts (certificates, agreement parties, owner sentences): "
         f"{len(result.ownership)}",
         f"Files not read: {result.failed} failed, {result.not_pdf} not PDFs, "
-        f"{result.left} left for another run",
+        f"{result.left} waiting for the next run",
     ]
     if result.stopped:
         lines.append(f"Stopped early: {result.stopped}")
@@ -547,12 +596,17 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--files", type=Path, required=True, help="register-files.csv")
     parser.add_argument("--out", type=Path, default=ROOT / "leads" / "output")
     parser.add_argument("--config", type=Path, default=CONFIG)
+    parser.add_argument(
+        "--queue", type=Path, default=QUEUE, help="files earlier runs did not reach"
+    )
     parser.add_argument("--max-files", type=int, help="a lower file limit, for a short test")
     args = parser.parse_args(argv)
     settings = Settings.load(args.config)
     if args.max_files:
         settings.max_files = min(args.max_files, settings.max_files)
-    files = read_files_csv(args.files) if args.files.exists() else []
+    files = read_files_csv(args.queue, args.files)
+    # Saved now, so a run that fails before its first file does not lose the new ones.
+    write_queue(files, args.queue)
     if not ocr_available():
         print("OCR is not installed (tesseract and pdftoppm): scanned pages will be listed only.")
 
@@ -578,8 +632,15 @@ def main(argv: list[str] | None = None) -> int:
             response = context.request.get(url, timeout=120_000)
             return response.status, response.body()
 
-        result = read_all(files, fetch, settings, log)
+        result = read_all(
+            files,
+            fetch,
+            settings,
+            log,
+            progress=lambda waiting: write_queue(waiting, args.queue),
+        )
         browser.close()
+    write_queue(result.waiting, args.queue)
     write(result, args.out)
     print(summary_text(result), end="")
     return 0
