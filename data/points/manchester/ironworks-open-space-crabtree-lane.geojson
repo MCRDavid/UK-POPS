@@ -1,0 +1,16 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "manchester/ironworks-open-space-crabtree-lane",
+  "osm": "way/447540963",
+  "read": "2026-12-29",
+  "attribution": "\u00a9 OpenStreetMap contributors, Open Database License (ODbL) 1.0"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -2.1712,
+   53.4782
+  ]
+ }
+}

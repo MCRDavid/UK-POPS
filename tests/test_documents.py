@@ -226,12 +226,15 @@ def test_stock_wording_is_not_listed():
         "accessible.\n\n"
         "6) The site has good access to public transport.\n\n"
         "7) The viability report was uploaded to Public Access.\n\n"
+        "Can the site be seen from a public road, public footpath, bridleway or other public "
+        "land?\n\n"
         "8) The walkway shall be open to the public at all times."
     )
     found = documents.passages([text])
     assert [item["near"] for item in found if item["topic"] == "public access"] == [
         "numbered item 8"
     ]
+    assert not any("be seen from" in item["passage"] for item in found)
 
 
 def test_files_not_reached_wait_for_the_next_run(tmp_path):

@@ -4,6 +4,22 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-29 (morning): what the missed documents said
+
+- Read 651 of the documents the nightly runs had missed: 457 picked from the runs of 21 to
+  27 December and 194 left over on 28 December. 19 could not be read. The rest are mostly
+  drawings and were left.
+- No new place where a document requires public access was found.
+- Added the open space at The Ironworks, Crabtree Lane, Openshaw (142609/FO/2025), which is
+  being built. Its agreement has no terms on public access.
+- Shared routes at Furness Quay: added the first agreement for the site, of 25 August 2017,
+  which asked for the same free public access as the 2026 one.
+- Looked at and not added: Hilton Lane, Worsley (19/73971/FUL). Its open space is
+  allotments on land the council keeps.
+- The document reader no longer lists the application form question about whether the site
+  can be seen from a public road. It made up 71 of 1,689 passages.
+- Next: check the log of the 29 December run for "waiting for the next run".
+
 ## 2026-12-29 (early): nightly finder skips what was read by hand, and loses no documents
 
 - The owner asked whether the runs can skip applications already read. They already skipped

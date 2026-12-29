@@ -89,6 +89,7 @@ manchester,127538/FO/2020,2026-12-24,yes
 manchester,127881/FO/2020,2026-12-24,yes
 manchester,128191/FO/2020,2026-12-24,yes
 manchester,128851/NMC/2020,2026-12-24,yes
+manchester,129010/FO/2020,2026-12-29,yes
 manchester,130627/FO/2021,2026-12-23,yes
 manchester,130935/FO/2021,2026-12-24,yes
 manchester,131612/JO/2021,2026-12-23,yes
@@ -159,6 +160,7 @@ manchester,CDN/25/1143,2026-12-24,yes
 manchester,CDN/26/0294,2026-12-24,yes
 manchester,F00055,2026-12-23,yes
 manchester,F16509/LA,2026-12-23,yes
+manchester,OTH-2026-001982,2026-12-29,no
 manchester,PLA-2026-001341,2026-12-24,no
 manchester,PLA-2026-002004,2026-12-23,no
 manchester,PLA-2026-002005,2026-12-24,no
@@ -166,3 +168,5 @@ manchester,PLA-2026-002206,2026-12-24,no
 manchester,PLA-2026-002506,2026-12-23,no
 manchester,PLA-2026-002524,2026-12-23,no
 manchester,PLA-2026-002526,2026-12-24,no
+salford,19/73971/FUL,2026-12-29,yes
+salford,23/81601/DISCON,2026-12-29,yes

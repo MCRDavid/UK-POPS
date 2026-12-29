@@ -1,6 +1,6 @@
 {
  "about": "Nearest postcode, ward and stop, written by pipeline/places.py",
- "read": "2026-12-26",
+ "read": "2026-12-29",
  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (NaPTAN, Department for Transport). Contains Ordnance Survey data © Crown copyright and database right. Contains Royal Mail data © Royal Mail copyright and database right. Contains National Statistics data © Crown copyright and database right.",
  "places": {
   "bolton/central-street-river-croal": {
@@ -985,6 +985,16 @@
     "kind": "tram",
     "name": "Piccadilly",
     "metres": 810
+   }
+  },
+  "manchester/ironworks-open-space-crabtree-lane": {
+   "point": 3894385545,
+   "postcode": "M11 1AY",
+   "ward": "Clayton & Openshaw",
+   "stop": {
+    "kind": "tram",
+    "name": "Edge Lane",
+    "metres": 490
    }
   },
   "manchester/islington-wharf-canalside": {
