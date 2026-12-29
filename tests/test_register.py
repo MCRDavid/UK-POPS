@@ -8,6 +8,7 @@ import functools
 import http.server
 import json
 import os
+import re
 import shutil
 import threading
 from pathlib import Path
@@ -347,4 +348,223 @@ def test_backfill_state_is_saved_and_loaded(tmp_path):
 def test_the_config_walks_back_to_when_documents_begin():
     settings = register.Settings.load()
     assert settings.backfill_from == "2005-10-01"
-    assert 30 <= settings.backfill_window_days <= 366
+    # Long enough to reach back to the start in one search for a rare word.
+    assert settings.backfill_window_days >= 30
+
+
+def test_works_plans_and_planting_drawings_are_not_flagged():
+    def kind(description, date="2/3/2020"):
+        file = {"description": description, "date": date, "format": "PDF"}
+        return register.file_kind(file, "1/9/2020")
+
+    plan = "management or public realm plan"
+    for name in (
+        "Waste Management Plan.pdf",
+        "Construction Management Plan",
+        "Planting Plan Landscaping 1 of 4",
+        "SUPERSEDED - Landscape layout",
+    ):
+        assert kind(name) == ""
+    # Nor taken for a decision notice when dated on the day of the decision.
+    assert kind("Waste Management Plan.pdf", "1/9/2020") == ""
+    assert kind("Landscape Management Plan") == plan
+    assert kind("Public realm management and servicing plan") == plan
+    assert kind("Open space planting and management plan") == plan
+
+
+# ---------------------------------------------------------------------------------------
+# Skipping applications already read
+
+
+def test_applications_read_by_hand_come_from_the_list_and_the_space_files(tmp_path):
+    listed = tmp_path / "already-read.csv"
+    listed.write_text("council,reference,read\nexample,ex/1/2020,2026-12-22\n", encoding="utf-8")
+    spaces = tmp_path / "spaces" / "example"
+    spaces.mkdir(parents=True)
+    (spaces / "a-square.yaml").write_text(
+        "sources:\n"
+        "  s1: {kind: planning_application, planning_reference: EX/1/2020, checked: 2026-12-24}\n"
+        "  s2: {kind: planning_application, planning_reference: EX/2/2020, checked: 2026-12-20}\n"
+        "  s3: {kind: site_visit, checked: 2026-12}\n",
+        encoding="utf-8",
+    )
+    assert register.already_read(listed, tmp_path / "spaces") == {
+        "example": {
+            "EX/1/2020": datetime.date(2026, 12, 24),  # the later of the two days
+            "EX/2/2020": datetime.date(2026, 12, 20),
+        }
+    }
+
+
+def test_the_list_of_applications_read_by_hand_holds_references_only():
+    with register.ALREADY_READ.open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    assert rows and set(rows[0]) == {"council", "reference", "read"}
+    councils = {council for council, _ in register.registers()}
+    for row in rows:
+        assert row["council"] in councils
+        assert re.fullmatch(r"[A-Z0-9/-]+", row["reference"])
+        datetime.date.fromisoformat(row["read"])
+    assert len({(row["council"], row["reference"]) for row in rows}) == len(rows)
+
+
+def test_an_application_already_read_is_opened_again_only_once_decided():
+    by_hand = {"EX/1/2020": datetime.date(2026, 12, 24)}
+
+    def worth(entry, records=None, **extra):
+        return register.worth_opening("link", entry, records or {}, by_hand, **extra)
+
+    # Read by hand: decided before that, still undecided, then decided since.
+    assert not worth({"reference": "EX/1/2020", "decision_date": "1/9/2020"})
+    assert not worth({"reference": "EX/1/2020"})
+    assert worth({"reference": "EX/1/2020", "decision_date": "5/1/2027"})
+    # Never read, or a link whose entry could not be matched.
+    assert worth({"reference": "EX/2/2020", "decision_date": "1/9/2020"})
+    assert worth({})
+    # Read by an earlier run, before and after its decision.
+    undecided, decided = {"link": {"decided": False}}, {"link": {"decided": True}}
+    assert not worth({"reference": "EX/3/2020"}, undecided)
+    assert worth({"reference": "EX/3/2020", "decision_date": "5/1/2027"}, undecided)
+    assert worth({}, undecided, decided=True)  # a search that lists only decided ones
+    assert not worth({"reference": "EX/3/2020", "decision_date": "5/1/2027"}, decided)
+    assert not worth({}, {"link": {"status": "Final", "files": 3}}, decided=True)
+
+
+def test_each_link_is_matched_to_its_own_entry_in_the_results():
+    seen = {
+        "text": RESULTS,
+        "links": [
+            {"text": "EX/0002/2021", "href": "https://r.invalid/pr/s/detail/two"},
+            {"text": "More", "href": "https://r.invalid/pr/s/detail/three"},
+        ],
+    }
+    (first, two), (second, none) = register.listed_applications(seen, "r.invalid")
+    assert first.endswith("two") and two["status"] == "Closed"
+    assert second.endswith("three") and none == {}
+
+
+class FakeRegister:
+    """An invented register in memory: numbered applications, newest first, 25 to a page."""
+
+    def __init__(self, count, decisions=None):
+        self.decisions = decisions or {}
+        self.numbers = list(range(count, 0, -1))
+        self.opened = []
+        self.at = 0
+        self.url = "https://r.invalid/register"
+        self.first = self
+
+    def goto(self, url, **_):
+        self.url = url
+        if "/detail/" in url:
+            self.opened.append(int(url.rsplit("/", 1)[1]))
+
+    def locator(self, _):
+        return self
+
+    def fill(self, _):
+        self.at, self.url = 0, "https://r.invalid/register"
+
+    def press(self, _):
+        pass
+
+    def get_by_role(self, *_, **__):
+        return self
+
+    def click(self):
+        self.at += 25
+
+    def wait_for_load_state(self, *_, **__):
+        pass
+
+    def wait_for_timeout(self, _):
+        pass
+
+    def evaluate(self, _):
+        if "/detail/" in self.url:
+            number = self.opened[-1]
+            decided = self.decisions.get(number, "")
+            text = f"Application Reference\nEX/{number}\nDecision notice sent date\t{decided}\n"
+            return {"title": "", "text": text, "links": []}
+        shown = self.numbers[self.at : self.at + 25]
+        text = "Planning Applications\n"
+        for number in shown:
+            text += f"Reference\nEX/{number}\n"
+            if number in self.decisions:
+                text += f"Decision date\n{self.decisions[number]}\n"
+        text += f"Showing {self.at + 1} to {self.at + len(shown)} of {len(self.numbers)} results"
+        links = [{"text": f"EX/{n}", "href": f"https://r.invalid/pr/s/detail/{n}"} for n in shown]
+        return {"title": "", "text": text, "links": links}
+
+
+def search_once(page, state, day, by_hand=None):
+    settings = register.Settings(keywords=["square"], max_pages=1000)
+    register_url = "https://r.invalid/register"
+    return register.find(
+        settings,
+        page,
+        [("example", register_url)],
+        {"example": ["square"]},
+        state,
+        log=lambda _: None,
+        sleep=lambda _: None,
+        today=day,
+        by_hand={"example": by_hand or {}},
+    )
+
+
+def test_a_search_opens_only_applications_nobody_has_read(monkeypatch):
+    day = datetime.date(2026, 12, 29)
+    page = FakeRegister(4, {2: "5/1/2020", 3: "28/12/2026"})
+    read = dict.fromkeys(("EX/1", "EX/2", "EX/3"), datetime.date(2026, 12, 24))
+    result = search_once(page, register.State(), day, read)
+    # 1 is undecided and 2 was decided before it was read by hand; 3 was decided since.
+    assert page.opened == [4, 3]
+    assert result.skipped == 2 and result.skipped_by_hand == 2
+    assert "2 (2 of them read by hand)" in register.summary_text(result)
+
+
+def test_a_finished_search_stops_at_the_first_page_with_nothing_new():
+    state = register.State()
+    first = datetime.date(2026, 12, 29)
+    page = FakeRegister(60)
+    # recent_days is 0 in search_once, so give the walk a fortnight here.
+    settings = register.Settings(keywords=["square"], max_pages=1000)
+    settings.recent_days = 14
+    targets, terms = [("example", "https://r.invalid/register")], {"example": ["square"]}
+
+    def run(day):
+        # Without the recent decisions search, which the fake does not serve.
+        original, register._recent_searches = register._recent_searches, lambda *_: None
+        try:
+            return register.find(
+                settings,
+                page,
+                targets,
+                terms,
+                state,
+                log=lambda _: None,
+                sleep=lambda _: None,
+                today=day,
+            )
+        finally:
+            register._recent_searches = original
+
+    assert len(run(first).applications) == 60
+    assert state.walked == {"example|square": "2026-12-29"}
+    # The next night one new application is on top: one page of results is enough to find
+    # it, and the second page has nothing new, so the third is not opened.
+    page.numbers.insert(0, 61)
+    again = run(first + datetime.timedelta(days=1))
+    assert page.opened[-1] == 61 and len(again.applications) == 1
+    assert again.pages == 2 + 1 + 1  # the search, its second page and the application
+    # A fortnight later every page is read again.
+    later = run(first + datetime.timedelta(days=14))
+    assert later.pages == 2 + 2 and state.walked == {"example|square": "2027-01-12"}
+
+
+def test_when_each_search_was_last_finished_is_remembered(tmp_path):
+    state = register.State(walked={"example|square": "2026-12-29"})
+    path = tmp_path / "state.json"
+    state.save(path)
+    assert register.State.load(path).walked == state.walked

@@ -159,8 +159,8 @@ jobs:
     if: ${{ !cancelled() && needs.check.outputs.run == 'true' && inputs.area != 'Greater Manchester' }}
     runs-on: ubuntu-latest
     # The finder stops itself after 150 minutes (leads/config.yaml) and saves as it goes;
-    # then up to 250 documents, 1 second apart.
-    timeout-minutes: 240
+    # then the document reader stops itself after 90 minutes.
+    timeout-minutes: 300
     env:
       UKPOPS_CONTACT_EMAIL: ${{ secrets.UKPOPS_CONTACT_EMAIL }}
       CHROME_PATH: /usr/bin/google-chrome
@@ -189,6 +189,15 @@ jobs:
           key: register-state-${{ github.run_id }}
           restore-keys: register-state-
 
+      # Flagged documents earlier runs did not reach. A separate cache, so the one above
+      # keeps its contents.
+      - name: Restore the queue of documents to read
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/document-queue.csv
+          key: document-queue-${{ github.run_id }}
+          restore-keys: document-queue-
+
       - name: Search the councils' registers (one page at a time, 1 second apart)
         env:
           FRESH: ${{ inputs.fresh && '--fresh' || '' }}
@@ -200,7 +209,7 @@ jobs:
 
       # Tesseract reads scanned pages; pdftoppm (poppler) turns a page into an image first.
       - name: Install OCR tools for scanned documents
-        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv') != '' }}
+        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv', 'cache/document-queue.csv') != '' }}
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q tesseract-ocr poppler-utils
@@ -208,7 +217,7 @@ jobs:
       # Downloads each flagged PDF into memory only, lists one-sentence passages about
       # public access with their page and condition or clause, and keeps no copy.
       - name: Read the flagged documents (one at a time, 1 second apart)
-        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv') != '' }}
+        if: ${{ !cancelled() && hashFiles('leads/output/register-files.csv', 'cache/document-queue.csv') != '' }}
         run: |
           uv run python -m leads.documents --files leads/output/register-files.csv --out leads/output
           cat leads/output/document-summary.txt >> "$GITHUB_STEP_SUMMARY"
@@ -219,6 +228,13 @@ jobs:
         with:
           path: cache/register-state.json
           key: register-state-${{ github.run_id }}
+
+      - name: Remember which documents are still to read
+        if: ${{ !cancelled() && hashFiles('cache/document-queue.csv') != '' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: cache/document-queue.csv
+          key: document-queue-${{ github.run_id }}
 
       - name: Keep the review queue for 7 days (not the documents)
         if: ${{ !cancelled() }}

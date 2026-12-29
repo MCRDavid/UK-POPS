@@ -232,3 +232,70 @@ def test_stock_wording_is_not_listed():
     assert [item["near"] for item in found if item["topic"] == "public access"] == [
         "numbered item 8"
     ]
+
+
+def test_files_not_reached_wait_for_the_next_run(tmp_path):
+    pdf = make_pdf(NOTICE)
+    files = [row(url=f"https://register.invalid/{n}") for n in range(5)]
+    limited = settings()
+    limited.max_files = 2
+    result = documents.read_all(
+        files, lambda _: (200, pdf), limited, lambda _: None, lambda _: None
+    )
+    assert result.read == 2 and result.left == 3
+    assert result.waiting == files[2:]
+    queue = tmp_path / "cache" / "queue.csv"
+    documents.write_queue(result.waiting, queue)
+    new = tmp_path / "new.csv"
+    documents.write_queue([files[4], row(url="https://register.invalid/new")], new)
+    # The queue comes first, and a file in both lists is read once.
+    urls = [r["url"].rsplit("/", 1)[1] for r in documents.read_files_csv(queue, new)]
+    assert urls == ["2", "3", "4", "new"]
+    assert documents.read_files_csv(tmp_path / "none.csv") == []
+
+
+def test_the_time_limit_keeps_the_rest_for_the_next_run():
+    now = [0.0]
+
+    def fetch(_):
+        now[0] += 40
+        return 200, make_pdf(NOTICE)
+
+    files = [row(url=f"https://register.invalid/{n}") for n in range(4)]
+    limited = settings()
+    limited.max_minutes = 1
+    saved = []
+    result = documents.read_all(
+        files,
+        fetch,
+        limited,
+        lambda _: None,
+        lambda _: None,
+        clock=lambda: now[0],
+        progress=saved.append,
+    )
+    assert result.read == 2 and result.waiting == files[2:]
+    # Saved before each file, without that file, so one that crashes is not tried forever.
+    assert saved == [files[1:], files[2:]]
+
+
+def test_a_refusal_keeps_the_refused_file_and_the_rest():
+    files = [row(url=f"https://register.invalid/{n}") for n in range(3)]
+    result = documents.read_all(
+        files, lambda _: (429, b""), settings(), lambda _: None, lambda _: None
+    )
+    assert result.waiting == files and result.left == 3
+
+
+def test_plans_about_managing_a_space_are_read_before_drawings():
+    plan = "management or public realm plan"
+    assert documents.reading_order(row(kind="legal agreement")) == 0
+    assert documents.reading_order(row(kind="decision notice")) == 1
+    assert documents.reading_order(row(kind=plan, description="Landscape Management Plan")) == 2
+    assert documents.reading_order(row(kind=plan, description="Landscape layout")) == 3
+
+
+def test_the_config_keeps_the_reader_inside_the_job():
+    config = documents.Settings.load(documents.CONFIG)
+    assert config.gap_seconds >= documents.MIN_GAP_SECONDS
+    assert 0 < config.max_minutes <= 120

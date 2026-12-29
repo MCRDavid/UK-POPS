@@ -8,7 +8,9 @@ search term from leads/config.yaml (and any application references given) into t
 register's quick search (after an advanced search for each term among applications decided
 in the last recent_days days), opens each planning application found, reads its details and
 its list of files, and flags the files most likely to matter: the decision notice, any
-section 106 or other legal agreement, and management or public realm plans. It writes a
+section 106 or other legal agreement, and management or public realm plans. Applications
+already read, by an earlier run or by hand (leads/already-read.csv and the applications the
+space files cite), are not opened again unless they have been decided since. It writes a
 review queue to leads/output/ (gitignored): register-applications.csv,
 register-files.csv and register-summary.txt. It does not download the files.
 
@@ -50,6 +52,8 @@ from pipeline.validate import load_yaml
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "leads" / "config.yaml"
 COUNCILS = ROOT / "data" / "councils"
+SPACES = ROOT / "data" / "spaces"
+ALREADY_READ = ROOT / "leads" / "already-read.csv"
 STATE = ROOT / "cache" / "register-state.json"
 VERSION = "0.1.0"
 MIN_GAP_SECONDS = 1
@@ -100,6 +104,17 @@ FILE_KINDS = (
 )
 # Files never flagged: emails and comments can hold personal data.
 NEVER_FLAG = re.compile(r"\.eml\b|comment|representation|objection|letter from", re.I)
+# Plans about building works, waste, traffic or wildlife, planting drawings and superseded
+# plans say nothing about public use, so they are not flagged unless their name also says
+# they are about public space. In the seven runs to 27 December 2026 plans of every kind
+# made up 1,560 of the 3,643 PDFs flagged, and only 20 of them were reached.
+NOT_ABOUT_PUBLIC_USE = re.compile(
+    r"construction|\bC?EMP\b|\bCMP\b|demolition|waste|refuse|servicing|deliver(?:y|ies)|"
+    r"traffic|travel plan|transport|noise|acoustic|dust|drainage|asbestos|ecolog|biodiversity|"
+    r"habitat|invasive|arboricultur|\btrees?\b|planting|superseded|consultation response",
+    re.I,
+)
+ABOUT_PUBLIC_USE = re.compile(r"public (?:realm|access|open space|space)|open space", re.I)
 FILE_ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\t(.*?)\t(Download \((\w+), ([^)]+)\))\s*$")
 BOT_CHECK = re.compile(
     r"verify (that )?you are (a )?human|are you a robot|captcha|access denied|"
@@ -243,11 +258,26 @@ def file_kind(file: dict, decision_date: str = "") -> str:
         return ""
     for kind, pattern in FILE_KINDS:
         if pattern.search(description):
+            if (
+                kind == "management or public realm plan"
+                and NOT_ABOUT_PUBLIC_USE.search(description)
+                and not ABOUT_PUBLIC_USE.search(description)
+            ):
+                return ""
             return kind
     # Some decision notices are named only by a number; the date gives them away.
     if decision_date and _day(file["date"]) == _day(decision_date) and file["format"] == "PDF":
         return "decision notice (by date)"
     return ""
+
+
+def date_of(value: str) -> datetime.date | None:
+    """A date as the registers show it (day/month/year), or None if there is none."""
+    day = _day(value or "")
+    try:
+        return datetime.date(*day) if day else None
+    except ValueError:
+        return None
 
 
 def decision_date_of(details: dict[str, str]) -> str:
@@ -297,7 +327,8 @@ class Settings:
 
 @dataclass
 class State:
-    """What earlier runs did. records: record address -> {"status", "files"}.
+    """What earlier runs did. records: record address -> {"status", "files", "decided"},
+    where decided says whether the application had a decision when it was read.
     pending: council -> application references still to look up (from other finders'
     review queues), kept until they are read, so a capped run carries on next time."""
 
@@ -307,6 +338,8 @@ class State:
     looked_up: list[str] = field(default_factory=list)
     # "council|term" -> the result page the next run starts on (1 is the first).
     cursors: dict[str, int] = field(default_factory=dict)
+    # "council|term" -> the day a keyword search last reached its last results page.
+    walked: dict[str, str] = field(default_factory=dict)
     # "council|term" -> {"end": the last valid date of the next window (or "done"),
     # "days": its length}.
     backfill: dict[str, dict] = field(default_factory=dict)
@@ -321,6 +354,7 @@ class State:
             pending=data.get("pending", {}),
             looked_up=data.get("looked_up", []),
             cursors=data.get("cursors", {}),
+            walked=data.get("walked", {}),
             backfill=data.get("backfill", {}),
         )
 
@@ -331,6 +365,7 @@ class State:
             "pending": self.pending,
             "looked_up": self.looked_up,
             "cursors": self.cursors,
+            "walked": self.walked,
             "backfill": self.backfill,
         }
         path.write_text(json.dumps(data, indent=1, sort_keys=True), encoding="utf-8")
@@ -347,12 +382,64 @@ class State:
             self.looked_up += [f"{council}/{r}" for r in new]
 
 
+def already_read(
+    listed: Path = ALREADY_READ, spaces: Path = SPACES
+) -> dict[str, dict[str, datetime.date]]:
+    """Applications read outside these runs: council -> reference -> the day it was read.
+
+    They come from two places: leads/already-read.csv (read by hand and not used) and the
+    planning applications that the space files cite, with the day each was checked."""
+    found: dict[str, dict[str, datetime.date]] = {}
+
+    def add(council: str, reference: str, day: datetime.date) -> None:
+        read = found.setdefault(council, {})
+        key = reference.strip().upper()
+        read[key] = max(day, read.get(key, day))
+
+    if listed.exists():
+        with listed.open(newline="", encoding="utf-8") as handle:
+            for row in csv.DictReader(handle):
+                add(row["council"], row["reference"], datetime.date.fromisoformat(row["read"]))
+    for path in sorted(spaces.glob("*/*.yaml")):
+        for source in (load_yaml(path) or {}).get("sources", {}).values():
+            if source.get("planning_reference") and len(str(source["checked"])) == 10:
+                day = datetime.date.fromisoformat(str(source["checked"]))
+                add(path.parent.name, source["planning_reference"], day)
+    return found
+
+
+def worth_opening(
+    link: str,
+    listed: dict,
+    records: dict[str, dict],
+    by_hand: dict[str, datetime.date],
+    decided: bool = False,
+) -> bool:
+    """False for an application already read, unless it has been decided since.
+
+    listed is its entry in the search results; decided is True when the search itself only
+    lists decided applications."""
+    decision = date_of(listed.get("decision_date", ""))
+    record = records.get(link)
+    if record is not None:
+        # The decision notice and any agreement are new since an application was read
+        # before its decision. Entries from before 25 December 2026 have no "decided" and
+        # are taken as read after it.
+        return not record.get("decided", True) and (decided or decision is not None)
+    read = by_hand.get(listed.get("reference", "").upper())
+    if read is None:
+        return True
+    return decision is not None and decision > read
+
+
 @dataclass
 class Result:
     applications: list[dict] = field(default_factory=list)
     files: list[dict] = field(default_factory=list)
     pages: int = 0
     skipped: int = 0
+    # Of those skipped, how many were read by hand rather than by an earlier run.
+    skipped_by_hand: int = 0
     stopped: str = ""
     capped: bool = False
     pending: int = 0
@@ -405,7 +492,8 @@ def summary_text(result: Result) -> str:
         "Council register lead finder. Leads only: never evidence.",
         f"Pages opened: {result.pages}",
         f"Applications read: {len(result.applications)}",
-        f"Applications skipped as unchanged since an earlier run: {result.skipped}",
+        f"Applications skipped as already read: {result.skipped} "
+        f"({result.skipped_by_hand} of them read by hand)",
         f"Files flagged for reading: {len(result.files)}",
         f"References still to look up next time: {result.pending}",
         *result.notes,
@@ -500,6 +588,14 @@ def _record_links(seen: dict, host: str) -> list[str]:
         if wanted and href not in links:
             links.append(href)
     return links
+
+
+def listed_applications(seen: dict, host: str) -> list[tuple[str, dict]]:
+    """The record links on a results page, each with its entry in the results (its
+    reference, status and decision date), or {} if no entry matches the link."""
+    entries = {item["reference"].upper(): item for item in parse_results(seen["text"])}
+    names = {link["href"]: link["text"].strip().upper() for link in seen["links"] if link["text"]}
+    return [(link, entries.get(names.get(link, ""), {})) for link in _record_links(seen, host)]
 
 
 def read_record(browser: Browser, council: str, url: str, found_by: str, state: State) -> None:
@@ -666,62 +762,84 @@ def search_order(
     return first + rest
 
 
-def _recent_searches(browser, settings, targets, since, state, result, log, progress) -> None:
+class Reader:
+    """Opens the applications a search listed, except those already read."""
+
+    def __init__(self, browser, settings, state, by_hand, log, progress):
+        self.browser = browser
+        self.settings = settings
+        self.state = state
+        self.by_hand = by_hand
+        self.log = log
+        self.progress = progress
+
+    def new(self, council: str, listed: list[tuple[str, dict]], decided: bool = False) -> list:
+        """The listed applications worth opening."""
+        by_hand = self.by_hand.get(council, {})
+        return [
+            (link, entry)
+            for link, entry in listed
+            if worth_opening(link, entry, self.state.records, by_hand, decided)
+        ]
+
+    def read(
+        self,
+        council: str,
+        listed: list[tuple[str, dict]],
+        found_by: str,
+        decided: bool = False,
+        always: bool = False,
+    ) -> None:
+        result = self.browser.result
+        for link, entry in listed:
+            # Checked one at a time: an application can be listed twice in one search.
+            if not always and not self.new(council, [(link, entry)], decided):
+                result.skipped += 1
+                result.skipped_by_hand += link not in self.state.records
+                continue
+            read_record(self.browser, council, link, found_by, self.state)
+            latest = result.applications[-1]
+            self.log(
+                f"[page {result.pages}/{self.settings.max_pages}] {council} "
+                f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
+                f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
+                f"Read so far: {len(result.applications)}."
+            )
+            if self.progress:
+                self.progress(result)
+
+
+def _add_new(records: list[tuple[str, dict]], page: list[tuple[str, dict]]) -> None:
+    have = {link for link, _ in records}
+    records += [(link, entry) for link, entry in page if link not in have]
+
+
+def _recent_searches(browser, settings, targets, since, reader, log) -> None:
     """Each keyword among applications decided since a date: few results, nearly all new."""
+    result = browser.result
     for council, url in targets:
         host = urlsplit(url).netloc
         for term in settings.keywords:
             seen = browser.open(recent_search_url(url, term, since))
-            records: list[str] = []
+            records: list[tuple[str, dict]] = []
             for read in range(max(1, settings.results_pages_per_search)):
                 if read:
                     seen = browser.click("Next")
-                links = _record_links(seen, host)[: settings.max_results_per_search]
-                records += [link for link in links if link not in records]
+                _add_new(
+                    records, listed_applications(seen, host)[: settings.max_results_per_search]
+                )
                 if _last_results_page(seen):
                     break
             log(
                 f"[page {result.pages}] recent decisions: {council} | {term} | decided since "
                 f"{since.isoformat()}: {len(records)} planning application(s) listed."
             )
-            for link in records:
-                # Read again if an earlier run read it before its decision: the decision
-                # notice and any agreement are new since then. Older entries have no
-                # "decided" and are taken as read after their decision.
-                if state.records.get(link, {}).get("decided", link in state.records):
-                    result.skipped += 1
-                    continue
-                read_record(browser, council, link, f"{term} (recent)", state)
-                latest = result.applications[-1]
-                log(
-                    f"[page {result.pages}/{settings.max_pages}] {council} "
-                    f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
-                    f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
-                    f"Read so far: {len(result.applications)}."
-                )
-                if progress:
-                    progress(result)
+            reader.read(council, records, f"{term} (recent)", decided=True)
 
 
-def _read_listed(browser, settings, council, records, found_by, state, result, log, progress):
-    for link in records:
-        if link in state.records:
-            result.skipped += 1
-            continue
-        read_record(browser, council, link, found_by, state)
-        latest = result.applications[-1]
-        log(
-            f"[page {result.pages}/{settings.max_pages}] {council} "
-            f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
-            f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
-            f"Read so far: {len(result.applications)}."
-        )
-        if progress:
-            progress(result)
-
-
-def _backfill(browser, settings, targets, today, state, result, log, progress, rng) -> None:
+def _backfill(browser, settings, targets, today, reader, log, progress, rng) -> None:
     """Older applications, one window of valid dates at a time, newest first."""
+    result, state = browser.result, reader.state
     oldest = datetime.date.fromisoformat(settings.backfill_from)
     work = [(council, url, term) for council, url in targets for term in settings.keywords]
     rng.shuffle(work)
@@ -741,17 +859,15 @@ def _backfill(browser, settings, targets, today, state, result, log, progress, r
                 entry = next_window(entry, total, oldest, settings.backfill_window_days)
                 state.backfill[key] = entry
                 continue
-            records = list(_record_links(seen, host))
+            records = listed_applications(seen, host)
             while not _last_results_page(seen):
                 seen = browser.click("Next")
-                records += [link for link in _record_links(seen, host) if link not in records]
+                _add_new(records, listed_applications(seen, host))
             log(
                 f"[page {result.pages}] older applications: {council} | {term} | valid "
                 f"{start.isoformat()} to {end.isoformat()}: {total} listed."
             )
-            _read_listed(
-                browser, settings, council, records, f"{term} (older)", state, result, log, progress
-            )
+            reader.read(council, records, f"{term} (older)")
             # Only once the window is read, so a stopped run reads it again next time.
             entry = next_window(entry, total, oldest, settings.backfill_window_days)
             state.backfill[key] = entry
@@ -772,9 +888,12 @@ def find(
     progress: Callable[[Result], None] | None = None,
     clock: Callable[[], float] = time.monotonic,
     today: datetime.date | None = None,
+    by_hand: dict[str, dict[str, datetime.date]] | None = None,
 ) -> Result:
     result = Result()
     browser = Browser(page, settings, result, log, sleep, clock)
+    reader = Reader(browser, settings, state, by_hand or {}, log, progress)
+    day = today or datetime.date.today()
     searches = [(council, url, term) for council, url in targets for term in terms.get(council, [])]
     searches = search_order(searches, set(always), rng or random.Random())
     log(
@@ -784,8 +903,8 @@ def find(
     )
     try:
         if settings.recent_days:
-            since = (today or datetime.date.today()) - datetime.timedelta(settings.recent_days)
-            _recent_searches(browser, settings, targets, since, state, result, log, progress)
+            since = day - datetime.timedelta(settings.recent_days)
+            _recent_searches(browser, settings, targets, since, reader, log)
         for number, (council, url, term) in enumerate(searches, start=1):
             host = urlsplit(url).netloc
             reference = term in always
@@ -793,6 +912,11 @@ def find(
             # A reference search reads its first page only. A keyword search carries on
             # from where the last run stopped.
             start = 1 if reference else max(1, state.cursors.get(cursor_key, 1))
+            # Results come newest first, so when every page was read lately this run stops
+            # at the first page with nothing new on it. Every page is read again after
+            # recent_days, to catch older applications decided in the meantime.
+            oldest_walk = (day - datetime.timedelta(settings.recent_days)).isoformat()
+            top_only = start == 1 and state.walked.get(cursor_key, "") > oldest_walk
             browser.open(url)
             seen = browser.search(term)
             results_page = 1
@@ -804,41 +928,31 @@ def find(
             # Collect the record links from this run's result pages first, then read the
             # records: reading a record leaves the results, and going back costs pages.
             pages_to_read = 1 if reference else max(1, settings.results_pages_per_search)
-            records: list[str] = []
+            records: list[tuple[str, dict]] = []
             for read in range(pages_to_read):
                 if read:
                     seen = browser.click("Next")
                     results_page += 1
                 listed = parse_results(seen["text"])
-                links = _record_links(seen, host)[: settings.max_results_per_search]
-                records += [link for link in links if link not in records]
+                links = listed_applications(seen, host)[: settings.max_results_per_search]
+                _add_new(records, links)
                 log(
                     f"[page {result.pages}] search {number} of {len(searches)}: {council} | "
                     f"{term} | results page {results_page}: {len(listed)} planning "
                     f"application(s) listed."
                 )
                 last = _last_results_page(seen)
-                if last:
+                nothing_new = top_only and not reader.new(council, links)
+                if last or nothing_new:
                     break
-            for link in records:
-                # Keyword searches skip records read before. A reference search is for a
-                # lead that is new or changed (for example new documents), so it is read.
-                if link in state.records and not reference:
-                    result.skipped += 1
-                    continue
-                read_record(browser, council, link, term, state)
-                latest = result.applications[-1]
-                log(
-                    f"[page {result.pages}/{settings.max_pages}] {council} "
-                    f"{latest['reference']} ({latest['site_address'] or 'address not found'}): "
-                    f"{latest['files']} file(s), {latest['flagged_files']} flagged. "
-                    f"Read so far: {len(result.applications)}."
-                )
-                if progress:
-                    progress(result)
+            # Keyword searches skip applications already read. A reference search is for a
+            # lead that is new or changed (for example new documents), so it is read.
+            reader.read(council, records, term, always=reference)
             # Only once its records are read, so a stopped run reads them next time.
             if not reference:
-                state.cursors[cursor_key] = 1 if last else results_page + 1
+                state.cursors[cursor_key] = 1 if last or nothing_new else results_page + 1
+                if last:
+                    state.walked[cursor_key] = day.isoformat()
             if reference and term in state.pending.get(council, []):
                 state.pending[council].remove(term)
         if settings.backfill_from:
@@ -846,9 +960,8 @@ def find(
                 browser,
                 settings,
                 targets,
-                today or datetime.date.today(),
-                state,
-                result,
+                day,
+                reader,
                 log,
                 progress,
                 rng or random.Random(),
@@ -923,6 +1036,7 @@ def main(argv: list[str] | None = None) -> int:
             always,
             log,
             progress=save_as_we_go,
+            by_hand=already_read(),
         )
         browser.close()
     state.save(args.state)
