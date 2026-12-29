@@ -460,6 +460,7 @@ class FakeRegister:
         self.at = 0
         self.url = "https://r.invalid/register"
         self.first = self
+        self.record_shows_decision = True
 
     def goto(self, url, **_):
         self.url = url
@@ -490,7 +491,7 @@ class FakeRegister:
     def evaluate(self, _):
         if "/detail/" in self.url:
             number = self.opened[-1]
-            decided = self.decisions.get(number, "")
+            decided = self.decisions.get(number, "") if self.record_shows_decision else ""
             text = f"Application Reference\nEX/{number}\nDecision notice sent date\t{decided}\n"
             return {"title": "", "text": text, "links": []}
         shown = self.numbers[self.at : self.at + 25]
@@ -529,6 +530,16 @@ def test_a_search_opens_only_applications_nobody_has_read():
     assert page.opened == [4, 3]
     assert result.skipped == 2 and result.skipped_by_hand == 2
     assert "2 (2 of them read by hand)" in register.summary_text(result)
+
+
+def test_a_decision_shown_only_in_the_results_is_remembered():
+    page = FakeRegister(1, {1: "28/12/2026"})
+    page.record_shows_decision = False
+    state = register.State()
+    day = datetime.date(2026, 12, 29)
+    search_once(page, state, day)
+    search_once(page, state, day + datetime.timedelta(days=1))
+    assert page.opened == [1]
 
 
 def test_a_finished_search_stops_at_the_first_page_with_nothing_new():

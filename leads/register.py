@@ -799,6 +799,10 @@ class Reader:
                 result.skipped_by_hand += link not in self.state.records
                 continue
             read_record(self.browser, council, link, found_by, self.state)
+            if decided or date_of(entry.get("decision_date", "")):
+                # The results say it is decided, even if its own page shows no date for the
+                # decision, so it is not opened again every night.
+                self.state.records[link]["decided"] = True
             latest = result.applications[-1]
             self.log(
                 f"[page {result.pages}/{self.settings.max_pages}] {council} "
