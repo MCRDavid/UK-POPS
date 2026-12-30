@@ -4,6 +4,18 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2026-12-30: first night run that skips what was read by hand
+
+- The run of 29 December finished: 1,200 pages, 397 applications read (321 the night
+  before) and 1,588 skipped. None was opened again only because it had been read by hand.
+  Four read by hand were opened, all because PlanIt had listed them again.
+- No documents were lost: 489 PDFs read, 2 could not be read, none left waiting.
+- The keyword searches used 93 pages of results. They should need about 36 from the next
+  run, because all of them have now been walked to their last page.
+- Baring Street riverside walkway, Mayfield: the agreement for the new permission shows who
+  owns the site. It has no terms on public access.
+- Manchester New Square: added the management plan the council approved in August 2020.
+
 ## 2026-12-29 (morning): what the missed documents said
 
 - Read 651 of the documents the nightly runs had missed: 457 picked from the runs of 21 to

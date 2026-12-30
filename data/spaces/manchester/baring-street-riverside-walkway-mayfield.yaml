@@ -14,9 +14,8 @@ location:
     itself is not mapped yet
   accuracy: nearby
 ownership:
-  type: private
-  how_known: applicant
-  sources: [s3]
+  type: public_private_partnership
+  sources: [s7, s8]
 access:
   basis: unknown
   step_free_note: Condition 27 of the 2026 permission asks for full disabled access to all areas of public realm
@@ -76,17 +75,36 @@ sources:
     planning_reference: 145635/FO/2026
     clause: Sections 1 and 2 (planning history and proposed development)
     checked: 2026-12-24
+  s7:
+    kind: s106_agreement
+    title: Section 106 agreement for 145635/FO/2026 (filed 16 December 2026)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000g7ggrIAA
+    planning_reference: 145635/FO/2026
+    clause: Recital B (freehold owner), Schedule 1 (the site) and Schedule 3 (the owner's covenants)
+    checked: 2026-12-30
+  s8:
+    kind: management_plan
+    title: Mayfield Estate Management Strategy, June 2022 (approved under CDN/22/0627)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000QNq9PIAT
+    planning_reference: CDN/22/0627
+    clause: Section 2 (background) and section 4 (freehold and leasehold)
+    checked: 2026-12-30
 verification:
   level: unverified
-  last_reviewed: 2026-12-24
+  last_reviewed: 2026-12-30
 summary: >-
   A walkway beside the River Medlock with new public realm, planned with an office
-  building called The Poulton between Baring Street, Mayfield Park and the Mancunian Way.
-  The council approved a nine storey building on 18 September 2023 (137263/FO/2023). A
-  taller version, with 11 storeys, was approved on 16 December 2026 (145635/FO/2026). Its
-  covering letter lists public realm and a riverside walkway as part of the scheme. The
-  2023 officer report refers to the area's development framework, which asks for
-  buildings to be set back from the river to leave a generous public walkway. No source
-  was found that says work has started. A company made both applications. The Republic, an
-  office being built nearby, is a separate scheme. Mayfield Park, next to the site, has
-  its own page.
+  building called The Poulton between Baring Street, Mayfield Park and the Mancunian
+  Way. The council approved a nine storey building on 18 September 2023
+  (137263/FO/2023). A taller version, with 11 storeys, was approved on 16 December 2026
+  (145635/FO/2026). Its covering letter lists public realm and a riverside walkway as
+  part of the scheme. The section 106 agreement (a legal agreement tied to the
+  permission) says the Mayfield partnership's company owns the site. The partnership
+  joins the council, public transport bodies and a developer. The agreement deals only
+  with a fee for checking wildlife gains and has no terms on public access. The 2023
+  officer report refers to the area's development framework, which asks for buildings to
+  be set back from the river to leave a generous public walkway. No source was found
+  that says work has started. The Republic, an office being built nearby, is a separate
+  scheme. Mayfield Park, next to the site, has its own page.
