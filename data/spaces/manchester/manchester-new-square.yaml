@@ -18,8 +18,8 @@ location:
 ownership:
   type: private
   how_known: applicant
-  manager: An on-site team, as described in the application
-  sources: [s3, s2]
+  manager: An on-site team, as described in the approved management plan
+  sources: [s3, s2, s6]
 access:
   basis: unknown
   step_free_note: >-
@@ -69,14 +69,34 @@ sources:
     publisher: OpenStreetMap contributors (ODbL 1.0)
     url: https://www.openstreetmap.org/#map=18/53.47612/-2.23750
     checked: 2026-12-24
+  s6:
+    kind: management_plan
+    title: Residential management plan for Manchester New Square (application CDN/19/1016)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PuiL2IAJ
+    planning_reference: CDN/19/1016
+    clause: Public Square
+    checked: 2026-12-30
+  s7:
+    kind: decision_notice
+    title: Decision on details for 114585/FO/2016 (application CDN/19/1016)
+    publisher: Manchester City Council (planning register)
+    url: https://arcusbe.manchester.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000PtEKBIA3
+    planning_reference: CDN/19/1016
+    clause: Condition 11 (residential management plan)
+    document_date: 2020-08-24
+    checked: 2026-12-30
 verification:
   level: unverified
-  last_reviewed: 2026-12-24
+  last_reviewed: 2026-12-30
 summary: >-
   A public space among three blocks of flats on Princess Street and Whitworth Street,
   beside the Rochdale Canal. The council approved the homes and a new public space on 9
   March 2017 (114585/FO/2016). The architects list the scheme, with its landscaped
-  square, as finished in 2021. Condition 10 asks for a strategy for looking after the
+  square, as finished in 2021. A management plan the council approved on 24 August 2020
+  calls it a public square, kept in good repair for residents and the general public. It
+  says the on-site team checks the square, clears litter and enforces any rules for its
+  use. It gives no opening hours. Condition 10 asks for a strategy for looking after the
   space that stays in force for good, and the council approved the details on 11
-  February 2021 (CDN/20/0408). The covering letter said an on-site team would manage the
-  area. Condition 20 asks for full disabled access to the public realm.
+  February 2021 (CDN/20/0408). Condition 20 asks for full disabled access to the public
+  realm.
