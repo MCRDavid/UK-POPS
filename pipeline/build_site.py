@@ -70,6 +70,9 @@ DISCLAIMER = (
     'not legal advice. Everything is provided "as is", with no warranty. Always follow '
     "the signs and rules on site."
 )
+# The code in the "HTML tag" that Google Search Console gives the owner, to show who runs the
+# site. Public by design and only on the home page; empty leaves the tag out.
+GOOGLE_SITE_VERIFICATION = ""
 PRIVACY_UPDATED = "24 December 2026"
 # Our own facts (the space and council files, spaces.geojson, spaces.csv) are under CC BY-NC
 # 4.0 (address and name read on creativecommons.org, 21 December 2026). Points and outlines
@@ -131,14 +134,20 @@ def csp(outside_host: str | None) -> str:
 # its description. The 404 page is served for any missing address, at any depth, so it
 # links from the site's root path instead of relative to its own folder.
 PAGES = [
-    ("index.html.j2", "", None, DESCRIPTION),
+    ("index.html.j2", "", "Map of privately owned public spaces, Greater Manchester", DESCRIPTION),
     (
         "pages/spaces.html.j2",
         "spaces/",
-        "All spaces",
+        "List of privately owned public spaces",
         "Every privately owned public space listed so far, by council, with filters.",
     ),
-    ("pages/about.html.j2", "about/", "About", "What UK-POPS is and how it checks facts."),
+    (
+        "pages/about.html.j2",
+        "about/",
+        "About privately owned public spaces (POPS)",
+        "What a privately owned public space (POPS) is, what UK-POPS covers and how each fact is "
+        "checked against published documents.",
+    ),
     (
         "pages/privacy.html.j2",
         "privacy/",
@@ -178,8 +187,8 @@ PAGES = [
     (
         "pages/data.html.j2",
         "data/",
-        "Download the data",
-        "Every space as GeoJSON and CSV, free to reuse for non-commercial purposes.",
+        "Download data on privately owned public spaces",
+        "Every space on UK-POPS as GeoJSON and CSV, free to reuse for non-commercial purposes.",
     ),
 ]
 
@@ -649,6 +658,30 @@ def intro(summary: str) -> str:
     return first[:INTRO_LENGTH].rsplit(" ", 1)[0].rstrip(",;:") + "..."
 
 
+def sentences(text: str) -> list[str]:
+    ends = [match.end() for match in SENTENCE_END.finditer(text)] + [len(text)]
+    return [text[start:end].strip() for start, end in zip([0, *ends[:-1]], ends, strict=True)]
+
+
+SEARCH_LENGTH = 160  # about as much as a search result shows
+
+
+def search_description(summary: str) -> str:
+    """What search results and shared links say about a space: its intro, then as many more
+    whole sentences as fit."""
+    found = intro(summary)
+    for sentence in sentences(summary)[1:]:
+        if len(found) + 1 + len(sentence) > SEARCH_LENGTH:
+            break
+        found += f" {sentence}"
+    return found
+
+
+def search_title(name: str, council: str) -> str:
+    """A space's name with its area, unless the name already says it."""
+    return name if council.lower() in name.lower() else f"{name}, {council}"
+
+
 # Said on the map's card and the space's page when the point is not on the space itself.
 LOCATION_NOTES = {
     "nearby": "The point on the map is beside this space, not on it.",
@@ -943,13 +976,7 @@ def paragraphs(summary: str) -> list[str]:
     """A summary split between sentences into short paragraphs, which are easier to read on
     a phone. No words change."""
     found: list[str] = []
-    start = 0
-    ends = [match.end() for match in SENTENCE_END.finditer(summary)] + [len(summary)]
-    sentences = []
-    for end in ends:
-        sentences.append(summary[start:end].strip())
-        start = end
-    for sentence in sentences:
+    for sentence in sentences(summary):
         if found and len(found[-1]) + len(sentence) <= PARAGRAPH_LENGTH:
             found[-1] += f" {sentence}"
         else:
@@ -1155,8 +1182,77 @@ def environment() -> Environment:
     return env
 
 
-def sitemap(paths: list[str]) -> str:
-    urls = "".join(f"  <url><loc>{SITE_URL}{path}</loc></url>\n" for path in paths)
+def last_reviewed(spaces: list[Space]) -> date | None:
+    return max((space.verification.last_reviewed for space in spaces), default=None)
+
+
+def breadcrumbs(*trail: tuple[str, str]) -> dict:
+    """The page's place in the site, as (name, path) pairs, for search engines (Google's
+    "Breadcrumb" structured data page, read 1 January 2027)."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": number, "name": name, "item": f"{SITE_URL}{path}"}
+            for number, (name, path) in enumerate(trail, start=1)
+        ],
+    }
+
+
+def dataset_details(spaces: list[Space]) -> dict:
+    """The downloads, for dataset search engines (blueprint section 6.5; Google's "Dataset"
+    structured data page, read 1 January 2027). Two datasets, as each has its own licence."""
+
+    def dataset(name, description, licence, creator, files):
+        return {
+            "@type": "Dataset",
+            "name": name,
+            "description": description,
+            "url": f"{SITE_URL}data/",
+            "license": licence,
+            "creator": {"@type": "Organization", **creator},
+            "isAccessibleForFree": True,
+            "spatialCoverage": {"@type": "Place", "name": "Greater Manchester, England"},
+            "distribution": [
+                {
+                    "@type": "DataDownload",
+                    "encodingFormat": kind,
+                    "contentUrl": f"{SITE_URL}data/{file}",
+                }
+                for file, kind in files
+            ],
+        }
+
+    facts = dataset(
+        "Privately owned public spaces in Greater Manchester",
+        "Places that look public but may be on private land: for each one, its type, whether it "
+        "is open, who owns it and what keeps it open to the public, where published documents "
+        "say so.",
+        DATA_LICENCE_URL,
+        {"name": SITE_NAME, "url": SITE_URL},
+        [("spaces.csv", "text/csv"), ("spaces.geojson", "application/geo+json")],
+    )
+    if newest := last_reviewed(spaces):
+        facts["dateModified"] = newest.isoformat()
+    shapes = dataset(
+        "Points and outlines of privately owned public spaces, from OpenStreetMap",
+        "The points and outlines of the spaces listed on UK-POPS that were placed from "
+        "OpenStreetMap, each with the id of its space and the OpenStreetMap objects used.",
+        OSM_LICENCE_URL,
+        {"name": "OpenStreetMap contributors", "url": "https://www.openstreetmap.org/copyright"},
+        [("osm-geometry.geojson", "application/geo+json")],
+    )
+    return {"@context": "https://schema.org", "@graph": [facts, shapes]}
+
+
+def sitemap(pages: dict[str, date | None]) -> str:
+    """Every page, with the day its facts were last reviewed where it has one."""
+    urls = "".join(
+        f"  <url><loc>{SITE_URL}{path}</loc>"
+        + (f"<lastmod>{changed.isoformat()}</lastmod>" if changed else "")
+        + "</url>\n"
+        for path, changed in pages.items()
+    )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1245,6 +1341,7 @@ def build(
         "site_name": SITE_NAME,
         "site_url": SITE_URL,
         "repository": REPOSITORY_URL,
+        "google_site_verification": GOOGLE_SITE_VERIFICATION,
         "disclaimer": DISCLAIMER,
         "csp": csp(None if offline_style else TILE_HOST),
         "privacy_updated": PRIVACY_UPDATED,
@@ -1330,7 +1427,8 @@ def build(
     common["fingerprint"] = fingerprint(out)
     stamp_scripts(out / "assets" / "js", common["fingerprint"])
 
-    written = []
+    written: dict[str, date | None] = {}
+    lists_spaces = {"", "spaces/", "data/"}
     for template, path, title, description in PAGES:
         root = "../" * path.count("/") or "./"
         html = env.get_template(template).render(
@@ -1339,26 +1437,32 @@ def build(
             root=root,
             title=title,
             description=description,
+            structured=dataset_details(spaces) if path == "data/" else None,
             spaces=spaces,
             by_council=by_council,
             first_list=first_list(spaces, checked.points),
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
-        written.append(path)
+        written[path] = last_reviewed(spaces) if path in lists_spaces else None
     template = env.get_template("pages/space.html.j2")
     for space in spaces:
         path = space_path(space)
+        council = councils[space.council]
+        short = council_short(council.name)
         html = template.render(
             **common,
             path=path,
             root="../" * path.count("/"),
-            title=space.name,
-            description=intro(space.summary),
+            title=search_title(space.name, short),
+            description=search_description(space.summary),
+            structured=breadcrumbs(
+                ("All spaces", "spaces/"), (short, council_path(council.id)), (space.name, path)
+            ),
             space=space,
             point=checked.points[space.id],
             source_numbers={name: number for number, name in enumerate(space.sources, start=1)},
-            council=councils[space.council],
+            council=council,
             nearby=nearby(space, spaces, checked.points),
             where=where(space, near.get(space.id)),
             mapped=mapped_there(mapped.get(space.id)),
@@ -1367,25 +1471,32 @@ def build(
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
-        written.append(path)
+        written[path] = space.verification.last_reviewed
     template = env.get_template("pages/council.html.j2")
     for council, council_spaces in by_council:
         path = council_path(council.id)
+        short = council_short(council.name)
         html = template.render(
             **common,
             path=path,
             root="../" * path.count("/"),
-            title=council.name,
-            description=f"Privately owned public spaces listed for {council.name}, and where "
-            "its planning documents can be found.",
+            title=f"Privately owned public spaces in {short}",
+            description=f"Places in {short} that look public but may be on private land: who owns "
+            "each one, what keeps it open and the documents that say so, where known.",
+            structured=breadcrumbs(("All spaces", "spaces/"), (short, path)),
             council=council,
             council_spaces=council_spaces,
         )
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(html, encoding="utf-8")
-        written.append(path)
+        written[path] = last_reviewed(council_spaces)
     html = env.get_template("pages/404.html.j2").render(
-        **common, path="404.html", root=BASE_PATH, title="Page not found", description=DESCRIPTION
+        **common,
+        path="404.html",
+        root=BASE_PATH,
+        title="Page not found",
+        description=DESCRIPTION,
+        structured=None,
     )
     (out / "404.html").write_text(html, encoding="utf-8")
     (out / "robots.txt").write_text(

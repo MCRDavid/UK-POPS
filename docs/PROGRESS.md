@@ -4,6 +4,31 @@ Newest entry first. Each session adds an entry at the end of every task and befo
 anything long: the date, what was done, what is next, and anything blocked or waiting for
 the owner. Keep entries short and factual.
 
+## 2027-01-01: ready for Google Search
+
+- Every page already had its own address, title and description, and a place in the sitemap.
+- Titles now say what a page is. Space pages add the area ("Angel Square, Manchester"), and
+  the home, list, about, data and council pages say "privately owned public spaces".
+- Descriptions of space pages use more of the summary when the first sentence is short.
+- The sitemap says when the facts on a page were last reviewed.
+- Facts for search engines, as JSON-LD data that browsers never run: where each space and
+  council page sits in the site, and the downloads with their two licences (blueprint 6.5).
+- The "page not found" page asks not to be indexed.
+- `GOOGLE_SITE_VERIFICATION` in pipeline/build_site.py holds the code from Google Search
+  Console. It is empty until the owner has one.
+- Google reads robots.txt, and shows a site's own name and icon, only at the top of a host.
+  Ours is one folder down on github.io, so those need a domain of our own. The sitemap has to
+  be submitted in Search Console by hand, once.
+- Read on 1 January 2027: Google's pages on
+  [titles](https://developers.google.com/search/docs/appearance/title-link),
+  [descriptions](https://developers.google.com/search/docs/appearance/snippet),
+  [sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap),
+  [breadcrumbs](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb),
+  [datasets](https://developers.google.com/search/docs/appearance/structured-data/dataset),
+  [site names](https://developers.google.com/search/docs/appearance/site-names) and
+  [verification](https://support.google.com/webmasters/answer/9008080).
+- Next: add the owner's code, then the owner presses Verify and submits the sitemap.
+
 ## 2026-12-30: first night run that skips what was read by hand
 
 - The run of 29 December finished: 1,200 pages, 397 applications read (321 the night

@@ -111,9 +111,13 @@ def test_every_page_has_the_required_parts(built):
             assert any(h.endswith(link) for h in hrefs), f"{path} has no link to {link}"
 
 
+# Facts for search engines. Browsers treat this type as data and never run it.
+DATA_BLOCK = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+
 def test_no_inline_scripts_or_styles(built):
     for path, html in pages(built):
-        page = Page(html)
+        page = Page(DATA_BLOCK.sub("", html))
         assert "script" not in page.data, f"{path} has an inline script"
         assert "style" not in page.data, f"{path} has an inline style element"
         assert not any("style" in attrs for _, attrs in page.tags), f"{path}: style attribute"
@@ -143,7 +147,8 @@ def test_an_update_cannot_mix_with_files_a_browser_kept(built, tmp_path):
     loaded = re.compile(r'"[^"]*?(?:assets|vendor|data)/[^"]*?\.(?:css|js|json|geojson)(\?[^"]*)?"')
     seen = 0
     for path, html in pages(built):
-        head = re.sub(r"<a [^>]*>", "", html)  # links to downloads are not loaded by the page
+        # Links to downloads, and facts that name them, are not loaded by the page.
+        head = re.sub(r"<a [^>]*>", "", DATA_BLOCK.sub("", html))
         for match in loaded.finditer(head):
             assert match.group(1) == f"?v={code}", f"{path}: {match.group(0)}"
             seen += 1
@@ -212,6 +217,96 @@ def test_sitemap_lists_every_page(built):
     sitemap = (built / "sitemap.xml").read_text()
     for path in PAGE_PATHS:
         assert f"<loc>{build_site.SITE_URL}{path}</loc>" in sitemap
+
+
+def test_sitemap_says_when_the_facts_on_a_page_were_last_reviewed(built):
+    sitemap = (built / "sitemap.xml").read_text()
+    for path, day in (
+        ("", "2026-12-13"),
+        ("spaces/example/example-walk/", "2026-12-01"),
+        ("councils/sample/", "2026-12-13"),
+    ):
+        assert f"<loc>{build_site.SITE_URL}{path}</loc><lastmod>{day}</lastmod>" in sitemap, path
+    assert f"<loc>{build_site.SITE_URL}privacy/</loc></url>" in sitemap
+
+
+def _head(html: str) -> tuple[str, dict, list[str]]:
+    """A page's title, its named meta tags and its canonical addresses."""
+    page = Page(html)
+    title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
+    metas = {m["name"]: m["content"] for m in page.all("meta") if "name" in m}
+    return title, metas, [k["href"] for k in page.all("link") if k.get("rel") == "canonical"]
+
+
+def test_search_engines_get_one_address_title_and_description_for_each_page(live):
+    titles, descriptions = set(), set()
+    files = sorted(live.rglob("index.html"))
+    for file in files:
+        title, metas, canonical = _head(file.read_text(encoding="utf-8"))
+        path = file.parent.relative_to(live).as_posix()
+        address = build_site.SITE_URL + ("" if path == "." else f"{path}/")
+        assert canonical == [address], path
+        assert "robots" not in metas, path
+        titles.add(title)
+        descriptions.add(metas["description"])
+    assert len(files) == len(titles) == len(descriptions)
+
+
+def test_the_missing_page_is_kept_out_of_search_results(built):
+    _, metas, canonical = _head((built / "404.html").read_text(encoding="utf-8"))
+    assert metas["robots"] == "noindex"
+    assert canonical == []
+
+
+def test_search_titles_and_descriptions():
+    assert build_site.search_title("Example Square", "Salford") == "Example Square, Salford"
+    assert build_site.search_title("Salford Example Square", "Salford") == "Salford Example Square"
+    short = "A square by the river. It opened in 2020. " + "It is a long story. " * 8
+    found = build_site.search_description(short.strip())
+    assert found.startswith("A square by the river. It opened in 2020. It is a long story.")
+    assert found.endswith("story.") and len(found) <= build_site.SEARCH_LENGTH
+    long = f"{'Long words ' * 30}end. Another sentence."
+    assert build_site.search_description(long) == build_site.intro(long)
+
+
+def test_facts_for_search_engines(built):
+    found = {path: DATA_BLOCK.findall(html) for path, html in pages(built)}
+    with_facts = {path for path, blocks in found.items() if blocks}
+    assert with_facts == {"data/", *(p for p in PAGE_PATHS if re.match(r"(spaces|councils)/.", p))}
+    trail = json.loads(found["spaces/sample/sample-yard/"][0])
+    assert trail["@type"] == "BreadcrumbList"
+    assert [
+        step["item"].removeprefix(build_site.SITE_URL) for step in trail["itemListElement"]
+    ] == [
+        "spaces/",
+        "councils/sample/",
+        "spaces/sample/sample-yard/",
+    ]
+    facts, shapes = json.loads(found["data/"][0])["@graph"]
+    assert facts["license"] == build_site.DATA_LICENCE_URL
+    assert shapes["license"] == build_site.OSM_LICENCE_URL
+    for dataset in (facts, shapes):
+        assert 50 <= len(dataset["description"]) <= 5000  # Google's limits
+        for file in dataset["distribution"]:
+            assert (built / file["contentUrl"].removeprefix(build_site.SITE_URL)).exists()
+
+
+def test_facts_for_search_engines_cannot_end_their_block():
+    env = build_site.environment()
+    html = env.from_string("{{ facts | tojson }}").render(facts={"name": "</script><b>"})
+    assert "<" not in html and json.loads(html) == {"name": "</script><b>"}
+
+
+def test_the_google_verification_tag_is_only_on_the_home_page(tmp_path, monkeypatch):
+    need_node_modules()
+    monkeypatch.setattr(build_site, "GOOGLE_SITE_VERIFICATION", "example-code")
+    build_site.build(tmp_path, offline_style=True, data=FIXTURES)
+    with_tag = [
+        path
+        for path, html in pages(tmp_path)
+        if _head(html)[1].get("google-site-verification") == "example-code"
+    ]
+    assert with_tag == [""]
 
 
 def test_404_links_from_the_site_root(built):

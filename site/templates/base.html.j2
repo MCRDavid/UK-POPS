@@ -5,16 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{{ csp }}">
 <meta name="referrer" content="strict-origin">
-<title>{% if title %}{{ title }}: {% endif %}{{ site_name }}</title>
+<title>{{ title }}: {{ site_name }}</title>
 <meta name="description" content="{{ description }}">
+{% if path == "404.html" %}
+<meta name="robots" content="noindex">
+{% else %}
 <link rel="canonical" href="{{ site_url }}{{ path }}">
+{% endif %}
+{% if path == "" and google_site_verification %}
+<meta name="google-site-verification" content="{{ google_site_verification }}">
+{% endif %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site_name }}">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="{{ title or site_name }}">
+<meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site_url }}{{ path }}">
 <link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
+{% if structured %}
+{# Facts for search engines. A data block: browsers never run it. tojson escapes <, >, & and '. #}
+<script type="application/ld+json">{{ structured | tojson }}</script>
+{% endif %}
 {% block head %}{% endblock %}
 <link rel="stylesheet" href="{{ root }}assets/app.css?v={{ fingerprint }}">
 <noscript><link rel="stylesheet" href="{{ root }}assets/no-script.css?v={{ fingerprint }}"></noscript>
