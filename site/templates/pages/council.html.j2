@@ -3,8 +3,8 @@
 {% block main %}
 {% set short = council_short(council.name) %}
 <nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="{{ root }}spaces/">All spaces</a></li></ol></nav>
-<h1>Spaces in {{ short }}</h1>
-<p>{{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} so far in the area of {{ council.name }}. A space missing here may simply not have been researched yet.</p>
+<h1>Privately owned public spaces in {{ short }}</h1>
+<p>{{ council_spaces | length }} space{{ "" if council_spaces | length == 1 else "s" }} so far in the area of {{ council.name }}. Some may belong to a council, charity or university, and some owners are not yet known. Each space's page says what is known. A space missing here may simply not have been researched yet.</p>
 {% if council_spaces %}
 <p class="page-actions"><a class="button" href="{{ root }}?council={{ council.id }}">{{ icon("pin") }}See them on the map</a></p>
 <nav aria-label="On this page">

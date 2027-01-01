@@ -75,6 +75,8 @@ Outlines from OpenStreetMap are a later step. The plan, so nothing built now blo
 
 - The schema.org `Dataset` description on `/data/` (blueprint 6.5) would need a JSON-LD
   block inside the page, and the tests refuse any inline script. Left for a later task.
+  (Added on 1 January 2027. Browsers treat the block as data and never run it, so the
+  tests allow that one type and still refuse every inline script.)
 - Points on the map still cannot be reached by keyboard; the list has the same spaces, and
   the accessibility statement says so.
 
